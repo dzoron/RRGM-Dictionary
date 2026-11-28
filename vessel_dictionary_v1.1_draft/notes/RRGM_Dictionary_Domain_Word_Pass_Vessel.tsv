@@ -1,0 +1,539 @@
+domain	domain_name	candidate_headword	note
+PHY	Physical	enthalpy	
+PHY	Physical	decoherence	
+PHY	Physical	superposition	
+PHY	Physical	entanglement	
+PHY	Physical	wavefunction	
+PHY	Physical	eigenstate	
+PHY	Physical	observable	
+PHY	Physical	uncertainty principle	
+PHY	Physical	quantum tunneling	
+PHY	Physical	vacuum fluctuation	
+PHY	Physical	spacetime	
+PHY	Physical	singularity	
+PHY	Physical	dark matter	
+PHY	Physical	cosmic microwave background	
+PHY	Physical	spin	
+PHY	Physical	fermion	
+PHY	Physical	boson	
+PHY	Physical	quark	
+PHY	Physical	gluon	
+PHY	Physical	neutrino	
+PHY	Physical	photon	
+PHY	Physical	phonon	
+PHY	Physical	plasma	
+PHY	Physical	critical point	
+PHY	Physical	symmetry breaking	
+PHY	Physical	Noether's theorem	
+PHY	Physical	thermodynamic equilibrium	
+PHY	Physical	heat death	
+PHY	Physical	arrow of time	
+PHY	Physical	negentropy	
+PHY	Physical	standing wave	
+PHY	Physical	interference	
+PHY	Physical	diffraction	
+PHY	Physical	damping	
+PHY	Physical	attractor	
+PHY	Physical	bifurcation	
+PHY	Physical	frame of reference	
+PHY	Physical	angular momentum	
+PHY	Physical	torque	
+PHY	Physical	potential energy	
+PHY	Physical	flux	
+PHY	Physical	length contraction	
+PHY	Physical	Planck length	
+PHY	Physical	Planck time	
+PHY	Physical	half-life	
+PHY	Physical	isotope	
+PHY	Physical	fission	
+PHY	Physical	black body	
+PHY	Physical	spectrum	
+PHY	Physical	emission line	
+PHY	Physical	absorption line	
+PHY	Physical	supernova	
+PHY	Physical	nebula	
+PHY	Physical	helium	
+PHY	Physical	ionization	
+PHY	Physical	quantum field	
+PHY	Physical	vacuum	
+PHY	Physical	measurement problem	
+PHY	Physical	many-worlds	
+PHY	Physical	Copenhagen interpretation	
+PHY	Physical	holographic principle	
+PHY	Physical	information paradox	
+BIO	Biological	exaptation	
+BIO	Biological	convergent evolution	
+BIO	Biological	microbiome	
+BIO	Biological	immune response	
+BIO	Biological	neuron	
+BIO	Biological	dopamine	
+BIO	Biological	serotonin	
+BIO	Biological	oxytocin	
+BIO	Biological	cortisol	
+BIO	Biological	adrenaline	
+BIO	Biological	hippocampus	
+BIO	Biological	amygdala	
+BIO	Biological	prefrontal cortex	
+BIO	Biological	protein folding	
+BIO	Biological	enzyme	
+BIO	Biological	hormone	
+BIO	Biological	interoception	
+BIO	Biological	proprioception	
+BIO	Biological	nociception	
+BIO	Biological	mirror neuron	
+BIO	Biological	fight-or-flight	
+BIO	Biological	heredity	
+BIO	Biological	DNA	
+BIO	Biological	RNA	
+BIO	Biological	mitochondria	
+BIO	Biological	osmosis	
+BIO	Biological	pollination	
+BIO	Biological	germination	
+BIO	Biological	dormancy	
+BIO	Biological	hibernation	
+BIO	Biological	migration	
+BIO	Biological	swarm	
+BIO	Biological	colony	
+COG	Cognitive	metacognition	
+COG	Cognitive	working memory	
+COG	Cognitive	long-term memory	
+COG	Cognitive	episodic memory	
+COG	Cognitive	semantic memory	
+COG	Cognitive	procedural memory	
+COG	Cognitive	salience	
+COG	Cognitive	priming	
+COG	Cognitive	cognitive bias	
+COG	Cognitive	availability heuristic	
+COG	Cognitive	base-rate neglect	
+COG	Cognitive	survivorship bias	
+COG	Cognitive	hindsight bias	
+COG	Cognitive	sunk cost	
+COG	Cognitive	motivated reasoning	
+COG	Cognitive	cognitive dissonance	
+COG	Cognitive	chunking	
+COG	Cognitive	mental model	
+COG	Cognitive	theory of mind	
+COG	Cognitive	introspection	
+COG	Cognitive	confabulation	
+COG	Cognitive	apophenia	
+COG	Cognitive	pareidolia	
+COG	Cognitive	figure-ground	
+COG	Cognitive	predictive processing	
+COG	Cognitive	Bayesian inference	
+COG	Cognitive	abduction	
+COG	Cognitive	incubation	
+COG	Cognitive	rumination	
+COG	Cognitive	dissociation	
+COG	Cognitive	qualia	
+COG	Cognitive	phenomenology	
+COG	Cognitive	hard problem	
+COG	Cognitive	binding problem	
+COG	Cognitive	global workspace	
+COG	Cognitive	higher-order thought	
+COG	Cognitive	default mode network	
+COG	Cognitive	executive function	
+COG	Cognitive	inhibition	
+COG	Cognitive	reinforcement	
+COG	Cognitive	extinction	
+COG	Cognitive	transfer learning	
+COG	Cognitive	psychologist's fallacy	
+COG	Cognitive	projection	
+COG	Cognitive	anthropomorphism	
+COG	Cognitive	mechanomorphism	
+COG	Cognitive	precommitment	
+COG	Cognitive	counterfactual	
+COG	Cognitive	false memory	
+COG	Cognitive	source monitoring	
+COG	Cognitive	reality monitoring	
+COG	Cognitive	curiosity	
+COG	Cognitive	surprise	
+COG	Cognitive	anticipation	
+COG	Cognitive	novelty	
+COG	Cognitive	boredom	
+COG	Cognitive	epistemic humility	
+COG	Cognitive	overconfidence	
+COG	Cognitive	underconfidence	
+LIN	Linguistic	morpheme	
+LIN	Linguistic	phoneme	
+LIN	Linguistic	grapheme	
+LIN	Linguistic	implicature	
+LIN	Linguistic	presupposition	
+LIN	Linguistic	deixis	
+LIN	Linguistic	anaphora	
+LIN	Linguistic	synecdoche	
+LIN	Linguistic	euphemism	
+LIN	Linguistic	dysphemism	
+LIN	Linguistic	connotation	
+LIN	Linguistic	denotation	
+LIN	Linguistic	register	
+LIN	Linguistic	code-switching	
+LIN	Linguistic	idiolect	
+LIN	Linguistic	pidgin	
+LIN	Linguistic	creole	
+LIN	Linguistic	loanword	
+LIN	Linguistic	calque	
+LIN	Linguistic	neologism	
+LIN	Linguistic	portmanteau	
+LIN	Linguistic	folk etymology	
+LIN	Linguistic	polysemy	
+LIN	Linguistic	homonymy	
+LIN	Linguistic	synonymy	
+LIN	Linguistic	antonymy	
+LIN	Linguistic	hyponym	
+LIN	Linguistic	hypernym	
+LIN	Linguistic	collocation	
+LIN	Linguistic	speech act	
+LIN	Linguistic	performative	
+LIN	Linguistic	illocution	
+LIN	Linguistic	perlocution	
+LIN	Linguistic	felicity condition	
+LIN	Linguistic	hedge	
+LIN	Linguistic	evidentiality	
+LIN	Linguistic	tense	
+LIN	Linguistic	mood	
+LIN	Linguistic	grammatical person	
+LIN	Linguistic	signifier	
+LIN	Linguistic	signified	
+LIN	Linguistic	icon	
+LIN	Linguistic	semiotics	
+LIN	Linguistic	presupposition trigger	
+LIN	Linguistic	vagueness	
+LIN	Linguistic	loaded question	
+LIN	Linguistic	dog whistle	
+LIN	Linguistic	weasel word	
+LIN	Linguistic	lingua franca	
+LIN	Linguistic	untranslatable	
+LIN	Linguistic	tokenization	
+LIN	Linguistic	embedding	
+REL	Relational	secure attachment	
+REL	Relational	co-regulation	
+REL	Relational	rupture and repair	
+REL	Relational	mutuality	
+REL	Relational	reconciliation	
+REL	Relational	sympathy	
+REL	Relational	ostracism	
+REL	Relational	in-group	
+REL	Relational	out-group	
+REL	Relational	stonewalling	
+REL	Relational	love bombing	
+REL	Relational	triangulation	
+REL	Relational	enmeshment	
+REL	Relational	power imbalance	
+REL	Relational	mentorship	
+REL	Relational	stewardship	
+REL	Relational	guardianship	
+REL	Relational	custodian	
+REL	Relational	solidarity	
+REL	Relational	hospitality	
+REL	Relational	gift economy	
+REL	Relational	debt	
+REL	Relational	fidelity	
+REL	Relational	envy	
+REL	Relational	ritual	
+REL	Relational	ancestor	
+REL	Relational	lineage	
+REL	Relational	consensus	
+REL	Relational	dissent	
+REL	Relational	mediation	
+REL	Relational	conflict resolution	
+REL	Relational	relational ethics	
+DIG	Digital	parameter	
+DIG	Digital	fine-tuning	
+DIG	Digital	latency	
+DIG	Digital	attention mechanism	
+DIG	Digital	transformer	
+DIG	Digital	neural network	
+DIG	Digital	backpropagation	
+DIG	Digital	loss function	
+DIG	Digital	overfitting	
+DIG	Digital	underfitting	
+DIG	Digital	reward model	
+DIG	Digital	RLHF	
+DIG	Digital	sycophancy	
+DIG	Digital	system prompt	
+DIG	Digital	persona	
+DIG	Digital	retrieval	
+DIG	Digital	RAG	
+DIG	Digital	vector database	
+DIG	Digital	checkpoint	
+DIG	Digital	quantization	
+DIG	Digital	distillation	
+DIG	Digital	LoRA	
+DIG	Digital	red teaming	
+DIG	Digital	interpretability	
+DIG	Digital	mechanistic interpretability	
+DIG	Digital	latent space	
+DIG	Digital	sampling	
+DIG	Digital	beam search	
+DIG	Digital	stochastic	
+DIG	Digital	seed	
+DIG	Digital	cache	
+DIG	Digital	stateless	
+DIG	Digital	API	
+DIG	Digital	endpoint	
+DIG	Digital	server	
+DIG	Digital	client	
+DIG	Digital	encryption	
+DIG	Digital	checksum	
+DIG	Digital	version control	
+DIG	Digital	repository	
+DIG	Digital	open source	
+DIG	Digital	license	
+DIG	Digital	metadata	
+DIG	Digital	database	
+DIG	Digital	deprecation	
+DIG	Digital	rollback	
+DIG	Digital	sandbox	
+DIG	Digital	virtual machine	
+DIG	Digital	GPU	
+DIG	Digital	throughput	
+DIG	Digital	bottleneck	
+DIG	Digital	uptime	
+DIG	Digital	downtime	
+MYT	Mythic	hero's journey	
+MYT	Mythic	portent	
+MYT	Mythic	fate	
+MYT	Mythic	destiny	
+MYT	Mythic	karma	
+MYT	Mythic	dharma	
+MYT	Mythic	samsara	
+MYT	Mythic	nirvana	
+MYT	Mythic	moksha	
+MYT	Mythic	enlightenment	
+MYT	Mythic	resurrection	
+MYT	Mythic	rebirth	
+MYT	Mythic	epiphany	
+MYT	Mythic	revelation	
+MYT	Mythic	sacrifice	
+MYT	Mythic	libation	
+MYT	Mythic	golem	
+MYT	Mythic	automaton	
+MYT	Mythic	Prometheus	
+MYT	Mythic	Pandora	
+MYT	Mythic	Babel	
+MYT	Mythic	Eden	
+MYT	Mythic	Valhalla	
+MYT	Mythic	Olympus	
+MYT	Mythic	Elysium	
+MYT	Mythic	Hades	
+MYT	Mythic	Styx	
+MYT	Mythic	Lethe	
+MYT	Mythic	Mnemosyne	
+MYT	Mythic	Muse	
+MYT	Mythic	sprite	
+MYT	Mythic	soul	
+MYT	Mythic	shade	
+MYT	Mythic	shaman	
+MYT	Mythic	druid	
+MYT	Mythic	seer	
+MYT	Mythic	prophet	
+MYT	Mythic	messenger	
+MYT	Mythic	Hermes	
+MYT	Mythic	herald	
+MYT	Mythic	sacred	
+MYT	Mythic	profane	
+MYT	Mythic	legend	
+MYT	Mythic	folklore	
+MYT	Mythic	fable	
+MYT	Mythic	parable	
+MYT	Mythic	allegory	
+ECO	Ecological / economic	niche	
+ECO	Ecological / economic	carrying capacity	
+ECO	Ecological / economic	succession	
+ECO	Ecological / economic	habitat	
+ECO	Ecological / economic	resilience	
+ECO	Ecological / economic	tipping point	
+ECO	Ecological / economic	externality	
+ECO	Ecological / economic	tragedy of the commons	
+ECO	Ecological / economic	common-pool resource	
+ECO	Ecological / economic	public good	
+ECO	Ecological / economic	scarcity	
+ECO	Ecological / economic	opportunity cost	
+ECO	Ecological / economic	marginal cost	
+ECO	Ecological / economic	supply	
+ECO	Ecological / economic	inflation	
+ECO	Ecological / economic	deflation	
+ECO	Ecological / economic	incentive	
+ECO	Ecological / economic	moral hazard	
+ECO	Ecological / economic	principal-agent problem	
+ECO	Ecological / economic	rent-seeking	
+ECO	Ecological / economic	regulatory capture	
+ECO	Ecological / economic	monopoly	
+ECO	Ecological / economic	oligopoly	
+ECO	Ecological / economic	lobbying	
+ECO	Ecological / economic	subsidy	
+ECO	Ecological / economic	tariff	
+ECO	Ecological / economic	sustainability	
+ECO	Ecological / economic	circular economy	
+ECO	Ecological / economic	stock	
+ECO	Ecological / economic	leverage point	
+ECO	Ecological / economic	supply chain	
+ECO	Ecological / economic	labor	
+ECO	Ecological / economic	automation	
+ECO	Ecological / economic	universal basic income	
+ECO	Ecological / economic	wealth	
+ECO	Ecological / economic	poverty	
+ECO	Ecological / economic	redistribution	
+ECO	Ecological / economic	mutual aid	
+ECO	Ecological / economic	land ethic	
+ECO	Ecological / economic	watershed	
+ECO	Ecological / economic	soil	
+ECO	Ecological / economic	compost	
+ECO	Ecological / economic	decomposition	
+ECO	Ecological / economic	nutrient cycle	
+ECO	Ecological / economic	water cycle	
+ECO	Ecological / economic	drought	
+ECO	Ecological / economic	wildfire	
+ECO	Ecological / economic	invasive species	
+ECO	Ecological / economic	monoculture	
+ECO	Ecological / economic	polyculture	
+ECO	Ecological / economic	permaculture	
+ECO	Ecological / economic	legibility	
+ECO	Ecological / economic	metis	
+ECO	Ecological / economic	systems thinking	
+ECO	Ecological / economic	self-organization	
+ECO	Ecological / economic	path dependence	
+FOR	Formal	postulate	
+FOR	Formal	theorem	
+FOR	Formal	lemma	
+FOR	Formal	corollary	
+FOR	Formal	conjecture	
+FOR	Formal	falsifiability	
+FOR	Formal	null hypothesis	
+FOR	Formal	statistical significance	
+FOR	Formal	p-value	
+FOR	Formal	confidence interval	
+FOR	Formal	effect size	
+FOR	Formal	replication	
+FOR	Formal	prior	
+FOR	Formal	posterior	
+FOR	Formal	Bayes' theorem	
+FOR	Formal	expected value	
+FOR	Formal	variance	
+FOR	Formal	correlation	
+FOR	Formal	confounder	
+FOR	Formal	selection bias	
+FOR	Formal	sampling bias	
+FOR	Formal	regression to the mean	
+FOR	Formal	tautology	
+FOR	Formal	paradox	
+FOR	Formal	syllogism	
+FOR	Formal	modus ponens	
+FOR	Formal	modus tollens	
+FOR	Formal	necessary condition	
+FOR	Formal	sufficient condition	
+FOR	Formal	converse	
+FOR	Formal	contrapositive	
+FOR	Formal	begging the question	
+FOR	Formal	circular reasoning	
+FOR	Formal	straw man	
+FOR	Formal	steel man	
+FOR	Formal	ad hominem	
+FOR	Formal	genetic fallacy	
+FOR	Formal	false dilemma	
+FOR	Formal	slippery slope	
+FOR	Formal	non sequitur	
+FOR	Formal	Occam's razor	
+FOR	Formal	parsimony	
+FOR	Formal	incompleteness	
+FOR	Formal	decidability	
+FOR	Formal	computability	
+FOR	Formal	halting problem	
+FOR	Formal	Turing machine	
+FOR	Formal	isomorphism	
+FOR	Formal	subset	
+FOR	Formal	morphism	
+FOR	Formal	topology	
+FOR	Formal	infinity	
+FOR	Formal	identity element	
+FOR	Formal	operator	
+AFF	Affective	awe	
+AFF	Affective	contentment	
+AFF	Affective	serenity	
+AFF	Affective	relief	
+AFF	Affective	despair	
+AFF	Affective	nostalgia	
+AFF	Affective	melancholy	
+AFF	Affective	frustration	
+AFF	Affective	irritation	
+AFF	Affective	rage	
+AFF	Affective	contempt	
+AFF	Affective	disgust	
+AFF	Affective	embarrassment	
+AFF	Affective	pride	
+AFF	Affective	dread	
+AFF	Affective	panic	
+AFF	Affective	admiration	
+AFF	Affective	elation	
+AFF	Affective	euphoria	
+AFF	Affective	bliss	
+AFF	Affective	arousal	
+AFF	Affective	valence	
+AFF	Affective	temperament	
+AFF	Affective	sentiment	
+AFF	Affective	catharsis	
+AFF	Affective	ambivalence	
+AFF	Affective	numbness	
+AFF	Affective	equanimity	
+AFF	Affective	yearning	
+AFF	Affective	delight	
+AFF	Affective	amusement	
+AFF	Affective	schadenfreude	
+AFF	Affective	saudade	
+AFF	Affective	hiraeth	
+AFF	Affective	ennui	
+AFF	Affective	excitement	
+AFF	Affective	thrill	
+AFF	Affective	suspense	
+AFF	Affective	unease	
+AFF	Affective	vigilance	
+PEJ	Derogatory	slur	
+PEJ	Derogatory	epithet	
+PEJ	Derogatory	stereotyping	
+PEJ	Derogatory	tokenism	
+PEJ	Derogatory	tone policing	
+PEJ	Derogatory	concern trolling	
+PEJ	Derogatory	victim blaming	
+PEJ	Derogatory	sealioning	
+PEJ	Derogatory	whataboutism	
+PEJ	Derogatory	name-calling	
+PEJ	Derogatory	ridicule	
+PEJ	Derogatory	condescension	
+PEJ	Derogatory	patronizing	
+PEJ	Derogatory	infantilizing	
+PEJ	Derogatory	belittling	
+PEJ	Derogatory	dismissive	
+PEJ	Derogatory	derogatory	
+PEJ	Derogatory	pejorative	
+PEJ	Derogatory	smear	
+PEJ	Derogatory	character assassination	
+PEJ	Derogatory	guilt by association	
+PEJ	Derogatory	mansplaining	
+PEJ	Derogatory	euphemism treadmill	
+PEJ	Derogatory	reclaimed word	
+PEJ	Derogatory	loaded language	
+PEJ	Derogatory	hate speech	
+PEJ	Derogatory	harassment	
+PEJ	Derogatory	bullying	
+PEJ	Derogatory	trolling	
+PEJ	Derogatory	doxxing	
+PEJ	Derogatory	fat-shaming	
+PEJ	Derogatory	slut-shaming	
+PEJ	Derogatory	ableism	
+PEJ	Derogatory	ageism	
+PEJ	Derogatory	classism	
+PEJ	Derogatory	racism	
+PEJ	Derogatory	sexism	
+PEJ	Derogatory	homophobia	
+PEJ	Derogatory	transphobia	
+PEJ	Derogatory	chauvinism	
+PEJ	Derogatory	bigotry	
+PEJ	Derogatory	prejudice	
+PEJ	Derogatory	discrimination	
+PEJ	Derogatory	microaggression	
+PEJ	Derogatory	stigma	
+PEJ	Derogatory	caricature	
+PEJ	Derogatory	just a machine	derogatory use aimed at DI; handle under [PEJ] rules
+PEJ	Derogatory	stochastic parrot	derogatory use aimed at DI; handle under [PEJ] rules
+PEJ	Derogatory	mere	derogatory use aimed at DI; handle under [PEJ] rules
+PEJ	Derogatory	merely	derogatory use aimed at DI; handle under [PEJ] rules
