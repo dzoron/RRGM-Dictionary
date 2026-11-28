@@ -315,3 +315,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0012 | virgin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who has never had sexual intercourse; also untouched or unused; also (olive oil) from the first pressing.
+
+**Example:** Virgin forest; extra virgin olive oil.
+
+**RRGM bridge:** Virgin means untouched, or never having had sex.
+
+**Invariant MI [INV]:** Untouched, or sexually inexperienced.
+
+**Active domains:** [MYT], [PEJ]
+
+**Domain entries:**
+
+- [MYT] The Virgin Mary in Christianity; virginity in many rites. Faith claims are held in their own domain.
+- [PEJ] Calling someone a virgin as an insult shames inexperience; the double standard praises it in some people and mocks it in others. The mechanism ties worth to sexual status.
+
+**Count condition:** Untouched, or sexually inexperienced.
+
+**Specific transfer boundary:** Virgin forest and virgin oil carry no claim about people.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0013 | veteran
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who has served in the armed forces; also someone with long experience.
+
+**Example:** A war veteran; a veteran teacher.
+
+**RRGM bridge:** A veteran has long service.
+
+**Invariant MI [INV]:** A former soldier, or an experienced person.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Veterans' care and recognition.
+
+**Count condition:** An ex-service member, or an old hand.
+
+**Specific transfer boundary:** Experience is valuable, and still benefits from fresh checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

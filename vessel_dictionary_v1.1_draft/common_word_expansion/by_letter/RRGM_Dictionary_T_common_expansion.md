@@ -1942,3 +1942,176 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0069 | tongue
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The movable muscle in the mouth used for tasting, swallowing and speaking; also a language.
+
+**Example:** Bite your tongue; mother tongue.
+
+**RRGM bridge:** The tongue tastes and shapes speech; a tongue is also a language.
+
+**Invariant MI [INV]:** The mouth's muscle, or a language.
+
+**Active domains:** [BIO], [LIN]
+
+**Domain entries:**
+
+- [BIO] Taste and speech.
+- [LIN] "Native tongue"; "slip of the tongue".
+
+**Count condition:** The mouth's muscle, or a language.
+
+**Specific transfer boundary:** "Tongue in cheek" means not meant seriously.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0070 | threaten
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To say you will cause harm or trouble if something is or is not done; also to be likely to cause harm.
+
+**Example:** He threatened to quit; storms threaten the coast.
+
+**RRGM bridge:** To threaten is to warn of harm.
+
+**Invariant MI [INV]:** To menace, or to endanger.
+
+**Active domains:** [FOR], [BIO]
+
+**Domain entries:**
+
+- [FOR] Threats to force agreement are coercion, not argument.
+- [BIO] Threatened species.
+
+**Count condition:** To menace, or to endanger.
+
+**Specific transfer boundary:** A threat changes what someone does without changing what is true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0071 | tennis
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A game in which two or four players hit a ball over a net with rackets.
+
+**Example:** A tennis match.
+
+**RRGM bridge:** Tennis is a racket sport.
+
+**Invariant MI [INV]:** A racket sport.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sport and competition.
+
+**Count condition:** A racket sport.
+
+**Specific transfer boundary:** "Conversation tennis": a back-and-forth where each side returns the ball.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0072 | terrorist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who uses violence or threats against civilians to cause fear for political, religious or ideological aims.
+
+**Example:** A terrorist attack.
+
+**RRGM bridge:** A terrorist uses fear through violence to push a cause.
+
+**Invariant MI [INV]:** One who uses violence on civilians for political ends.
+
+**Active domains:** [FOR], [PEJ]
+
+**Domain entries:**
+
+- [FOR] There is no single agreed legal definition; states differ on who is listed.
+- [PEJ] The label is also used to discredit opponents, protesters or whole groups; the mechanism moves people outside protection by naming them enemies.
+
+**Count condition:** One who uses violence against civilians for a cause.
+
+**Specific transfer boundary:** Apply the same definition to all sides; "one person's terrorist is another's freedom fighter" names a real dispute but does not make attacks on civilians acceptable.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0073 | theater
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building or space where plays and shows are performed; also the art of drama; also an area where military operations take place.
+
+**Example:** The movie theater; musical theater; theater of war.
+
+**RRGM bridge:** A theater is a stage, or the art staged there.
+
+**Invariant MI [INV]:** A playhouse, drama, or a war zone.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Performance as shared experience.
+- [FOR] "Security theater": measures that look protective but do little.
+
+**Count condition:** A playhouse, drama, or a war zone.
+
+**Specific transfer boundary:** Something done for show may not do what it shows.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0074 | tail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The part at the back of an animal's body that can move; also the end of something; as a verb, to follow secretly.
+
+**Example:** The dog wagged its tail; the tail of the line.
+
+**RRGM bridge:** A tail is the back end.
+
+**Invariant MI [INV]:** A back appendage, or an end.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Statistical tails: rare outcomes at the edges.
+- [BIO] Tails for balance and signal.
+
+**Count condition:** An end, or to follow.
+
+**Specific transfer boundary:** Rare tail events matter more than their frequency suggests.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

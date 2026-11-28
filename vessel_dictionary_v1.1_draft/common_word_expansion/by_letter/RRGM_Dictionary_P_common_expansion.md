@@ -3763,3 +3763,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0129 | prisoner
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person held in prison or captured, especially in war.
+
+**Example:** Prisoners of war.
+
+**RRGM bridge:** A prisoner is someone held against their will.
+
+**Invariant MI [INV]:** One who is held captive.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Prisoners keep rights under law; how they are treated tests a justice system.
+- [REL] "Prisoner of" a habit or role means trapped by it.
+
+**Count condition:** A captive.
+
+**Specific transfer boundary:** Detention says someone is held, not that they are guilty.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0130 | publishing
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The business or work of preparing and issuing books, journals, music or other content for the public.
+
+**Example:** A career in publishing.
+
+**RRGM bridge:** Publishing makes work public.
+
+**Invariant MI [INV]:** Issuing content to the public.
+
+**Active domains:** [ECO], [DIG]
+
+**Domain entries:**
+
+- [ECO] Publishers, rights and revenue.
+- [DIG] Self-publishing and open repositories.
+
+**Count condition:** Issuing works publicly.
+
+**Specific transfer boundary:** Publishing makes work available; it does not make it true or read.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0131 | poll
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A survey of opinion; also the process of voting in an election; as a verb, to ask people's opinions.
+
+**Example:** A recent poll; the polls close at 8.
+
+**RRGM bridge:** A poll asks people, or counts votes.
+
+**Invariant MI [INV]:** A survey, or a vote.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] Polls have margins of error and depend on who was asked.
+- [DIG] Polling: checking repeatedly for a change.
+
+**Count condition:** A survey or a vote.
+
+**Specific transfer boundary:** A poll measures answers given, on a day, by a sample; it is not the future.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0132 | photograph
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A picture made with a camera.
+
+**Example:** An old photograph.
+
+**RRGM bridge:** A photograph captures light as an image.
+
+**Invariant MI [INV]:** A camera picture.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Digital photos can be edited or generated.
+- [FOR] A photo is evidence of what was framed, at that moment.
+
+**Count condition:** A picture.
+
+**Specific transfer boundary:** A photograph shows a moment from one angle; what is outside the frame is not shown.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0133 | progressive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Happening gradually or in stages; in politics, favoring social reform and change.
+
+**Example:** A progressive disease; progressive politics.
+
+**RRGM bridge:** Progressive means advancing step by step, or favoring reform.
+
+**Invariant MI [INV]:** Gradual, or reform-minded.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Political label: supporters stress equality and reform; critics stress cost, overreach or loss of tradition.
+- [ECO] Progressive tax: higher rates on higher income.
+
+**Count condition:** Gradual, or reformist.
+
+**Specific transfer boundary:** A political label describes a stance; the policies under it are judged one by one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

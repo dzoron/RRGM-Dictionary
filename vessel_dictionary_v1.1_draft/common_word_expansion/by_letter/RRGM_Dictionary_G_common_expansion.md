@@ -490,3 +490,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0018 | gene
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A unit of heredity, a section of DNA that carries instructions for a trait.
+
+**Example:** Genes for eye color.
+
+**RRGM bridge:** A gene is a stretch of DNA that passes traits on.
+
+**Invariant MI [INV]:** A unit of heredity.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Genes code for proteins; most traits involve many genes and environment.
+
+**Count condition:** A unit of heredity.
+
+**Specific transfer boundary:** "A gene for X" usually means a gene that raises the odds of X in some settings.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0019 | glory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** High fame and honor won by achievements; also great beauty; in religion, divine praise.
+
+**Example:** Glory days; the glory of the sunset.
+
+**RRGM bridge:** Glory is honor, splendor, or praise.
+
+**Invariant MI [INV]:** Honor, splendor, or worship.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Glory to God in many traditions. Faith claims are held in their own domain.
+- [REL] Military glory can disguise the cost of war.
+
+**Count condition:** Honor or splendor.
+
+**Specific transfer boundary:** A "glory hound" seeks credit more than the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0020 | gorgeous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very beautiful or attractive.
+
+**Example:** A gorgeous view.
+
+**RRGM bridge:** Gorgeous means stunningly beautiful.
+
+**Invariant MI [INV]:** Beautiful.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Delight in beauty. Provisional domain.
+
+**Count condition:** Beautiful.
+
+**Specific transfer boundary:** Beauty standards shift; "gorgeous" says what pleases the speaker.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0021 | genetic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to genes or heredity.
+
+**Example:** Genetic testing.
+
+**RRGM bridge:** Genetic means of genes.
+
+**Invariant MI [INV]:** Of genes.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Heredity and variation.
+- [FOR] Genetic does not mean fixed; many genetic effects depend on environment.
+
+**Count condition:** Of genes.
+
+**Specific transfer boundary:** "Genetic" and "destiny" are not synonyms.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

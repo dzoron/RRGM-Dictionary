@@ -1177,3 +1177,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0042 | honey
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sweet, sticky fluid made by bees from flower nectar; also a term of affection.
+
+**Example:** Honey in tea; thanks, honey.
+
+**RRGM bridge:** Honey is bees' sweet store, or a word of endearment.
+
+**Invariant MI [INV]:** A bee-made sweetener, or a pet name.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Bees make honey to feed the hive through winter.
+- [REL] As a pet name it can be warm, or condescending from a stranger.
+
+**Count condition:** A sweetener, or an endearment.
+
+**Specific transfer boundary:** Whether "honey" is warm or belittling depends on who says it to whom.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0043 | hunter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or animal that hunts; also someone who searches for something.
+
+**Example:** A deer hunter; a bargain hunter.
+
+**RRGM bridge:** A hunter seeks and pursues.
+
+**Invariant MI [INV]:** One who hunts or searches.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Predators and human hunting.
+- [ECO] Hunter-gatherer societies.
+
+**Count condition:** One who hunts or seeks.
+
+**Specific transfer boundary:** A hunter's patience is part of the skill.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0044 | headquarters
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The main office or center of control of an organization.
+
+**Example:** Company headquarters.
+
+**RRGM bridge:** Headquarters is the main base.
+
+**Invariant MI [INV]:** The central office.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Corporate centers.
+
+**Count condition:** The main office.
+
+**Specific transfer boundary:** Decisions made at headquarters may not fit conditions on the ground.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0045 | heritage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Traditions, buildings, culture or qualities passed down from earlier generations.
+
+**Example:** Cultural heritage.
+
+**RRGM bridge:** Heritage is what a people inherits.
+
+**Invariant MI [INV]:** An inheritance of culture or tradition.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Heritage shapes identity; whose heritage gets preserved is a choice.
+
+**Count condition:** Inherited culture.
+
+**Specific transfer boundary:** Heritage is chosen as well as received; each generation decides what to keep.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

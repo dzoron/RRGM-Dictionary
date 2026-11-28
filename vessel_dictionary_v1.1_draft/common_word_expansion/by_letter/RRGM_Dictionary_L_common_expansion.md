@@ -828,3 +828,175 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0030 | legacy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something handed down from the past, such as money or a tradition; in computing, old systems still in use.
+
+**Example:** The legacy of the war; legacy code.
+
+**RRGM bridge:** A legacy is what is left behind for those after.
+
+**Invariant MI [INV]:** An inheritance, or an old system kept running.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Legacy systems are hard to change because so much depends on them.
+- [REL] What a person or era leaves to others.
+
+**Count condition:** An inheritance, or an old system.
+
+**Specific transfer boundary:** A legacy includes harms as well as gifts.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0031 | landscape
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** All the visible features of an area of land; also a picture of scenery; also the general situation in a field.
+
+**Example:** A rugged landscape; the political landscape.
+
+**RRGM bridge:** A landscape is the lay of the land.
+
+**Invariant MI [INV]:** Scenery, or the overall situation.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Landscapes shape habitats.
+- [DIG] Landscape orientation: wider than tall.
+
+**Count condition:** Scenery or situation.
+
+**Specific transfer boundary:** A landscape view gives the whole field; the details still need checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0032 | leather
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Material made from animal skin that has been treated to stop it decaying.
+
+**Example:** Leather boots.
+
+**RRGM bridge:** Leather is treated hide.
+
+**Invariant MI [INV]:** Tanned skin.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] From animal hides; tanning chemicals affect workers and rivers.
+- [ECO] The leather trade.
+
+**Count condition:** Tanned hide.
+
+**Specific transfer boundary:** Durable materials have costs beyond their price.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0033 | lip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Either of the two soft edges of the mouth; also the edge of a container; informally, rude talk.
+
+**Example:** Bite your lip; the lip of a cup; don't give me lip.
+
+**RRGM bridge:** A lip is an edge.
+
+**Invariant MI [INV]:** A mouth edge, a rim, or cheek.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Lips in speech and expression.
+
+**Count condition:** A mouth edge, a rim, or sass.
+
+**Specific transfer boundary:** "Lip service" is support in words but not in action.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0034 | luxury
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Great comfort and expensive things; also something pleasant that is not necessary.
+
+**Example:** A life of luxury; time off is a luxury.
+
+**RRGM bridge:** Luxury is beyond need.
+
+**Invariant MI [INV]:** Costly comfort, or a non-necessity.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Luxury goods signal status.
+
+**Count condition:** Costly comfort.
+
+**Specific transfer boundary:** What is a luxury to one person is a necessity to another.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0035 | lyric
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The words of a song (usually "lyrics"); also a short poem expressing personal feeling.
+
+**Example:** She wrote the lyrics; lyric poetry.
+
+**RRGM bridge:** Lyrics are a song's words.
+
+**Invariant MI [INV]:** Song words, or expressive verse.
+
+**Active domains:** [LIN], [AFF]
+
+**Domain entries:**
+
+- [LIN] Lyrics fit sound and meter.
+- [AFF] Lyric poetry voices feeling. Provisional domain.
+
+**Count condition:** Song words, or personal verse.
+
+**Specific transfer boundary:** Lyrics read flat can lose what the melody gives them.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

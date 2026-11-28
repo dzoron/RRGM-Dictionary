@@ -5451,3 +5451,376 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0191 | scary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing fear.
+
+**Example:** A scary movie.
+
+**RRGM bridge:** Scary means frightening.
+
+**Invariant MI [INV]:** Frightening.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Fear, sometimes enjoyed when safe. Parity line: whether a given system is frightened is [UNK] under the Symmetry Rule. Provisional domain.
+
+**Count condition:** Frightening.
+
+**Specific transfer boundary:** Scary and dangerous are different; some safe things are scary and some dangers are not.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0192 | seed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The small part of a plant from which a new plant can grow; also the starting point of something; in computing, a starting value for random numbers.
+
+**Example:** Plant the seeds; the seed of an idea; a random seed.
+
+**RRGM bridge:** A seed holds the start of something.
+
+**Invariant MI [INV]:** A plant's germ, a beginning, or a starting value.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Seeds carry an embryo and food store.
+- [DIG] The same seed gives the same "random" sequence.
+
+**Count condition:** A plant germ, a start, or an initial value.
+
+**Specific transfer boundary:** Seeds need conditions to grow; potential is not outcome.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0193 | settle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To reach an agreement or decision; also to make a home in a place; also to become calm or still; also to pay a debt.
+
+**Example:** Settle the dispute; they settled in Ontario; the dust settled.
+
+**RRGM bridge:** To settle is to come to rest, or to resolve.
+
+**Invariant MI [INV]:** To resolve, to make a home, to calm, or to pay.
+
+**Active domains:** [FOR], [ECO], [REL]
+
+**Domain entries:**
+
+- [FOR] A legal settlement ends a case without a finding of fault.
+- [ECO] Settling an account.
+- [REL] Settlers and the lands they took; settlement history is contested.
+
+**Count condition:** To resolve, to make a home, to calm, or to pay.
+
+**Specific transfer boundary:** "Settling for" something means accepting less than hoped.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0194 | sin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In religion, an act that breaks divine law; also any serious wrong.
+
+**Example:** Original sin; it's a sin to waste food.
+
+**RRGM bridge:** A sin is a wrong against the sacred, or a serious fault.
+
+**Invariant MI [INV]:** A religious wrong, or a moral wrong.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Sin and forgiveness in many traditions. Faith claims are held in their own domain.
+- [REL] "Sin" also names things judged wasteful or indulgent, as in "sin tax".
+
+**Count condition:** A wrong, religious or moral.
+
+**Specific transfer boundary:** What counts as sin differs between traditions; outside one, it is a moral claim that needs its own reasons.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0195 | spell
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To name or write the letters of a word in order; also a form of words believed to have magic power; also a short period of time.
+
+**Example:** How do you spell it?; a magic spell; a cold spell.
+
+**RRGM bridge:** A spell is letters in order, a charm, or a stretch of time.
+
+**Invariant MI [INV]:** To write letters, a charm, or a period.
+
+**Active domains:** [LIN], [MYT]
+
+**Domain entries:**
+
+- [LIN] Spelling conventions differ (US and UK).
+- [MYT] Spells in folklore and fiction.
+
+**Count condition:** Letters, a charm, or a stretch.
+
+**Specific transfer boundary:** "Spell it out" means make it explicit; implied meaning can be missed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0196 | survival
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of continuing to live or exist, especially despite danger or difficulty.
+
+**Example:** The survival of the species.
+
+**RRGM bridge:** Survival is continuing to exist.
+
+**Invariant MI [INV]:** Staying alive or in existence.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Survival and reproduction drive evolution.
+- [ECO] Business survival.
+
+**Count condition:** Continuing to exist.
+
+**Specific transfer boundary:** Surviving something is not the same as being unharmed by it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0197 | sword
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A weapon with a long metal blade and a handle.
+
+**Example:** He drew his sword.
+
+**RRGM bridge:** A sword is a long blade for fighting.
+
+**Invariant MI [INV]:** A bladed weapon.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Swords as symbols of justice, rank and war.
+
+**Count condition:** A long blade.
+
+**Specific transfer boundary:** "Double-edged sword": something that helps and harms.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0198 | salary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A fixed regular payment for work, usually stated as a yearly amount.
+
+**Example:** A starting salary.
+
+**RRGM bridge:** A salary is fixed pay for work.
+
+**Invariant MI [INV]:** Regular fixed pay.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Salaried versus hourly work.
+
+**Count condition:** Fixed pay.
+
+**Specific transfer boundary:** A salary sets pay, not hours; unpaid overtime lowers its real value.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0199 | strip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long narrow piece; as a verb, to remove a layer or covering, or to take something away from someone.
+
+**Example:** A strip of paper; stripped of his title; a comic strip.
+
+**RRGM bridge:** A strip is a narrow piece; to strip is to remove.
+
+**Invariant MI [INV]:** A narrow piece, or to remove.
+
+**Active domains:** [FOR], [ECO]
+
+**Domain entries:**
+
+- [FOR] Stripping rights removes protections.
+- [ECO] A commercial strip of shops.
+
+**Count condition:** A narrow piece, or removal.
+
+**Specific transfer boundary:** Stripping a text of context can change its meaning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0200 | scream
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A loud, high cry of fear, pain, excitement or anger; as a verb, to make such a cry.
+
+**Example:** A scream in the night; screaming with laughter.
+
+**RRGM bridge:** A scream is a sharp loud cry.
+
+**Invariant MI [INV]:** A shriek.
+
+**Active domains:** [AFF], [BIO]
+
+**Domain entries:**
+
+- [AFF] Extreme feeling released aloud. Provisional domain.
+- [BIO] Alarm calls.
+
+**Count condition:** A shriek.
+
+**Specific transfer boundary:** A scream signals intensity, not its cause; joy and terror can sound alike.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0201 | stretch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To pull something so that it becomes longer or wider; also to extend one's body; also a continuous area or period.
+
+**Example:** Stretch before running; a stretch of road; that's a stretch.
+
+**RRGM bridge:** To stretch is to extend.
+
+**Invariant MI [INV]:** To extend, or an expanse.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Muscle stretching.
+- [FOR] "That's a stretch" means the reasoning is strained.
+
+**Count condition:** To extend, or a span.
+
+**Specific transfer boundary:** Stretching a claim to fit the evidence is a warning sign.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0202 | sum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An amount of money; also the total from adding numbers; as a verb, to sum up: to summarize.
+
+**Example:** A large sum; the sum of 2 and 3.
+
+**RRGM bridge:** A sum is a total.
+
+**Invariant MI [INV]:** A total, or an amount.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Sums and series.
+
+**Count condition:** A total or amount.
+
+**Specific transfer boundary:** "More than the sum of its parts": arrangement adds what parts alone do not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0203 | swing
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move back and forth or in a curve; also a seat hung on ropes; also a style of jazz; also a sudden change.
+
+**Example:** Kids on the swings; a swing in opinion.
+
+**RRGM bridge:** To swing is to move in an arc.
+
+**Invariant MI [INV]:** To sway, or a change.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Swing voters and swing states.
+
+**Count condition:** Sway, a seat, jazz, or a shift.
+
+**Specific transfer boundary:** A swing in one poll may be noise, not a trend.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

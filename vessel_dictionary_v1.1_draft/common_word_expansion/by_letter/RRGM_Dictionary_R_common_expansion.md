@@ -1772,3 +1772,402 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0063 | ratio
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The relationship between two amounts, showing how many times one contains the other.
+
+**Example:** A ratio of 3 to 1.
+
+**RRGM bridge:** A ratio compares two quantities.
+
+**Invariant MI [INV]:** A proportion between two numbers.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Ratios are unitless and travel across scales.
+- [DIG] "Getting ratioed": a post with far more replies than likes, read as disapproval.
+
+**Count condition:** A comparison of amounts.
+
+**Specific transfer boundary:** A ratio hides the totals; 2 of 4 and 2,000 of 4,000 are the same ratio and different evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0064 | reject
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To refuse to accept, use or believe something; also to refuse to love or include someone.
+
+**Example:** The proposal was rejected; she felt rejected.
+
+**RRGM bridge:** To reject is to refuse.
+
+**Invariant MI [INV]:** To refuse or turn away.
+
+**Active domains:** [FOR], [BIO], [AFF]
+
+**Domain entries:**
+
+- [FOR] Rejecting a claim needs reasons, just as accepting one does.
+- [BIO] The body can reject a transplant.
+- [AFF] Rejection hurts. Provisional domain.
+
+**Count condition:** To refuse, or to turn away.
+
+**Specific transfer boundary:** A rejected idea is not thereby refuted; a rejected person is not thereby worthless.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0065 | remind
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To cause someone to remember something; also to seem similar to.
+
+**Example:** Remind me tomorrow; you remind me of my brother.
+
+**RRGM bridge:** To remind is to bring back to mind.
+
+**Invariant MI [INV]:** To prompt memory, or to resemble.
+
+**Active domains:** [COG], [DIG]
+
+**Domain entries:**
+
+- [COG] Cues trigger memory.
+- [DIG] Reminders and notes as outside memory.
+
+**Count condition:** To prompt recall, or to resemble.
+
+**Specific transfer boundary:** A written record is a reminder you can check.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0066 | resort
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place where people go on vacation; as a verb, to turn to something, often a last option.
+
+**Example:** A ski resort; they resorted to force.
+
+**RRGM bridge:** A resort is a holiday place, or a fallback.
+
+**Invariant MI [INV]:** A holiday destination, or recourse.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Tourism.
+
+**Count condition:** A holiday place, or a fallback.
+
+**Specific transfer boundary:** "Last resort" means everything else was tried first; check that it was.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0067 | reverse
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move backward; also to change something to its opposite; as a noun, the opposite or the back side.
+
+**Example:** Reverse the car; the reverse is true.
+
+**RRGM bridge:** Reverse is going back, or the opposite.
+
+**Invariant MI [INV]:** Backward, or opposite.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Reverse engineering: working out a design from the product.
+- [FOR] Reversing a claim (all A are B to all B are A) is a common logic error.
+
+**Count condition:** Backward or opposite.
+
+**Specific transfer boundary:** The reverse of a true statement is not automatically true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0068 | routine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A regular way of doing things in a fixed order; as an adjective, ordinary.
+
+**Example:** A morning routine; a routine check.
+
+**RRGM bridge:** A routine is a repeated pattern.
+
+**Invariant MI [INV]:** A habitual sequence, or ordinary.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Routines free attention for other things.
+
+**Count condition:** A regular pattern, or ordinary.
+
+**Specific transfer boundary:** Routine keeps things steady, and can also hide when something has changed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0069 | residence
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person's home; also the fact of living somewhere.
+
+**Example:** An official residence; artist in residence.
+
+**RRGM bridge:** A residence is where one lives.
+
+**Invariant MI [INV]:** A home, or living somewhere.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Legal residence affects rights and taxes.
+
+**Count condition:** A home, or living somewhere.
+
+**Specific transfer boundary:** Residence and citizenship are different statuses.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0070 | roughly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Approximately; also in a harsh or violent way.
+
+**Example:** Roughly 50 people; handled roughly.
+
+**RRGM bridge:** Roughly means about, or harshly.
+
+**Invariant MI [INV]:** Approximately, or harshly.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A rough estimate should say how rough.
+
+**Count condition:** About, or harshly.
+
+**Specific transfer boundary:** "Roughly" is honest when it gives the range.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0071 | removal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of taking something away; also dismissal from a job or office.
+
+**Example:** Snow removal; removal from office.
+
+**RRGM bridge:** Removal is taking away.
+
+**Invariant MI [INV]:** Taking away.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Content removal and moderation.
+
+**Count condition:** Taking away.
+
+**Specific transfer boundary:** Removing a symptom is not removing the cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0072 | reporter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who gathers and reports news.
+
+**Example:** A TV reporter.
+
+**RRGM bridge:** A reporter reports.
+
+**Invariant MI [INV]:** A news gatherer.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Reporters should separate what they saw from what they were told.
+
+**Count condition:** A news reporter.
+
+**Specific transfer boundary:** A reporter's account is a source, best checked against others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0073 | rob
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To take property from a person or place illegally, often by force; also to deprive someone of something.
+
+**Example:** They robbed a bank; robbed of sleep.
+
+**RRGM bridge:** To rob is to take by force.
+
+**Invariant MI [INV]:** To steal by force, or to deprive.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Robbery involves force or threat; theft need not.
+
+**Count condition:** To steal by force, or deprive.
+
+**Specific transfer boundary:** "Daylight robbery" means overcharging.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0074 | rally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A mass meeting to support a cause; also a recovery; also a long exchange of shots in tennis; also a driving race.
+
+**Example:** A political rally; the market rallied.
+
+**RRGM bridge:** A rally gathers, or recovers.
+
+**Invariant MI [INV]:** A gathering, or a recovery.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Market rallies.
+- [REL] Rallies build group energy.
+
+**Count condition:** A gathering, a recovery, or an exchange.
+
+**Specific transfer boundary:** Crowd size shows enthusiasm, not correctness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0075 | rapidly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very quickly.
+
+**Example:** Rapidly changing.
+
+**RRGM bridge:** Rapidly means fast.
+
+**Invariant MI [INV]:** Quickly.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Rapid change needs a rate to be measured.
+
+**Count condition:** Quickly.
+
+**Specific transfer boundary:** Fast change can hide whether it is in a good direction.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0076 | representation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Acting or speaking on behalf of someone; also a picture, model or description of something.
+
+**Example:** Legal representation; a representation of the solar system.
+
+**RRGM bridge:** Representation stands for something.
+
+**Invariant MI [INV]:** Acting for, or depicting.
+
+**Active domains:** [COG], [REL]
+
+**Domain entries:**
+
+- [COG] Mental representations model the world.
+- [REL] Political representation; being seen in media.
+
+**Count condition:** Acting for, or depicting.
+
+**Specific transfer boundary:** A representation is not the thing; the map is not the territory.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

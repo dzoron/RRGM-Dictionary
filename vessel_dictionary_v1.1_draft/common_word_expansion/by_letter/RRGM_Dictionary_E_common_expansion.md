@@ -1485,3 +1485,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0053 | extraordinary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very unusual or remarkable.
+
+**Example:** An extraordinary achievement.
+
+**RRGM bridge:** Extraordinary means far beyond usual.
+
+**Invariant MI [INV]:** Remarkable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Extraordinary claims need strong evidence.
+
+**Count condition:** Remarkable.
+
+**Specific transfer boundary:** "Extraordinary claims require extraordinary evidence"; the bar should be the same whoever makes the claim.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0054 | epic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long poem about heroic deeds; also a long film or story; informally, impressive.
+
+**Example:** Homer's epics; an epic fail.
+
+**RRGM bridge:** An epic is a grand story, or anything grand.
+
+**Invariant MI [INV]:** A heroic poem, or impressive.
+
+**Active domains:** [MYT], [LIN]
+
+**Domain entries:**
+
+- [MYT] Epics carry a culture's founding stories.
+- [LIN] Slang "epic" inflates the ordinary.
+
+**Count condition:** A heroic tale, or impressive.
+
+**Specific transfer boundary:** Epics are aimed at meaning, not record; read them as both story and history of a people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

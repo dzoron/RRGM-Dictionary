@@ -318,3 +318,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0012 | upcoming
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Going to happen soon.
+
+**Example:** The upcoming election.
+
+**RRGM bridge:** Upcoming means soon.
+
+**Invariant MI [INV]:** Forthcoming.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Anticipation of upcoming events.
+
+**Count condition:** Soon to come.
+
+**Specific transfer boundary:** Upcoming plans can change; a date is a plan, not a certainty.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

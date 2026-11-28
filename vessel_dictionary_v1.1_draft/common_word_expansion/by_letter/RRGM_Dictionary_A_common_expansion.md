@@ -1345,3 +1345,116 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0048 | asleep
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a state of sleep; also (of a limb) numb.
+
+**Example:** She fell asleep; my foot is asleep.
+
+**RRGM bridge:** Asleep is sleeping.
+
+**Invariant MI [INV]:** Sleeping.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Sleep restores the body and consolidates memory.
+
+**Count condition:** Sleeping, or numb.
+
+**Specific transfer boundary:** "Asleep at the wheel" means not paying attention when it matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0049 | automatic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Working by itself with little or no human control; also done without thinking.
+
+**Example:** An automatic door; an automatic reaction.
+
+**RRGM bridge:** Automatic means happening by itself.
+
+**Invariant MI [INV]:** Self-operating, or reflexive.
+
+**Active domains:** [DIG], [COG]
+
+**Domain entries:**
+
+- [DIG] Automation.
+- [COG] Automatic thoughts happen before deliberate ones.
+
+**Count condition:** Self-acting, or reflexive.
+
+**Specific transfer boundary:** Automatic does not mean correct; a reflex can be wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0050 | ambassador
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A senior official sent by a country to represent it in another country; also a person who represents a cause or brand.
+
+**Example:** The ambassador to France; a brand ambassador.
+
+**RRGM bridge:** An ambassador represents one party to another.
+
+**Invariant MI [INV]:** A diplomatic or promotional representative.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Diplomacy.
+
+**Count condition:** A representative.
+
+**Specific transfer boundary:** A brand ambassador is paid to speak well; weigh their praise accordingly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0051 | agricultural
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to farming.
+
+**Example:** Agricultural land.
+
+**RRGM bridge:** Agricultural means of farming.
+
+**Invariant MI [INV]:** Of farming.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Farm economies.
+
+**Count condition:** Of farming.
+
+**Specific transfer boundary:** Agricultural land use shapes ecosystems.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

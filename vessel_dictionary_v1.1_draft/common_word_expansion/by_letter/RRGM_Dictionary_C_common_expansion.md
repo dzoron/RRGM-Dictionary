@@ -3961,3 +3961,204 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0137 | coat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An outer garment with sleeves worn over other clothes; also an animal's fur; also a layer of paint.
+
+**Example:** A winter coat; a dog's coat; two coats of paint.
+
+**RRGM bridge:** A coat covers.
+
+**Invariant MI [INV]:** An outer garment, fur, or a layer.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Animal coats adapt to climate.
+
+**Count condition:** A garment, fur, or layer.
+
+**Specific transfer boundary:** A fresh coat of paint can hide what is underneath.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0138 | comprehensive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Including all or nearly all elements or aspects.
+
+**Example:** A comprehensive review.
+
+**RRGM bridge:** Comprehensive means covering everything relevant.
+
+**Invariant MI [INV]:** Complete in scope.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Ask what a "comprehensive" study left out.
+
+**Count condition:** Thorough.
+
+**Specific transfer boundary:** Nothing is fully comprehensive; the claim is about scope, and scope has edges.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0139 | consumption
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The using up of a resource; also the eating or drinking of something; historically, tuberculosis.
+
+**Example:** Energy consumption.
+
+**RRGM bridge:** Consumption is using up.
+
+**Invariant MI [INV]:** Using up, or eating and drinking.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Consumer spending drives many economies.
+- [BIO] Old name for tuberculosis.
+
+**Count condition:** Using up.
+
+**Specific transfer boundary:** Consumption measures what is used, not what is needed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0140 | cotton
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A soft white fiber from the seeds of the cotton plant, used to make cloth; also the cloth.
+
+**Example:** A cotton shirt.
+
+**RRGM bridge:** Cotton is plant fiber made into cloth.
+
+**Invariant MI [INV]:** A plant fiber, or its cloth.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] The cotton plant.
+- [ECO] Cotton built empires and depended on enslaved labor in the US South.
+
+**Count condition:** A fiber or cloth.
+
+**Specific transfer boundary:** The history of a common material can carry heavy costs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0141 | commonwealth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An independent political community; also an association of states, such as the Commonwealth of Nations; also the general good.
+
+**Example:** Canada is in the Commonwealth.
+
+**RRGM bridge:** A commonwealth is a shared political body.
+
+**Invariant MI [INV]:** A political community or association.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] The Commonwealth links former British territories; views of that history vary.
+
+**Count condition:** A political community.
+
+**Specific transfer boundary:** The word's root is "common wealth": the shared good.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0142 | contribution
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something given to help achieve a goal or to a common fund; also a part played in causing something.
+
+**Example:** A charitable contribution; her contribution to the team.
+
+**RRGM bridge:** A contribution is what one adds.
+
+**Invariant MI [INV]:** A gift, or a share in an outcome.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Credit for contributions builds trust.
+- [ECO] Donations and pension contributions.
+
+**Count condition:** What one gives or adds.
+
+**Specific transfer boundary:** Unseen contributions, like maintenance, are easy to miss and still essential.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0143 | compensation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Money or something else given to make up for loss, injury or work; also something that balances a weakness.
+
+**Example:** Compensation for damages; total compensation.
+
+**RRGM bridge:** Compensation makes up for something.
+
+**Invariant MI [INV]:** Payment for loss or work, or a balancing.
+
+**Active domains:** [ECO], [FOR], [COG]
+
+**Domain entries:**
+
+- [ECO] Pay and benefits.
+- [FOR] Legal compensation for harm.
+- [COG] Compensating for a weakness by strengthening something else.
+
+**Count condition:** Making up for loss, or pay.
+
+**Specific transfer boundary:** Compensation can repair a loss in money but not always in kind.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

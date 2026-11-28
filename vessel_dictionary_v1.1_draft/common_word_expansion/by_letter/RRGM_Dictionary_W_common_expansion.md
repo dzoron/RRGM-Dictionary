@@ -745,3 +745,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0027 | ward
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A room or section in a hospital; also a district of a city for elections; also a person, often a child, under the care of a guardian; as a verb, to ward off: to keep away.
+
+**Example:** The maternity ward; a ward of the state; ward off danger.
+
+**RRGM bridge:** A ward is a cared-for space or person, or a district.
+
+**Invariant MI [INV]:** A hospital room, a district, or a protected person.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Guardianship over a ward.
+
+**Count condition:** A hospital unit, a district, a protected person, or to fend off.
+
+**Specific transfer boundary:** Being someone's ward means they decide for you; that power needs limits.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0028 | wolf
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A wild animal of the dog family that lives and hunts in packs; as a verb, to eat quickly.
+
+**Example:** A pack of wolves; he wolfed his dinner.
+
+**RRGM bridge:** A wolf is a wild pack hunter.
+
+**Invariant MI [INV]:** A wild canine.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Wolves hunt cooperatively; the "alpha wolf" idea came from captive studies and was later retracted.
+- [MYT] Wolves in folklore as threat and as kin.
+
+**Count condition:** A pack canine, or to gulp food.
+
+**Specific transfer boundary:** "Crying wolf" spends trust; when the real alarm comes, no one listens.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

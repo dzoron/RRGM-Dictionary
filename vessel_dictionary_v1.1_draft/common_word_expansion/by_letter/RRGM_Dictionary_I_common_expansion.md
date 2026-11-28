@@ -1091,3 +1091,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0039 | immigrant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who comes to live permanently in a country they were not born in.
+
+**Example:** Immigrant communities.
+
+**RRGM bridge:** An immigrant is someone who moved to a new country to live.
+
+**Invariant MI [INV]:** One who settles in a new country.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Immigrants as workers, founders and consumers.
+- [REL] Immigration is debated: some stress growth, renewal and humanitarian duty; others stress integration, wages, services and border control.
+
+**Count condition:** A newcomer to a country.
+
+**Specific transfer boundary:** "Immigrant" names a move, not a character; generalizing about millions from a few is a reasoning error on any side.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0040 | initiative
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The ability to act without being told; also a new plan or program; also the first move.
+
+**Example:** She took the initiative; a new initiative.
+
+**RRGM bridge:** Initiative is acting first.
+
+**Invariant MI [INV]:** Self-starting action, or a new plan.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Taking initiative inside a team can help or overstep.
+
+**Count condition:** Self-starting, or a new program.
+
+**Specific transfer boundary:** Initiative without asking can be help or intrusion.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0041 | impression
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An idea or feeling formed about someone or something, often quickly; also an imitation of someone; also a mark pressed into a surface.
+
+**Example:** First impressions; she does a great impression; an impression in clay.
+
+**RRGM bridge:** An impression is a quick image, a mark, or an imitation.
+
+**Invariant MI [INV]:** A quick judgment, a mark, or an imitation.
+
+**Active domains:** [COG], [DIG]
+
+**Domain entries:**
+
+- [COG] First impressions are fast and often stick, right or wrong.
+- [DIG] Ad impressions count views.
+
+**Count condition:** A judgment, a mark, or an imitation.
+
+**Specific transfer boundary:** An impression is a starting point for judgment, not the end of it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0042 | impress
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make someone admire or respect you; also to press a mark into something; also to make something clear to someone.
+
+**Example:** She impressed the judges.
+
+**RRGM bridge:** To impress is to leave a mark, in a mind or a surface.
+
+**Invariant MI [INV]:** To earn admiration, or to press in.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Impressing others can drive effort or performance.
+
+**Count condition:** To earn admiration, or to mark.
+
+**Specific transfer boundary:** Trying to impress and trying to be right pull in different directions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0043 | investor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or organization that puts money into something hoping to make a profit.
+
+**Example:** Early investors.
+
+**RRGM bridge:** An investor stakes money for return.
+
+**Invariant MI [INV]:** One who invests.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Capital and risk.
+
+**Count condition:** A financial backer.
+
+**Specific transfer boundary:** An investor's interest shapes what they want a company to do.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

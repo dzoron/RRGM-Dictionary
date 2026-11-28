@@ -1868,3 +1868,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0064 | merely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Only; just.
+
+**Example:** It's merely a scratch.
+
+**RRGM bridge:** Merely means no more than.
+
+**Invariant MI [INV]:** Only.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Merely" shrinks a claim; check it is not shrinking something real.
+
+**Count condition:** Only.
+
+**Specific transfer boundary:** "It is merely X" is often where an argument skips a step.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0065 | manufacturer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A company or person that makes goods in large numbers.
+
+**Example:** A car manufacturer.
+
+**RRGM bridge:** A manufacturer makes products at scale.
+
+**Invariant MI [INV]:** A maker of goods.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Industry and supply chains.
+
+**Count condition:** A producer.
+
+**Specific transfer boundary:** A manufacturer's claims about its product are a source with an interest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1493,3 +1493,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0053 | daddy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An informal or child's word for father.
+
+**Example:** Daddy's home.
+
+**RRGM bridge:** Daddy is a child's word for father.
+
+**Invariant MI [INV]:** Informal: father.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Close family register.
+
+**Count condition:** Father, informally.
+
+**Specific transfer boundary:** Informal kin words carry warmth that formal ones do not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0054 | divorce
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The legal ending of a marriage; also a separation of things that belong together.
+
+**Example:** They divorced last year.
+
+**RRGM bridge:** Divorce is ending a marriage by law.
+
+**Invariant MI [INV]:** Legal end of a marriage.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Divorce law covers property, support and custody.
+- [REL] Divorce reshapes families; children need stability through it.
+
+**Count condition:** Ending a marriage, or a separation.
+
+**Specific transfer boundary:** A divorce ends a legal bond; the shared history stays.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0055 | discount
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A reduction in price; as a verb, to regard something as unimportant or untrue.
+
+**Example:** A 20% discount; don't discount her idea.
+
+**RRGM bridge:** A discount lowers a price, or a judgment.
+
+**Invariant MI [INV]:** A price cut, or to dismiss.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Discount rates value the future less than the present.
+- [FOR] Discounting evidence because of who offered it is an error.
+
+**Count condition:** A price cut, or dismissing.
+
+**Specific transfer boundary:** Discount the claim on its merits, never on the claimant.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0056 | dozen
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A group or set of twelve; "dozens" means many.
+
+**Example:** A dozen eggs.
+
+**RRGM bridge:** A dozen is twelve.
+
+**Invariant MI [INV]:** Twelve.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] A baker's dozen is thirteen.
+
+**Count condition:** Twelve, or many.
+
+**Specific transfer boundary:** "Dozens" is vague; count when it matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0057 | delicious
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having a very pleasant taste or smell; also very enjoyable.
+
+**Example:** A delicious meal.
+
+**RRGM bridge:** Delicious means tasting very good.
+
+**Invariant MI [INV]:** Very tasty.
+
+**Active domains:** [BIO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Taste rewards energy-rich foods.
+- [AFF] Pleasure in taste. Provisional domain.
+
+**Count condition:** Very tasty.
+
+**Specific transfer boundary:** Taste differs by person and culture.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

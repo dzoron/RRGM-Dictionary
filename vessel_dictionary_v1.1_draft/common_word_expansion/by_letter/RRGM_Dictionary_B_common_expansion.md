@@ -1267,3 +1267,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0043 | breast
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Either of the two soft organs on a woman's chest that can produce milk; also the chest of a person or animal; also a cut of poultry.
+
+**Example:** Breast cancer screening; chicken breast.
+
+**RRGM bridge:** The breast is the chest, or the milk-producing organ.
+
+**Invariant MI [INV]:** The chest, or a mammary gland.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Breastfeeding nourishes infants; breast tissue exists in all sexes.
+
+**Count condition:** The chest, a mammary organ, or a meat cut.
+
+**Specific transfer boundary:** Clinical, culinary and everyday uses carry different registers.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0044 | bull
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An adult male of cattle, and of some other large animals; in finance, a person who expects prices to rise; informally, nonsense.
+
+**Example:** A bull in a field; a bull market; that's bull.
+
+**RRGM bridge:** A bull is a male cow, a market optimist, or nonsense.
+
+**Invariant MI [INV]:** A male bovine, a market optimist, or rubbish.
+
+**Active domains:** [BIO], [ECO], [LIN]
+
+**Domain entries:**
+
+- [BIO] Male cattle, elephants, whales.
+- [ECO] Bull markets rise.
+- [LIN] "Bull" for nonsense is a short form of a vulgar word.
+
+**Count condition:** A male animal, an optimist, or nonsense.
+
+**Specific transfer boundary:** "Take the bull by the horns": face the problem directly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0045 | boom
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A loud deep sound; also a period of rapid growth; also a long pole, such as on a sailboat or a microphone.
+
+**Example:** A sonic boom; an economic boom; baby boom.
+
+**RRGM bridge:** A boom is a loud sound, or a surge.
+
+**Invariant MI [INV]:** A loud sound, a surge, or a pole.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Booms are often followed by busts.
+
+**Count condition:** A loud sound, a surge, or a pole.
+
+**Specific transfer boundary:** During a boom, it feels permanent; that feeling is part of the cycle.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0046 | boot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sturdy shoe covering the foot and ankle; also (British) the trunk of a car; as a verb, to kick, or to start a computer.
+
+**Example:** Hiking boots; boot up the laptop; he got the boot.
+
+**RRGM bridge:** A boot covers the foot; to boot is to start or kick.
+
+**Invariant MI [INV]:** Footwear, or to start or eject.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Booting: starting a system from its first instructions (from "bootstrap").
+
+**Count condition:** Footwear, starting up, or ejecting.
+
+**Specific transfer boundary:** "To boot" also means in addition.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

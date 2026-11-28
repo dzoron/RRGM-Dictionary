@@ -1611,3 +1611,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0057 | fate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A power believed to decide events in advance; also what happens to someone in the end.
+
+**Example:** It was fate; the fate of the city.
+
+**RRGM bridge:** Fate is destiny, or an outcome.
+
+**Invariant MI [INV]:** Destiny, or an eventual outcome.
+
+**Active domains:** [MYT], [COG]
+
+**Domain entries:**
+
+- [MYT] The Fates in Greek myth; destiny in many traditions. Faith claims are held in their own domain.
+- [COG] Believing in fate can comfort, or stop people from acting.
+
+**Count condition:** Destiny, or outcome.
+
+**Specific transfer boundary:** Calling something fate after it happens is hindsight, not foresight.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0058 | fancy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Elaborate or decorated; also expensive and stylish; as a verb, to want or to be attracted to; also to imagine.
+
+**Example:** A fancy restaurant; I fancy a coffee.
+
+**RRGM bridge:** Fancy means elaborate, or a liking.
+
+**Invariant MI [INV]:** Ornate, or to want.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Fancy" as liking is more common in British use.
+
+**Count condition:** Ornate, stylish, or wanting.
+
+**Specific transfer boundary:** Fancy is not better; elaboration can hide weakness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0059 | fame
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being known by many people.
+
+**Example:** Fame and fortune.
+
+**RRGM bridge:** Fame is being widely known.
+
+**Invariant MI [INV]:** Renown.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Fame brings attention, not always respect.
+
+**Count condition:** Wide renown.
+
+**Specific transfer boundary:** Being known is not being right; fame is not evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

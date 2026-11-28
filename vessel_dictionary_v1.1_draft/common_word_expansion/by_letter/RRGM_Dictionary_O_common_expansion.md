@@ -576,3 +576,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0021 | ought
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Used to say what is right, expected or advisable.
+
+**Example:** You ought to rest.
+
+**RRGM bridge:** Ought marks duty or advice.
+
+**Invariant MI [INV]:** Should.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] The is-ought gap: facts alone do not settle what we ought to do; values are needed too.
+
+**Count condition:** Should.
+
+**Specific transfer boundary:** You cannot get an "ought" from an "is" without a value in between; name the value.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
