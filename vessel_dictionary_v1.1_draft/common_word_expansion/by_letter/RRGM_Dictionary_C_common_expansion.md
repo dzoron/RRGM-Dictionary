@@ -6,6 +6,400 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-C-0171 | casual
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relaxed and informal; also happening by chance; also not regular or permanent.
+
+**Example:** Casual clothes; a casual remark; casual work.
+
+**RRGM bridge:** Casual means relaxed, or not regular.
+
+**Invariant MI [INV]:** Informal, or occasional.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Casual labor lacks security.
+
+**Count condition:** Informal, or irregular.
+
+**Specific transfer boundary:** A casual remark can land harder than intended.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0172 | charter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A formal document establishing an organization or stating rights; also the renting of a vehicle; as a verb, to hire.
+
+**Example:** The Canadian Charter of Rights and Freedoms; a charter flight.
+
+**RRGM bridge:** A charter founds or grants rights.
+
+**Invariant MI [INV]:** A founding document, or a hire.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Charters set rights and limits.
+
+**Count condition:** A founding document, or a rental.
+
+**Specific transfer boundary:** A charter states rights; protecting them takes people who use it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0173 | chef
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A professional cook, especially the head cook in a restaurant.
+
+**Example:** A pastry chef.
+
+**RRGM bridge:** A chef leads a kitchen.
+
+**Invariant MI [INV]:** A professional cook.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Restaurant trade.
+
+**Count condition:** A professional cook.
+
+**Specific transfer boundary:** "Chef's kiss": praise for something just right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0174 | civilian
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who is not a member of the armed forces or police.
+
+**Example:** Civilian casualties.
+
+**RRGM bridge:** A civilian is not a combatant.
+
+**Invariant MI [INV]:** A non-military person.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] International law protects civilians in war.
+
+**Count condition:** A non-combatant.
+
+**Specific transfer boundary:** Counting civilian harm honestly is part of judging any war.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0175 | coalition
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A temporary alliance of groups or parties for combined action.
+
+**Example:** A coalition government.
+
+**RRGM bridge:** A coalition joins groups for a shared aim.
+
+**Invariant MI [INV]:** An alliance.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Coalitions require compromise.
+
+**Count condition:** An alliance.
+
+**Specific transfer boundary:** Coalitions agree on an aim, not on everything.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0176 | cock
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A male bird, especially a rooster; also a device in a gun; vulgar slang for penis, and for an arrogant person.
+
+**Example:** The cock crowed at dawn.
+
+**RRGM bridge:** A cock is a rooster, or vulgar slang.
+
+**Invariant MI [INV]:** A male bird, or vulgar slang.
+
+**Active domains:** [BIO], [LIN]
+
+**Domain entries:**
+
+- [BIO] Male chicken.
+- [LIN] Vulgar register in slang senses; "cocky" means overconfident.
+
+**Count condition:** A rooster, or vulgar slang.
+
+**Specific transfer boundary:** The farmyard sense is neutral; context decides register.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0177 | complain
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To say that you are unhappy or dissatisfied about something.
+
+**Example:** Customers complained about the delay.
+
+**RRGM bridge:** To complain is to voice dissatisfaction.
+
+**Invariant MI [INV]:** To grumble or object.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Complaints can lead to repair if heard.
+
+**Count condition:** To object.
+
+**Specific transfer boundary:** Complaining without a request for change can relieve, but rarely repairs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0178 | controversial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing or likely to cause public disagreement.
+
+**Example:** A controversial decision.
+
+**RRGM bridge:** Controversial means disputed.
+
+**Invariant MI [INV]:** Disputed.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Labeling something controversial can be a way to avoid engaging it.
+
+**Count condition:** Disputed.
+
+**Specific transfer boundary:** Controversial means people disagree, not that the evidence is evenly split.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0179 | canal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An artificial waterway for boats or irrigation; also a tube in the body.
+
+**Example:** The Panama Canal; the ear canal.
+
+**RRGM bridge:** A canal is a channel.
+
+**Invariant MI [INV]:** A waterway, or a body tube.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Canals for trade.
+
+**Count condition:** A channel.
+
+**Specific transfer boundary:** Canals reshaped trade routes and the land around them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0180 | cruise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A vacation on a ship; as a verb, to travel smoothly at a steady speed.
+
+**Example:** A Caribbean cruise; cruise control.
+
+**RRGM bridge:** A cruise is a voyage, or steady travel.
+
+**Invariant MI [INV]:** A sea trip, or steady movement.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] The cruise industry.
+
+**Count condition:** A voyage, or steady travel.
+
+**Specific transfer boundary:** Cruise control holds speed, not attention.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0181 | clever
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Quick to understand, learn and think; also skillfully made.
+
+**Example:** A clever idea.
+
+**RRGM bridge:** Clever means sharp-minded.
+
+**Invariant MI [INV]:** Smart, ingenious.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Cleverness and wisdom differ.
+
+**Count condition:** Smart.
+
+**Specific transfer boundary:** A clever argument can be wrong; cleverness is not truth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0182 | clinic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place where patients receive medical treatment or advice, often without staying overnight.
+
+**Example:** A walk-in clinic.
+
+**RRGM bridge:** A clinic treats outpatients.
+
+**Invariant MI [INV]:** A medical center.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Outpatient care.
+
+**Count condition:** A medical center.
+
+**Specific transfer boundary:** "Clinical" can mean medical, or cold and detached.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0183 | correctly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that is accurate or right.
+
+**Example:** Answer correctly.
+
+**RRGM bridge:** Correctly means rightly.
+
+**Invariant MI [INV]:** Accurately.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Correct against what standard?
+
+**Count condition:** Accurately.
+
+**Specific transfer boundary:** Doing it correctly by the rule is not always doing it well by the goal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0184 | creator
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or thing that makes something new; also, in many religions, God.
+
+**Example:** Content creators; the Creator.
+
+**RRGM bridge:** A creator brings into being.
+
+**Invariant MI [INV]:** A maker.
+
+**Active domains:** [MYT], [DIG]
+
+**Domain entries:**
+
+- [MYT] The Creator in many faiths. Faith claims are held in their own domain.
+- [DIG] Online content creators.
+
+**Count condition:** A maker.
+
+**Specific transfer boundary:** A creator's intent is one reading of a work, not the only one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -6,6 +6,431 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-S-0239 | suggestion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An idea or plan put forward for consideration; also a slight trace or hint.
+
+**Example:** Any suggestions?; a suggestion of a smile.
+
+**RRGM bridge:** A suggestion offers, or hints.
+
+**Invariant MI [INV]:** A proposal, or a hint.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Suggestibility: memory and perception can shift under suggestion.
+
+**Count condition:** A proposal, or a hint.
+
+**Specific transfer boundary:** A suggestion leaves the choice with the other person; that is what separates it from an order.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0240 | suspension
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The temporary stopping of something; also a temporary ban; also the system of springs that supports a vehicle; also a mixture with particles floating in liquid.
+
+**Example:** Suspension from school; a car's suspension.
+
+**RRGM bridge:** Suspension is a pause, a ban, or a support.
+
+**Invariant MI [INV]:** A pause, a bar, or a springing system.
+
+**Active domains:** [PHY], [LIN]
+
+**Domain entries:**
+
+- [PHY] Particles held in a fluid.
+- [LIN] "Suspension of disbelief": accepting a story's rules to enjoy it.
+
+**Count condition:** A pause, a ban, or a support system.
+
+**Specific transfer boundary:** Suspending disbelief is free fiction; it ends when the story does.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0241 | serial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Happening in a series; as a noun, a story told in parts.
+
+**Example:** A serial number; a TV serial; a serial offender.
+
+**RRGM bridge:** Serial means in sequence.
+
+**Invariant MI [INV]:** In a series.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Serial and parallel processing.
+
+**Count condition:** Sequential, or a story in parts.
+
+**Specific transfer boundary:** Serial behavior is a pattern; patterns are evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0242 | setting
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The place and time in which something happens; also the position at which a machine is adjusted.
+
+**Example:** The novel's setting; privacy settings.
+
+**RRGM bridge:** A setting is a context, or an adjustment.
+
+**Invariant MI [INV]:** A backdrop, or a configuration.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Default settings shape behavior.
+
+**Count condition:** A context, or a configuration.
+
+**Specific transfer boundary:** Defaults are choices someone else made for you.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0243 | shed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A simple building for storage; as a verb, to lose or get rid of something, such as skin or leaves.
+
+**Example:** A garden shed; shed tears; shed light on.
+
+**RRGM bridge:** A shed stores; to shed is to let go.
+
+**Invariant MI [INV]:** A hut, or to cast off.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Animals shed skin or fur.
+
+**Count condition:** A hut, or to cast off.
+
+**Specific transfer boundary:** Shedding light shows; it does not always explain.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0244 | snake
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long legless reptile; also a treacherous person.
+
+**Example:** A garter snake; a snake in the grass.
+
+**RRGM bridge:** A snake is a legless reptile.
+
+**Invariant MI [INV]:** A reptile, or a traitor.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Most snakes are harmless to people.
+- [MYT] Snakes as temptation, wisdom or healing in different traditions.
+
+**Count condition:** A reptile, or a traitor.
+
+**Specific transfer boundary:** The snake is evil in one tradition and healing in another (the rod of Asclepius).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0245 | sponsor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or company that pays for an event or activity, often for advertising; also a person who supports another, such as in recovery or immigration.
+
+**Example:** Corporate sponsors.
+
+**RRGM bridge:** A sponsor backs.
+
+**Invariant MI [INV]:** A backer.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Sponsorship.
+- [FOR] Sponsored research should disclose the sponsor.
+
+**Count condition:** A backer.
+
+**Specific transfer boundary:** Ask who paid; funding can shape findings.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0246 | strict
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Demanding that rules are obeyed; also exact.
+
+**Example:** Strict parents; in the strict sense.
+
+**RRGM bridge:** Strict means exacting.
+
+**Invariant MI [INV]:** Rigid, or exact.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Strict liability: responsibility without proof of fault.
+
+**Count condition:** Rigid, or precise.
+
+**Specific transfer boundary:** Strict rules work when they are fair and known.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0247 | subsequently
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Afterward.
+
+**Example:** He subsequently resigned.
+
+**RRGM bridge:** Subsequently means later.
+
+**Invariant MI [INV]:** Afterward.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Order is not cause.
+
+**Count condition:** Afterward.
+
+**Specific transfer boundary:** Subsequently says after, not because.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0248 | substance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A particular kind of matter; also the real or important part of something; also a drug.
+
+**Example:** A sticky substance; style over substance; substance use.
+
+**RRGM bridge:** Substance is matter, or what really matters.
+
+**Invariant MI [INV]:** Matter, essence, or a drug.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] Chemical substances.
+- [FOR] Arguments of substance address the claim.
+
+**Count condition:** Matter, essence, or a drug.
+
+**Specific transfer boundary:** Substance over style: judge what is said, not just how.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0249 | syndrome
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A group of symptoms that consistently occur together; also a typical pattern of behavior.
+
+**Example:** Down syndrome.
+
+**RRGM bridge:** A syndrome is a pattern of signs.
+
+**Invariant MI [INV]:** A cluster of symptoms.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Medical syndromes.
+
+**Count condition:** A symptom pattern.
+
+**Specific transfer boundary:** A syndrome names a pattern; its causes may be many.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0250 | safely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without danger or risk.
+
+**Example:** Arrive safely.
+
+**RRGM bridge:** Safely means without harm.
+
+**Invariant MI [INV]:** Securely.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "It is safe to say" claims consensus; check it.
+
+**Count condition:** Securely.
+
+**Specific transfer boundary:** Safely means the risk was managed, not that it was zero.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0251 | slight
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Small in degree; also thin; as a verb, to insult by ignoring.
+
+**Example:** A slight delay; she felt slighted.
+
+**RRGM bridge:** Slight means small, or a snub.
+
+**Invariant MI [INV]:** Small, or to snub.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Slights add up.
+
+**Count condition:** Small, or a snub.
+
+**Specific transfer boundary:** A slight can wound more than its size; small exclusions are still exclusions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0252 | socialist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A supporter of socialism, a system in which the community or state owns or controls major industries and resources.
+
+**Example:** Socialist policies.
+
+**RRGM bridge:** A socialist favors shared ownership.
+
+**Invariant MI [INV]:** An advocate of socialism.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Public ownership and welfare.
+- [REL] Supporters stress fairness and shared provision; critics stress inefficiency, loss of freedom, or state overreach. The word is also used loosely as an attack.
+
+**Count condition:** An advocate of socialism.
+
+**Specific transfer boundary:** The word covers everything from Nordic welfare states to one-party regimes; ask which is meant.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0253 | sue
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To take legal action against someone to get compensation or justice.
+
+**Example:** She sued the company.
+
+**RRGM bridge:** To sue is to bring a lawsuit.
+
+**Invariant MI [INV]:** To take to court.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Civil lawsuits.
+
+**Count condition:** To take to court.
+
+**Specific transfer boundary:** Being sued is not being found liable.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

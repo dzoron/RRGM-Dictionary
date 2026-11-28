@@ -6,6 +6,34 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-H-0049 | handsome
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Of a person, usually a man) good-looking; also (of an amount) large.
+
+**Example:** A handsome man; a handsome profit.
+
+**RRGM bridge:** Handsome means good-looking, or generous.
+
+**Invariant MI [INV]:** Attractive, or large.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Gendered use; "beautiful" and "handsome" split along sex in common usage.
+
+**Count condition:** Attractive, or substantial.
+
+**Specific transfer boundary:** "Handsome is as handsome does": conduct counts more than looks.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

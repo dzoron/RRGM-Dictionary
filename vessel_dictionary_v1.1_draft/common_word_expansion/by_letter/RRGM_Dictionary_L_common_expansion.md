@@ -6,6 +6,90 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-L-0043 | laptop
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small portable computer.
+
+**Example:** Working on a laptop.
+
+**RRGM bridge:** A laptop is a portable computer.
+
+**Invariant MI [INV]:** A portable computer.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Personal computing.
+
+**Count condition:** A portable computer.
+
+**Specific transfer boundary:** A laptop carries both work and risk; lost devices leak data.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0044 | legendary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very famous; also described in legends.
+
+**Example:** A legendary guitarist.
+
+**RRGM bridge:** Legendary means famous, or of legend.
+
+**Invariant MI [INV]:** Renowned, or mythical.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Legends blend history and story.
+
+**Count condition:** Famous, or mythical.
+
+**Specific transfer boundary:** Legendary status grows in the telling; check the record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0045 | lightning
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A flash of light in the sky caused by electricity discharging between clouds or to the ground.
+
+**Example:** Thunder and lightning.
+
+**RRGM bridge:** Lightning is atmospheric electricity.
+
+**Invariant MI [INV]:** An electric flash in the sky.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Lightning heats air hotter than the sun's surface.
+
+**Count condition:** An electric flash.
+
+**Specific transfer boundary:** Lightning can strike the same place twice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

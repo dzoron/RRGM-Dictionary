@@ -6,6 +6,147 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-R-0101 | ranger
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who looks after a park or forest; also a member of certain armed forces units.
+
+**Example:** A park ranger.
+
+**RRGM bridge:** A ranger guards wild land.
+
+**Invariant MI [INV]:** A park keeper.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Conservation.
+
+**Count condition:** A park keeper, or a soldier.
+
+**Specific transfer boundary:** Rangers know a land by walking it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0102 | reception
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of receiving someone or something; also a formal party; also the front desk; also how well a signal is received.
+
+**Example:** A warm reception; a wedding reception; bad reception.
+
+**RRGM bridge:** Reception is receiving.
+
+**Invariant MI [INV]:** Welcome, a party, a desk, or signal quality.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Signal reception.
+- [REL] How a message is received depends on the receiver too.
+
+**Count condition:** Welcome, an event, or signal strength.
+
+**Specific transfer boundary:** Meaning is made in reception as well as in sending.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0103 | recipe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A set of instructions for preparing a dish; also a method likely to produce a result.
+
+**Example:** A recipe for bread; a recipe for disaster.
+
+**RRGM bridge:** A recipe is steps to a result.
+
+**Invariant MI [INV]:** Cooking instructions, or a formula.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Recipes as algorithms.
+
+**Count condition:** Instructions.
+
+**Specific transfer boundary:** A recipe works best when you know why each step is there.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0104 | regulatory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to rules made and enforced by authorities.
+
+**Example:** Regulatory approval.
+
+**RRGM bridge:** Regulatory means of regulation.
+
+**Invariant MI [INV]:** Of rules and oversight.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Regulators enforce safety and fairness.
+
+**Count condition:** Of regulation.
+
+**Specific transfer boundary:** Regulatory capture: when the regulated control the regulator.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0105 | rubber
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A tough, elastic material made from tree sap or chemicals; also an eraser.
+
+**Example:** Rubber tires.
+
+**RRGM bridge:** Rubber stretches and returns.
+
+**Invariant MI [INV]:** An elastic material.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] The rubber trade, including forced labor in colonial Congo.
+
+**Count condition:** An elastic material.
+
+**Specific transfer boundary:** "Rubber stamp": approval given without real review.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)

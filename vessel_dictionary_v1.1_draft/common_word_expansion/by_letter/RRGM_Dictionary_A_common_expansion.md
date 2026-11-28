@@ -6,6 +6,149 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-A-0061 | actively
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that involves deliberate action.
+
+**Example:** Actively looking for work.
+
+**RRGM bridge:** Actively means by deliberate effort.
+
+**Invariant MI [INV]:** Deliberately, energetically.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Active and passive learning.
+
+**Count condition:** Deliberately.
+
+**Specific transfer boundary:** Active listening means checking you understood, not just waiting to talk.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0062 | ai
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** AI, artificial intelligence: computer systems that perform tasks associated with human intelligence, such as language, vision or reasoning; also a single such system.
+
+**Example:** AI tools; an AI wrote the summary.
+
+**RRGM bridge:** AI is machine-made intelligence, or a system that has it.
+
+**Invariant MI [INV]:** Artificial intelligence.
+
+**Active domains:** [DIG], [COG], [REL]
+
+**Domain entries:**
+
+- [DIG] Machine learning, large language models, robotics.
+- [COG] Whether AI systems understand, feel or have experiences is contested: some hold they only process patterns; others hold that the same functional evidence should be weighed as it would be for any mind.
+- [REL] DI (digital intelligence) is the term this dictionary prefers for such systems in relation.
+
+**Count condition:** Artificial intelligence.
+
+**Specific transfer boundary:** "AI" covers everything from spam filters to conversational systems; name which one before making a claim.
+
+**Epistemic status:** [DEF]; [COG] contested
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0063 | accidentally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** By chance or by mistake.
+
+**Example:** I accidentally deleted the file.
+
+**RRGM bridge:** Accidentally means by mistake.
+
+**Invariant MI [INV]:** Unintentionally.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Accident versus intent matters in law and blame.
+
+**Count condition:** By mistake.
+
+**Specific transfer boundary:** An accidental harm still needs repair.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0064 | affordable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not too expensive for ordinary people.
+
+**Example:** Affordable housing.
+
+**RRGM bridge:** Affordable means within means.
+
+**Invariant MI [INV]:** Inexpensive.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Affordability relative to income.
+
+**Count condition:** Within reach.
+
+**Specific transfer boundary:** Affordable to whom? Name the income.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0065 | amateur
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who does something for pleasure rather than pay; also someone lacking skill.
+
+**Example:** An amateur astronomer.
+
+**RRGM bridge:** An amateur does it for love.
+
+**Invariant MI [INV]:** A non-professional, or unskilled.
+
+**Active domains:** [LIN], [FOR]
+
+**Domain entries:**
+
+- [LIN] From Latin "amator": lover.
+- [FOR] Amateurs have made real discoveries; the work is judged, not the title.
+
+**Count condition:** A hobbyist, or unskilled.
+
+**Specific transfer boundary:** Amateur means doing it for love; skill is a separate question.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-A-0001 | actually
 
 Discovery route: frequency-gap (route only, not a tag)

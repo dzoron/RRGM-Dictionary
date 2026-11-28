@@ -1,0 +1,44 @@
+@ C2-B-0057 | baker
+cm: A person who makes and sells bread, cakes and pastries.
+ex: The local baker.
+br: A baker bakes.
+inv: One who bakes.
+[ECO] Bakeries.
+cc: One who bakes.
+tb: A "baker's dozen" is thirteen.
+st: [DEF]
+k: discovery
+
+@ C2-B-0058 | bin
+cm: A container for rubbish or storage.
+ex: A recycling bin.
+br: A bin holds things.
+inv: A container.
+[DIG] Binary files; data bins in histograms.
+cc: A container.
+tb: How data is binned can change what a chart shows.
+st: [DEF]
+k: discovery
+
+@ C2-B-0059 | briefly
+cm: For a short time; also in few words.
+ex: Briefly, the answer is yes.
+br: Briefly means shortly.
+inv: For a short time, or concisely.
+[LIN] Compression.
+cc: Shortly.
+tb: Brief is a virtue when nothing needed is lost.
+st: [DEF]
+k: discovery
+
+@ C2-B-0060 | bitter
+cm: Having a sharp, unpleasant taste; also angry and hurt after unfair treatment; also very cold.
+ex: Bitter coffee; a bitter divorce; bitter cold.
+br: Bitter is sharp in taste or feeling.
+inv: Sharp-tasting, resentful, or harsh.
+[BIO] Bitter taste often warns of toxins.
+[AFF] Resentment. Provisional domain.
+cc: Sharp, resentful, or harsh.
+tb: Bitterness keeps a hurt alive; naming it is a step to setting it down.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

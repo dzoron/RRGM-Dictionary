@@ -6,6 +6,90 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-F-0076 | furthermore
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In addition; besides.
+
+**Example:** Furthermore, the cost was high.
+
+**RRGM bridge:** Furthermore adds a point.
+
+**Invariant MI [INV]:** Moreover.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Adds support; check each point stands alone.
+
+**Count condition:** Also.
+
+**Specific transfer boundary:** Piling up weak points does not make a strong one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0077 | fever
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A body temperature higher than normal; also intense excitement.
+
+**Example:** A high fever; World Cup fever.
+
+**RRGM bridge:** A fever is raised body heat, or excitement.
+
+**Invariant MI [INV]:** High temperature, or frenzy.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Fever fights infection; very high fever is dangerous.
+
+**Count condition:** High temperature, or frenzy.
+
+**Specific transfer boundary:** Fever is a symptom, not the illness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0078 | folk
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** People in general; also traditional music or culture of ordinary people.
+
+**Example:** Folks; folk music; folk wisdom.
+
+**RRGM bridge:** Folk are people, or their traditions.
+
+**Invariant MI [INV]:** People, or traditional culture.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Folklore and folk tales.
+
+**Count condition:** People, or traditional culture.
+
+**Specific transfer boundary:** Folk wisdom is tested by time and still worth testing again.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-F-0001 | fun
 
 Discovery route: frequency-gap (route only, not a tag)

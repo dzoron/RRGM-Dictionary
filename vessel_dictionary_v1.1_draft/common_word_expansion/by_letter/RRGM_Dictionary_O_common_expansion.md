@@ -6,6 +6,90 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-O-0028 | opponent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who competes against or disagrees with another.
+
+**Example:** A political opponent.
+
+**RRGM bridge:** An opponent opposes.
+
+**Invariant MI [INV]:** A rival.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Respecting opponents keeps contests fair.
+
+**Count condition:** A rival.
+
+**Specific transfer boundary:** The strongest version of an opponent's argument is the one worth answering.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0029 | outdoor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Done, located or used outside.
+
+**Example:** Outdoor activities.
+
+**RRGM bridge:** Outdoor means outside.
+
+**Invariant MI [INV]:** Outside.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Time outdoors supports health.
+
+**Count condition:** Outside.
+
+**Specific transfer boundary:** Weather is part of outdoor plans.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0030 | outfit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A set of clothes worn together; also a group or organization.
+
+**Example:** A new outfit; a small outfit.
+
+**RRGM bridge:** An outfit is clothes, or a group.
+
+**Invariant MI [INV]:** Attire, or a company.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Small businesses.
+
+**Count condition:** Attire, or a group.
+
+**Specific transfer boundary:** An outfit can signal belonging.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-O-0001 | official
 
 Discovery route: frequency-gap (route only, not a tag)

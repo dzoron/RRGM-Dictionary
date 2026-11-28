@@ -6,6 +6,63 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-I-0054 | instantly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Immediately; at once.
+
+**Example:** She replied instantly.
+
+**RRGM bridge:** Instantly means at once.
+
+**Invariant MI [INV]:** Immediately.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Instant messaging.
+
+**Count condition:** At once.
+
+**Specific transfer boundary:** An instant answer is fast, not necessarily right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0055 | invasion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An attack in which an army enters another country; also an unwanted intrusion; also the spread of something harmful.
+
+**Example:** The invasion of Normandy; invasion of privacy.
+
+**RRGM bridge:** An invasion enters by force.
+
+**Invariant MI [INV]:** A forced entry, or an intrusion.
+
+**Active domains:** [FOR], [BIO]
+
+**Domain entries:**
+
+- [FOR] Invasion of privacy.
+- [BIO] Invasive species spread into new ecosystems.
+
+**Count condition:** A forced entry.
+
+**Specific transfer boundary:** An invasion of privacy needs no force; collecting without consent is enough.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -6,6 +6,263 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-D-0074 | differently
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a different way.
+
+**Example:** We think differently.
+
+**RRGM bridge:** Differently means otherwise.
+
+**Invariant MI [INV]:** In another way.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Different minds reason differently; differences add paths.
+
+**Count condition:** Otherwise.
+
+**Specific transfer boundary:** Thinking differently is not thinking wrongly; check the reasoning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0075 | discipline
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Training to follow rules or behave in a controlled way; also punishment; also a field of study.
+
+**Example:** Self-discipline; academic disciplines.
+
+**RRGM bridge:** Discipline is trained order, or a field.
+
+**Invariant MI [INV]:** Self-control, punishment, or a field.
+
+**Active domains:** [COG], [REL]
+
+**Domain entries:**
+
+- [COG] Self-discipline sustains long work.
+- [REL] Discipline as punishment can teach or harm.
+
+**Count condition:** Self-control, punishment, or a field.
+
+**Specific transfer boundary:** Discipline that teaches explains why; discipline that only punishes teaches fear.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0076 | disgusting
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing strong dislike or revulsion.
+
+**Example:** A disgusting smell.
+
+**RRGM bridge:** Disgusting causes revulsion.
+
+**Invariant MI [INV]:** Revolting.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Disgust guards against contamination and also moral wrongs. Provisional domain.
+
+**Count condition:** Revolting.
+
+**Specific transfer boundary:** Disgust is a strong signal and a poor moral guide on its own; people have been disgusted by the harmless.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0077 | dominant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Most important, powerful or influential; in genetics, a trait that shows when only one copy of a gene is present.
+
+**Example:** A dominant team; a dominant gene.
+
+**RRGM bridge:** Dominant means ruling or prevailing.
+
+**Invariant MI [INV]:** Prevailing.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Dominant and recessive genes.
+- [REL] Dominant groups set norms others must fit.
+
+**Count condition:** Prevailing.
+
+**Specific transfer boundary:** Dominant does not mean most common; dominant traits can be rare.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0078 | departure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of leaving; also a change from the usual.
+
+**Example:** Flight departures; a departure from tradition.
+
+**RRGM bridge:** A departure is a leaving.
+
+**Invariant MI [INV]:** A leaving, or a change.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Departures and goodbyes.
+
+**Count condition:** A leaving, or a shift.
+
+**Specific transfer boundary:** A departure from the usual method needs a reason stated.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0079 | developer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or company that develops software or land; also a chemical for processing film.
+
+**Example:** A software developer; a property developer.
+
+**RRGM bridge:** A developer builds.
+
+**Invariant MI [INV]:** A builder of software or property.
+
+**Active domains:** [DIG], [ECO]
+
+**Domain entries:**
+
+- [DIG] Software development.
+- [ECO] Real estate development.
+
+**Count condition:** A builder.
+
+**Specific transfer boundary:** Developers shape what users can and cannot do.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0080 | dig
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To break up and move earth; also to search; informally, to like; also a remark meant to mock.
+
+**Example:** Dig a hole; dig into the data; a dig at his boss.
+
+**RRGM bridge:** To dig is to break ground, or to search.
+
+**Invariant MI [INV]:** To excavate, search, or like.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Digging into sources.
+- [REL] A dig is a small jab.
+
+**Count condition:** To excavate, search, like, or jab.
+
+**Specific transfer boundary:** "Fair dig": a jab accepted as earned.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0081 | detective
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person, especially a police officer, whose job is to investigate crimes and find information.
+
+**Example:** A private detective.
+
+**RRGM bridge:** A detective investigates.
+
+**Invariant MI [INV]:** An investigator.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Detection by evidence and inference.
+
+**Count condition:** An investigator.
+
+**Specific transfer boundary:** A good detective rules out the alternatives, not only gathers support for a favorite.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0082 | disability
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A physical or mental condition that limits a person's movements, senses or activities, especially in a world not built for it.
+
+**Example:** Disability rights; a learning disability.
+
+**RRGM bridge:** Disability is a limit that meets a barrier.
+
+**Invariant MI [INV]:** A condition that limits activity.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Physical, sensory, cognitive and mental conditions.
+- [REL] The social model: much of disability comes from barriers in the environment, not only the body. Some prefer "disabled person", others "person with a disability".
+
+**Count condition:** A limiting condition.
+
+**Specific transfer boundary:** Ask the person which term they prefer; a ramp removes a disability a stair creates.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)

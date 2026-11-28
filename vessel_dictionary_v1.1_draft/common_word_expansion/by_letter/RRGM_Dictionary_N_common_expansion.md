@@ -6,6 +6,34 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-N-0024 | nasty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very unpleasant; also unkind; also serious or dangerous.
+
+**Example:** A nasty cold; a nasty comment.
+
+**RRGM bridge:** Nasty means unpleasant or mean.
+
+**Invariant MI [INV]:** Unpleasant, or cruel.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Nasty behavior harms trust.
+
+**Count condition:** Unpleasant or mean.
+
+**Specific transfer boundary:** A nasty delivery can hide a true point, and a pleasant one a false one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-N-0001 | national
 
 Discovery route: frequency-gap (route only, not a tag)

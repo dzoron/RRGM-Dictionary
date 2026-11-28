@@ -6,6 +6,91 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-E-0069 | essay
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A short piece of writing on a subject; also an attempt.
+
+**Example:** Write an essay.
+
+**RRGM bridge:** An essay is a short piece of argument or reflection.
+
+**Invariant MI [INV]:** A short written piece, or a try.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] From French "essai": an attempt.
+
+**Count condition:** A short piece of writing.
+
+**Specific transfer boundary:** An essay is an attempt; it can be revised.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0070 | eagle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large bird of prey with a hooked beak and sharp eyesight.
+
+**Example:** A bald eagle.
+
+**RRGM bridge:** An eagle is a large raptor.
+
+**Invariant MI [INV]:** A large bird of prey.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Keen sight and strong flight.
+- [MYT] National symbol in many states.
+
+**Count condition:** A large raptor.
+
+**Specific transfer boundary:** "Eagle-eyed": quick to notice detail.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0071 | explosion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A violent bursting with noise, heat and force; also a sudden great increase.
+
+**Example:** A gas explosion; a population explosion.
+
+**RRGM bridge:** An explosion is a violent burst.
+
+**Invariant MI [INV]:** A blast, or a surge.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Rapid energy release.
+
+**Count condition:** A blast, or a surge.
+
+**Specific transfer boundary:** An "explosion" of interest is a metaphor; ask for the numbers.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

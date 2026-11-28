@@ -6,6 +6,147 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-U-0015 | upgrade
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To improve something by adding or replacing parts; as a noun, an improvement.
+
+**Example:** A software upgrade; upgraded to first class.
+
+**RRGM bridge:** An upgrade makes better or newer.
+
+**Invariant MI [INV]:** An improvement.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Upgrades can fix bugs and add new ones.
+
+**Count condition:** An improvement.
+
+**Specific transfer boundary:** An upgrade is better on some dimension; check what it changed on the others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0016 | ultra
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extreme; also a prefix meaning beyond or extremely.
+
+**Example:** Ultraviolet; ultra-marathon.
+
+**RRGM bridge:** Ultra means beyond.
+
+**Invariant MI [INV]:** Extreme.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Ultraviolet: beyond violet light.
+
+**Count condition:** Extreme.
+
+**Specific transfer boundary:** "Ultra" on a label is marketing until measured.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0017 | unexpected
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not expected; surprising.
+
+**Example:** An unexpected visitor.
+
+**RRGM bridge:** Unexpected means surprising.
+
+**Invariant MI [INV]:** Surprising.
+
+**Active domains:** [AFF], [FOR]
+
+**Domain entries:**
+
+- [AFF] Surprise: anticipation not met. Provisional domain.
+- [FOR] Unexpected results are where theories get tested.
+
+**Count condition:** Surprising.
+
+**Specific transfer boundary:** The unexpected is where you learn most; note it rather than smoothing it away.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0018 | unemployment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of not having a paid job; also the number of people without work.
+
+**Example:** The unemployment rate.
+
+**RRGM bridge:** Unemployment is being without work.
+
+**Invariant MI [INV]:** Joblessness.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Unemployment rates and benefits.
+
+**Count condition:** Joblessness.
+
+**Specific transfer boundary:** The rate counts people seeking work; those who gave up are often missed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0019 | useless
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not fulfilling any purpose; also (informal) incompetent.
+
+**Example:** A useless tool.
+
+**RRGM bridge:** Useless means without use.
+
+**Invariant MI [INV]:** Pointless.
+
+**Active domains:** [PEJ]
+
+**Domain entries:**
+
+- [PEJ] Calling a person useless ranks worth by output; the mechanism makes value conditional on usefulness.
+
+**Count condition:** Pointless.
+
+**Specific transfer boundary:** A person is never useless; a tool can be. Keep the two apart.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-U-0001 | university
 
 Discovery route: frequency-gap (route only, not a tag)

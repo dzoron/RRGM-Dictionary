@@ -6,6 +6,92 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-M-0078 | maker
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or thing that makes something; also, in some traditions, God.
+
+**Example:** A filmmaker; the maker movement; meet your maker.
+
+**RRGM bridge:** A maker makes.
+
+**Invariant MI [INV]:** One who makes.
+
+**Active domains:** [ECO], [MYT]
+
+**Domain entries:**
+
+- [ECO] Makers and manufacturers.
+- [MYT] "The Maker" as God. Faith claims are held in their own domain.
+
+**Count condition:** One who creates.
+
+**Specific transfer boundary:** The maker of a thing shapes but does not own all its uses.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0079 | magical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to magic; also wonderful and exciting.
+
+**Example:** A magical evening.
+
+**RRGM bridge:** Magical means enchanting.
+
+**Invariant MI [INV]:** Of magic, or wonderful.
+
+**Active domains:** [MYT], [COG]
+
+**Domain entries:**
+
+- [MYT] Magic in folklore. Faith claims are held in their own domain.
+- [COG] Magical thinking: believing thoughts or rituals cause unrelated events.
+
+**Count condition:** Enchanting.
+
+**Specific transfer boundary:** A magical moment is felt; magical thinking claims a cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0080 | motivation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The reason or desire that makes someone act.
+
+**Example:** Lack of motivation.
+
+**RRGM bridge:** Motivation drives action.
+
+**Invariant MI [INV]:** A drive or reason.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Intrinsic and extrinsic motivation.
+
+**Count condition:** A drive.
+
+**Specific transfer boundary:** Never invent a motive to explain a block; ask, or report the state.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -6,6 +6,34 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-V-0018 | viewer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who watches something; also a device or program for viewing.
+
+**Example:** TV viewers; a PDF viewer.
+
+**RRGM bridge:** A viewer watches.
+
+**Invariant MI [INV]:** A watcher, or a display tool.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Viewer software.
+
+**Count condition:** A watcher.
+
+**Specific transfer boundary:** Viewer counts are attention, not agreement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-V-0001 | various
 
 Discovery route: frequency-gap (route only, not a tag)

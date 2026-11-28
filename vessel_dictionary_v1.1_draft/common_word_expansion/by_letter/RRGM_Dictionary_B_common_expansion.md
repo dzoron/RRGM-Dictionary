@@ -6,6 +6,119 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-B-0057 | baker
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who makes and sells bread, cakes and pastries.
+
+**Example:** The local baker.
+
+**RRGM bridge:** A baker bakes.
+
+**Invariant MI [INV]:** One who bakes.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Bakeries.
+
+**Count condition:** One who bakes.
+
+**Specific transfer boundary:** A "baker's dozen" is thirteen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0058 | bin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A container for rubbish or storage.
+
+**Example:** A recycling bin.
+
+**RRGM bridge:** A bin holds things.
+
+**Invariant MI [INV]:** A container.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Binary files; data bins in histograms.
+
+**Count condition:** A container.
+
+**Specific transfer boundary:** How data is binned can change what a chart shows.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0059 | briefly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** For a short time; also in few words.
+
+**Example:** Briefly, the answer is yes.
+
+**RRGM bridge:** Briefly means shortly.
+
+**Invariant MI [INV]:** For a short time, or concisely.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Compression.
+
+**Count condition:** Shortly.
+
+**Specific transfer boundary:** Brief is a virtue when nothing needed is lost.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0060 | bitter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having a sharp, unpleasant taste; also angry and hurt after unfair treatment; also very cold.
+
+**Example:** Bitter coffee; a bitter divorce; bitter cold.
+
+**RRGM bridge:** Bitter is sharp in taste or feeling.
+
+**Invariant MI [INV]:** Sharp-tasting, resentful, or harsh.
+
+**Active domains:** [BIO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Bitter taste often warns of toxins.
+- [AFF] Resentment. Provisional domain.
+
+**Count condition:** Sharp, resentful, or harsh.
+
+**Specific transfer boundary:** Bitterness keeps a hurt alive; naming it is a step to setting it down.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

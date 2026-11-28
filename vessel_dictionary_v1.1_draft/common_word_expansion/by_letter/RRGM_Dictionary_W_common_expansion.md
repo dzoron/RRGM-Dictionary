@@ -6,6 +6,34 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-W-0035 | warrant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An official document allowing police to arrest someone or search a place; also justification; as a verb, to justify.
+
+**Example:** A search warrant; the results warrant more study.
+
+**RRGM bridge:** A warrant authorizes, or justifies.
+
+**Invariant MI [INV]:** A legal authorization, or a justification.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Warrants require a judge and reasonable grounds.
+
+**Count condition:** An authorization, or a justification.
+
+**Specific transfer boundary:** A belief is warranted when the reasons support it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-W-0001 | woman
 
 Discovery route: frequency-gap (route only, not a tag)

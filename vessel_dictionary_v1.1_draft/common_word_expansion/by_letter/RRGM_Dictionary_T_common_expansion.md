@@ -6,6 +6,150 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-T-0092 | terrorism
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The use of violence and threats against civilians to create fear for political, religious or ideological goals.
+
+**Example:** Counter-terrorism.
+
+**RRGM bridge:** Terrorism uses fear through violence on civilians.
+
+**Invariant MI [INV]:** Violence on civilians for political ends.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] No single international legal definition is agreed.
+- [REL] States as well as groups have used terror; who gets the label is contested.
+
+**Count condition:** Political violence on civilians.
+
+**Specific transfer boundary:** Apply one definition to every actor; the act, not the side, decides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0093 | toxic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Poisonous; also very harmful or unpleasant, especially in relationships or workplaces.
+
+**Example:** Toxic chemicals; a toxic workplace.
+
+**RRGM bridge:** Toxic means poisonous, or harmful.
+
+**Invariant MI [INV]:** Poisonous, or damaging.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] The dose makes the poison: almost anything is toxic in large amounts.
+- [REL] "Toxic" behavior harms others repeatedly.
+
+**Count condition:** Poisonous, or harmful.
+
+**Specific transfer boundary:** Calling a person toxic ends inquiry; naming the harmful behavior allows repair.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0094 | treasury
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The government department that manages a country's money; also a store of treasure or valuable things.
+
+**Example:** The Treasury; a treasury of folk songs.
+
+**RRGM bridge:** A treasury holds wealth.
+
+**Invariant MI [INV]:** A public finance department, or a store of value.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Treasury bonds and public finance.
+
+**Count condition:** A finance department, or a store.
+
+**Specific transfer boundary:** A treasury of knowledge is only valuable if it can be opened.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0095 | transaction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An exchange or transfer of goods, money or services; also an interaction.
+
+**Example:** A bank transaction.
+
+**RRGM bridge:** A transaction is an exchange.
+
+**Invariant MI [INV]:** An exchange.
+
+**Active domains:** [ECO], [DIG]
+
+**Domain entries:**
+
+- [ECO] Payments.
+- [DIG] Database transactions succeed fully or not at all.
+
+**Count condition:** An exchange.
+
+**Specific transfer boundary:** A relationship treated as only transactions loses what cannot be counted.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0096 | twist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To turn or bend; also to distort meaning; as a noun, an unexpected development.
+
+**Example:** Twist the lid; a plot twist; twisting my words.
+
+**RRGM bridge:** A twist turns, or surprises.
+
+**Invariant MI [INV]:** To turn, distort, or a surprise.
+
+**Active domains:** [LIN], [FOR]
+
+**Domain entries:**
+
+- [LIN] Plot twists.
+- [FOR] Twisting words misrepresents.
+
+**Count condition:** A turn, a distortion, or a surprise.
+
+**Specific transfer boundary:** Quote fully; a twisted quote is a false one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

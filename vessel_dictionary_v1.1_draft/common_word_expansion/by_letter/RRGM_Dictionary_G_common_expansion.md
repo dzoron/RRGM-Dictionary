@@ -6,6 +6,34 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-G-0031 | graphic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to visual art, drawing or design; also vividly detailed, especially about violence or sex.
+
+**Example:** Graphic design; graphic violence.
+
+**RRGM bridge:** Graphic means visual, or explicit.
+
+**Invariant MI [INV]:** Visual, or explicit.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Graphics processing.
+
+**Count condition:** Visual, or vivid.
+
+**Specific transfer boundary:** Graphic content warnings let people choose.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-G-0002 | generally
 
 Discovery route: frequency-gap (route only, not a tag)

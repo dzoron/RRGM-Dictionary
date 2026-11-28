@@ -6,6 +6,175 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-P-0171 | palm
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The inner surface of the hand; also a tropical tree with large leaves; as a verb, to hide in the hand.
+
+**Example:** Read your palm; palm trees; palm off.
+
+**RRGM bridge:** A palm is the hand's inside, or a tree.
+
+**Invariant MI [INV]:** The inner hand, or a tree.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Palm oil and rainforest clearing.
+- [MYT] Palm reading. Faith claims are held in their own domain.
+
+**Count condition:** An inner hand, or a tree.
+
+**Specific transfer boundary:** "Palm off": get rid of something by deceit.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0172 | pole
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long thin rounded piece of wood or metal; also either end of the Earth's axis; also either end of a magnet; also an extreme.
+
+**Example:** A fishing pole; the North Pole; poles apart. (Capitalized "Pole": a person from Poland.)
+
+**RRGM bridge:** A pole is a rod, or an end.
+
+**Invariant MI [INV]:** A rod, an axis end, or an extreme.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Magnetic poles.
+
+**Count condition:** A rod, an end, or an extreme.
+
+**Specific transfer boundary:** "Poles apart" can hide shared ground between the ends.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0173 | pension
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A regular payment to someone who has retired or has a disability.
+
+**Example:** A company pension.
+
+**RRGM bridge:** A pension pays after work ends.
+
+**Invariant MI [INV]:** A retirement income.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Public and private pensions.
+
+**Count condition:** Retirement pay.
+
+**Specific transfer boundary:** A pension promise depends on the fund behind it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0174 | pleasant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Giving a sense of happy satisfaction; also friendly.
+
+**Example:** A pleasant afternoon.
+
+**RRGM bridge:** Pleasant means agreeable.
+
+**Invariant MI [INV]:** Agreeable.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Mild pleasure. Provisional domain.
+
+**Count condition:** Agreeable.
+
+**Specific transfer boundary:** Pleasant and true are different tests.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0175 | portrait
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A painting, drawing or photograph of a person; also a description.
+
+**Example:** A family portrait; portrait mode.
+
+**RRGM bridge:** A portrait depicts a person.
+
+**Invariant MI [INV]:** A likeness.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Portrait orientation: taller than wide.
+
+**Count condition:** A likeness.
+
+**Specific transfer boundary:** A portrait shows how someone was seen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0176 | productive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Producing a lot; also achieving good results.
+
+**Example:** A productive meeting.
+
+**RRGM bridge:** Productive means yielding results.
+
+**Invariant MI [INV]:** Fruitful.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Productivity.
+
+**Count condition:** Fruitful.
+
+**Specific transfer boundary:** Busy is not productive; measure the result.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)
