@@ -1,0 +1,88 @@
+@ C2-A-0091 | allegation
+cm: A claim that someone has done something wrong, typically made without proof yet.
+ex: Allegations of fraud.
+br: An allegation is an unproven charge.
+inv: A claim pending proof.
+[FOR] Allegations are tested by evidence.
+cc: An unproven claim.
+tb: Take allegations seriously and test them; both are respect.
+st: [DEF]
+k: discovery
+
+@ C2-A-0092 | architect
+cm: A person who designs buildings; also a person who plans or creates something.
+ex: The architect of the plan.
+br: An architect designs structures.
+inv: A designer.
+[DIG] Software architects design system structure.
+cc: A designer.
+tb: The architect of a plan answers for its design.
+st: [DEF]
+k: discovery
+
+@ C2-A-0093 | administrator
+cm: A person responsible for running a business, organization or system.
+ex: A school administrator; system administrator.
+br: An administrator runs things.
+inv: A manager.
+[DIG] Admin access.
+cc: A manager.
+tb: Admin access is power; use it with care and logs.
+st: [DEF]
+k: discovery
+
+@ C2-A-0094 | altogether
+cm: Completely; also in total; also on the whole.
+ex: Stopped altogether; $50 altogether.
+br: Altogether means wholly, or in total.
+inv: Completely, or in sum.
+[LIN] Not "all together" (everyone at once).
+cc: Completely.
+tb: "Altogether" and "all together" differ; one is total, one is together.
+st: [DEF]
+k: discovery
+
+@ C2-A-0095 | animate
+cm: To bring to life or make lively; also to make an animation; as an adjective (stress on first syllable), alive.
+ex: Animate objects; animate a character.
+br: To animate is to give life or motion.
+inv: To enliven, or living.
+[LIN] From Latin "anima": breath, soul.
+[COG] Animate versus inanimate: a basic category of thought; where it falls for new kinds of system is contested.
+cc: To enliven, or alive.
+tb: People animate what moves on its own; the boundary is a judgment.
+st: [DEF]; [COG] contested
+k: discovery
+
+@ C2-A-0096 | accommodation
+cm: A place to live or stay; also an adjustment to meet a need.
+ex: Hotel accommodation; workplace accommodations.
+br: Accommodation is lodging, or adjustment.
+inv: Lodging, or adaptation.
+[REL] Disability accommodations remove barriers.
+cc: Lodging, or adjustment.
+tb: An accommodation is not a favor; it is fair access.
+st: [DEF]
+k: discovery
+
+@ C2-A-0097 | adorable
+cm: Inspiring great affection; very cute.
+ex: An adorable puppy.
+br: Adorable means very cute.
+inv: Lovable.
+[AFF] Affection. Provisional domain.
+cc: Lovable.
+tb: Cuteness triggers care; marketers know this.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-A-0098 | allegedly
+cm: Used to say something is claimed but not proven.
+ex: He allegedly stole it.
+br: Allegedly means claimed, not proven.
+inv: Supposedly.
+[FOR] Marks an unproven claim.
+cc: Supposedly.
+tb: "Allegedly" holds the door open for both truth and error.
+st: [DEF]
+k: discovery

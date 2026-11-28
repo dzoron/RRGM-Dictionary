@@ -602,6 +602,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0075 | inevitable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Certain to happen; unavoidable.
+
+**Example:** Change is inevitable.
+
+**RRGM bridge:** Inevitable means unavoidable.
+
+**Invariant MI [INV]:** Unavoidable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Calling something inevitable can stop people from trying to change it.
+
+**Count condition:** Unavoidable.
+
+**Specific transfer boundary:** "Inevitable" is a prediction; check whether it is also a wish.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0076 | inhabitant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or animal that lives in a place.
+
+**Example:** The island's inhabitants.
+
+**RRGM bridge:** An inhabitant lives somewhere.
+
+**Invariant MI [INV]:** A resident.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Habitat.
+
+**Count condition:** A resident.
+
+**Specific transfer boundary:** "Original inhabitants" were there before the maps were drawn.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0077 | ink
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Colored fluid used for writing, drawing or printing; also tattoos.
+
+**Example:** Pen and ink; fresh ink.
+
+**RRGM bridge:** Ink marks.
+
+**Invariant MI [INV]:** Writing fluid.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Ink" for signing or publishing.
+
+**Count condition:** Writing fluid.
+
+**Specific transfer boundary:** Ink on paper fixes words; that is why we write things down.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0078 | inn
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small hotel or pub, often in the countryside.
+
+**Example:** A country inn.
+
+**RRGM bridge:** An inn shelters travelers.
+
+**Invariant MI [INV]:** A small hotel.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Hospitality.
+
+**Count condition:** A small hotel.
+
+**Specific transfer boundary:** "No room at the inn": turned away.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)

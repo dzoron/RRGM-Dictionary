@@ -767,6 +767,176 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0105 | merchant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who buys and sells goods, especially in large amounts.
+
+**Example:** Wine merchants.
+
+**RRGM bridge:** A merchant trades.
+
+**Invariant MI [INV]:** A trader.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Trade.
+
+**Count condition:** A trader.
+
+**Specific transfer boundary:** "Merchant of doubt": someone paid to create uncertainty about evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0106 | merit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The quality of being good or worthy; as a verb, to deserve.
+
+**Example:** On its merits; merits attention.
+
+**RRGM bridge:** Merit is worth.
+
+**Invariant MI [INV]:** Worth, or to deserve.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Judge a claim on its merits, not its source.
+
+**Count condition:** Worth.
+
+**Specific transfer boundary:** Merit is often shaped by opportunity; who got the chance to show it?
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0107 | myth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A traditional story explaining a belief, custom or natural event; also a widely held false belief.
+
+**Example:** Greek myths; it's a myth that we only use 10% of our brains.
+
+**RRGM bridge:** A myth is a sacred story, or a false belief.
+
+**Invariant MI [INV]:** A traditional story, or a misconception.
+
+**Active domains:** [MYT], [FOR]
+
+**Domain entries:**
+
+- [MYT] Myths carry meaning, not only error. Faith claims are held in their own domain.
+- [FOR] Debunking myths needs evidence, not mockery.
+
+**Count condition:** A sacred story, or a misconception.
+
+**Specific transfer boundary:** A myth can be false as history and true as meaning; keep the two apart.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0108 | miserable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very unhappy; also causing unhappiness; also very small or poor.
+
+**Example:** Miserable weather.
+
+**RRGM bridge:** Miserable means very unhappy.
+
+**Invariant MI [INV]:** Wretched.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Misery. Provisional domain.
+
+**Count condition:** Wretched.
+
+**Specific transfer boundary:** Misery shared and named weighs less.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0109 | monkey
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A primate with a long tail, typically living in trees; informally, a mischievous child.
+
+**Example:** Monkeys in the trees.
+
+**RRGM bridge:** A monkey is a tree-dwelling primate.
+
+**Invariant MI [INV]:** A primate.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Monkeys differ from apes (apes have no tail).
+- [PEJ] Comparing Black people to monkeys or apes is an old racist insult; the mechanism denies humanity.
+
+**Count condition:** A primate.
+
+**Specific transfer boundary:** "Monkey see, monkey do": imitation without understanding.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0110 | motorcycle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A two-wheeled motor vehicle.
+
+**Example:** Ride a motorcycle.
+
+**RRGM bridge:** A motorcycle is a motorized two-wheeler.
+
+**Invariant MI [INV]:** A motorbike.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Transport.
+
+**Count condition:** A motorbike.
+
+**Specific transfer boundary:** Wear the helmet.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

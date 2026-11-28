@@ -232,6 +232,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0039 | gamble
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To play games of chance for money; also to take a risky action hoping for a good result.
+
+**Example:** A gamble that paid off.
+
+**RRGM bridge:** To gamble is to risk for gain.
+
+**Invariant MI [INV]:** To bet, or a risk.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Gambling harms can be serious.
+
+**Count condition:** To bet, or a risk.
+
+**Specific transfer boundary:** A gamble that wins was still a gamble.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0040 | gently
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a mild, kind or soft way.
+
+**Example:** Speak gently.
+
+**RRGM bridge:** Gently means softly.
+
+**Invariant MI [INV]:** Softly.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Gentle correction.
+
+**Count condition:** Softly.
+
+**Specific transfer boundary:** Gently said is often more fully heard.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0041 | glorious
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having or deserving fame or admiration; also very beautiful.
+
+**Example:** A glorious day.
+
+**RRGM bridge:** Glorious means splendid.
+
+**Invariant MI [INV]:** Splendid.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Joy in splendor. Provisional domain.
+
+**Count condition:** Splendid.
+
+**Specific transfer boundary:** "Glorious" histories often leave out the costs.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0042 | graduation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The successful completion of a degree or course; also the ceremony marking it.
+
+**Example:** High school graduation.
+
+**RRGM bridge:** Graduation marks completing study.
+
+**Invariant MI [INV]:** Completion of study.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Rites of passage.
+
+**Count condition:** Completion.
+
+**Specific transfer boundary:** Graduation ends a course, not learning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-G-0002 | generally
 
 Discovery route: frequency-gap (route only, not a tag)

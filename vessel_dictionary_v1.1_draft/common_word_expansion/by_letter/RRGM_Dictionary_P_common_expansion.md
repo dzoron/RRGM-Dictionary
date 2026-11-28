@@ -1754,6 +1754,204 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0233 | pale
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Light in color; also (of a face) having little color; as a verb, to seem less important by comparison.
+
+**Example:** Pale blue; pale with fear; pales in comparison.
+
+**RRGM bridge:** Pale means light, or lacking color.
+
+**Invariant MI [INV]:** Light, wan, or to seem lesser.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Pallor as a sign.
+
+**Count condition:** Light, or wan.
+
+**Specific transfer boundary:** "Beyond the pale": outside acceptable behavior.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0234 | pastor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A minister in charge of a Christian church or congregation.
+
+**Example:** The pastor's sermon.
+
+**RRGM bridge:** A pastor leads a congregation.
+
+**Invariant MI [INV]:** A minister.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Pastoral care. Faith claims are held in their own domain.
+- [REL] Community leadership.
+
+**Count condition:** A minister.
+
+**Specific transfer boundary:** "Pastoral" means caring for people's wellbeing.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0235 | permanently
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that lasts forever or for a long time.
+
+**Example:** Permanently deleted.
+
+**RRGM bridge:** Permanently means for good.
+
+**Invariant MI [INV]:** Forever.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] "Permanently deleted" is often recoverable.
+
+**Count condition:** For good.
+
+**Specific transfer boundary:** Little online is permanently gone; little is permanently kept either.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0236 | poison
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A substance that causes illness or death if taken into the body; as a verb, to give poison, or to spoil.
+
+**Example:** Rat poison; poison the well.
+
+**RRGM bridge:** Poison is a harmful substance.
+
+**Invariant MI [INV]:** A toxin, or to taint.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] The dose makes the poison.
+- [FOR] "Poisoning the well": attacking a source in advance so its claims are ignored.
+
+**Count condition:** A toxin, or to taint.
+
+**Specific transfer boundary:** Poisoning the well is a fallacy; judge the claim when it comes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0237 | provincial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a province; also narrow-minded or unsophisticated.
+
+**Example:** Provincial government; provincial attitudes.
+
+**RRGM bridge:** Provincial means of a province, or narrow.
+
+**Invariant MI [INV]:** Of a province, or parochial.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Provinces in Canada hold major powers.
+
+**Count condition:** Of a province, or narrow.
+
+**Specific transfer boundary:** Calling a view "provincial" dismisses it by where it comes from.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0238 | penny
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A coin worth one cent (or one hundredth of a pound).
+
+**Example:** Not a penny.
+
+**RRGM bridge:** A penny is the smallest coin.
+
+**Invariant MI [INV]:** A cent.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Canada stopped making pennies in 2012.
+
+**Count condition:** A cent.
+
+**Specific transfer boundary:** "The penny dropped": understanding finally came.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0239 | petty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Of little importance; also small-minded.
+
+**Example:** Petty cash; a petty argument.
+
+**RRGM bridge:** Petty means small, or small-minded.
+
+**Invariant MI [INV]:** Trivial, or spiteful.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Petty crime.
+
+**Count condition:** Trivial, or spiteful.
+
+**Specific transfer boundary:** Petty quarrels cost more than they win.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)

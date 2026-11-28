@@ -485,6 +485,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0066 | historically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In terms of history; also in the past.
+
+**Example:** Historically, rates were lower.
+
+**RRGM bridge:** Historically means in the past.
+
+**Invariant MI [INV]:** In history.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Past patterns do not guarantee future ones.
+
+**Count condition:** In the past.
+
+**Specific transfer boundary:** "Historically" needs dates; history is long.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

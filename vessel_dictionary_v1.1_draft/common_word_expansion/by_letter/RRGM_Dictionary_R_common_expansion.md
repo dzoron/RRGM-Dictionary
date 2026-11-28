@@ -962,6 +962,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0135 | rebel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who resists authority or rises against a government; as a verb (stress on second syllable), to resist.
+
+**Example:** Rebel forces; teens rebel.
+
+**RRGM bridge:** A rebel resists authority.
+
+**Invariant MI [INV]:** A resister.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Rebels and governments each claim legitimacy.
+
+**Count condition:** A resister.
+
+**Specific transfer boundary:** Rebellion is judged by its cause and its means, separately.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0136 | rainbow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An arc of colors in the sky caused by light passing through raindrops.
+
+**Example:** A double rainbow; the rainbow flag.
+
+**RRGM bridge:** A rainbow is split sunlight.
+
+**Invariant MI [INV]:** An arc of colors.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Refraction and reflection in drops.
+- [REL] The rainbow flag represents LGBTQ+ pride.
+
+**Count condition:** A color arc.
+
+**Specific transfer boundary:** A rainbow is where you stand; everyone sees their own.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0137 | reed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A tall grass-like plant growing in water; also a thin strip in some instruments that vibrates to make sound.
+
+**Example:** Reeds by the river; a saxophone reed.
+
+**RRGM bridge:** A reed is a water grass, or a vibrating strip.
+
+**Invariant MI [INV]:** A marsh plant, or an instrument part.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Wetland plants.
+
+**Count condition:** A marsh plant, or a reed.
+
+**Specific transfer boundary:** The reed bends in the storm that breaks the oak.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0138 | reign
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The period during which a monarch rules; as a verb, to rule, or to prevail.
+
+**Example:** The reign of Elizabeth; silence reigned.
+
+**RRGM bridge:** A reign is a period of rule.
+
+**Invariant MI [INV]:** A rule.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Monarchy.
+
+**Count condition:** A rule.
+
+**Specific transfer boundary:** Not "rein" (to control, as with a horse) or "rain".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)

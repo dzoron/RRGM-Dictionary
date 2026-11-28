@@ -1792,6 +1792,290 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0234 | cartoon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A simple drawing, often humorous or satirical; also an animated film.
+
+**Example:** Political cartoons; Saturday cartoons.
+
+**RRGM bridge:** A cartoon is a simple drawing, or animation.
+
+**Invariant MI [INV]:** A drawing, or an animation.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Satire.
+
+**Count condition:** A drawing, or an animation.
+
+**Specific transfer boundary:** A caricature exaggerates to make a point; the point still needs checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0235 | chick
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A young bird, especially a chicken; informally, slang for a young woman.
+
+**Example:** Baby chicks.
+
+**RRGM bridge:** A chick is a baby bird.
+
+**Invariant MI [INV]:** A baby bird.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Hatchlings.
+- [REL] As slang for women it can be casual or belittling.
+
+**Count condition:** A baby bird.
+
+**Specific transfer boundary:** "Chick flick" labels by imagined audience, not by quality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0236 | coke
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Informally, cocaine; also a cola drink (from a brand); also a fuel made from coal.
+
+**Example:** Coke is burned in steelmaking.
+
+**RRGM bridge:** Coke is a coal fuel, a drink, or slang for cocaine.
+
+**Invariant MI [INV]:** A fuel, a drink, or a drug.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Coke fuels blast furnaces.
+- [BIO] Cocaine is addictive and dangerous.
+
+**Count condition:** A fuel, a drink, or a drug.
+
+**Specific transfer boundary:** Context decides which sense.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0237 | comparable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Able to be compared; also similar.
+
+**Example:** Comparable results.
+
+**RRGM bridge:** Comparable means similar enough to compare.
+
+**Invariant MI [INV]:** Similar.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Compare like with like; name the dimension.
+
+**Count condition:** Similar.
+
+**Specific transfer boundary:** Comparable on one dimension, perhaps not on others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0238 | console
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To comfort someone in grief or disappointment; as a noun (stress on first syllable), a panel of controls, or a game machine.
+
+**Example:** Console a friend; a game console.
+
+**RRGM bridge:** To console is to comfort; a console is a control panel.
+
+**Invariant MI [INV]:** To comfort, or a control unit.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Command consoles.
+- [REL] Comfort.
+
+**Count condition:** To comfort, or a panel.
+
+**Specific transfer boundary:** Consoling means being present, not fixing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0239 | contractor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or company that agrees to do work or supply goods for a set price.
+
+**Example:** A building contractor.
+
+**RRGM bridge:** A contractor works under contract.
+
+**Invariant MI [INV]:** A hired provider.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Contract work lacks some protections.
+
+**Count condition:** A hired provider.
+
+**Specific transfer boundary:** A contractor's work is bound by the contract; read it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0240 | concentrate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To focus attention; also to gather in one place; as a noun, a substance made stronger by removing water.
+
+**Example:** Concentrate on work; orange concentrate.
+
+**RRGM bridge:** To concentrate is to focus or gather.
+
+**Invariant MI [INV]:** To focus, or a strong extract.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Attention is limited.
+
+**Count condition:** To focus, or a strong form.
+
+**Specific transfer boundary:** Concentration is spent; rest renews it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0241 | continent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** One of the Earth's large landmasses; as an adjective, able to control the bladder and bowels.
+
+**Example:** Seven continents.
+
+**RRGM bridge:** A continent is a great landmass.
+
+**Invariant MI [INV]:** A large landmass.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Continents drift.
+
+**Count condition:** A landmass.
+
+**Specific transfer boundary:** The number of continents depends on the convention you learned.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0242 | cemetery
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large burial ground.
+
+**Example:** An old cemetery.
+
+**RRGM bridge:** A cemetery is a burial ground.
+
+**Invariant MI [INV]:** A graveyard.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Burial customs. Faith claims are held in their own domain.
+- [REL] Places of memory.
+
+**Count condition:** A graveyard.
+
+**Specific transfer boundary:** Cemeteries record a community's history.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0243 | compact
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Closely and neatly packed; small; as a noun, a formal agreement, or a small case for makeup.
+
+**Example:** A compact car; a social compact.
+
+**RRGM bridge:** Compact means small and dense, or an agreement.
+
+**Invariant MI [INV]:** Small and dense, or a pact.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Social compacts.
+
+**Count condition:** Dense, or a pact.
+
+**Specific transfer boundary:** Compact writing keeps meaning and drops waste.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

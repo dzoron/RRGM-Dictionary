@@ -772,6 +772,231 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0084 | brutal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Savagely violent; also harsh and unpleasant; also completely direct, without softening.
+
+**Example:** A brutal attack; brutal honesty; a brutal winter.
+
+**RRGM bridge:** Brutal means savage, or harsh.
+
+**Invariant MI [INV]:** Savage, or unsparing.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Brutal honesty" can be honest without being kind.
+
+**Count condition:** Savage, or harsh.
+
+**Specific transfer boundary:** Honesty does not need brutality; the truth lands better without the bruise.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0085 | bleeding
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Losing blood; informally, an intensifier; also "bleeding edge": the very newest technology.
+
+**Example:** Stop the bleeding.
+
+**RRGM bridge:** Bleeding is losing blood.
+
+**Invariant MI [INV]:** Blood loss.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Pressure stops most bleeding; heavy bleeding needs emergency help.
+- [DIG] Bleeding edge: newest and least tested.
+
+**Count condition:** Blood loss.
+
+**Specific transfer boundary:** The bleeding edge cuts the user too.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0086 | breed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A particular type of animal or plant within a species; as a verb, to produce young, or to cause.
+
+**Example:** A dog breed; familiarity breeds contempt.
+
+**RRGM bridge:** A breed is a bred type; to breed is to produce.
+
+**Invariant MI [INV]:** A variety, or to produce.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Selective breeding.
+
+**Count condition:** A type, or to produce.
+
+**Specific transfer boundary:** Breeds were made by people choosing traits; some traits bring health costs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0087 | bride
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A woman on her wedding day or just before or after it.
+
+**Example:** The bride and groom.
+
+**RRGM bridge:** A bride is a woman marrying.
+
+**Invariant MI [INV]:** A woman getting married.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Wedding customs.
+
+**Count condition:** A woman marrying.
+
+**Specific transfer boundary:** Many wedding customs come from a time when brides were exchanged; meanings change.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0088 | bud
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small growth on a plant that becomes a leaf or flower; informally, a friend.
+
+**Example:** Spring buds; hey bud.
+
+**RRGM bridge:** A bud is a beginning of a flower or leaf, or a pal.
+
+**Invariant MI [INV]:** A shoot, or a friend.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Plant growth.
+
+**Count condition:** A shoot, or a pal.
+
+**Specific transfer boundary:** "Nip it in the bud": stop it early.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0089 | butler
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The chief male servant of a household.
+
+**Example:** The butler answered the door.
+
+**RRGM bridge:** A butler runs a household's service.
+
+**Invariant MI [INV]:** A head servant.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Domestic service.
+
+**Count condition:** A head servant.
+
+**Specific transfer boundary:** "The butler did it": a cliché to test against the evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0090 | beard
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Hair that grows on the chin and cheeks.
+
+**Example:** A long beard.
+
+**RRGM bridge:** A beard is facial hair.
+
+**Invariant MI [INV]:** Facial hair.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Facial hair.
+
+**Count condition:** Facial hair.
+
+**Specific transfer boundary:** "Beard the lion": confront someone bravely.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0091 | ballot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A process of voting in writing and usually in secret; also the paper used.
+
+**Example:** A secret ballot.
+
+**RRGM bridge:** A ballot is a vote.
+
+**Invariant MI [INV]:** A vote.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Secret ballots protect voters.
+
+**Count condition:** A vote.
+
+**Specific transfer boundary:** A secret ballot lets people vote their conscience.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

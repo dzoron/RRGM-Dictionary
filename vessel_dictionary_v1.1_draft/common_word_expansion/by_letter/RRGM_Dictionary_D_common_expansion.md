@@ -1054,6 +1054,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0111 | dump
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place for waste; as a verb, to drop or get rid of carelessly; also to end a relationship.
+
+**Example:** The town dump; dump the data.
+
+**RRGM bridge:** A dump is a waste place; to dump is to drop.
+
+**Invariant MI [INV]:** A tip, or to discard.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] A data dump: unfiltered output.
+
+**Count condition:** A tip, or to discard.
+
+**Specific transfer boundary:** A data dump is raw; analysis still needs doing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0112 | duo
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A pair of people or things, especially musicians.
+
+**Example:** A comedy duo.
+
+**RRGM bridge:** A duo is a pair.
+
+**Invariant MI [INV]:** A pair.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Partnerships.
+
+**Count condition:** A pair.
+
+**Specific transfer boundary:** A duo works when each covers the other's gaps.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)

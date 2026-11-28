@@ -2320,6 +2320,174 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0321 | separately
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** As separate units; not together.
+
+**Example:** Sold separately.
+
+**RRGM bridge:** Separately means apart.
+
+**Invariant MI [INV]:** Apart.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Evaluate claims separately before combining.
+
+**Count condition:** Apart.
+
+**Specific transfer boundary:** Test parts separately to find which one fails.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0322 | subtle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** So delicate or precise as to be hard to notice or describe; also clever and indirect.
+
+**Example:** A subtle difference; a subtle hint.
+
+**RRGM bridge:** Subtle means fine and hard to see.
+
+**Invariant MI [INV]:** Delicate, or indirect.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Subtle cues.
+
+**Count condition:** Fine, or indirect.
+
+**Specific transfer boundary:** Subtle signals are easy to miss and easy to over-read.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0323 | span
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The full extent from end to end in space or time; as a verb, to extend across.
+
+**Example:** Attention span; the bridge spans the river.
+
+**RRGM bridge:** A span is an extent.
+
+**Invariant MI [INV]:** A stretch.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Attention span.
+
+**Count condition:** An extent.
+
+**Specific transfer boundary:** Short attention spans are often a sign of overload, not weakness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0324 | specialize
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To focus on a particular area of study or work.
+
+**Example:** She specializes in tax law.
+
+**RRGM bridge:** To specialize is to focus.
+
+**Invariant MI [INV]:** To focus narrowly.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Division of labor.
+
+**Count condition:** To focus.
+
+**Specific transfer boundary:** Specialists need generalists to connect the pieces.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0325 | submission
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of submitting something for consideration; also yielding to authority.
+
+**Example:** Paper submission; submission to the rules.
+
+**RRGM bridge:** Submission is handing in, or giving in.
+
+**Invariant MI [INV]:** Handing in, or yielding.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Submission deadlines.
+
+**Count condition:** Handing in, or yielding.
+
+**Specific transfer boundary:** Submission under force is not agreement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0326 | sunny
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Bright with sunlight; also cheerful.
+
+**Example:** A sunny day; a sunny smile.
+
+**RRGM bridge:** Sunny means bright, or cheerful.
+
+**Invariant MI [INV]:** Bright, or cheerful.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Cheer. Provisional domain.
+
+**Count condition:** Bright, or cheerful.
+
+**Specific transfer boundary:** "Sunny side up": eggs, or optimism.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

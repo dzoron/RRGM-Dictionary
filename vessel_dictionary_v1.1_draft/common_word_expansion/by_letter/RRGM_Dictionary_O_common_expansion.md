@@ -374,6 +374,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0041 | obsess
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To fill the mind continually, or to think about something constantly.
+
+**Example:** Obsessed with detail.
+
+**RRGM bridge:** To obsess is to dwell constantly.
+
+**Invariant MI [INV]:** To preoccupy.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Obsessive thoughts can be a symptom; casual use differs.
+
+**Count condition:** To preoccupy.
+
+**Specific transfer boundary:** "Obsessed" in casual speech means very keen; clinical obsession is a burden.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0042 | optical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to sight or light.
+
+**Example:** An optical illusion; optical fiber.
+
+**RRGM bridge:** Optical means of light or seeing.
+
+**Invariant MI [INV]:** Of light, or vision.
+
+**Active domains:** [PHY], [COG]
+
+**Domain entries:**
+
+- [PHY] Optics.
+- [COG] Optical illusions show perception is built.
+
+**Count condition:** Of light, or vision.
+
+**Specific transfer boundary:** An optical illusion persists even when you know it is false.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0043 | outlook
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person's general attitude; also the likely future of something; also a view.
+
+**Example:** A positive outlook; the economic outlook.
+
+**RRGM bridge:** An outlook is a view of the future, or an attitude.
+
+**Invariant MI [INV]:** A view, a forecast, or an attitude.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Forecasts.
+
+**Count condition:** A view, or a forecast.
+
+**Specific transfer boundary:** An outlook is a forecast; it can be revised.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-O-0001 | official
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -259,6 +259,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0024 | unbelievable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not able to be believed; also extraordinary.
+
+**Example:** An unbelievable story.
+
+**RRGM bridge:** Unbelievable means hard to believe.
+
+**Invariant MI [INV]:** Incredible.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Unbelievable claims need checking; true ones survive it.
+
+**Count condition:** Incredible.
+
+**Specific transfer boundary:** "Unbelievable" is often used for things that did happen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0025 | underneath
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Directly below; also hidden below the surface.
+
+**Example:** Underneath the bed; underneath it all.
+
+**RRGM bridge:** Underneath means below.
+
+**Invariant MI [INV]:** Beneath.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] What lies under a surface behavior.
+
+**Count condition:** Beneath.
+
+**Specific transfer boundary:** Look underneath the stated reason for the real one, and ask instead of assuming.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-U-0001 | university
 
 Discovery route: frequency-gap (route only, not a tag)

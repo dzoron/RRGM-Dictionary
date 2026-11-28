@@ -233,6 +233,64 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0026 | vacuum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A space completely empty of matter; also a gap left by something missing; also a vacuum cleaner.
+
+**Example:** A perfect vacuum; a power vacuum.
+
+**RRGM bridge:** A vacuum is emptiness.
+
+**Invariant MI [INV]:** Empty space, a gap, or a cleaner.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Even a vacuum has quantum fluctuations.
+- [REL] Power vacuums get filled, often badly.
+
+**Count condition:** Emptiness, or a cleaner.
+
+**Specific transfer boundary:** Nothing happens in a vacuum; context always matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0027 | viral
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a virus; also (of online content) spreading rapidly and widely.
+
+**Example:** A viral infection; the video went viral.
+
+**RRGM bridge:** Viral means of a virus, or spreading fast.
+
+**Invariant MI [INV]:** Of a virus, or fast-spreading.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Viral infections.
+- [DIG] Viral content spreads by sharing.
+
+**Count condition:** Of a virus, or fast-spreading.
+
+**Specific transfer boundary:** Going viral measures spread, not truth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-V-0001 | various
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -569,6 +569,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0089 | elephant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A very large animal with a trunk and tusks, found in Africa and Asia.
+
+**Example:** A herd of elephants.
+
+**RRGM bridge:** An elephant is a huge trunked mammal.
+
+**Invariant MI [INV]:** A large mammal.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Elephants mourn, remember and cooperate.
+
+**Count condition:** A large mammal.
+
+**Specific transfer boundary:** "The elephant in the room": the big issue no one names.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0090 | excellence
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The quality of being outstanding or extremely good.
+
+**Example:** Academic excellence.
+
+**RRGM bridge:** Excellence is very high quality.
+
+**Invariant MI [INV]:** Outstanding quality.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Standards.
+
+**Count condition:** Outstanding quality.
+
+**Specific transfer boundary:** Excellence is a habit of revision.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

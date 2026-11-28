@@ -773,6 +773,232 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0119 | tender
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Gentle and kind; also painful to touch; also (of food) soft; as a verb, to offer formally; as a noun, a formal offer, or money.
+
+**Example:** A tender moment; a tender bruise; legal tender.
+
+**RRGM bridge:** Tender means gentle, sore, or soft; to tender is to offer.
+
+**Invariant MI [INV]:** Gentle, sore, soft, or an offer.
+
+**Active domains:** [AFF], [ECO]
+
+**Domain entries:**
+
+- [AFF] Tenderness. Provisional domain.
+- [ECO] Tenders for contracts; legal tender.
+
+**Count condition:** Gentle, sore, or an offer.
+
+**Specific transfer boundary:** Tender care is strength, not weakness.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0120 | thoroughly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a complete and careful way.
+
+**Example:** Thoroughly checked.
+
+**RRGM bridge:** Thoroughly means completely.
+
+**Invariant MI [INV]:** Completely.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Thorough checks catch what quick ones miss.
+
+**Count condition:** Completely.
+
+**Specific transfer boundary:** "Thoroughly" is a claim about process; show the steps.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0121 | toll
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A charge for using a road or bridge; also the number of deaths or harms; also the slow ringing of a bell.
+
+**Example:** A toll road; the death toll; take a toll.
+
+**RRGM bridge:** A toll is a charge, or a cost in harm.
+
+**Invariant MI [INV]:** A fee, a cost, or a bell's ring.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Toll roads.
+
+**Count condition:** A fee, or a cost.
+
+**Specific transfer boundary:** "Take a toll": slow harm adds up.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0122 | tragic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing great sadness; also relating to tragedy in drama.
+
+**Example:** A tragic accident.
+
+**RRGM bridge:** Tragic means deeply sad.
+
+**Invariant MI [INV]:** Sorrowful.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Sorrow. Provisional domain.
+
+**Count condition:** Sorrowful.
+
+**Specific transfer boundary:** A tragic flaw in a story is a choice, not bad luck.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0123 | trainer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who trains people or animals; also (British) a sports shoe.
+
+**Example:** A personal trainer.
+
+**RRGM bridge:** A trainer teaches skills.
+
+**Invariant MI [INV]:** A coach, or a shoe.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Training.
+
+**Count condition:** A coach.
+
+**Specific transfer boundary:** A trainer shapes habits; the trainee does the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0124 | testament
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something that serves as evidence of something; also a will; also either of the two divisions of the Bible.
+
+**Example:** A testament to her skill; the Old Testament.
+
+**RRGM bridge:** A testament is evidence, or a will, or a scripture.
+
+**Invariant MI [INV]:** Proof, a will, or a scripture division.
+
+**Active domains:** [MYT], [FOR]
+
+**Domain entries:**
+
+- [MYT] Old and New Testaments. Faith claims are held in their own domain.
+- [FOR] Last will and testament.
+
+**Count condition:** Proof, a will, or scripture.
+
+**Specific transfer boundary:** A testament to something shows it; ask how.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0125 | toe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** One of the digits at the end of the foot.
+
+**Example:** Stub your toe.
+
+**RRGM bridge:** A toe is a foot digit.
+
+**Invariant MI [INV]:** A foot digit.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Balance.
+
+**Count condition:** A foot digit.
+
+**Specific transfer boundary:** "Toe the line": conform to rules.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0126 | tremendous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very great in amount or degree; also extremely good.
+
+**Example:** A tremendous effort.
+
+**RRGM bridge:** Tremendous means huge.
+
+**Invariant MI [INV]:** Huge.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** Huge.
+
+**Specific transfer boundary:** Superlatives inflate; measure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -288,6 +288,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0045 | wont
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Formal) accustomed or likely to do something; as a noun, a habit. Often a misspelling of "won't" (will not).
+
+**Example:** As is his wont; she was wont to sing.
+
+**RRGM bridge:** Wont means habit.
+
+**Invariant MI [INV]:** A custom, or accustomed.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Wont" (habit) and "won't" (will not) differ by an apostrophe.
+
+**Count condition:** A habit.
+
+**Specific transfer boundary:** One apostrophe changes a habit into a refusal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0046 | warehouse
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large building for storing goods.
+
+**Example:** A distribution warehouse.
+
+**RRGM bridge:** A warehouse stores goods.
+
+**Invariant MI [INV]:** A storage building.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Logistics.
+
+**Count condition:** A storage building.
+
+**Specific transfer boundary:** Warehouse work is often fast-paced and closely monitored.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0047 | widow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A woman whose spouse has died and who has not remarried.
+
+**Example:** A war widow.
+
+**RRGM bridge:** A widow has lost her spouse.
+
+**Invariant MI [INV]:** A woman whose spouse died.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Widows face loss and, in many places, lost rights or income.
+
+**Count condition:** A bereaved wife.
+
+**Specific transfer boundary:** "Widower" is the male form.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-W-0001 | woman
 
 Discovery route: frequency-gap (route only, not a tag)

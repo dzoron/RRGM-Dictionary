@@ -230,6 +230,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0032 | nationwide
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Throughout a whole nation.
+
+**Example:** A nationwide survey.
+
+**RRGM bridge:** Nationwide means across the country.
+
+**Invariant MI [INV]:** Countrywide.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] National scale.
+
+**Count condition:** Countrywide.
+
+**Specific transfer boundary:** A nationwide average hides regional differences.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0033 | nicely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a pleasant or kind way; also well.
+
+**Example:** Ask nicely; working nicely.
+
+**RRGM bridge:** Nicely means pleasantly, or well.
+
+**Invariant MI [INV]:** Pleasantly.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Politeness.
+
+**Count condition:** Pleasantly.
+
+**Specific transfer boundary:** Asking nicely opens doors force cannot.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0034 | ninth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming after eight others; also one of nine equal parts.
+
+**Example:** The ninth inning.
+
+**RRGM bridge:** Ninth is number nine in order.
+
+**Invariant MI [INV]:** Ordinal nine.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Ordinal number.
+
+**Count condition:** Number nine.
+
+**Specific transfer boundary:** "Dressed to the nines": dressed very well.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0035 | nomination
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of formally suggesting someone for a role or award.
+
+**Example:** An Oscar nomination.
+
+**RRGM bridge:** A nomination puts someone forward.
+
+**Invariant MI [INV]:** A proposal for a role.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Selection processes.
+
+**Count condition:** A proposal.
+
+**Specific transfer boundary:** Nomination is recognition; it is not the award.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0036 | notable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Worthy of attention; remarkable.
+
+**Example:** A notable exception.
+
+**RRGM bridge:** Notable means worth noting.
+
+**Invariant MI [INV]:** Remarkable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Notable exceptions test rules.
+
+**Count condition:** Remarkable.
+
+**Specific transfer boundary:** The notable exception can be the most important data point.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-N-0001 | national
 
 Discovery route: frequency-gap (route only, not a tag)

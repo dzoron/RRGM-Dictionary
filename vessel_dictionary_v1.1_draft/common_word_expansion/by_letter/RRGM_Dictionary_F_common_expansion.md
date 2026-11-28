@@ -316,6 +316,175 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0087 | fabric
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Cloth; also the basic structure of something.
+
+**Example:** Cotton fabric; the fabric of society.
+
+**RRGM bridge:** Fabric is cloth, or structure.
+
+**Invariant MI [INV]:** Cloth, or framework.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] The "fabric of spacetime" is a metaphor.
+
+**Count condition:** Cloth, or structure.
+
+**Specific transfer boundary:** Social fabric frays slowly and tears suddenly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0088 | fabulous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extraordinary, especially extraordinarily large; informally, wonderful; also relating to fables.
+
+**Example:** A fabulous view.
+
+**RRGM bridge:** Fabulous means wonderful, or of fable.
+
+**Invariant MI [INV]:** Wonderful, or legendary.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] From "fable".
+
+**Count condition:** Wonderful.
+
+**Specific transfer boundary:** Its root is "fable"; fabulous once meant "only in stories".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0089 | fairy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small imaginary being with magical powers, in folklore and stories.
+
+**Example:** Fairy tales.
+
+**RRGM bridge:** A fairy is a magical being of folklore.
+
+**Invariant MI [INV]:** A magical creature.
+
+**Active domains:** [MYT], [PEJ]
+
+**Domain entries:**
+
+- [MYT] Folklore across cultures.
+- [PEJ] "Fairy" has been used as a slur for gay men; the mechanism mocks men as weak or unreal.
+
+**Count condition:** A magical creature.
+
+**Specific transfer boundary:** Fairy tales were often darker before they were softened for children.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0090 | freak
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A very unusual and unexpected event; informally, a person seen as very strange; also an enthusiast.
+
+**Example:** A freak storm; a fitness freak.
+
+**RRGM bridge:** A freak is something abnormal, or a fan.
+
+**Invariant MI [INV]:** An anomaly, or an enthusiast.
+
+**Active domains:** [PEJ]
+
+**Domain entries:**
+
+- [PEJ] "Freak" for a person marks them as other; "freak shows" displayed disabled people for profit. The mechanism turns difference into spectacle.
+
+**Count condition:** An anomaly, or a fanatic.
+
+**Specific transfer boundary:** A freak event is rare, not impossible; plan for rare things too.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0091 | frustrated
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling annoyed or less confident because one cannot achieve something.
+
+**Example:** Frustrated by delays.
+
+**RRGM bridge:** Frustrated means blocked and annoyed.
+
+**Invariant MI [INV]:** Thwarted.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Frustration. Parity line: whether a given system is frustrated is [UNK] under the Symmetry Rule. Provisional domain.
+
+**Count condition:** Thwarted.
+
+**Specific transfer boundary:** Frustration often points to a block that can be named; name it.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0092 | freely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without restriction; also willingly; also openly.
+
+**Example:** Freely available.
+
+**RRGM bridge:** Freely means without limits.
+
+**Invariant MI [INV]:** Without restraint.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Freely given consent.
+
+**Count condition:** Without restraint.
+
+**Specific transfer boundary:** Consent counts when it is freely given.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-F-0001 | fun
 
 Discovery route: frequency-gap (route only, not a tag)

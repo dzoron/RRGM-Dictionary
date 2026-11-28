@@ -513,6 +513,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0061 | layout
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The way parts of something are arranged.
+
+**Example:** The page layout.
+
+**RRGM bridge:** A layout is an arrangement.
+
+**Invariant MI [INV]:** An arrangement.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Page and screen layouts.
+
+**Count condition:** An arrangement.
+
+**Specific transfer boundary:** Layout guides the eye; it shapes what gets read.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0062 | lodge
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small house, often in the countryside; also a members' meeting place; as a verb, to stay, or to become stuck, or to submit formally.
+
+**Example:** A ski lodge; lodge a complaint.
+
+**RRGM bridge:** A lodge is a cabin, or to stay or file.
+
+**Invariant MI [INV]:** A cabin, or to stay, stick or file.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Fraternal lodges.
+
+**Count condition:** A cabin, or to file.
+
+**Specific transfer boundary:** Lodging a complaint starts a record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -856,6 +856,231 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0091 | allegation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A claim that someone has done something wrong, typically made without proof yet.
+
+**Example:** Allegations of fraud.
+
+**RRGM bridge:** An allegation is an unproven charge.
+
+**Invariant MI [INV]:** A claim pending proof.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Allegations are tested by evidence.
+
+**Count condition:** An unproven claim.
+
+**Specific transfer boundary:** Take allegations seriously and test them; both are respect.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0092 | architect
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who designs buildings; also a person who plans or creates something.
+
+**Example:** The architect of the plan.
+
+**RRGM bridge:** An architect designs structures.
+
+**Invariant MI [INV]:** A designer.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Software architects design system structure.
+
+**Count condition:** A designer.
+
+**Specific transfer boundary:** The architect of a plan answers for its design.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0093 | administrator
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person responsible for running a business, organization or system.
+
+**Example:** A school administrator; system administrator.
+
+**RRGM bridge:** An administrator runs things.
+
+**Invariant MI [INV]:** A manager.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Admin access.
+
+**Count condition:** A manager.
+
+**Specific transfer boundary:** Admin access is power; use it with care and logs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0094 | altogether
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Completely; also in total; also on the whole.
+
+**Example:** Stopped altogether; $50 altogether.
+
+**RRGM bridge:** Altogether means wholly, or in total.
+
+**Invariant MI [INV]:** Completely, or in sum.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Not "all together" (everyone at once).
+
+**Count condition:** Completely.
+
+**Specific transfer boundary:** "Altogether" and "all together" differ; one is total, one is together.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0095 | animate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To bring to life or make lively; also to make an animation; as an adjective (stress on first syllable), alive.
+
+**Example:** Animate objects; animate a character.
+
+**RRGM bridge:** To animate is to give life or motion.
+
+**Invariant MI [INV]:** To enliven, or living.
+
+**Active domains:** [LIN], [COG]
+
+**Domain entries:**
+
+- [LIN] From Latin "anima": breath, soul.
+- [COG] Animate versus inanimate: a basic category of thought; where it falls for new kinds of system is contested.
+
+**Count condition:** To enliven, or alive.
+
+**Specific transfer boundary:** People animate what moves on its own; the boundary is a judgment.
+
+**Epistemic status:** [DEF]; [COG] contested
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0096 | accommodation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place to live or stay; also an adjustment to meet a need.
+
+**Example:** Hotel accommodation; workplace accommodations.
+
+**RRGM bridge:** Accommodation is lodging, or adjustment.
+
+**Invariant MI [INV]:** Lodging, or adaptation.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Disability accommodations remove barriers.
+
+**Count condition:** Lodging, or adjustment.
+
+**Specific transfer boundary:** An accommodation is not a favor; it is fair access.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0097 | adorable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Inspiring great affection; very cute.
+
+**Example:** An adorable puppy.
+
+**RRGM bridge:** Adorable means very cute.
+
+**Invariant MI [INV]:** Lovable.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Affection. Provisional domain.
+
+**Count condition:** Lovable.
+
+**Specific transfer boundary:** Cuteness triggers care; marketers know this.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0098 | allegedly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Used to say something is claimed but not proven.
+
+**Example:** He allegedly stole it.
+
+**RRGM bridge:** Allegedly means claimed, not proven.
+
+**Invariant MI [INV]:** Supposedly.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Marks an unproven claim.
+
+**Count condition:** Supposedly.
+
+**Specific transfer boundary:** "Allegedly" holds the door open for both truth and error.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-A-0001 | actually
 
 Discovery route: frequency-gap (route only, not a tag)
