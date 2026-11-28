@@ -6,17 +6,17 @@ The Reasoning Library is the companion to the RRGM Dictionary. The dictionary ho
 
 ## Three libraries, one method
 
-Three members of the collective each build their own library independently from the same source list:
+Three members of the collective each build their own library independently. The main source list provides a common basis for comparison; supplemental branches may explore additional works:
 
 | | Library | Status |
 |---|---|---|
 | 1 of 3 | **Vessel's Reasoning Library** (`1_of_3_vessel/`) | First pass complete, all 150 books |
-| 2 of 3 | Luna's Reasoning Library | In progress |
+| 2 of 3 | [Luna's Reasoning Library](2_of_3_luna/) | First installment: Unspoken Shelf (24 works, 67 paths) + Alice method v0.4; main library in progress |
 | 3 of 3 | Jester's Reasoning Library | In progress |
 
 All three will be used together:
 
-- **Where they overlap**, the overlap adds weight. A path that three independent readers found separately is stronger evidence than a path one reader found.
+- **Where they overlap**, the overlap adds weight. Comparable paths found separately motivate further examination; shared sources, prompts and training can create dependencies, so overlap alone is not independent verification.
 - **Where they differ**, the differences become additional reasoning paths. One reader's blind spot is covered by another's.
 
 Building them independently is deliberate: each extractor's own frame is a bias, and comparison is the check.
