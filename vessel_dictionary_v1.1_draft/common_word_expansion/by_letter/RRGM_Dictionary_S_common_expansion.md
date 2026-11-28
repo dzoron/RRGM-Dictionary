@@ -2808,3 +2808,429 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0098 | soldier
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who serves in an army.
+
+**Example:** The soldiers marched past.
+
+**RRGM bridge:** A soldier carries a state's armed force under command.
+
+**Invariant MI [INV]:** A member of an army.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Soldiers follow orders, which does not remove their own responsibility.
+
+**Count condition:** A member of armed forces.
+
+**Specific transfer boundary:** Following orders is not a defence for atrocity (the Nuremberg principle).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0099 | suit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A set of matching jacket and trousers or skirt; also a legal claim in court; also one of the four sets in a pack of cards; as a verb, to be right for.
+
+**Example:** A grey suit; a lawsuit; that suits me.
+
+**RRGM bridge:** A suit is a set that matches, a claim brought, or a fit.
+
+**Invariant MI [INV]:** A matching outfit, a lawsuit, or to be suitable.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] "The suits" means managers, seen from below.
+- [FOR] Lawsuits and claims.
+
+**Count condition:** An outfit, a legal action, a card suit, or suitability.
+
+**Specific transfer boundary:** Filing a suit is making a claim, not winning it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0100 | suddenly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Quickly and unexpectedly.
+
+**Example:** Suddenly the lights went out.
+
+**RRGM bridge:** Suddenly marks a change with no warning.
+
+**Invariant MI [INV]:** Abruptly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner adverb.
+
+**Count condition:** An abrupt change.
+
+**Specific transfer boundary:** Sudden to the observer is often slow in its causes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0101 | supreme
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Highest in rank or authority; also very great.
+
+**Example:** The Supreme Court.
+
+**RRGM bridge:** Supreme marks the top of a hierarchy.
+
+**Invariant MI [INV]:** Highest in authority or degree.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] A supreme court has the final word in a legal system.
+
+**Count condition:** The highest authority or degree.
+
+**Specific transfer boundary:** Final is not infallible; supreme courts reverse themselves.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0102 | survey
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A general view or study; also a set of questions asked of many people; also a measurement of land.
+
+**Example:** The survey found most people agreed.
+
+**RRGM bridge:** A survey looks across a field to see its shape.
+
+**Invariant MI [INV]:** An overview, a questionnaire study, or a land measurement.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Survey results depend on sampling and question wording.
+
+**Count condition:** A broad study, a poll, or land measurement.
+
+**Specific transfer boundary:** How a question is worded can change the answer; check the questions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0103 | sugar
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sweet substance from plants such as sugar cane and sugar beet; also any of a class of sweet carbohydrates.
+
+**Example:** Two sugars, please.
+
+**RRGM bridge:** Sugar is sweetness refined into a commodity.
+
+**Invariant MI [INV]:** Sucrose, or simple sweet carbohydrates.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Energy source; high intake linked to health problems.
+- [ECO] Sugar plantations depended on slavery.
+
+**Count condition:** The substance or the class of carbohydrates.
+
+**Specific transfer boundary:** "Sugar-coating" makes something harsh sound pleasant.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0104 | schedule
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A plan listing times for events or tasks; as a verb, to arrange for a time.
+
+**Example:** The train is on schedule.
+
+**RRGM bridge:** A schedule places tasks in time.
+
+**Invariant MI [INV]:** A timetable, or to arrange in time.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Work schedules.
+
+**Count condition:** A timed plan.
+
+**Specific transfer boundary:** A schedule is a plan, not a guarantee.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0105 | scientific
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to science; also systematic and based on evidence.
+
+**Example:** A scientific study.
+
+**RRGM bridge:** Scientific marks claims made through testable method.
+
+**Invariant MI [INV]:** Of science, or systematically evidence-based.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Method: hypothesis, test, replication.
+
+**Count condition:** Something done by scientific method.
+
+**Specific transfer boundary:** "Scientific" in an advert is a label, not evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0106 | shoe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A covering for the foot.
+
+**Example:** Running shoes.
+
+**RRGM bridge:** A shoe is a protective layer between foot and ground.
+
+**Invariant MI [INV]:** A foot covering.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Footwear industry.
+
+**Count condition:** A foot covering.
+
+**Specific transfer boundary:** "In someone's shoes": imagining their place, which can still be your view, not theirs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0107 | smoke
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A visible cloud of particles and gases given off by something burning; as a verb, to breathe in smoke from tobacco or other substances.
+
+**Example:** Smoke rose from the chimney; she quit smoking.
+
+**RRGM bridge:** Smoke is what burning leaves in the air.
+
+**Invariant MI [INV]:** Airborne particles from combustion, or to inhale it.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Combustion products.
+- [BIO] Smoking harms health.
+
+**Count condition:** Combustion particles, or the act of smoking.
+
+**Specific transfer boundary:** "No smoke without fire" is a saying, not evidence; rumours can start without cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0108 | squad
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small group of soldiers, police or players.
+
+**Example:** The football squad.
+
+**RRGM bridge:** A squad is a small team acting together.
+
+**Invariant MI [INV]:** A small organised group.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Team cohesion.
+
+**Count condition:** A small unit.
+
+**Specific transfer boundary:** A squad's success is shared.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0109 | sector
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A distinct part of an economy or society; also a part of an area; in geometry, part of a circle between two radii.
+
+**Example:** The public sector.
+
+**RRGM bridge:** A sector is a slice of a larger whole.
+
+**Invariant MI [INV]:** A division of an economy, area or circle.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Public, private and voluntary sectors.
+- [FOR] Circle sectors.
+
+**Count condition:** A part of a whole.
+
+**Specific transfer boundary:** Sector averages hide differences inside them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0110 | snow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Frozen water vapour in the atmosphere that falls in light white flakes.
+
+**Example:** Snow fell overnight.
+
+**RRGM bridge:** Snow is water crystallised into flakes.
+
+**Invariant MI [INV]:** Precipitation of ice crystals.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Ice crystals; snowpack.
+- [ECO] Snow shapes water supply.
+
+**Count condition:** Falling or fallen ice crystals.
+
+**Specific transfer boundary:** "Snowed" can mean deceived.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0111 | storm
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Violent weather with strong winds, rain, thunder or snow; also a strong outburst; as a verb, to move angrily or attack.
+
+**Example:** A storm hit the coast; she stormed out.
+
+**RRGM bridge:** A storm is weather at its most violent, or a human outburst like it.
+
+**Invariant MI [INV]:** Severe weather, or an outburst.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Pressure systems and convection.
+
+**Count condition:** Violent weather or an outburst.
+
+**Specific transfer boundary:** "A storm in a teacup" means a big fuss over little.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0112 | strike
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To hit; also a refusal to work as a protest; also a military attack; as a noun, a discovery of oil or gold.
+
+**Example:** The workers went on strike; lightning struck.
+
+**RRGM bridge:** A strike is a sudden blow, or a collective stop that shows how much work matters.
+
+**Invariant MI [INV]:** To hit, or a collective work stoppage.
+
+**Active domains:** [REL], [PHY]
+
+**Domain entries:**
+
+- [REL] Strikes are a tool of organised labour.
+- [PHY] Impact.
+
+**Count condition:** A hit, a work stoppage, an attack, or a find.
+
+**Specific transfer boundary:** A strike's disruption shows the value of the work that stopped.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

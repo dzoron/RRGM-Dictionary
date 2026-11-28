@@ -353,3 +353,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0013 | attorney
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A lawyer, especially one who represents clients in court; also a person appointed to act for another in legal or business matters.
+
+**Example:** Her attorney filed the appeal.
+
+**RRGM bridge:** An attorney acts in another's place within the law.
+
+**Invariant MI [INV]:** A person authorised to act for another, especially in law.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Representation: the attorney's duty runs to the client.
+- [FOR] Legal procedure and advocacy.
+
+**Count condition:** A lawyer or an appointed agent.
+
+**Specific transfer boundary:** An attorney argues a side; their case is advocacy, not neutral judgement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0014 | ancient
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Belonging to the very distant past; also very old.
+
+**Example:** Ancient Rome; an ancient oak.
+
+**RRGM bridge:** Ancient marks what has lasted from long ago.
+
+**Invariant MI [INV]:** Of the remote past, or very old.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Ancient traditions carry authority, which age alone does not confer.
+
+**Count condition:** Something from or of great age.
+
+**Specific transfer boundary:** Old is not true; ancient claims are tested like any other.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0015 | affair
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An event or matter; also (plural) business or public matters; also a romantic or sexual relationship outside a committed one.
+
+**Example:** Foreign affairs; the wedding was a quiet affair; he had an affair.
+
+**RRGM bridge:** An affair is a matter to be dealt with, private or public.
+
+**Invariant MI [INV]:** A matter or concern, or a secret romantic relationship.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] An affair breaks a commitment's trust.
+
+**Count condition:** A matter, public business, or an extramarital relationship.
+
+**Specific transfer boundary:** "Current affairs" are public events; the private sense is different.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0016 | appeal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A serious request for help; also an application to a higher court to review a decision; also attractiveness.
+
+**Example:** An appeal for donations; they won on appeal; the idea has appeal.
+
+**RRGM bridge:** An appeal calls upward: to a higher court, to a public, to a taste.
+
+**Invariant MI [INV]:** A request, a challenge to a decision, or attractiveness.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] A right of appeal checks the first decision.
+- [FOR] Appeal to authority is a fallacy when authority stands in for evidence.
+
+**Count condition:** A request, a legal review, or attraction.
+
+**Specific transfer boundary:** An appeal to authority, emotion or popularity is not an argument on the merits.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0017 | appropriate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Suitable or proper in the circumstances; as a verb, to take something for one's own use, often without permission.
+
+**Example:** Appropriate clothing; the land was appropriated.
+
+**RRGM bridge:** Appropriate names fit, and also taking.
+
+**Invariant MI [INV]:** Fitting, or to take possession of.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Cultural appropriation: taking another culture's elements without credit or understanding.
+
+**Count condition:** Suitability, or an act of taking.
+
+**Specific transfer boundary:** Who decides what is appropriate is part of the question.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

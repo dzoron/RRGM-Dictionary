@@ -408,3 +408,115 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0015 | republican
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a republic, a state without a monarch; also (capitalised) relating to a political party of that name, especially in the US.
+
+**Example:** Republican government; the Republican candidate.
+
+**RRGM bridge:** Republican names rule without a monarch, and also a party label.
+
+**Invariant MI [INV]:** Of a republic, or of a party called Republican.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Party names do not describe all members' views.
+
+**Count condition:** A form of government, or a party affiliation.
+
+**Specific transfer boundary:** The party name and the form of government are separate meanings; a label is not an argument for or against anyone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0016 | restaurant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place where people pay to sit and eat meals cooked on the premises.
+
+**Example:** A new Thai restaurant.
+
+**RRGM bridge:** A restaurant restores: it feeds people for pay.
+
+**Invariant MI [INV]:** A business serving meals.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] The food service industry.
+
+**Count condition:** A business serving prepared meals.
+
+**Specific transfer boundary:** Reviews reflect who wrote them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0017 | regard
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To think of in a particular way; also to look at; as a noun, attention, care or respect.
+
+**Example:** She is regarded as an expert; with regard to your letter.
+
+**RRGM bridge:** Regard is how one holds another in view.
+
+**Invariant MI [INV]:** To consider, or esteem.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Respect and consideration.
+
+**Count condition:** An act of considering, or esteem.
+
+**Specific transfer boundary:** Being regarded as an expert is reputation, not proof.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0018 | relatively
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In comparison with something else; fairly.
+
+**Example:** Relatively cheap.
+
+**RRGM bridge:** Relatively sets a value against a reference.
+
+**Invariant MI [INV]:** In comparison, or moderately.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A relative claim needs its reference stated.
+
+**Count condition:** A comparison to a reference.
+
+**Specific transfer boundary:** "Relatively safe" compared to what? Name the reference.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

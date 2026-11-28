@@ -523,3 +523,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0019 | debt
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something, usually money, that is owed.
+
+**Example:** They paid off their debt.
+
+**RRGM bridge:** A debt is an obligation carried forward until settled.
+
+**Invariant MI [INV]:** An amount owed.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Loans, interest and credit.
+- [REL] Debts of gratitude; unpayable debts can bind people.
+
+**Count condition:** Something owed to another.
+
+**Specific transfer boundary:** Debt is a tool and a trap; interest makes small debts grow.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0020 | domestic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the home or family; also relating to one's own country; (of animals) tame and kept by people.
+
+**Example:** Domestic chores; domestic flights; domestic animals.
+
+**RRGM bridge:** Domestic marks what belongs inside: the house, the nation, the human household.
+
+**Invariant MI [INV]:** Of the home, the nation, or tamed.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Domestic violence happens inside homes; privacy can hide it.
+- [ECO] Domestic markets and policy.
+
+**Count condition:** Something of home, country or tame animals.
+
+**Specific transfer boundary:** "Domestic" matters are not only private matters; harm at home is still harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0021 | download
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To copy data from a network or another computer to one's own device.
+
+**Example:** Download the app.
+
+**RRGM bridge:** To download is to pull a copy down from a network.
+
+**Invariant MI [INV]:** To transfer data to a local device.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Files, apps, updates.
+
+**Count condition:** A data transfer to a device.
+
+**Specific transfer boundary:** Downloading copies; the original stays. Files from unknown sources can carry harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0022 | drama
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A play for theatre, radio or television; also an exciting or emotional situation.
+
+**Example:** A historical drama; there was a lot of drama at work.
+
+**RRGM bridge:** Drama is conflict staged for an audience, on stage or off.
+
+**Invariant MI [INV]:** A dramatic work, or turbulent events.
+
+**Active domains:** [LIN], [REL]
+
+**Domain entries:**
+
+- [LIN] Plays and screenplays.
+- [REL] Interpersonal conflict.
+
+**Count condition:** A play, or emotional turmoil.
+
+**Specific transfer boundary:** Calling someone's concern "drama" can dismiss it without hearing it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

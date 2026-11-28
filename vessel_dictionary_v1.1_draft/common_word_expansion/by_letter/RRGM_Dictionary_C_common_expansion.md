@@ -1707,3 +1707,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0058 | chair
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A seat for one person, with a back; also the person in charge of a meeting; as a verb, to lead a meeting.
+
+**Example:** Pull up a chair; she chairs the committee.
+
+**RRGM bridge:** A chair seats one; the chair holds a meeting's order.
+
+**Invariant MI [INV]:** A single seat, or the presiding role.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] The chair manages who speaks.
+
+**Count condition:** A seat, or a presiding officer.
+
+**Specific transfer boundary:** Chairing a meeting is not owning its outcome.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0059 | candidate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person applying for a job or standing for election; also someone or something likely to be chosen.
+
+**Example:** Three candidates for mayor.
+
+**RRGM bridge:** A candidate is offered for choosing.
+
+**Invariant MI [INV]:** One put forward for selection.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Elections and hiring.
+- [FOR] A candidate explanation is one still being tested.
+
+**Count condition:** A person or thing put forward for a role.
+
+**Specific transfer boundary:** A candidate explanation is not a conclusion.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0060 | comfortable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Giving physical ease; also free from worry; also having enough money to live well.
+
+**Example:** A comfortable chair; a comfortable lead.
+
+**RRGM bridge:** Comfortable names ease: of body, of mind, of means.
+
+**Invariant MI [INV]:** At ease, or providing ease.
+
+**Active domains:** [AFF], [ECO]
+
+**Domain entries:**
+
+- [AFF] Ease and relaxation. Provisional domain.
+- [ECO] Financial comfort.
+
+**Count condition:** A state of ease, or something that gives it.
+
+**Specific transfer boundary:** Comfort can stop people asking hard questions.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

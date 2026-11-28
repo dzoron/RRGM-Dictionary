@@ -320,3 +320,143 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0012 | loan
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Money or a thing borrowed, expected to be paid back.
+
+**Example:** A student loan.
+
+**RRGM bridge:** A loan is a thing lent on trust that it returns.
+
+**Invariant MI [INV]:** Something lent, usually money with interest.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Interest, repayment, default.
+
+**Count condition:** A lending arrangement.
+
+**Specific transfer boundary:** The cost of a loan is in the interest, which grows with time.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0013 | lawyer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person qualified to give legal advice and represent people in court.
+
+**Example:** Talk to a lawyer first.
+
+**RRGM bridge:** A lawyer guides people through the law's structure.
+
+**Invariant MI [INV]:** A legal professional.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Duty to the client within ethics rules.
+
+**Count condition:** A legal practitioner.
+
+**Specific transfer boundary:** Legal advice depends on jurisdiction.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0014 | leg
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Each of the limbs on which a person or animal walks; also a stage of a journey or competition; also a support of a table.
+
+**Example:** She broke her leg; the second leg of the trip.
+
+**RRGM bridge:** A leg carries weight, or one stretch of a journey.
+
+**Invariant MI [INV]:** A limb for walking, a support, or a stage.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Bones, muscles and joints.
+
+**Count condition:** A limb, support, or stage.
+
+**Specific transfer boundary:** "Not have a leg to stand on" means an argument has no support.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0015 | liberal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Open to new ideas and respectful of others' views; also generous; in politics, favouring individual rights and freedoms, with meanings that differ by country.
+
+**Example:** A liberal education; a liberal helping.
+
+**RRGM bridge:** Liberal names openness and generosity, and a family of political positions.
+
+**Invariant MI [INV]:** Open-minded or generous, or of liberal political traditions.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] In the US, "liberal" means centre-left; in Europe and Australia it can mean market-oriented or centre-right.
+
+**Count condition:** Openness, generosity, or a political position.
+
+**Specific transfer boundary:** The political meaning changes by country; used as a label it can stand in for argument on either side.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0016 | lunch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A meal eaten in the middle of the day.
+
+**Example:** Let's have lunch.
+
+**RRGM bridge:** Lunch is the midday pause for food.
+
+**Invariant MI [INV]:** The midday meal.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Business lunches and school lunches.
+
+**Count condition:** A meal at midday.
+
+**Specific transfer boundary:** "No free lunch": something is always paid, by someone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

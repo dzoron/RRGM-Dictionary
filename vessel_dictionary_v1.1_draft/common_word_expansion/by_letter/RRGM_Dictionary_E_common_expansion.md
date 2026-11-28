@@ -636,3 +636,144 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0023 | expensive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Costing a lot of money.
+
+**Example:** An expensive car.
+
+**RRGM bridge:** Expensive marks a high price relative to means.
+
+**Invariant MI [INV]:** High in price.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Prices relative to income.
+
+**Count condition:** Something with a high price.
+
+**Specific transfer boundary:** Expensive is not better; price signals cost and brand, not always quality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0024 | email
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Messages sent electronically from one computer user to another over a network; also a single message.
+
+**Example:** Send me an email.
+
+**RRGM bridge:** Email is post carried over a network.
+
+**Invariant MI [INV]:** Electronic mail, or a message.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Protocols, inboxes, spam and phishing.
+
+**Count condition:** An electronic message or the system.
+
+**Specific transfer boundary:** An email can be forged; the sender shown is not proof of who sent it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0025 | exercise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Physical activity done to stay healthy; also a task to practise a skill; also the use of a right or power.
+
+**Example:** Daily exercise; a grammar exercise; the exercise of power.
+
+**RRGM bridge:** Exercise is effort repeated to build strength, or a power put to use.
+
+**Invariant MI [INV]:** Physical activity, a practice task, or the use of a right.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Fitness and health.
+- [REL] Exercising a right.
+
+**Count condition:** Activity for fitness or practice, or use of a power.
+
+**Specific transfer boundary:** Having a right is not the same as being able to exercise it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0026 | era
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long and distinct period of history.
+
+**Example:** The Victorian era.
+
+**RRGM bridge:** An era is history cut into named spans.
+
+**Invariant MI [INV]:** A distinct historical period.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Eras are drawn after the fact.
+
+**Count condition:** A named span of time.
+
+**Specific transfer boundary:** Era boundaries are chosen by historians; people living then did not see them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0027 | everywhere
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In or to all places.
+
+**Example:** There were flowers everywhere.
+
+**RRGM bridge:** Everywhere stretches a claim over all places.
+
+**Invariant MI [INV]:** In every place.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Universal claim.
+
+**Count condition:** All locations in scope.
+
+**Specific transfer boundary:** "Everywhere" usually means "many places I saw".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -264,3 +264,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0010 | originally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At first; in the beginning; also in a new way.
+
+**Example:** Originally from Ireland.
+
+**RRGM bridge:** Originally points back to a starting state.
+
+**Invariant MI [INV]:** At first, or inventively.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Time adverb.
+
+**Count condition:** A starting state, or novelty.
+
+**Specific transfer boundary:** Where something started is not what it is now.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

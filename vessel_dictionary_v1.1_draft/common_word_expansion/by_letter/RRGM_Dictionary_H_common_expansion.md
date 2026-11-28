@@ -554,3 +554,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0020 | honestly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In an honest way; also used to emphasise sincerity or express frustration.
+
+**Example:** Answer honestly; honestly, I don't know.
+
+**RRGM bridge:** Honestly vouches that what follows is meant.
+
+**Invariant MI [INV]:** Truthfully, or with emphasis.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Sincerity marker.
+
+**Count condition:** A truthful manner, or emphasis.
+
+**Specific transfer boundary:** Saying "honestly" does not make a statement honest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0021 | hero
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person admired for courage or outstanding achievement; also the main character in a story.
+
+**Example:** She was a hero to the town.
+
+**RRGM bridge:** A hero is someone whose acts a group holds up.
+
+**Invariant MI [INV]:** One admired for courage or deeds, or a protagonist.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Hero myths and the hero's journey.
+- [REL] Hero worship can blind people to faults.
+
+**Count condition:** An admired person, or a story's central figure.
+
+**Specific transfer boundary:** Heroes are people; making them flawless erases the record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0022 | holiday
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A day of rest or celebration; also (British) a vacation.
+
+**Example:** A public holiday; on holiday in Spain.
+
+**RRGM bridge:** A holiday marks time off from ordinary work.
+
+**Invariant MI [INV]:** A day or period of rest or celebration.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Holidays mark faith, nation and season.
+
+**Count condition:** A day or period free from work.
+
+**Specific transfer boundary:** Not everyone gets holidays off; much work goes on through them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

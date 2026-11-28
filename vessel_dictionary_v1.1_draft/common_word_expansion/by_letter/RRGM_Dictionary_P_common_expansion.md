@@ -1682,3 +1682,175 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0056 | profit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Money gained in trade after costs are paid; also an advantage or benefit.
+
+**Example:** The shop made a profit.
+
+**RRGM bridge:** Profit is what remains after an exchange's costs are covered.
+
+**Invariant MI [INV]:** Gain over cost.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Revenue minus cost; profit motive.
+- [REL] Profiting from others' hardship is widely condemned.
+
+**Count condition:** Net gain from an activity.
+
+**Specific transfer boundary:** Profit for a firm can rest on costs carried by others (externalities).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0057 | planet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large body in space that orbits a star; also (as "the planet") the Earth.
+
+**Example:** Mars is a planet.
+
+**RRGM bridge:** A planet is a world circling a star.
+
+**Invariant MI [INV]:** A celestial body orbiting a star, massive enough to be round and clear its orbit.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] The IAU definition (2006) reclassified Pluto.
+- [ECO] "The planet" as shared environment.
+
+**Count condition:** A body orbiting a star.
+
+**Specific transfer boundary:** The definition was set by a vote; categories in science can be revised.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0058 | platform
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A raised level surface; also the area beside a railway track; also a party's stated policies; also a technology system others build on.
+
+**Example:** Wait on platform 3; the party's platform; social media platforms.
+
+**RRGM bridge:** A platform raises something up so others can stand on it or build on it.
+
+**Invariant MI [INV]:** A raised surface, a policy statement, or a base system.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Platforms set rules for those who use them.
+- [REL] Giving someone a platform means amplifying them.
+
+**Count condition:** A raised surface, a policy set, or a base system.
+
+**Specific transfer boundary:** Platform owners shape what users see; neutrality is a claim, not a given.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0059 | pool
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small area of still water; also a swimming pool; also a shared supply; also a game played with balls on a table.
+
+**Example:** A pool of rain; a car pool; a game of pool.
+
+**RRGM bridge:** A pool gathers: water, resources or people.
+
+**Invariant MI [INV]:** A body of standing water, or a shared stock.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Pooled resources spread risk.
+
+**Count condition:** Standing water, a shared fund, or the game.
+
+**Specific transfer boundary:** A gene pool, a talent pool: who is in it decides what is possible.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0060 | pack
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A container or bag; also a group of animals; as a verb, to put things into a container.
+
+**Example:** Pack your bag; a pack of wolves.
+
+**RRGM bridge:** To pack is to fit things together for carrying; a pack is a group moving as one.
+
+**Invariant MI [INV]:** A bundle, a group, or to fill a container.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Pack animals and pack hunting.
+- [REL] "Pack mentality": groups doing what individuals wouldn't.
+
+**Count condition:** A bundle, an animal group, or the act of packing.
+
+**Specific transfer boundary:** Following the pack is not the same as judging for oneself.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0061 | payment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The action of paying, or the amount paid.
+
+**Example:** Monthly payments.
+
+**RRGM bridge:** A payment settles what is owed.
+
+**Invariant MI [INV]:** The act or sum of paying.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Payment systems and terms.
+
+**Count condition:** A transfer to settle an obligation.
+
+**Specific transfer boundary:** A payment receipt shows payment, not that the price was fair.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

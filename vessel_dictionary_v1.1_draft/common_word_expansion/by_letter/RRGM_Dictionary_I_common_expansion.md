@@ -468,3 +468,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0017 | intended
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Planned or meant; as a noun (old), a future spouse.
+
+**Example:** The intended result; the policy had unintended effects.
+
+**RRGM bridge:** Intended marks what was aimed at, which may differ from what happened.
+
+**Invariant MI [INV]:** Planned or meant.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Intent is inferred from conduct when not declared.
+
+**Count condition:** An aim or purpose.
+
+**Specific transfer boundary:** Intended effects and actual effects are judged separately; good intentions do not cancel harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0018 | illegal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not allowed by law.
+
+**Example:** Illegal parking.
+
+**RRGM bridge:** Illegal marks what the law forbids.
+
+**Invariant MI [INV]:** Contrary to law.
+
+**Active domains:** [REL], [PEJ]
+
+**Domain entries:**
+
+- [REL] Laws differ by place and change over time.
+- [PEJ] Calling people "illegals" reduces them to legal status; the mechanism turns a status into an identity.
+
+**Count condition:** An act forbidden by law.
+
+**Specific transfer boundary:** Illegal and wrong are not the same; neither are legal and right. Acts can be illegal; people are not.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

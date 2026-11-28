@@ -150,3 +150,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0006 | girlfriend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A female partner in a romantic relationship; also a female friend.
+
+**Example:** He introduced his girlfriend.
+
+**RRGM bridge:** Girlfriend names a partner or a close friend.
+
+**Invariant MI [INV]:** A female romantic partner, or friend.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Relationship terms vary by age and culture.
+
+**Count condition:** A woman in a relationship with someone, or a friend.
+
+**Specific transfer boundary:** Whether it means partner or friend depends on context.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0007 | golden
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Made of or coloured like gold; also excellent or very favourable.
+
+**Example:** Golden hair; a golden opportunity.
+
+**RRGM bridge:** Golden lends gold's value to what it describes.
+
+**Invariant MI [INV]:** Of or like gold, or highly favourable.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] A golden age remembered as better.
+
+**Count condition:** Something gold-coloured or excellent.
+
+**Specific transfer boundary:** "Golden age" stories often forget who was excluded then.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

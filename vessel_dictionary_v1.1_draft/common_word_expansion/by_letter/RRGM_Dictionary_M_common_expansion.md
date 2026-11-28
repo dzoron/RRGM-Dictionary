@@ -990,3 +990,61 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0033 | moon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The natural satellite of the earth, visible mainly at night by reflected light from the sun; also any planet's natural satellite.
+
+**Example:** A full moon.
+
+**RRGM bridge:** The moon is the earth's companion, shining with borrowed light.
+
+**Invariant MI [INV]:** A natural satellite.
+
+**Active domains:** [PHY], [MYT]
+
+**Domain entries:**
+
+- [PHY] Phases; tides caused by the moon's gravity.
+- [MYT] Moon deities and calendars across cultures.
+
+**Count condition:** Earth's satellite, or another planet's.
+
+**Specific transfer boundary:** The moon has no light of its own; what we see is reflected sunlight.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0034 | milk
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A white liquid produced by female mammals to feed their young; also such liquid from cows or plants used as food.
+
+**Example:** A glass of milk.
+
+**RRGM bridge:** Milk is the first food mammals make for their young.
+
+**Invariant MI [INV]:** The nutritive liquid of mammals, or a plant substitute.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Lactation; lactose intolerance is common.
+- [ECO] Dairy industry.
+
+**Count condition:** Mammal or plant milk.
+
+**Specific transfer boundary:** "Milking" a situation means exploiting it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

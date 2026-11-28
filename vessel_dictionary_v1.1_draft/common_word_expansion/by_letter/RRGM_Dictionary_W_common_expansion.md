@@ -492,3 +492,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0018 | writer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who writes books, articles or other texts, especially as a job.
+
+**Example:** She's a writer of short stories.
+
+**RRGM bridge:** A writer puts thought into lasting text.
+
+**Invariant MI [INV]:** One who writes.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Authorship.
+
+**Count condition:** A person who writes.
+
+**Specific transfer boundary:** The writer's views and the narrator's are not always the same.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

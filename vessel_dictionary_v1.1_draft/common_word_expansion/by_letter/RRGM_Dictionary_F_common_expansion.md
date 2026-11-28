@@ -902,3 +902,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0032 | facility
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place, building or equipment provided for a purpose; also a natural ability to do something easily.
+
+**Example:** Sports facilities; a facility for languages.
+
+**RRGM bridge:** A facility makes something easier: a building for a use, or a knack.
+
+**Invariant MI [INV]:** A provision for a purpose, or ease of ability.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Infrastructure and services.
+
+**Count condition:** A building or service provided, or aptitude.
+
+**Specific transfer boundary:** "Facility" can soften what a place really is ("detention facility").
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0033 | fox
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A wild animal of the dog family with a pointed snout, reddish fur and a bushy tail; also a cunning person.
+
+**Example:** A fox crossed the field.
+
+**RRGM bridge:** The fox is the clever animal of folk tales.
+
+**Invariant MI [INV]:** Vulpes and related canids, or a cunning person.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Adaptable omnivores, common in cities.
+- [MYT] The trickster fox across many cultures (kitsune, Reynard).
+
+**Count condition:** The animal, or a crafty person.
+
+**Specific transfer boundary:** The clever fox is a story role; real foxes are just foxes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
