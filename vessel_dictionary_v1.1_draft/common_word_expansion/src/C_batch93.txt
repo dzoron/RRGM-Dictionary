@@ -1,0 +1,91 @@
+@ C2-C-0108 | clothing
+cm: Clothes collectively.
+ex: Warm clothing.
+br: Clothing covers and presents the body.
+inv: Garments.
+[ECO] The garment industry.
+cc: Clothes.
+tb: Clothing is not consent.
+st: [DEF]
+k: discovery
+
+@ C2-C-0109 | complicated
+cm: Consisting of many interconnected parts; difficult to understand.
+ex: A complicated process.
+br: Complicated names many parts tangled.
+inv: Intricate.
+[FOR] Complicated can be broken down; complex systems may not be.
+cc: Something intricate.
+tb: "It's complicated" can be true, or a way to avoid explaining.
+st: [DEF]
+k: discovery
+
+@ C2-C-0110 | confused
+cm: Unable to think clearly; also mixed up.
+ex: I'm confused about the instructions.
+br: Confused names a mind without a clear thread.
+inv: Bewildered or disordered.
+[COG] Confusion signals a gap between model and input.
+[AFF] Bewilderment. Provisional domain.
+cc: A state of bewilderment or disorder.
+tb: Being confused is often the start of understanding, not a failure.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-C-0111 | carefully
+cm: With care and attention.
+ex: Drive carefully.
+br: Carefully marks attention to detail and risk.
+inv: With care.
+[LIN] Manner adverb.
+cc: A careful manner.
+tb: Careful is not slow for its own sake.
+st: [DEF]
+k: discovery
+
+@ C2-C-0112 | contrast
+cm: The state of being strikingly different; also the difference in brightness in an image; as a verb, to compare to show differences.
+ex: In contrast; high contrast.
+br: Contrast shows difference by setting things side by side.
+inv: Marked difference, or to compare differences.
+[FOR] Contrast on a named dimension.
+[PHY] Luminance difference.
+cc: A difference, or the act of showing one.
+tb: Contrast makes difference visible; choose the comparison fairly.
+st: [DEF]
+k: discovery
+
+@ C2-C-0113 | castle
+cm: A large fortified building or group of buildings, especially of the medieval period.
+ex: A ruined castle.
+br: A castle is a fortified home of power.
+inv: A fortified residence.
+[REL] Castles held land and people under lords.
+cc: A fortress-residence.
+tb: Castles look romantic now; they were built to control.
+st: [DEF]
+k: discovery
+
+@ C2-C-0114 | charity
+cm: An organisation set up to help those in need; also the giving of help; also kindness in judging others.
+ex: Donate to charity.
+br: Charity is help given freely, or a group that organises it.
+inv: Aid to those in need, or an aid organisation.
+[ECO] Nonprofits.
+[REL] Charity versus justice: giving versus changing what causes need.
+cc: An aid organisation, or giving.
+tb: Charity can relieve need without changing its cause.
+st: [DEF]
+k: discovery
+
+@ C2-C-0115 | curious
+cm: Eager to know or learn; also strange.
+ex: A curious child; a curious coincidence.
+br: Curious names a mind reaching out, or a thing that invites it.
+inv: Inquisitive, or odd.
+[COG] Curiosity drives learning.
+[AFF] Interest. Provisional domain.
+cc: Inquisitiveness, or strangeness.
+tb: Curiosity is how understanding starts.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

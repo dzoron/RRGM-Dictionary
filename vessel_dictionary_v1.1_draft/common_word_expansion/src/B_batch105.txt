@@ -1,0 +1,32 @@
+@ C2-B-0081 | belly
+cm: The stomach area of the body.
+ex: A full belly.
+br: The belly is the stomach area.
+inv: The abdomen.
+[BIO] Digestion.
+cc: The abdomen.
+tb: "Go belly up": fail.
+st: [DEF]
+k: discovery
+
+@ C2-B-0082 | booth
+cm: A small enclosed space for a single purpose, such as voting, selling or making phone calls.
+ex: A voting booth; a ticket booth.
+br: A booth is a small enclosure.
+inv: A small stall.
+[REL] Private voting.
+cc: A small stall.
+tb: The voting booth is private for a reason.
+st: [DEF]
+k: discovery
+
+@ C2-B-0083 | bee
+cm: A flying insect that collects nectar and pollen, many species making honey; also a gathering for a shared activity.
+ex: Honey bees; a spelling bee.
+br: A bee is a pollinating insect.
+inv: A pollinator, or a gathering.
+[BIO] Bees pollinate many crops; their decline is a concern.
+cc: A pollinator.
+tb: "Busy as a bee": the hive works by cooperation.
+st: [DEF]
+k: discovery

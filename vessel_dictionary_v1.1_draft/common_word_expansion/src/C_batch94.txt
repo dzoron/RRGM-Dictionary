@@ -1,0 +1,101 @@
+@ C2-C-0116 | concrete
+cm: A building material made of cement, sand, gravel and water; as an adjective, existing in physical form, or specific.
+ex: A concrete wall; concrete evidence.
+br: Concrete is hard building stuff, and the specific as against the vague.
+inv: A building material, or tangible and specific.
+[PHY] Compression strength.
+[FOR] Concrete examples test abstract claims.
+cc: The material, or something specific.
+tb: A concrete example makes a vague claim testable.
+st: [DEF]
+k: discovery
+
+@ C2-C-0117 | clock
+cm: An instrument for measuring and showing time.
+ex: The clock struck noon.
+br: A clock divides time into countable steps.
+inv: A time-measuring device.
+[PHY] Oscillators; atomic clocks.
+[DIG] System clocks; a model without a clock cannot know the date.
+cc: A timepiece.
+tb: A stopped clock is right twice a day; occasional correctness is not reliability.
+st: [DEF]
+k: discovery
+
+@ C2-C-0118 | commissioner
+cm: A person appointed to a role by a commission; also the head of a government department or a police force.
+ex: The police commissioner.
+br: A commissioner holds an appointed charge.
+inv: An appointed official.
+[REL] Oversight roles.
+cc: An appointed official.
+tb: Appointed officials answer to whoever appointed them.
+st: [DEF]
+k: discovery
+
+@ C2-C-0119 | confident
+cm: Feeling sure about something or about one's abilities.
+ex: She's confident she'll pass.
+br: Confident is certainty felt.
+inv: Self-assured.
+[COG] Confidence and accuracy often diverge.
+[AFF] Assurance. Provisional domain.
+cc: A state of assurance.
+tb: Confidence is not competence; calibrated confidence matches the evidence.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-C-0120 | custom
+cm: A traditional way of behaving; also (plural) duties on imports, or the place where they are collected; as an adjective, made to order.
+ex: Local customs; go through customs; a custom bike.
+br: Custom is habit made shared.
+inv: A tradition, import duties, or made-to-order.
+[REL] Custom is king: each group thinks its own natural.
+cc: A tradition, border control, or made to order.
+tb: Another group's custom isn't wrong for being unfamiliar.
+st: [DEF]
+k: discovery
+
+@ C2-C-0121 | ceremony
+cm: A formal religious or public occasion, usually celebrating an event.
+ex: A wedding ceremony.
+br: A ceremony marks an event with ritual.
+inv: A formal ritual occasion.
+[REL] Rituals bind communities.
+cc: A formal ritual.
+tb: Ceremony marks a change; it does not make it real by itself.
+st: [DEF]
+k: discovery
+
+@ C2-C-0122 | comic
+cm: Causing laughter; as a noun, a comedian, or a magazine of strip cartoons.
+ex: A comic book; a stand-up comic.
+br: Comic names the funny, and picture stories.
+inv: Humorous, a comedian, or a comic book.
+[LIN] Sequential art.
+cc: Humour, a comedian, or a comic book.
+tb: Comics are a full art form, not only for children.
+st: [DEF]
+k: discovery
+
+@ C2-C-0123 | colonel
+cm: A military officer rank above lieutenant colonel.
+ex: The colonel inspected the troops.
+br: A colonel commands a regiment.
+inv: A senior officer rank.
+[REL] Military hierarchy.
+cc: The rank.
+tb: Pronounced "kernel"; spelling and sound diverged long ago.
+st: [DEF]
+k: discovery
+
+@ C2-C-0124 | cousin
+cm: A child of one's uncle or aunt.
+ex: My cousin lives in Vancouver.
+br: A cousin shares grandparents.
+inv: A child of a parent's sibling.
+[REL] Extended family.
+cc: A first or more distant cousin.
+tb: Cousin relations carry different weight in different cultures.
+st: [DEF]
+k: discovery

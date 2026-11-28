@@ -1,0 +1,32 @@
+@ C2-L-0063 | laundry
+cm: Clothes that need to be washed or have been washed; also a place for washing them.
+ex: Do the laundry; money laundering.
+br: Laundry is washing clothes.
+inv: Washing.
+[ECO] Money laundering hides illegal money's source.
+cc: Washing.
+tb: "Laundry list": a long list of items.
+st: [DEF]
+k: discovery
+
+@ C2-L-0064 | lamp
+cm: A device for giving light.
+ex: A desk lamp.
+br: A lamp gives light.
+inv: A light.
+[PHY] Light sources.
+cc: A light.
+tb: A lamp shows what is near; it does not light the whole room.
+st: [DEF]
+k: discovery
+
+@ C2-L-0065 | limitation
+cm: A limiting rule or circumstance; also a weakness or limit on ability.
+ex: Study limitations; know your limitations.
+br: A limitation is a limit.
+inv: A limit.
+[FOR] Good papers state their limitations.
+cc: A limit.
+tb: Stating limits is honesty; hiding them is not.
+st: [DEF]
+k: discovery

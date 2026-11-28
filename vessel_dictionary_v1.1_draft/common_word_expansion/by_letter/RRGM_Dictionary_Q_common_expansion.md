@@ -6,6 +6,34 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-Q-0002 | quietly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** With little or no sound; also without attracting attention.
+
+**Example:** Speak quietly; quietly resigned.
+
+**RRGM bridge:** Quietly means softly, or unnoticed.
+
+**Invariant MI [INV]:** Softly, or discreetly.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Quiet work.
+
+**Count condition:** Softly, or discreetly.
+
+**Specific transfer boundary:** Quietly done work is still work; count it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-Q-0001 | quickly
 
 Discovery route: frequency-gap (route only, not a tag)

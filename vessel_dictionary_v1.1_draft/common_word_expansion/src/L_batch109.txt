@@ -1,0 +1,33 @@
+@ C2-L-0071 | liquor
+cm: Alcoholic drink, especially distilled spirits.
+ex: A liquor store.
+br: Liquor is strong alcohol.
+inv: Spirits.
+[BIO] Alcohol effects.
+[FOR] Liquor laws vary by province and state.
+cc: Spirits.
+tb: Alcohol is a drug with real risks; dose matters.
+st: [DEF]
+k: discovery
+
+@ C2-L-0072 | loser
+cm: A person or thing that loses; informally, a person seen as unsuccessful.
+ex: A sore loser.
+br: A loser loses.
+inv: One who loses.
+[PEJ] "Loser" as an insult ranks people by status; the mechanism makes one outcome a whole identity.
+cc: One who loses.
+tb: Losing a round is not being a loser; everyone loses most things they try.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ C2-L-0073 | lottery
+cm: A game of chance in which numbered tickets are drawn for prizes; also something whose outcome is a matter of chance.
+ex: Win the lottery.
+br: A lottery is a prize draw.
+inv: A prize draw.
+[ECO] Lotteries take most from those with least.
+cc: A prize draw.
+tb: The "birth lottery": where you are born shapes much of life.
+st: [DEF]
+k: discovery

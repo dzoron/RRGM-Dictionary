@@ -1,0 +1,43 @@
+@ C2-A-0104 | advisor
+cm: A person who gives advice in a particular field.
+ex: A financial advisor.
+br: An advisor advises.
+inv: A counselor.
+[REL] Advice roles.
+cc: A counselor.
+tb: Ask how an advisor is paid; it shapes the advice.
+st: [DEF]
+k: discovery
+
+@ C2-A-0105 | aluminum
+cm: A light silvery-gray metal (British "aluminium").
+ex: Aluminum foil.
+br: Aluminum is a light metal.
+inv: A light metal.
+[PHY] Light and recyclable.
+cc: A light metal.
+tb: Recycling aluminum uses a fraction of the energy of making new.
+st: [DEF]
+k: discovery
+
+@ C2-A-0106 | acute
+cm: (Of something bad) severe or intense; (of illness) coming on quickly; also sharp or perceptive; (of an angle) less than 90 degrees.
+ex: Acute pain; an acute observer.
+br: Acute means sharp, sudden, or severe.
+inv: Sharp, or sudden.
+[BIO] Acute versus chronic illness.
+cc: Sharp, or sudden.
+tb: Acute problems demand attention now; chronic ones demand it over time.
+st: [DEF]
+k: discovery
+
+@ C2-A-0107 | admiral
+cm: A naval officer of the highest rank.
+ex: Admiral of the fleet.
+br: An admiral commands a navy.
+inv: A top naval officer.
+[REL] Military rank.
+cc: A naval commander.
+tb: From Arabic "amir": commander.
+st: [DEF]
+k: discovery

@@ -20,7 +20,7 @@ base = list(csv.DictReader(open(os.path.join(B11, "wordlist_v1.1.tsv"), encoding
 fields = list(base[0].keys())
 existing = {norm(r["headword"]) for r in base}
 supp, seen_ids, errs = [], set(), []
-for p in sorted(glob.glob(os.path.join(EXP, "src", "*_batch8*.txt"))):
+for p in sorted(glob.glob(os.path.join(EXP, "src", "*_batch*.txt"))):
     L = os.path.basename(p)[0]
     for line in open(p, encoding="utf-8"):
         if not line.startswith("@ "): continue
@@ -51,7 +51,7 @@ for L in LETTERS:
     old_lines = open(v11j, encoding="utf-8").read().splitlines()
     keys = list(json.loads(old_lines[0]).keys())
     new_recs, new_md = [], ""
-    if glob.glob(os.path.join(B12, "src_new", f"{L}_batch8*.txt")):
+    if glob.glob(os.path.join(B12, "src_new", f"{L}_batch*.txt")):
         r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build.py"), os.path.join(B12, "src_new"), wl, tmp, L],
                            capture_output=True, text=True)
         errors = [x for x in r.stdout.splitlines() if x.startswith("  - ") and "unknown id" not in x]

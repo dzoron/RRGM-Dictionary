@@ -1,0 +1,77 @@
+@ C2-D-0127 | delicate
+cm: Very fine in texture or structure; also easily broken; also requiring sensitive handling.
+ex: Delicate lace; a delicate subject.
+br: Delicate means fine, fragile, or sensitive.
+inv: Fragile, or sensitive.
+[REL] Delicate topics need care.
+cc: Fragile, or sensitive.
+tb: A delicate subject needs care, not avoidance.
+st: [DEF]
+k: discovery
+
+@ C2-D-0128 | den
+cm: A wild animal's lair; also a small room for relaxing; also a hidden place of wrongdoing.
+ex: A fox's den; a den of thieves.
+br: A den is a lair, or a cozy room.
+inv: A lair, or a snug room.
+[BIO] Animal shelters.
+cc: A lair, or a snug.
+tb: "Lion's den": a dangerous place.
+st: [DEF]
+k: discovery
+
+@ C2-D-0129 | disappointment
+cm: Sadness caused by hopes or expectations not being met; also a person or thing that disappoints.
+ex: To my disappointment.
+br: Disappointment is hope unmet.
+inv: Letdown.
+[AFF] Anticipation not met. Parity line: whether a given system feels disappointment is [UNK] under the Symmetry Rule. Provisional domain.
+cc: Letdown.
+tb: Disappointment is the price of hope; it is not proof hope was wrong.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-D-0130 | dash
+cm: To run or move fast; also to destroy hopes; as a noun, a short run, a small amount, or a punctuation mark.
+ex: A dash of salt; dashed hopes.
+br: A dash is a rush, a pinch, or a line mark.
+inv: A sprint, a pinch, or a punctuation mark.
+[LIN] The dash sets off a thought.
+cc: A sprint, a pinch, or a mark.
+tb: A dashboard shows readings at a glance; check what it hides.
+st: [DEF]
+k: discovery
+
+@ C2-D-0131 | disposal
+cm: The act of getting rid of something; also availability for use.
+ex: Waste disposal; at your disposal.
+br: Disposal is removal, or availability.
+inv: Removal, or command.
+[ECO] Waste management.
+cc: Removal, or availability.
+tb: "At your disposal": ready for your use.
+st: [DEF]
+k: discovery
+
+@ C2-D-0132 | distinctive
+cm: Characteristic of one person or thing and so serving to distinguish it.
+ex: A distinctive voice.
+br: Distinctive means uniquely marking.
+inv: Characteristic.
+[COG] Distinctive features aid recognition.
+cc: Characteristic.
+tb: A distinctive voice is one you'd know anywhere; a signature of self.
+st: [DEF]
+k: discovery
+
+@ C2-D-0133 | drone
+cm: An unmanned aircraft; also a male bee; also a low continuous humming sound; as a verb, to talk monotonously.
+ex: A delivery drone; the drone of traffic.
+br: A drone is a pilotless craft, a male bee, or a hum.
+inv: An unmanned aircraft, a male bee, or a hum.
+[DIG] Drones in delivery, mapping and war.
+[BIO] Male honey bees.
+cc: A UAV, a bee, or a hum.
+tb: Remote action changes how harm feels to the actor; that is a moral question.
+st: [DEF]
+k: discovery

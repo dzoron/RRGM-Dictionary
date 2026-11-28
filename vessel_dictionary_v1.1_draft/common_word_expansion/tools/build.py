@@ -60,7 +60,8 @@ def main():
     src, tsv, out, letter = sys.argv[1:5]
     date = PASS_DATES.get(letter, "undated")
     def pass_for(srcfile):
-        if "_batch8" in os.path.basename(srcfile):
+        mb = re.search(r"_batch(\d+)", os.path.basename(srcfile))
+        if mb and int(mb.group(1)) >= 80:
             return "Vessel / Claude Opus 5.5 / common-word expansion (pass 02) / " + COMMON_DATE
         m = MODEL_BY_BATCH.get(os.path.basename(srcfile).split(":")[0], MODEL_BY_LETTER.get(letter, DEFAULT_MODEL))
         return f"Vessel / {m} / pass 01 / {date}"

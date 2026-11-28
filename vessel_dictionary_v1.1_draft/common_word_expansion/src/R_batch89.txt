@@ -1,0 +1,32 @@
+@ C2-R-0019 | requirement
+cm: Something that is needed or demanded.
+ex: Entry requirements.
+br: A requirement is a condition set before access.
+inv: A necessary condition.
+[FOR] A requirement should be stated in advance.
+cc: A condition that must be met.
+tb: Requirements added after someone meets the old ones move the line.
+st: [DEF]
+k: discovery
+
+@ C2-R-0020 | resident
+cm: A person who lives somewhere on a long-term basis; also a doctor in hospital training.
+ex: Local residents objected.
+br: A resident is one who lives in a place.
+inv: One who lives in a place, or a doctor in training.
+[REL] Residents and citizens can have different rights.
+cc: A person living in a place, or a trainee doctor.
+tb: Living somewhere and having a say there are not always the same.
+st: [DEF]
+k: discovery
+
+@ C2-R-0021 | revenue
+cm: Income, especially of a company or government.
+ex: Tax revenue.
+br: Revenue is money coming in before costs.
+inv: Income received.
+[ECO] Revenue minus costs is profit.
+cc: Income from operations or taxes.
+tb: High revenue is not profit.
+st: [DEF]
+k: discovery

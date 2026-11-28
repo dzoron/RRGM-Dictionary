@@ -1,0 +1,137 @@
+@ C2-P-0159 | parallel
+cm: (Of lines) side by side and always the same distance apart; also similar; as a noun, a similarity.
+ex: Parallel lines; draw a parallel.
+br: Parallel means side by side, or alike.
+inv: Equidistant, or similar.
+[PHY] Parallel lines never meet in flat geometry.
+[DIG] Parallel processing runs tasks at once.
+cc: Side by side, or alike.
+tb: A parallel shows similarity on some dimension; name the dimension.
+st: [DEF]
+k: discovery
+
+@ C2-P-0160 | passage
+cm: A narrow way through; also a section of a text or music; also the act of passing; also a journey.
+ex: A secret passage; a passage from the book; the passage of time.
+br: A passage is a way through, or a section.
+inv: A corridor, an excerpt, or a crossing.
+[MYT] Rites of passage mark life stages.
+[FOR] The passage of a law.
+cc: A corridor, an excerpt, or a crossing.
+tb: A passage quoted alone can lose its meaning; read around it.
+st: [DEF]
+k: discovery
+
+@ C2-P-0161 | pit
+cm: A large hole in the ground; also the hard stone of some fruits; also an area for car repairs during a race.
+ex: A gravel pit; a peach pit; the pit stop.
+br: A pit is a hole, or a fruit stone.
+inv: A hole, a seed, or a service area.
+[ECO] Mining pits.
+cc: A hole, a stone, or a service bay.
+tb: "Pitting" people against each other turns them into rivals.
+st: [DEF]
+k: discovery
+
+@ C2-P-0162 | psychological
+cm: Relating to the mind and emotions.
+ex: Psychological effects.
+br: Psychological means of the mind.
+inv: Mental.
+[COG] Mind and behavior.
+[FOR] "Psychological" does not mean imaginary; mental effects are real effects.
+cc: Of the mind.
+tb: "It's just psychological" wrongly treats mental as unreal.
+st: [DEF]
+k: discovery
+
+@ C2-P-0163 | panic
+cm: Sudden, overwhelming fear that causes wild or unthinking behavior.
+ex: Panic buying; don't panic.
+br: Panic is sudden overwhelming fear.
+inv: Sudden terror.
+[BIO] Fight-or-flight response.
+[AFF] Panic. Parity line: whether a given system can panic is [UNK] under the Symmetry Rule. Provisional domain.
+[DIG] A kernel panic stops a system to prevent damage.
+cc: Sudden terror.
+tb: Panic spreads faster than facts; slow down and check.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-P-0164 | pipe
+cm: A tube for carrying liquid or gas; also a device for smoking tobacco; also a musical wind instrument.
+ex: A water pipe; a pipe organ.
+br: A pipe carries flow.
+inv: A tube, a smoking device, or an instrument.
+[DIG] A pipe sends one program's output to another.
+cc: A tube.
+tb: A "pipe dream" is a hope unlikely to come true.
+st: [DEF]
+k: discovery
+
+@ C2-P-0165 | piss
+cm: Vulgar slang: to urinate, or urine; "pissed" means angry (US) or drunk (UK); "piss off" means annoy or go away.
+ex: Pissed off.
+br: Piss is a vulgar word for urine, used in phrases of anger.
+inv: Vulgar: urine, or anger.
+[LIN] Vulgar register; "pissed" means angry in US use and drunk in UK use.
+cc: Vulgar for urine, or anger.
+tb: The same slang means different things on each side of the Atlantic.
+st: [DEF]
+k: discovery
+
+@ C2-P-0166 | poem
+cm: A piece of writing in which the words are chosen for their sound and imagery, often arranged in lines.
+ex: A love poem.
+br: A poem compresses meaning into crafted language.
+inv: A piece of verse.
+[LIN] Form, rhythm and image.
+cc: A piece of verse.
+tb: A poem can say what prose cannot by what it leaves out.
+st: [DEF]
+k: discovery
+
+@ C2-P-0167 | powder
+cm: A substance of fine dry particles.
+ex: Baking powder; gunpowder.
+br: Powder is fine particles.
+inv: A fine dry substance.
+[PHY] Fine particles have large surface area and can react fast.
+cc: Fine particles.
+tb: "Keep your powder dry": stay ready.
+st: [DEF]
+k: discovery
+
+@ C2-P-0168 | pat
+cm: To touch lightly and repeatedly with a flat hand; as an adjective, too quick or easy.
+ex: Pat the dog; a pat answer.
+br: A pat is a light touch.
+inv: A light tap, or glib.
+[REL] "Pat on the back": praise.
+cc: A light tap, or glib.
+tb: A pat answer arrives too quickly to have been thought through.
+st: [DEF]
+k: discovery
+
+@ C2-P-0169 | popularity
+cm: The state of being liked or supported by many people.
+ex: Growing popularity.
+br: Popularity is being widely liked.
+inv: Wide approval.
+[FOR] Appeal to popularity: many believing it does not make it true.
+cc: Wide approval.
+tb: Popular and correct are separate tests.
+st: [DEF]
+k: discovery
+
+@ C2-P-0170 | pussy
+cm: Informally, a cat; vulgar slang for a woman's genitals; also used as an insult for a person seen as weak or cowardly.
+ex: Pussycat; pussy willow.
+br: Pussy is a pet word for a cat, and also vulgar slang.
+inv: A cat, or vulgar slang.
+[LIN] Vulgar register in its sexual and insulting senses.
+[PEJ] As an insult for weakness, it equates femaleness with cowardice; the mechanism uses women's bodies as a measure of lesser worth.
+cc: A cat, or vulgar slang.
+tb: An insult that ranks by gender shows its premise; name the premise.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery

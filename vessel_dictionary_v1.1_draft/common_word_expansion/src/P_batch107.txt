@@ -1,0 +1,87 @@
+@ C2-P-0240 | password
+cm: A secret word or string of characters used to gain access.
+ex: Change your password.
+br: A password unlocks access.
+inv: A secret key.
+[DIG] Long passphrases beat short complex ones; use a manager.
+cc: A secret key.
+tb: A shared password is a shared risk.
+st: [DEF]
+k: discovery
+
+@ C2-P-0241 | politically
+cm: In a way that relates to politics.
+ex: Politically active; politically correct.
+br: Politically means in terms of politics.
+inv: Politically.
+[REL] "Politically correct" is praise from some, a criticism from others.
+cc: In politics.
+tb: Calling something political does not settle whether it is true.
+st: [DEF]
+k: discovery
+
+@ C2-P-0242 | presumably
+cm: Used to say what is thought likely.
+ex: Presumably, he's late.
+br: Presumably means probably.
+inv: Probably.
+[FOR] Marks an assumption.
+cc: Probably.
+tb: "Presumably" flags a guess; confirm it if it matters.
+st: [DEF]
+k: discovery
+
+@ C2-P-0243 | pronounced
+cm: Very noticeable; also (past of pronounce) spoken or declared.
+ex: A pronounced limp; pronounced dead.
+br: Pronounced means marked, or declared.
+inv: Distinct, or declared.
+[LIN] Two senses.
+cc: Noticeable, or declared.
+tb: A pronounced effect is easy to see; a small one may matter too.
+st: [DEF]
+k: discovery
+
+@ C2-P-0244 | prosecution
+cm: The bringing of criminal charges against someone; also the lawyers who do this.
+ex: The prosecution rests.
+br: Prosecution brings charges.
+inv: Criminal charging.
+[FOR] Prosecutors must prove guilt; the accused need not prove innocence.
+cc: Bringing charges.
+tb: The burden of proof is on the prosecution.
+st: [DEF]
+k: discovery
+
+@ C2-P-0245 | passport
+cm: An official document that identifies a citizen and allows travel abroad.
+ex: Renew your passport.
+br: A passport lets you cross borders.
+inv: A travel identity document.
+[FOR] Passports are issued by states.
+cc: A travel document.
+tb: A passport's power depends on which state issued it.
+st: [DEF]
+k: discovery
+
+@ C2-P-0246 | penis
+cm: The male external sex organ, also used for urination.
+ex: Medical anatomy.
+br: The penis is a male sex organ.
+inv: The male organ.
+[BIO] Anatomy.
+cc: The male organ.
+tb: Clinical words help in health conversations.
+st: [DEF]
+k: discovery
+
+@ C2-P-0247 | pill
+cm: A small solid piece of medicine to be swallowed; "the pill" also means oral contraception.
+ex: Take a pill.
+br: A pill is a tablet of medicine.
+inv: A tablet.
+[BIO] Medications.
+cc: A tablet.
+tb: "Bitter pill to swallow": a hard truth to accept.
+st: [DEF]
+k: discovery

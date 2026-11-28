@@ -1,0 +1,55 @@
+@ C2-W-0051 | workout
+cm: A session of physical exercise.
+ex: A morning workout.
+br: A workout is an exercise session.
+inv: An exercise session.
+[BIO] Exercise.
+cc: An exercise session.
+tb: A workout that fits your body beats one copied from someone else.
+st: [DEF]
+k: discovery
+
+@ C2-W-0052 | wheat
+cm: A cereal plant whose grain is ground into flour.
+ex: Wheat fields.
+br: Wheat is a grain.
+inv: A cereal grain.
+[BIO] Staple crop.
+[ECO] Grain trade.
+cc: A grain.
+tb: "Separate the wheat from the chaff": keep what matters.
+st: [DEF]
+k: discovery
+
+@ C2-W-0053 | whip
+cm: A strip of leather on a handle used for hitting; also an official in a parliament who keeps members voting with the party; as a verb, to beat, or to mix quickly.
+ex: Whipped cream; the party whip.
+br: A whip strikes, or keeps party order.
+inv: A lash, or a party enforcer.
+[REL] Party whips enforce votes.
+cc: A lash, or a party enforcer.
+tb: Whipped votes show party loyalty more than personal view.
+st: [DEF]
+k: discovery
+
+@ C2-W-0054 | wipe
+cm: To clean or dry by rubbing; also to erase data.
+ex: Wipe the table; wipe the drive.
+br: To wipe is to clean or erase.
+inv: To clean, or to erase.
+[DIG] Wiping data.
+cc: To clean, or erase.
+tb: "Wipe the slate clean": start fresh.
+st: [DEF]
+k: discovery
+
+@ C2-W-0055 | wrist
+cm: The joint connecting the hand with the arm.
+ex: A sprained wrist.
+br: The wrist joins hand and arm.
+inv: The hand joint.
+[BIO] Joints.
+cc: The hand joint.
+tb: "Slap on the wrist": a mild punishment.
+st: [DEF]
+k: discovery

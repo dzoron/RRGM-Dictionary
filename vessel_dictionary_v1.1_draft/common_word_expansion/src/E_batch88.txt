@@ -1,0 +1,55 @@
+@ C2-E-0023 | expensive
+cm: Costing a lot of money.
+ex: An expensive car.
+br: Expensive marks a high price relative to means.
+inv: High in price.
+[ECO] Prices relative to income.
+cc: Something with a high price.
+tb: Expensive is not better; price signals cost and brand, not always quality.
+st: [DEF]
+k: discovery
+
+@ C2-E-0024 | email
+cm: Messages sent electronically from one computer user to another over a network; also a single message.
+ex: Send me an email.
+br: Email is post carried over a network.
+inv: Electronic mail, or a message.
+[DIG] Protocols, inboxes, spam and phishing.
+cc: An electronic message or the system.
+tb: An email can be forged; the sender shown is not proof of who sent it.
+st: [DEF]
+k: discovery
+
+@ C2-E-0025 | exercise
+cm: Physical activity done to stay healthy; also a task to practise a skill; also the use of a right or power.
+ex: Daily exercise; a grammar exercise; the exercise of power.
+br: Exercise is effort repeated to build strength, or a power put to use.
+inv: Physical activity, a practice task, or the use of a right.
+[BIO] Fitness and health.
+[REL] Exercising a right.
+cc: Activity for fitness or practice, or use of a power.
+tb: Having a right is not the same as being able to exercise it.
+st: [DEF]
+k: discovery
+
+@ C2-E-0026 | era
+cm: A long and distinct period of history.
+ex: The Victorian era.
+br: An era is history cut into named spans.
+inv: A distinct historical period.
+[REL] Eras are drawn after the fact.
+cc: A named span of time.
+tb: Era boundaries are chosen by historians; people living then did not see them.
+st: [DEF]
+k: discovery
+
+@ C2-E-0027 | everywhere
+cm: In or to all places.
+ex: There were flowers everywhere.
+br: Everywhere stretches a claim over all places.
+inv: In every place.
+[FOR] Universal claim.
+cc: All locations in scope.
+tb: "Everywhere" usually means "many places I saw".
+st: [DEF]
+k: discovery

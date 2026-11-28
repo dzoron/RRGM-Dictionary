@@ -1,0 +1,179 @@
+@ C2-C-0212 | cabin
+cm: A small wooden house; also a private room on a ship; also the passenger area of a plane.
+ex: A log cabin; cabin crew.
+br: A cabin is a small shelter, or a vehicle's inside.
+inv: A hut, or a compartment.
+[REL] Cabin fever: restlessness from being shut in.
+cc: A hut, or a compartment.
+tb: Cabin fever is real; confined people need space and change.
+st: [DEF]
+k: discovery
+
+@ C2-C-0213 | cage
+cm: A structure of bars or wire for confining animals; as a verb, to confine.
+ex: A bird cage.
+br: A cage confines.
+inv: An enclosure of bars.
+[BIO] Captivity changes behavior.
+cc: An enclosure.
+tb: Behavior studied in a cage may not be natural behavior.
+st: [DEF]
+k: discovery
+
+@ C2-C-0214 | chancellor
+cm: A senior state or legal official; also the head of a university; also a head of government in some countries.
+ex: The German Chancellor; the university chancellor.
+br: A chancellor is a senior official.
+inv: A high official.
+[REL] Varies by country and institution.
+cc: A senior official.
+tb: The same title carries very different powers in different places.
+st: [DEF]
+k: discovery
+
+@ C2-C-0215 | cheer
+cm: A shout of encouragement or praise; also happiness; as a verb, to shout support, or to make happier.
+ex: Cheers from the crowd; cheer up.
+br: A cheer encourages.
+inv: A shout of support, or gladness.
+[AFF] Gladness. Provisional domain.
+[REL] "Cheers!" as a toast.
+cc: A shout of support, or gladness.
+tb: Forced cheer can hide real trouble.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-C-0216 | closet
+cm: A small room or cupboard for storing clothes; as an adjective, secret.
+ex: A walk-in closet; closet fan.
+br: A closet is a storage space; closeted means hidden.
+inv: A cupboard, or secret.
+[REL] "Coming out of the closet": openly sharing one's sexual orientation or gender identity; it is the person's choice when and to whom.
+cc: A cupboard, or hidden.
+tb: Outing someone takes a choice that was theirs.
+st: [DEF]
+k: discovery
+
+@ C2-C-0217 | consultant
+cm: A person who gives expert advice professionally; also a senior hospital doctor (UK).
+ex: A management consultant.
+br: A consultant advises.
+inv: An advisor.
+[ECO] Consulting.
+cc: An advisor.
+tb: A consultant's advice serves whoever pays; ask who that is.
+st: [DEF]
+k: discovery
+
+@ C2-C-0218 | controller
+cm: A person or device that controls something; also a company's chief accounting officer.
+ex: A game controller; air traffic controller.
+br: A controller directs.
+inv: One that controls.
+[DIG] Hardware controllers.
+cc: One that controls.
+tb: Who holds the controller decides the game.
+st: [DEF]
+k: discovery
+
+@ C2-C-0219 | correspond
+cm: To match or be similar; also to communicate by letters or messages.
+ex: The data correspond; we corresponded for years.
+br: To correspond is to match, or to write back and forth.
+inv: To match, or to exchange letters.
+[FOR] Correspondence theory: a claim is true if it matches the world.
+cc: To match, or to write.
+tb: Correspondence between two measures is not proof one causes the other.
+st: [DEF]
+k: discovery
+
+@ C2-C-0220 | courtesy
+cm: Polite behavior; also something given as a favor.
+ex: Common courtesy; courtesy of the hotel.
+br: Courtesy is politeness.
+inv: Politeness, or a favor.
+[REL] Small courtesies maintain relationships.
+cc: Politeness, or a gift.
+tb: Courtesy costs little and keeps disagreement workable.
+st: [DEF]
+k: discovery
+
+@ C2-C-0221 | charm
+cm: The power of pleasing or attracting people; also a small ornament; also a magic spell.
+ex: Full of charm; a lucky charm.
+br: Charm attracts.
+inv: Appeal, an ornament, or a spell.
+[MYT] Charms and amulets. Faith claims are held in their own domain.
+[REL] Charm can be warmth or manipulation.
+cc: Appeal, a trinket, or a spell.
+tb: Charm makes a message pleasant; it does not make it true.
+st: [DEF]
+k: discovery
+
+@ C2-C-0222 | colony
+cm: A country or area under the control of another country; also a group of people or animals living together.
+ex: Former colonies; an ant colony.
+br: A colony is a controlled territory, or a group living together.
+inv: A dependent territory, or a community.
+[BIO] Colonies of ants, bees, bacteria.
+[REL] Colonies were often taken from peoples already living there.
+cc: A territory, or a community.
+tb: An ant colony works without a boss; the queen lays eggs, she does not rule.
+st: [DEF]
+k: discovery
+
+@ C2-C-0223 | cookie
+cm: A small sweet baked treat; also a small file a website stores on your device.
+ex: Chocolate chip cookies; accept cookies.
+br: A cookie is a sweet, or a tracking file.
+inv: A biscuit, or a browser file.
+[DIG] Cookies track and remember users.
+cc: A treat, or a data file.
+tb: "Accept all cookies" accepts tracking; read the options.
+st: [DEF]
+k: discovery
+
+@ C2-C-0224 | curriculum
+cm: The subjects taught in a school or course.
+ex: The math curriculum.
+br: A curriculum is what is taught.
+inv: A course of study.
+[COG] Learning design.
+cc: A course of study.
+tb: What a curriculum leaves out teaches too.
+st: [DEF]
+k: discovery
+
+@ C2-C-0225 | canon
+cm: A general rule or principle; also a collection of works seen as authentic or important; also, in fiction, the official story.
+ex: The literary canon; that's not canon.
+br: Canon is the accepted set, or a rule.
+inv: A rule, an accepted body of works, or official story.
+[MYT] Scriptural canon. Faith claims are held in their own domain.
+[LIN] Fan "canon" versus fan fiction.
+cc: A rule, or an accepted body.
+tb: Who decides the canon decides what gets read; not "cannon" (the gun).
+st: [DEF]
+k: discovery
+
+@ C2-C-0226 | capability
+cm: The ability to do something.
+ex: Nuclear capability.
+br: Capability is ability.
+inv: Ability.
+[DIG] System capabilities.
+cc: Ability.
+tb: A capability is not an intention; can is not will.
+st: [DEF]
+k: discovery
+
+@ C2-C-0227 | competitor
+cm: A person or organization competing against others.
+ex: Business competitors.
+br: A competitor competes.
+inv: A rival.
+[ECO] Market competition.
+cc: A rival.
+tb: Competitors keep each other honest about price and quality.
+st: [DEF]
+k: discovery

@@ -1,0 +1,138 @@
+@ C2-P-0117 | participant
+cm: A person who takes part in something.
+ex: Study participants.
+br: A participant takes part.
+inv: One who takes part.
+[FOR] Research participants need informed consent.
+cc: One who takes part.
+tb: A participant who was not asked has not consented.
+st: [DEF]
+k: discovery
+
+@ C2-P-0118 | poetry
+cm: Writing that uses rhythm, sound and image to express meaning, often in lines; also a beautiful quality.
+ex: She writes poetry; poetry in motion.
+br: Poetry packs meaning into sound and line.
+inv: Verse, or beauty.
+[LIN] Compression, meter and metaphor.
+[AFF] Poetry often aims to carry feeling directly. Provisional domain.
+cc: Verse, or grace.
+tb: A poem's meaning is often in how it is said, not only what.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-P-0119 | pot
+cm: A deep round container for cooking or storing; also money gathered for a purpose; informally, cannabis.
+ex: A pot of soup; the pot was $200; smoking pot.
+br: A pot holds things: food, money, or a name for cannabis.
+inv: A container, a pool of money, or cannabis.
+[ECO] The pot in gambling or shared funds.
+[BIO] Cannabis; its legal status varies by place.
+cc: A container, a money pool, or cannabis.
+tb: "Gone to pot" means ruined; it has nothing to do with cannabis.
+st: [DEF]
+k: discovery
+
+@ C2-P-0120 | pray
+cm: To speak to a god or deity in worship, thanks or request; also to hope strongly.
+ex: They prayed together; I pray it doesn't rain.
+br: To pray is to address the sacred, or to hope hard.
+inv: To address a deity, or to hope.
+[MYT] Prayer in many traditions. Faith claims are held in their own domain.
+[REL] Shared prayer builds community.
+cc: To address a god, or to hope.
+tb: "I pray" in everyday speech may carry no belief claim.
+st: [DEF]; [MYT] faith claims held in their own domain
+k: discovery
+
+@ C2-P-0121 | pan
+cm: A shallow metal container for cooking; as a verb, to criticize harshly, or to move a camera sideways, or to wash gravel for gold.
+ex: A frying pan; critics panned the film; panning for gold.
+br: A pan is a shallow dish; to pan is to sweep or slam.
+inv: A cooking dish, or to criticize or sweep.
+[ECO] Panning for gold.
+cc: A dish, a harsh review, or a sweep.
+tb: "It didn't pan out" means it failed to yield results.
+st: [DEF]
+k: discovery
+
+@ C2-P-0122 | physics
+cm: The science of matter, energy, motion and force, and how they interact.
+ex: Quantum physics.
+br: Physics studies how matter and energy behave.
+inv: The science of matter and energy.
+[PHY] From particles to the cosmos.
+[FOR] Physics proceeds by testable predictions.
+cc: The science of matter and energy.
+tb: A physics claim earns weight by its predictions, not its elegance.
+st: [DEF]
+k: discovery
+
+@ C2-P-0123 | potentially
+cm: With the possibility of happening in the future.
+ex: A potentially serious problem.
+br: Potentially means possibly.
+inv: Possibly.
+[FOR] "Potentially" makes almost anything sayable; ask how likely.
+cc: Possibly.
+tb: Potential harm and probable harm are different claims.
+st: [DEF]
+k: discovery
+
+@ C2-P-0124 | pace
+cm: The speed of moving or of something happening; also a single step.
+ex: A steady pace; ten paces.
+br: Pace is speed or a step.
+inv: Speed, or a step.
+[BIO] Running pace.
+cc: Speed or a step.
+tb: Keeping pace with others is not the same as moving in the right direction.
+st: [DEF]
+k: discovery
+
+@ C2-P-0125 | passenger
+cm: A person traveling in a vehicle but not driving it.
+ex: Airline passengers.
+br: A passenger rides; someone else drives.
+inv: A rider, not the driver.
+[REL] "Along for the ride" without control.
+cc: A rider.
+tb: A passenger trusts the driver; that trust is what makes it a ride.
+st: [DEF]
+k: discovery
+
+@ C2-P-0126 | pen
+cm: A writing tool with ink; also an enclosure for animals; as a verb, to write, or to shut in.
+ex: A ballpoint pen; a sheep pen.
+br: A pen writes, or encloses.
+inv: A writing tool, or an enclosure.
+[LIN] "The pen is mightier than the sword."
+cc: A writing tool or enclosure.
+tb: A pen name hides an author but not the work.
+st: [DEF]
+k: discovery
+
+@ C2-P-0127 | pope
+cm: The head of the Roman Catholic Church, the Bishop of Rome.
+ex: The pope addressed the crowd.
+br: The pope leads the Catholic Church.
+inv: The Catholic Church's head.
+[MYT] Papal authority in Catholic teaching. Faith claims are held in their own domain.
+[REL] A global religious and diplomatic figure.
+cc: The head of the Catholic Church.
+tb: Papal infallibility in Catholic teaching applies to narrow, formal cases, not every word.
+st: [DEF]; [MYT] faith claims held in their own domain
+k: discovery
+
+@ C2-P-0128 | possession
+cm: The state of having or owning something; also a thing owned; also the state of being controlled by a spirit; in sport, control of the ball.
+ex: Personal possessions; in possession of the ball.
+br: Possession is having or holding.
+inv: Ownership, a belonging, or control.
+[ECO] Property.
+[MYT] Spirit possession in many traditions. Faith claims are held in their own domain.
+[FOR] "Possession is nine-tenths of the law" is a saying, not a law.
+cc: Owning, a belonging, or control.
+tb: Holding something is not the same as having a right to it.
+st: [DEF]
+k: discovery

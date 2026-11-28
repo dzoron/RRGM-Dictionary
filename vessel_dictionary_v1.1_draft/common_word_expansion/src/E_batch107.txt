@@ -1,0 +1,21 @@
+@ C2-E-0091 | expertise
+cm: Expert skill or knowledge in a particular field.
+ex: Technical expertise.
+br: Expertise is deep skill.
+inv: Specialist knowledge.
+[FOR] Expertise in one field does not carry to all.
+cc: Specialist knowledge.
+tb: Expertise is shown in the work, not the title.
+st: [DEF]
+k: discovery
+
+@ C2-E-0092 | embarrass
+cm: To cause someone to feel awkward, self-conscious or ashamed.
+ex: Don't embarrass me.
+br: To embarrass is to cause awkward shame.
+inv: To shame.
+[AFF] Embarrassment. Provisional domain.
+cc: To shame.
+tb: Correcting an error in private spares embarrassment; correcting it at all spares harm.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

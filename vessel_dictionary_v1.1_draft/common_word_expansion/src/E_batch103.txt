@@ -1,0 +1,32 @@
+@ C2-E-0080 | earthquake
+cm: A sudden violent shaking of the ground caused by movements in the Earth's crust.
+ex: A magnitude 7 earthquake.
+br: An earthquake is ground shaking from crust movement.
+inv: A seismic event.
+[PHY] Plate tectonics.
+cc: A quake.
+tb: Each step on the magnitude scale is about 32 times more energy.
+st: [DEF]
+k: discovery
+
+@ C2-E-0081 | elderly
+cm: Old or aging, used as a polite term.
+ex: Elderly relatives.
+br: Elderly means old.
+inv: Aged.
+[REL] Some prefer "older adults"; elders hold knowledge in many cultures.
+cc: Old.
+tb: Age is a number; ability varies widely.
+st: [DEF]
+k: discovery
+
+@ C2-E-0082 | embarrassing
+cm: Causing a feeling of self-consciousness, shame or awkwardness.
+ex: An embarrassing mistake.
+br: Embarrassing causes awkward shame.
+inv: Awkward, shaming.
+[AFF] Embarrassment. Provisional domain.
+cc: Awkward.
+tb: Embarrassment passes; avoiding a correction to escape it costs more.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

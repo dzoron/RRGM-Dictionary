@@ -1,0 +1,54 @@
+@ C2-E-0083 | embassy
+cm: The official residence or offices of an ambassador; also the ambassador and staff.
+ex: The Canadian embassy.
+br: An embassy represents a country abroad.
+inv: A diplomatic mission.
+[REL] Diplomacy.
+cc: A diplomatic office.
+tb: Embassies are where countries talk when talking is hard.
+st: [DEF]
+k: discovery
+
+@ C2-E-0084 | electoral
+cm: Relating to elections or voters.
+ex: Electoral reform; electoral college.
+br: Electoral means of elections.
+inv: Of elections.
+[REL] Voting systems.
+cc: Of elections.
+tb: The voting system shapes the result as much as the votes.
+st: [DEF]
+k: discovery
+
+@ C2-E-0085 | excessive
+cm: More than is necessary, normal or desirable.
+ex: Excessive force.
+br: Excessive means too much.
+inv: Too much.
+[FOR] Excessive force is a legal standard.
+cc: Too much.
+tb: Excessive by what standard? Name it.
+st: [DEF]
+k: discovery
+
+@ C2-E-0086 | editorial
+cm: Relating to editing; as a noun, an article in a newspaper expressing the editors' opinion.
+ex: An editorial decision; the editorial page.
+br: Editorial means of editing, or an opinion piece.
+inv: Of editing, or an opinion article.
+[FOR] Editorials are opinion; news reporting should be marked separately.
+cc: Of editing, or an opinion piece.
+tb: Know whether you are reading news or editorial.
+st: [DEF]
+k: discovery
+
+@ C2-E-0087 | entertaining
+cm: Providing amusement or enjoyment; also hosting guests.
+ex: An entertaining film.
+br: Entertaining means amusing.
+inv: Amusing, or hosting.
+[REL] Hosting.
+cc: Amusing.
+tb: Entertaining and true are separate tests.
+st: [DEF]
+k: discovery

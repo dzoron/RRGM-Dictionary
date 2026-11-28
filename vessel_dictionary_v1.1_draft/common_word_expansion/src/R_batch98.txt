@@ -1,0 +1,89 @@
+@ C2-R-0086 | racial
+cm: Relating to race or races.
+ex: Racial equality; racial profiling.
+br: Racial means about race.
+inv: Of race.
+[BIO] Human genetic variation does not divide into distinct races; race is a social category with real effects.
+[REL] Racial justice and racial discrimination.
+cc: Of race.
+tb: Race is socially made and still has measurable effects; both statements are true.
+st: [DEF]
+k: discovery
+
+@ C2-R-0087 | regime
+cm: A government, especially one seen as authoritarian; also a system or way of doing things.
+ex: A military regime; a fitness regime.
+br: A regime is a ruling system, or a routine.
+inv: A government, or a set system.
+[REL] "Regime" often signals disapproval of a government; neutral words are "government" or "administration".
+cc: A government, or a system.
+tb: Which governments get called regimes says something about the speaker; apply the word by the same test to all.
+st: [DEF]
+k: discovery
+
+@ C2-R-0088 | recommendation
+cm: A suggestion about what should be done; also a statement praising someone as suitable.
+ex: My recommendation is to wait; a letter of recommendation.
+br: A recommendation advises or endorses.
+inv: Advice, or an endorsement.
+[DIG] Recommendation algorithms shape what people see.
+cc: Advice, or a reference.
+tb: A recommendation is a suggestion; the decision stays with the person.
+st: [DEF]
+k: discovery
+
+@ C2-R-0089 | relax
+cm: To become less tense or anxious; also to make a rule less strict.
+ex: Relax, it's fine; relax the rules.
+br: To relax is to ease.
+inv: To unwind, or to loosen.
+[BIO] Relaxation lowers stress responses.
+cc: To ease.
+tb: Telling someone to relax rarely helps; removing the stress does.
+st: [DEF]
+k: discovery
+
+@ C2-R-0090 | reliable
+cm: Able to be trusted or depended on.
+ex: A reliable source; a reliable car.
+br: Reliable means dependable.
+inv: Trustworthy.
+[FOR] Reliability is earned by track record and checking.
+cc: Dependable.
+tb: Reliable once is not reliable always; keep checking.
+st: [DEF]
+k: discovery
+
+@ C2-R-0091 | rely
+cm: To depend on someone or something with confidence.
+ex: You can rely on me.
+br: To rely is to depend on.
+inv: To depend.
+[REL] Reliance builds on trust.
+cc: To depend on.
+tb: Relying on one source makes it a single point of failure.
+st: [DEF]
+k: discovery
+
+@ C2-R-0092 | remarkable
+cm: Worth noticing, especially because unusual or impressive.
+ex: A remarkable recovery.
+br: Remarkable means worth remarking on.
+inv: Notable.
+[FOR] Remarkable results invite a check.
+cc: Notable.
+tb: Remarkable claims earn attention, then scrutiny.
+st: [DEF]
+k: discovery
+
+@ C2-R-0093 | revenge
+cm: Harm done to someone in return for a wrong they did.
+ex: Seeking revenge.
+br: Revenge pays back harm with harm.
+inv: Retaliation.
+[REL] Revenge cycles escalate.
+[AFF] The urge for revenge. Provisional domain.
+cc: Payback.
+tb: Revenge restores a feeling, not the loss; repair is the other road.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

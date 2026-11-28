@@ -1,0 +1,69 @@
+@ C2-C-0206 | cattle
+cm: Large farm animals, cows and bulls, kept for milk or meat.
+ex: Herds of cattle.
+br: Cattle are cows and bulls.
+inv: Livestock.
+[BIO] Domesticated bovines.
+[ECO] Beef and dairy.
+cc: Livestock.
+tb: Treating people "like cattle" means herding without regard.
+st: [DEF]
+k: discovery
+
+@ C2-C-0207 | classroom
+cm: A room where classes are taught.
+ex: A quiet classroom.
+br: A classroom is for teaching.
+inv: A teaching room.
+[COG] Learning spaces.
+cc: A teaching room.
+tb: Much learning happens outside the classroom.
+st: [DEF]
+k: discovery
+
+@ C2-C-0208 | convenient
+cm: Fitting in well with a person's needs or plans; also near and easy to reach.
+ex: A convenient time.
+br: Convenient means easy and suitable.
+inv: Handy.
+[ECO] Convenience costs.
+cc: Handy.
+tb: A conveniently timed fact deserves a second look.
+st: [DEF]
+k: discovery
+
+@ C2-C-0209 | crop
+cm: A plant grown in large amounts, especially for food; also a harvest; as a verb, to cut short.
+ex: Wheat crops; crop the photo.
+br: A crop is a grown harvest; to crop is to trim.
+inv: A harvest, or to trim.
+[BIO] Agriculture.
+[DIG] Cropping an image changes what it shows.
+cc: A harvest, or to trim.
+tb: A cropped photo can change its meaning.
+st: [DEF]
+k: discovery
+
+@ C2-C-0210 | conviction
+cm: A firmly held belief; also a formal declaration of guilt in court.
+ex: Strong convictions; a criminal conviction.
+br: A conviction is a firm belief, or a guilty verdict.
+inv: A belief, or a guilty finding.
+[FOR] Convictions in court can be overturned.
+[COG] Strength of conviction is not evidence.
+cc: A belief, or a verdict.
+tb: Hold convictions firmly enough to act and loosely enough to revise.
+st: [DEF]
+k: discovery
+
+@ C2-C-0211 | cow
+cm: A grown female of cattle; as a verb, to frighten into submission.
+ex: Dairy cows; cowed by threats.
+br: A cow is a female bovine.
+inv: A female bovine, or to intimidate.
+[BIO] Dairy and beef.
+[PEJ] "Cow" as an insult for a woman mocks body and worth; the mechanism likens women to livestock.
+cc: A female bovine, or to cow.
+tb: "Holy cow" is an exclamation; "sacred cow" is something shielded from criticism.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery

@@ -1,0 +1,67 @@
+@ C2-T-0058 | temporary
+cm: Lasting for only a limited time.
+ex: A temporary job.
+br: Temporary marks a planned end.
+inv: Of limited duration.
+[ECO] Temporary contracts.
+cc: Something not permanent.
+tb: Temporary measures often become permanent.
+st: [DEF]
+k: discovery
+
+@ C2-T-0059 | trick
+cm: A clever act meant to deceive or outwit; also a skilful act; also a knack.
+ex: A magic trick; the trick is to stay calm.
+br: A trick turns attention so something unseen can happen.
+inv: A deception, a skilled feat, or a knack.
+[COG] Misdirection works on attention.
+cc: A deception, a stunt, or a method.
+tb: Admiring a trick does not mean being fooled by it.
+st: [DEF]
+k: discovery
+
+@ C2-T-0060 | thin
+cm: Having little thickness or width; also slim; also sparse; also weak.
+ex: A thin slice; a thin excuse.
+br: Thin names little substance.
+inv: Of small thickness, slender, or weak.
+[PHY] Thickness.
+[BIO] Body size; thinness is not health on its own.
+cc: Narrowness, slimness, sparseness, or weakness.
+tb: A thin argument has little support; a thin body is not a measure of worth.
+st: [DEF]
+k: discovery
+
+@ C2-T-0061 | thick
+cm: Having great width or depth; also dense; informally, stupid.
+ex: A thick book; thick fog.
+br: Thick names much substance.
+inv: Of great depth or density.
+[PEJ] Calling a person "thick" means stupid.
+cc: Depth, density, or (informally) slowness.
+tb: "Through thick and thin" means through everything.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ C2-T-0062 | ton
+cm: A unit of weight (2,000 pounds in the US; 2,240 in the UK; a metric tonne is 1,000 kg); informally, a lot.
+ex: Ten tons of steel; tons of time.
+br: A ton is a heavy unit, and a word for "a lot".
+inv: A unit of weight, or a large amount.
+[FOR] Short, long and metric tons differ.
+cc: The unit, or abundance.
+tb: Check which ton is meant.
+st: [DEF]
+k: discovery
+
+@ C2-T-0063 | temple
+cm: A building devoted to worship; also the flat part of the side of the head.
+ex: An ancient temple; a headache at the temples.
+br: A temple is a house of worship, or a place on the head.
+inv: A place of worship, or part of the skull.
+[MYT] Temples across traditions. Faith claims held in their own domain.
+[BIO] The temporal region.
+cc: A worship building, or the side of the head.
+tb: Temples carry history as well as faith.
+st: [DEF]
+k: discovery

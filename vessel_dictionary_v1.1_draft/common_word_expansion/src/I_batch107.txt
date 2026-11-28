@@ -1,0 +1,67 @@
+@ C2-I-0079 | independently
+cm: Without outside help or control; also separately.
+ex: Independently verified.
+br: Independently means on one's own.
+inv: Alone, or separately.
+[FOR] Independent replication tests findings.
+cc: On one's own.
+tb: Independent confirmation from different sources adds weight; three libraries agreeing is a signal.
+st: [DEF]
+k: discovery
+
+@ C2-I-0080 | indication
+cm: A sign or piece of information that shows something.
+ex: Early indications.
+br: An indication is a sign.
+inv: A sign.
+[FOR] An indication is weaker than proof.
+cc: A sign.
+tb: Indications point; they do not prove.
+st: [DEF]
+k: discovery
+
+@ C2-I-0081 | intensive
+cm: Concentrated on a single area or subject; also using a lot of effort or resources.
+ex: Intensive care; labor-intensive.
+br: Intensive means concentrated.
+inv: Concentrated.
+[BIO] Intensive care units.
+cc: Concentrated.
+tb: Intensive farming raises yield and costs.
+st: [DEF]
+k: discovery
+
+@ C2-I-0082 | interactive
+cm: Allowing a two-way flow of information; also acting on each other.
+ex: An interactive map.
+br: Interactive means responsive both ways.
+inv: Two-way.
+[DIG] Interactive systems respond to input.
+cc: Two-way.
+tb: Interaction changes both sides.
+st: [DEF]
+k: discovery
+
+@ C2-I-0083 | ignorant
+cm: Lacking knowledge or awareness; also (informal) rude.
+ex: Ignorant of the facts.
+br: Ignorant means not knowing.
+inv: Uninformed.
+[FOR] Ignorance is curable; it is the starting state of all learning.
+[PEJ] Calling people ignorant to dismiss them treats not-knowing as a fixed fault.
+cc: Uninformed.
+tb: Everyone is ignorant of most things; the cure is asking.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ C2-I-0084 | interact
+cm: To act in such a way as to affect each other.
+ex: Children interact through play.
+br: To interact is to act on each other.
+inv: To engage mutually.
+[REL] Social interaction.
+[BIO] Drug interactions.
+cc: To engage mutually.
+tb: Check medicine interactions with a pharmacist.
+st: [DEF]
+k: discovery
