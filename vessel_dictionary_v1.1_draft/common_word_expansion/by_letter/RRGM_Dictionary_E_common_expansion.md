@@ -1145,3 +1145,173 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0041 | ear
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The organ of hearing and balance; also an ability to hear and appreciate music; also the seed-bearing head of a cereal plant.
+
+**Example:** An ear for music; ears of corn.
+
+**RRGM bridge:** The ear takes in sound and holds balance.
+
+**Invariant MI [INV]:** The hearing organ, or a grain head.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Hearing and the vestibular system.
+
+**Count condition:** The organ, a musical ability, or a grain head.
+
+**Specific transfer boundary:** "Lend an ear": listening is a gift.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0042 | economics
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The study of how societies produce, distribute and use goods and resources; also the financial aspects of something.
+
+**Example:** She studied economics; the economics of the deal.
+
+**RRGM bridge:** Economics studies how scarce things get allocated.
+
+**Invariant MI [INV]:** The study of production and exchange.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Micro and macro.
+- [FOR] Economic models simplify; their assumptions matter.
+
+**Count condition:** The discipline, or the financial side.
+
+**Specific transfer boundary:** Economic models are aimed fiction: judged by how their predictions land.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0043 | employ
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To give work to someone and pay them; also to use.
+
+**Example:** The firm employs 200 people; employ a method.
+
+**RRGM bridge:** To employ is to engage for work or put to use.
+
+**Invariant MI [INV]:** To hire, or to use.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Employment.
+
+**Count condition:** Hiring, or using.
+
+**Specific transfer boundary:** Being employed by someone does not make them the owner of the person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0044 | essentially
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Used to emphasise the basic nature of something; basically.
+
+**Example:** Essentially, it's a loan.
+
+**RRGM bridge:** Essentially names the core.
+
+**Invariant MI [INV]:** Fundamentally.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Summary adverb.
+
+**Count condition:** The core of something.
+
+**Specific transfer boundary:** "Essentially" can erase the difference that matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0045 | establishment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of setting up; also an organisation or place of business; also (as "the Establishment") the dominant group in society.
+
+**Example:** The establishment of a school; challenge the Establishment.
+
+**RRGM bridge:** Establishment names founding, a business, or the power that has settled in.
+
+**Invariant MI [INV]:** A founding, an institution, or the ruling elite.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Anti-establishment" movements on every side.
+
+**Count condition:** A founding, a business, or a dominant group.
+
+**Specific transfer boundary:** Being anti-establishment is a stance, not a guarantee of being right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0046 | evolution
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The process by which living things develop and change over generations through natural selection; also gradual development.
+
+**Example:** The theory of evolution; the evolution of language.
+
+**RRGM bridge:** Evolution is change over generations, kept or lost by what survives.
+
+**Invariant MI [INV]:** Descent with modification, or gradual development.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Natural selection, genetic drift, speciation.
+- [FOR] The strongest-supported theory in biology, still aimed fiction in the project's sense: it names its own falsifiers.
+
+**Count condition:** Biological change across generations, or gradual change.
+
+**Specific transfer boundary:** Evolution is not progress toward a goal; it has no direction built in.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

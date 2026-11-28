@@ -1800,3 +1800,116 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0064 | trail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A path through rough country; also a mark or trace left by something; as a verb, to follow, or to lag behind.
+
+**Example:** A hiking trail; a trail of crumbs; trailing by two points.
+
+**RRGM bridge:** A trail is a path, or the traces something leaves behind.
+
+**Invariant MI [INV]:** A path, a trace, or to follow or lag.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Audit trails record who did what.
+
+**Count condition:** A path, a trace, or following.
+
+**Specific transfer boundary:** A trail shows where something went, not why.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0065 | tag
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A label attached to something; also a children's chasing game; as a verb, to label.
+
+**Example:** A price tag; tag a photo.
+
+**RRGM bridge:** A tag is a small label that names.
+
+**Invariant MI [INV]:** A label, or to label.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Tags in data and social media.
+
+**Count condition:** A label, a game, or labelling.
+
+**Specific transfer boundary:** A tag classifies; it can stick unfairly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0066 | tape
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A narrow strip of material used for binding or sticking; also magnetic tape for recording.
+
+**Example:** Sticky tape; a tape recording.
+
+**RRGM bridge:** Tape binds, or records.
+
+**Invariant MI [INV]:** An adhesive strip, or recording medium.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Tape backups.
+
+**Count condition:** Adhesive or recording strip.
+
+**Specific transfer boundary:** "Red tape" means bureaucracy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0067 | trash
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Discarded matter; rubbish; as a verb, to wreck or to criticise severely.
+
+**Example:** Take out the trash; they trashed the room.
+
+**RRGM bridge:** Trash is what's thrown away.
+
+**Invariant MI [INV]:** Waste, or to wreck.
+
+**Active domains:** [ECO], [PEJ]
+
+**Domain entries:**
+
+- [ECO] Waste management.
+- [PEJ] "Trash" used of people ("white trash", "trashy") degrades them by class; the mechanism treats people as waste.
+
+**Count condition:** Waste, wrecking, or harsh criticism.
+
+**Specific transfer boundary:** People are not trash; the slur maps class contempt onto waste.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

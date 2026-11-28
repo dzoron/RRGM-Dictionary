@@ -462,3 +462,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0017 | odd
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unusual or strange; also (of numbers) not divisible by two; also left over.
+
+**Example:** An odd noise; odd numbers; the odd sock.
+
+**RRGM bridge:** Odd names what doesn't pair or fit.
+
+**Invariant MI [INV]:** Strange, uneven, or unpaired.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Odd integers.
+
+**Count condition:** Strangeness, an odd number, or a leftover.
+
+**Specific transfer boundary:** The odd fact can be the most important one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

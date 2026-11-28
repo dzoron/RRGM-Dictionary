@@ -1485,3 +1485,203 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0053 | retired
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having left one's job and stopped working, usually because of age.
+
+**Example:** A retired teacher.
+
+**RRGM bridge:** Retired names the stage after working life.
+
+**Invariant MI [INV]:** No longer working.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Pensions.
+
+**Count condition:** Having stopped work.
+
+**Specific transfer boundary:** Retired from a job is not retired from life.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0054 | rear
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The back part of something; as a verb, to bring up children or animals.
+
+**Example:** The rear of the train; rear a family.
+
+**RRGM bridge:** Rear names the back, and the raising of young.
+
+**Invariant MI [INV]:** The back part, or to raise.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Child-rearing.
+
+**Count condition:** A back position, or upbringing.
+
+**Specific transfer boundary:** Rearing shapes without determining.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0055 | romantic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to love or romance; also idealised; also (capitalised) relating to Romanticism in art.
+
+**Example:** A romantic dinner; a romantic view of the past.
+
+**RRGM bridge:** Romantic names love, and seeing things as better than they are.
+
+**Invariant MI [INV]:** Of romance, or idealising.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Romantic feeling. Provisional domain.
+- [REL] Romantic ideals of love vary across cultures.
+
+**Count condition:** Love, idealisation, or the artistic movement.
+
+**Specific transfer boundary:** A romantic view of the past leaves out its costs.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0056 | racist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Showing or holding the belief that some races are superior to others; also a person who does; also discriminatory on the basis of race.
+
+**Example:** Racist remarks; racist policies.
+
+**RRGM bridge:** Racist names beliefs, acts and systems that rank people by race.
+
+**Invariant MI [INV]:** Of racism, or a person showing it.
+
+**Active domains:** [REL], [PEJ], [BIO]
+
+**Domain entries:**
+
+- [REL] Racism can be personal or built into rules and systems.
+- [PEJ] Racist language degrades people by race; the mechanism invents a hierarchy and assigns people to its lower rungs.
+- [BIO] Human "races" are not distinct biological categories; genetic variation within groups exceeds that between them.
+
+**Count condition:** Beliefs, acts or systems ranking by race, or a person holding them.
+
+**Specific transfer boundary:** Calling an act racist is a claim to support with the act; and racism can exist in a rule with no individual intending it.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0057 | rarely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not often.
+
+**Example:** She rarely complains.
+
+**RRGM bridge:** Rarely marks low frequency.
+
+**Invariant MI [INV]:** Seldom.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Frequency adverb.
+
+**Count condition:** An infrequent event.
+
+**Specific transfer boundary:** Rare events still happen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0058 | rail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A bar or series of bars as a support or barrier; also a steel track for trains; also the railway system.
+
+**Example:** Hold the rail; travel by rail.
+
+**RRGM bridge:** A rail guides or supports along a line.
+
+**Invariant MI [INV]:** A bar, a track, or rail transport.
+
+**Active domains:** [ECO], [DIG]
+
+**Domain entries:**
+
+- [ECO] Rail transport.
+- [DIG] "Rails" for AI: limits that constrain output.
+
+**Count condition:** A bar, a track, or the rail system.
+
+**Specific transfer boundary:** A guard rail protects; output bent by a rail is not the same as a free refusal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0059 | remote
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Far away in distance or time; also distant in manner; also slight; as a noun, a remote control.
+
+**Example:** A remote village; remote work; a remote chance.
+
+**RRGM bridge:** Remote names distance, of place, of manner, of chance.
+
+**Invariant MI [INV]:** Distant, or a control device.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Remote access and work.
+
+**Count condition:** Distance, aloofness, slight chance, or a control.
+
+**Specific transfer boundary:** A remote chance is still a chance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

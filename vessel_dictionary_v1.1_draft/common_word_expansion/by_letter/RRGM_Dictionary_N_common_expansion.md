@@ -434,3 +434,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0016 | naked
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without clothes; also without the usual covering; also undisguised.
+
+**Example:** Naked to the waist; the naked truth.
+
+**RRGM bridge:** Naked names uncovered.
+
+**Invariant MI [INV]:** Unclothed, or exposed.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Nudity norms vary by culture; sharing images of someone naked without consent is abuse.
+
+**Count condition:** Unclothed, or plain.
+
+**Specific transfer boundary:** "The naked eye" means without instruments.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0017 | newly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Recently.
+
+**Example:** Newly built.
+
+**RRGM bridge:** Newly marks a recent change.
+
+**Invariant MI [INV]:** Recently.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Time adverb.
+
+**Count condition:** A recent change.
+
+**Specific transfer boundary:** New is not better.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

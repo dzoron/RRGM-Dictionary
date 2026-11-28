@@ -983,3 +983,171 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0033 | badly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In an unsatisfactory or severe way; also very much.
+
+**Example:** Badly hurt; I badly want to go.
+
+**RRGM bridge:** Badly marks poor quality or high degree.
+
+**Invariant MI [INV]:** Poorly, or greatly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner and degree.
+
+**Count condition:** A poor manner, or a strong degree.
+
+**Specific transfer boundary:** The two senses differ; context decides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0034 | bath
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A container filled with water for washing the body; also the act of washing in one.
+
+**Example:** Take a bath.
+
+**RRGM bridge:** A bath immerses the body in water.
+
+**Invariant MI [INV]:** A tub for bathing, or the act.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Hygiene.
+
+**Count condition:** The tub, or bathing.
+
+**Specific transfer boundary:** "Taking a bath" on an investment means losing money.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0035 | boring
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not interesting; tedious.
+
+**Example:** A boring lecture.
+
+**RRGM bridge:** Boring names attention not held.
+
+**Invariant MI [INV]:** Tedious.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Boredom. Provisional domain.
+
+**Count condition:** Something dull.
+
+**Specific transfer boundary:** Boring to one is absorbing to another; and important things can be boring.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0036 | behalf
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** As "on behalf of": as a representative of, or in the interest of.
+
+**Example:** On behalf of the team.
+
+**RRGM bridge:** On behalf of means speaking or acting for another.
+
+**Invariant MI [INV]:** In the name of, or for the benefit of.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Representation.
+
+**Count condition:** Acting for another.
+
+**Specific transfer boundary:** Speaking on behalf of others should be authorised by them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0037 | boost
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To help or encourage something to increase or improve; as a noun, an increase.
+
+**Example:** A boost to sales.
+
+**RRGM bridge:** A boost lifts something up.
+
+**Invariant MI [INV]:** To raise, or an increase.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Economic stimulus.
+
+**Count condition:** An increase, or the act of raising.
+
+**Specific transfer boundary:** A short boost can hide a longer decline.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0038 | bureau
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An office or department for a specific purpose; also a writing desk.
+
+**Example:** The weather bureau.
+
+**RRGM bridge:** A bureau is an office for a task.
+
+**Invariant MI [INV]:** An agency, or a desk.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Government agencies.
+
+**Count condition:** An office, or a desk.
+
+**Specific transfer boundary:** Bureaucracy can protect fairness or block it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

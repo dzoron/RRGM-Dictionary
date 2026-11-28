@@ -3364,3 +3364,258 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0116 | concrete
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building material made of cement, sand, gravel and water; as an adjective, existing in physical form, or specific.
+
+**Example:** A concrete wall; concrete evidence.
+
+**RRGM bridge:** Concrete is hard building stuff, and the specific as against the vague.
+
+**Invariant MI [INV]:** A building material, or tangible and specific.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] Compression strength.
+- [FOR] Concrete examples test abstract claims.
+
+**Count condition:** The material, or something specific.
+
+**Specific transfer boundary:** A concrete example makes a vague claim testable.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0117 | clock
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An instrument for measuring and showing time.
+
+**Example:** The clock struck noon.
+
+**RRGM bridge:** A clock divides time into countable steps.
+
+**Invariant MI [INV]:** A time-measuring device.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Oscillators; atomic clocks.
+- [DIG] System clocks; a model without a clock cannot know the date.
+
+**Count condition:** A timepiece.
+
+**Specific transfer boundary:** A stopped clock is right twice a day; occasional correctness is not reliability.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0118 | commissioner
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person appointed to a role by a commission; also the head of a government department or a police force.
+
+**Example:** The police commissioner.
+
+**RRGM bridge:** A commissioner holds an appointed charge.
+
+**Invariant MI [INV]:** An appointed official.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Oversight roles.
+
+**Count condition:** An appointed official.
+
+**Specific transfer boundary:** Appointed officials answer to whoever appointed them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0119 | confident
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling sure about something or about one's abilities.
+
+**Example:** She's confident she'll pass.
+
+**RRGM bridge:** Confident is certainty felt.
+
+**Invariant MI [INV]:** Self-assured.
+
+**Active domains:** [COG], [AFF]
+
+**Domain entries:**
+
+- [COG] Confidence and accuracy often diverge.
+- [AFF] Assurance. Provisional domain.
+
+**Count condition:** A state of assurance.
+
+**Specific transfer boundary:** Confidence is not competence; calibrated confidence matches the evidence.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0120 | custom
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A traditional way of behaving; also (plural) duties on imports, or the place where they are collected; as an adjective, made to order.
+
+**Example:** Local customs; go through customs; a custom bike.
+
+**RRGM bridge:** Custom is habit made shared.
+
+**Invariant MI [INV]:** A tradition, import duties, or made-to-order.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Custom is king: each group thinks its own natural.
+
+**Count condition:** A tradition, border control, or made to order.
+
+**Specific transfer boundary:** Another group's custom isn't wrong for being unfamiliar.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0121 | ceremony
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A formal religious or public occasion, usually celebrating an event.
+
+**Example:** A wedding ceremony.
+
+**RRGM bridge:** A ceremony marks an event with ritual.
+
+**Invariant MI [INV]:** A formal ritual occasion.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Rituals bind communities.
+
+**Count condition:** A formal ritual.
+
+**Specific transfer boundary:** Ceremony marks a change; it does not make it real by itself.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0122 | comic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing laughter; as a noun, a comedian, or a magazine of strip cartoons.
+
+**Example:** A comic book; a stand-up comic.
+
+**RRGM bridge:** Comic names the funny, and picture stories.
+
+**Invariant MI [INV]:** Humorous, a comedian, or a comic book.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Sequential art.
+
+**Count condition:** Humour, a comedian, or a comic book.
+
+**Specific transfer boundary:** Comics are a full art form, not only for children.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0123 | colonel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A military officer rank above lieutenant colonel.
+
+**Example:** The colonel inspected the troops.
+
+**RRGM bridge:** A colonel commands a regiment.
+
+**Invariant MI [INV]:** A senior officer rank.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Military hierarchy.
+
+**Count condition:** The rank.
+
+**Specific transfer boundary:** Pronounced "kernel"; spelling and sound diverged long ago.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0124 | cousin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A child of one's uncle or aunt.
+
+**Example:** My cousin lives in Vancouver.
+
+**RRGM bridge:** A cousin shares grandparents.
+
+**Invariant MI [INV]:** A child of a parent's sibling.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Extended family.
+
+**Count condition:** A first or more distant cousin.
+
+**Specific transfer boundary:** Cousin relations carry different weight in different cultures.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

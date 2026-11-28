@@ -978,3 +978,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0035 | happiness
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being happy.
+
+**Example:** Happiness is not the same as pleasure.
+
+**RRGM bridge:** Happiness is a sustained sense that life is going well.
+
+**Invariant MI [INV]:** Wellbeing or contentment.
+
+**Active domains:** [AFF], [COG]
+
+**Domain entries:**
+
+- [AFF] Happiness and pleasure differ. Parity line: whether a given system is happy is [UNK] under the Symmetry Rule. Provisional domain.
+- [COG] Happiness research and its measurement limits.
+
+**Count condition:** A state of wellbeing.
+
+**Specific transfer boundary:** Pursuing happiness directly often misses it; and no one's happiness should be demanded of them.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0036 | horrible
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing horror; very unpleasant.
+
+**Example:** A horrible accident.
+
+**RRGM bridge:** Horrible names what repels.
+
+**Invariant MI [INV]:** Dreadful.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Revulsion. Provisional domain.
+
+**Count condition:** Something very unpleasant.
+
+**Specific transfer boundary:** Strong words report a reaction.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0037 | horror
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An intense feeling of fear, shock or disgust; also a genre of fiction meant to frighten.
+
+**Example:** To my horror; a horror film.
+
+**RRGM bridge:** Horror is fear at its most intense, or stories built to produce it.
+
+**Invariant MI [INV]:** Intense fear or revulsion, or the genre.
+
+**Active domains:** [AFF], [LIN]
+
+**Domain entries:**
+
+- [AFF] Horror. Provisional domain.
+- [LIN] Horror fiction.
+
+**Count condition:** Intense fear, or the genre.
+
+**Specific transfer boundary:** Horror fiction is free fiction; the fear is real, the monster isn't.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0038 | hockey
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A game played on ice (ice hockey) or on a field (field hockey) with sticks and a puck or ball.
+
+**Example:** Hockey night in Canada.
+
+**RRGM bridge:** Hockey is a fast stick-and-puck game, in Canada mostly on ice.
+
+**Invariant MI [INV]:** The ice or field game.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] National identity in Canada.
+
+**Count condition:** The game.
+
+**Specific transfer boundary:** Which hockey depends on the country.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0039 | hire
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To employ someone; also to pay to use something temporarily.
+
+**Example:** Hire a lawyer; hire a car.
+
+**RRGM bridge:** To hire is to pay for work or temporary use.
+
+**Invariant MI [INV]:** To employ, or to rent.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Hiring markets.
+
+**Count condition:** Employment, or rental.
+
+**Specific transfer boundary:** Hiring practices can filter out good candidates by irrelevant signals.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

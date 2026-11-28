@@ -1064,3 +1064,230 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0038 | deeply
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Far down or in; also intensely.
+
+**Example:** Breathe deeply; deeply moved.
+
+**RRGM bridge:** Deeply marks depth, of space or feeling.
+
+**Invariant MI [INV]:** To a great depth or degree.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** Depth or intensity.
+
+**Specific transfer boundary:** Deeply felt is not deeply reasoned.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0039 | desk
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A piece of furniture with a flat surface for writing or working; also a counter or department.
+
+**Example:** The front desk.
+
+**RRGM bridge:** A desk is where work is done.
+
+**Invariant MI [INV]:** A work table, or a service counter.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Office work.
+
+**Count condition:** A work surface or counter.
+
+**Specific transfer boundary:** Desk research is not field research.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0040 | designer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who plans the look or workings of something before it is made.
+
+**Example:** A fashion designer; a game designer.
+
+**RRGM bridge:** A designer shapes things before they exist.
+
+**Invariant MI [INV]:** One who designs.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Design industries.
+- [REL] Designers answer for what their designs make easy.
+
+**Count condition:** A person designing.
+
+**Specific transfer boundary:** Designs shape behaviour; "human error" often points to design.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0041 | diamond
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A precious stone of pure carbon, the hardest naturally occurring substance; also a shape with four equal sides set on a point.
+
+**Example:** A diamond ring.
+
+**RRGM bridge:** A diamond is carbon pressed into brilliance.
+
+**Invariant MI [INV]:** Crystalline carbon, or the rhombus shape.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Hardness and refraction.
+- [ECO] Diamond prices are shaped by marketing and supply control; "conflict diamonds" funded wars.
+
+**Count condition:** The gem, or the shape.
+
+**Specific transfer boundary:** Diamond scarcity has been partly manufactured.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0042 | disappointed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Sad or displeased because something was not as good as hoped.
+
+**Example:** I was disappointed with the result.
+
+**RRGM bridge:** Disappointed is expectation unmet.
+
+**Invariant MI [INV]:** Saddened by unmet hopes.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Disappointment as the gap between hope and outcome. Provisional domain.
+
+**Count condition:** Displeasure at an unmet expectation.
+
+**Specific transfer boundary:** Disappointment measures the hope as well as the outcome.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0043 | deck
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A floor of a ship; also a platform attached to a house; also a pack of playing cards; also a set of presentation slides.
+
+**Example:** On deck; a deck of cards; the slide deck.
+
+**RRGM bridge:** A deck is a flat platform, or a stack of cards.
+
+**Invariant MI [INV]:** A ship floor, a platform, a card pack, or slides.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Pitch decks.
+
+**Count condition:** A floor, a platform, cards, or slides.
+
+**Specific transfer boundary:** "Stacking the deck" means rigging the outcome.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0044 | dramatic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to drama; also sudden and striking.
+
+**Example:** A dramatic change.
+
+**RRGM bridge:** Dramatic marks striking change, or theatre.
+
+**Invariant MI [INV]:** Of drama, or striking.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Theatre.
+
+**Count condition:** Something theatrical or striking.
+
+**Specific transfer boundary:** Calling someone "dramatic" can dismiss real distress.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0045 | dust
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fine dry powder of earth or other matter.
+
+**Example:** Dust on the shelves.
+
+**RRGM bridge:** Dust is matter worn fine.
+
+**Invariant MI [INV]:** Fine particles.
+
+**Active domains:** [PHY], [MYT]
+
+**Domain entries:**
+
+- [PHY] Particulates.
+- [MYT] "Dust to dust."
+
+**Count condition:** Fine powder.
+
+**Specific transfer boundary:** "Let the dust settle" before judging.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

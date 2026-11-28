@@ -3136,3 +3136,287 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0107 | passion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Strong and barely controllable emotion; also intense enthusiasm for something.
+
+**Example:** A passion for music.
+
+**RRGM bridge:** Passion is strong feeling that drives.
+
+**Invariant MI [INV]:** Intense emotion or enthusiasm.
+
+**Active domains:** [AFF], [MYT]
+
+**Domain entries:**
+
+- [AFF] Strong feeling. Provisional domain.
+- [MYT] The Passion of Christ. Faith claims held in their own domain.
+
+**Count condition:** Intense emotion or devotion.
+
+**Specific transfer boundary:** Passion is not evidence; people can be passionately wrong.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0108 | procedure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An established way of doing something; also a medical operation.
+
+**Example:** Follow the procedure; a minor procedure.
+
+**RRGM bridge:** A procedure is steps laid down in order.
+
+**Invariant MI [INV]:** An established method, or an operation.
+
+**Active domains:** [FOR], [BIO]
+
+**Domain entries:**
+
+- [FOR] Procedures make results repeatable.
+- [BIO] Medical procedures.
+
+**Count condition:** A set method, or an operation.
+
+**Specific transfer boundary:** Following procedure is not the same as getting it right; procedures need review.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0109 | producer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or company that makes goods; also a person who oversees a film, play or recording.
+
+**Example:** A coffee producer; a music producer.
+
+**RRGM bridge:** A producer makes, or makes making happen.
+
+**Invariant MI [INV]:** A maker, or a production manager.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Producers and consumers.
+- [BIO] In ecology, plants are producers.
+
+**Count condition:** A maker or overseer.
+
+**Specific transfer boundary:** Producers shape a work behind the scenes; credit is shared.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0110 | pitch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The quality of a sound that makes it high or low; also a sports field; also a sales talk; as a verb, to throw, or to set up a tent.
+
+**Example:** Perfect pitch; a football pitch; a sales pitch.
+
+**RRGM bridge:** Pitch names how high a sound sits, and how one throws or sells.
+
+**Invariant MI [INV]:** Tonal height, a field, a throw, or a sales talk.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Frequency perceived as pitch.
+- [ECO] Pitches to investors.
+
+**Count condition:** Tone, a field, a throw, or a sales talk.
+
+**Specific transfer boundary:** A strong pitch is not a strong product.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0111 | pizza
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A flat round base of dough baked with toppings such as tomato and cheese.
+
+**Example:** Pizza for dinner.
+
+**RRGM bridge:** Pizza is a flatbread that travelled the world.
+
+**Invariant MI [INV]:** The baked dish.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared food.
+
+**Count condition:** The dish.
+
+**Specific transfer boundary:** Regional styles differ widely.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0112 | plain
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not decorated; also simple; also clear; as a noun, a large area of flat land.
+
+**Example:** Plain language; the Great Plains.
+
+**RRGM bridge:** Plain names simple and clear, or flat open land.
+
+**Invariant MI [INV]:** Unadorned, clear, or a flatland.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Plain language helps understanding.
+
+**Count condition:** Simplicity, clarity, or a flat region.
+
+**Specific transfer boundary:** Plain words for a hard thing are better than euphemism.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0113 | participate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To take part.
+
+**Example:** Participate in the discussion.
+
+**RRGM bridge:** To participate is to have a part.
+
+**Invariant MI [INV]:** To take part.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Participation and voice.
+
+**Count condition:** Taking part.
+
+**Specific transfer boundary:** Being invited to participate is not the same as having a say.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0114 | prayer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A request for help or expression of thanks addressed to God or a deity; also an earnest hope.
+
+**Example:** Morning prayers.
+
+**RRGM bridge:** Prayer speaks to what is held sacred.
+
+**Invariant MI [INV]:** Address to the divine, or an earnest wish.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Prayer across traditions. Faith claims held in their own domain.
+
+**Count condition:** A religious address, or a hope.
+
+**Specific transfer boundary:** "Not a prayer" means no chance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0115 | priority
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something regarded as more important than others; also the right to go first.
+
+**Example:** Safety is our priority.
+
+**RRGM bridge:** A priority is what goes first.
+
+**Invariant MI [INV]:** Precedence in importance or order.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Budgets reveal priorities.
+
+**Count condition:** Something ranked first.
+
+**Specific transfer boundary:** Stated priorities and funded priorities can differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0116 | promotion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Advancement to a higher position; also activity that supports or advertises something.
+
+**Example:** She got a promotion; a sales promotion.
+
+**RRGM bridge:** Promotion moves up, or pushes forward.
+
+**Invariant MI [INV]:** Advancement, or publicity.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Marketing.
+
+**Count condition:** A move up, or advertising.
+
+**Specific transfer boundary:** Promotion of a product is not evidence for it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

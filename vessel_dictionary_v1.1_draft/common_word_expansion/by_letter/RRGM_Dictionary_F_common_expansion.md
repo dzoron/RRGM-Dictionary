@@ -1383,3 +1383,61 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0049 | fiction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Literature describing imaginary events and people; also something invented or untrue.
+
+**Example:** Science fiction; that story is pure fiction.
+
+**RRGM bridge:** Fiction is invention; in this project's terms, aimed fiction points at the world and can be checked, while free fiction doesn't.
+
+**Invariant MI [INV]:** Invented narrative, or an untruth.
+
+**Active domains:** [LIN], [FOR], [COG]
+
+**Domain entries:**
+
+- [LIN] Novels and stories.
+- [FOR] Every theory is imagination; aimed fiction is offered to be tested, free fiction is not.
+- [COG] Fiction can carry truths about people without describing real events.
+
+**Count condition:** An invented story, or a falsehood.
+
+**Specific transfer boundary:** Calling a claim fiction is not refuting it; it can be aimed fiction that landed. And a story's vividness is not evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0050 | farmer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who owns or manages a farm.
+
+**Example:** Local farmers.
+
+**RRGM bridge:** A farmer grows what others eat.
+
+**Invariant MI [INV]:** One who farms.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Agriculture.
+
+**Count condition:** A person farming.
+
+**Specific transfer boundary:** Farm work is often invisible to those who eat its results.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

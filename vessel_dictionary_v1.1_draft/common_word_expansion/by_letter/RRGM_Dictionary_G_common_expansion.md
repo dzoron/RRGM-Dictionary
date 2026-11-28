@@ -434,3 +434,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0016 | gym
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A room or building equipped for physical exercise.
+
+**Example:** She goes to the gym.
+
+**RRGM bridge:** A gym is a place for training the body.
+
+**Invariant MI [INV]:** An exercise facility.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Fitness.
+
+**Count condition:** A place for exercise.
+
+**Specific transfer boundary:** Gym culture can tie body shape to worth, which it isn't.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

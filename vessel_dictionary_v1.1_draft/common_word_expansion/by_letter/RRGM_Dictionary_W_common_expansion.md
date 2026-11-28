@@ -689,3 +689,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0025 | wage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A fixed regular payment for work, usually by the hour, day or week; as a verb, to carry on a war or campaign.
+
+**Example:** The minimum wage; wage war.
+
+**RRGM bridge:** A wage is pay for labour; to wage is to carry on.
+
+**Invariant MI [INV]:** Pay for work, or to conduct.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Minimum and living wages.
+
+**Count condition:** Pay, or conducting a campaign.
+
+**Specific transfer boundary:** A minimum wage is not always a living wage.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0026 | whoever
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The person who; any person who.
+
+**Example:** Whoever wins gets a prize.
+
+**RRGM bridge:** Whoever leaves the person open.
+
+**Invariant MI [INV]:** Any person who.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Free relative.
+
+**Count condition:** An unspecified person.
+
+**Specific transfer boundary:** "Whoever did this" assumes someone did.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

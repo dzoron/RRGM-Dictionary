@@ -715,3 +715,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0026 | legend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A traditional story sometimes regarded as historical but not verified; also a very famous person; also a key to a map.
+
+**Example:** The legend of King Arthur; a football legend; the map legend.
+
+**RRGM bridge:** A legend is a told story, a famous name, or the key that explains symbols.
+
+**Invariant MI [INV]:** A traditional tale, a celebrated figure, or a map key.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Legends blend history and invention.
+
+**Count condition:** A traditional story, a famous person, or a key.
+
+**Specific transfer boundary:** Test the legend against the record; legends outgrow their sources.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0027 | lieutenant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A junior military or police officer; also a deputy acting for a superior.
+
+**Example:** A lieutenant in the navy.
+
+**RRGM bridge:** A lieutenant holds a place for someone above.
+
+**Invariant MI [INV]:** A junior officer or deputy.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Rank and delegated authority.
+
+**Count condition:** An officer rank or deputy.
+
+**Specific transfer boundary:** Delegated authority is limited.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0028 | lately
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Recently; not long ago.
+
+**Example:** I've been busy lately.
+
+**RRGM bridge:** Lately marks the recent past.
+
+**Invariant MI [INV]:** Recently.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Time adverb.
+
+**Count condition:** The recent period.
+
+**Specific transfer boundary:** In a record, "lately" means near the time of writing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

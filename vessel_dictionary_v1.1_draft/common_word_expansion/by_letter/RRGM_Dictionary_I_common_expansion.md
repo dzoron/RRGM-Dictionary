@@ -892,3 +892,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0032 | illness
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A disease or period of sickness affecting the body or mind.
+
+**Example:** A long illness.
+
+**RRGM bridge:** Illness is the body or mind out of health.
+
+**Invariant MI [INV]:** A state of disease.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Acute and chronic illness.
+- [REL] Illness is not a moral failing.
+
+**Count condition:** A period or state of sickness.
+
+**Specific transfer boundary:** A person is more than their illness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0033 | inspiration
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The process of being mentally stimulated to do or feel something creative; also a person or thing that inspires.
+
+**Example:** She drew inspiration from nature.
+
+**RRGM bridge:** Inspiration is creative breath taken in.
+
+**Invariant MI [INV]:** Creative stimulus, or its source.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Ideas from influence.
+
+**Count condition:** A stimulus, or its source.
+
+**Specific transfer boundary:** Inspiration is not imitation; credit the source.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -234,3 +234,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0009 | uncle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The brother of one's father or mother, or the husband of one's aunt.
+
+**Example:** My uncle lives in Halifax.
+
+**RRGM bridge:** An uncle is a parent's brother, named by relation.
+
+**Invariant MI [INV]:** A parent's brother or an aunt's husband.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Family role; expectations vary by culture.
+
+**Count condition:** An uncle by blood or marriage.
+
+**Specific transfer boundary:** Kin terms carry different duties in different cultures.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0010 | unusual
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not common or ordinary.
+
+**Example:** An unusual request.
+
+**RRGM bridge:** Unusual marks what departs from the common.
+
+**Invariant MI [INV]:** Uncommon.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Unusual results deserve a second look, not dismissal.
+
+**Count condition:** Something uncommon.
+
+**Specific transfer boundary:** Unusual is not wrong; the odd fact can be the important one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0011 | ugly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unpleasant or repulsive in appearance; also hostile or threatening.
+
+**Example:** An ugly building; the situation turned ugly.
+
+**RRGM bridge:** Ugly names what repels the eye, or a turn toward hostility.
+
+**Invariant MI [INV]:** Unattractive, or threatening.
+
+**Active domains:** [PEJ]
+
+**Domain entries:**
+
+- [PEJ] Calling people ugly attacks their worth through appearance; the mechanism ranks bodies.
+
+**Count condition:** Unattractiveness, or hostility.
+
+**Specific transfer boundary:** Beauty standards vary and change; appearance is not worth.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

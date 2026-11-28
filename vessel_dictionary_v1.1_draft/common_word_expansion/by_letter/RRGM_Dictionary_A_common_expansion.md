@@ -1091,3 +1091,116 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0039 | arrival
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of arriving; also a person or thing that has arrived.
+
+**Example:** The arrival of spring; new arrivals.
+
+**RRGM bridge:** Arrival is reaching a place, or a new presence.
+
+**Invariant MI [INV]:** The act of coming to a place, or one who came.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Newcomers.
+
+**Count condition:** An arriving, or a newcomer.
+
+**Specific transfer boundary:** Arrival is the start of being somewhere, not knowing it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0040 | assault
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A physical attack on someone; also (in law) an act or threat causing fear of harm; also a military attack.
+
+**Example:** He was charged with assault.
+
+**RRGM bridge:** Assault is an attack on a person.
+
+**Invariant MI [INV]:** A violent attack, or the threat of one.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Assault laws protect bodily safety; sexual assault is assault without consent.
+- [FOR] Legal definitions vary by jurisdiction.
+
+**Count condition:** An attack or threatened attack.
+
+**Specific transfer boundary:** The person attacked is not to blame for being attacked.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0041 | afterwards
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At a later time.
+
+**Example:** We'll eat afterwards.
+
+**RRGM bridge:** Afterwards places something after.
+
+**Invariant MI [INV]:** Later.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Time adverb.
+
+**Count condition:** A later time.
+
+**Specific transfer boundary:** "After this, therefore because of this" is a fallacy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0042 | alright
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Informal spelling of "all right": satisfactory, safe, or acceptable.
+
+**Example:** Are you alright?
+
+**RRGM bridge:** Alright marks okay.
+
+**Invariant MI [INV]:** Acceptable or well.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Some style guides prefer "all right".
+
+**Count condition:** A state of being okay.
+
+**Specific transfer boundary:** "I'm alright" may not be the whole story.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

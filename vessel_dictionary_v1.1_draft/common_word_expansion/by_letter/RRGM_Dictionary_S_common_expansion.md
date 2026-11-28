@@ -4793,3 +4793,287 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0168 | sand
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Loose granular material from worn-down rock, found on beaches and in deserts.
+
+**Example:** Sand between my toes.
+
+**RRGM bridge:** Sand is rock ground fine by time.
+
+**Invariant MI [INV]:** Granular rock material.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Silica grains.
+- [ECO] Sand is a major construction resource, becoming scarce.
+
+**Count condition:** Granular material.
+
+**Specific transfer boundary:** "Built on sand" means without firm foundation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0169 | savings
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Money that has been saved.
+
+**Example:** She used her savings.
+
+**RRGM bridge:** Savings are money set aside for later.
+
+**Invariant MI [INV]:** Accumulated saved money.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Savings rates.
+
+**Count condition:** Money held back for later.
+
+**Specific transfer boundary:** Not everyone can save; savings advice assumes a surplus.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0170 | settled
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fixed and unlikely to change; also resolved; also having made a home somewhere.
+
+**Example:** A settled question; they settled in Ottawa.
+
+**RRGM bridge:** Settled names what has come to rest.
+
+**Invariant MI [INV]:** Stable, resolved, or established in a place.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Settled science" still takes new evidence.
+
+**Count condition:** Stability, resolution, or residence.
+
+**Specific transfer boundary:** A settled question can be reopened by new evidence; settled is not closed forever.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0171 | shadow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A dark area produced when a body blocks light; also a slight trace; as a verb, to follow secretly.
+
+**Example:** In the shadow of the tree; shadow a colleague.
+
+**RRGM bridge:** A shadow is the shape of what blocks the light.
+
+**Invariant MI [INV]:** An area shielded from light, or to follow.
+
+**Active domains:** [PHY], [MYT]
+
+**Domain entries:**
+
+- [PHY] Light blocked.
+- [MYT] The shadow as hidden self in some traditions.
+
+**Count condition:** A shade, a trace, or following.
+
+**Specific transfer boundary:** In Plato's cave, shadows are mistaken for the things that cast them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0172 | strategic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to long-term plans and interests.
+
+**Example:** A strategic decision.
+
+**RRGM bridge:** Strategic marks the long view.
+
+**Invariant MI [INV]:** Of strategy.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Strategic planning.
+
+**Count condition:** Something serving long-term aims.
+
+**Specific transfer boundary:** "Strategic" can make a short-term move sound planned.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0173 | swimming
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The sport or activity of moving through water using one's limbs.
+
+**Example:** Swimming lessons.
+
+**RRGM bridge:** Swimming moves the body through water.
+
+**Invariant MI [INV]:** The act of swimming.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Exercise and safety.
+
+**Count condition:** The activity.
+
+**Specific transfer boundary:** Swimming ability is a safety skill not everyone has had the chance to learn.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0174 | sexy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Sexually attractive or exciting; informally, exciting or appealing.
+
+**Example:** A sexy outfit; not a sexy topic.
+
+**RRGM bridge:** Sexy names sexual appeal, and by extension appeal in general.
+
+**Invariant MI [INV]:** Sexually attractive, or appealing.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sexualising people who haven't invited it is objectifying.
+
+**Count condition:** Sexual appeal, or general appeal.
+
+**Specific transfer boundary:** Unsexy topics can be the important ones.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0175 | soil
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The upper layer of earth in which plants grow; also the territory of a nation; as a verb, to make dirty.
+
+**Example:** Rich soil; on foreign soil.
+
+**RRGM bridge:** Soil is living earth that feeds plants.
+
+**Invariant MI [INV]:** Topsoil, territory, or to dirty.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Soil ecosystems.
+- [ECO] Soil degradation.
+
+**Count condition:** Earth, territory, or soiling.
+
+**Specific transfer boundary:** Soil takes centuries to form and years to lose.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0176 | stomach
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The internal organ in which food is digested; also the belly; as a verb, to tolerate.
+
+**Example:** A stomach ache; I can't stomach it.
+
+**RRGM bridge:** The stomach digests, and "stomaching" something is enduring it.
+
+**Invariant MI [INV]:** The digestive organ, or to tolerate.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Digestion.
+
+**Count condition:** The organ, or toleration.
+
+**Specific transfer boundary:** Gut feelings are signals, not proof.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0177 | suck
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To draw into the mouth by pulling in the lips; informally, to be very bad.
+
+**Example:** Suck through a straw; that movie sucks.
+
+**RRGM bridge:** To suck is to draw in, or (slang) to be bad.
+
+**Invariant MI [INV]:** To draw in by suction, or (slang) to be poor.
+
+**Active domains:** [PHY], [LIN]
+
+**Domain entries:**
+
+- [PHY] Suction.
+- [LIN] Slang sense once considered vulgar, now widespread.
+
+**Count condition:** Drawing in, or (slang) badness.
+
+**Specific transfer boundary:** Slang register; context decides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

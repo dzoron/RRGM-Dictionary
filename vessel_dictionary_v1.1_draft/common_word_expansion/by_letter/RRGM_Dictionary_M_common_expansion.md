@@ -1587,3 +1587,144 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0054 | mini
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very small of its kind; as a noun, a miniskirt or a small car.
+
+**Example:** A mini fridge.
+
+**RRGM bridge:** Mini names the small version.
+
+**Invariant MI [INV]:** Small.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Prefix and adjective.
+
+**Count condition:** A small version.
+
+**Specific transfer boundary:** Mini by name may not be mini by price.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0055 | mood
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A temporary state of mind or feeling; also an atmosphere; in grammar, a verb form (indicative, subjunctive).
+
+**Example:** In a good mood; the mood of the meeting.
+
+**RRGM bridge:** Mood is the tone a mind or a room holds for a while.
+
+**Invariant MI [INV]:** A temporary emotional state, or grammatical mood.
+
+**Active domains:** [AFF], [LIN]
+
+**Domain entries:**
+
+- [AFF] Mood as background feeling. Provisional domain.
+- [LIN] Grammatical moods.
+
+**Count condition:** An emotional tone, an atmosphere, or a verb form.
+
+**Specific transfer boundary:** Mood colours judgement; decide important things in a steady one.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0056 | muscle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A body tissue that can contract to produce movement; also strength or power.
+
+**Example:** A pulled muscle; political muscle.
+
+**RRGM bridge:** Muscle is the body's engine, and power in general.
+
+**Invariant MI [INV]:** Contractile tissue, or force.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Skeletal, smooth and cardiac muscle.
+
+**Count condition:** The tissue, or strength.
+
+**Specific transfer boundary:** "Muscling in" means using force to gain a place.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0057 | memorial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something such as a statue or event that honours a person or event.
+
+**Example:** A war memorial.
+
+**RRGM bridge:** A memorial keeps a memory in public.
+
+**Invariant MI [INV]:** A commemorative object or event.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared remembrance.
+
+**Count condition:** A commemoration.
+
+**Specific transfer boundary:** What a society memorialises shows what it chooses to remember.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0058 | minority
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The smaller number or part; also a group differing in race, religion, language or other ways from the majority in a society.
+
+**Example:** A minority of voters; minority rights.
+
+**RRGM bridge:** A minority is the smaller share, and a group outnumbered.
+
+**Invariant MI [INV]:** The lesser part, or a non-dominant group.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Minority rights limit what majorities may decide.
+
+**Count condition:** A smaller share, or a non-dominant group.
+
+**Specific transfer boundary:** Majority rule decides what happens, not what is just; minority rights are part of democracy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
