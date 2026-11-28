@@ -2008,3 +2008,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0071 | frequent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Happening often; as a verb (stress on second syllable), to visit a place often.
+
+**Example:** Frequent flights; he frequents the café.
+
+**RRGM bridge:** Frequent means often.
+
+**Invariant MI [INV]:** Common, or to visit often.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Frequency is a count; give it when you can.
+
+**Count condition:** Often, or to visit regularly.
+
+**Specific transfer boundary:** Frequent mention is not frequent occurrence; what gets talked about is not always what happens.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0072 | federation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A group of states or organizations united under a central government or body while keeping some independence.
+
+**Example:** Canada is a federation.
+
+**RRGM bridge:** A federation unites while dividing powers.
+
+**Invariant MI [INV]:** A union of self-governing parts.
+
+**Active domains:** [REL], [DIG]
+
+**Domain entries:**
+
+- [REL] Federal and provincial or state powers.
+- [DIG] Federated systems share data without full central control.
+
+**Count condition:** A union of partly independent parts.
+
+**Specific transfer boundary:** In a federation, who holds which power is always being negotiated.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0073 | fiscal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to government money, taxes and spending; also to financial matters generally.
+
+**Example:** The fiscal year; fiscal policy.
+
+**RRGM bridge:** Fiscal means of public money.
+
+**Invariant MI [INV]:** Of public finance.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Taxes and budgets.
+
+**Count condition:** Of public finance.
+
+**Specific transfer boundary:** "Fiscally responsible" can mean saving or investing; ask which.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0074 | formerly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In the past; previously.
+
+**Example:** Formerly known as.
+
+**RRGM bridge:** Formerly means before.
+
+**Invariant MI [INV]:** Previously.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Marks a change.
+
+**Count condition:** Previously.
+
+**Specific transfer boundary:** What something was formerly helps explain what it is now.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0075 | functional
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Working, or able to work; also designed to be practical.
+
+**Example:** A functional kitchen.
+
+**RRGM bridge:** Functional means working.
+
+**Invariant MI [INV]:** Working, or practical.
+
+**Active domains:** [DIG], [COG]
+
+**Domain entries:**
+
+- [DIG] Functional programming.
+- [COG] Functionalism: mental states defined by what they do; one side of the machine-mind debate.
+
+**Count condition:** Working, or practical.
+
+**Specific transfer boundary:** Functional does not mean pretty; it means it does the job.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

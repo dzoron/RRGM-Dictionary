@@ -576,3 +576,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0021 | nevertheless
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In spite of that; however.
+
+**Example:** It was risky; nevertheless, they went.
+
+**RRGM bridge:** Nevertheless means even so.
+
+**Invariant MI [INV]:** However.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Signals a conclusion that holds despite an objection.
+
+**Count condition:** Even so.
+
+**Specific transfer boundary:** "Nevertheless" should follow a real objection, honestly weighed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0022 | naval
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a navy or warships.
+
+**Example:** A naval base.
+
+**RRGM bridge:** Naval means of the navy.
+
+**Invariant MI [INV]:** Of a navy.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Not "navel" (belly button).
+
+**Count condition:** Of a navy.
+
+**Specific transfer boundary:** Same sound, different spelling, different meaning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0023 | noble
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Belonging to a high social rank by birth; also having fine moral qualities.
+
+**Example:** A noble family; a noble cause.
+
+**RRGM bridge:** Noble means of high rank, or of high character.
+
+**Invariant MI [INV]:** Aristocratic, or honorable.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Noble gases rarely react.
+- [REL] Nobility by birth versus by conduct.
+
+**Count condition:** High-born, or honorable.
+
+**Specific transfer boundary:** Nobility of conduct can be earned; nobility of birth only inherited.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

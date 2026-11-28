@@ -2094,3 +2094,174 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0072 | margin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The edge or border of something; also the blank space around text; also an amount by which one thing exceeds another; also profit.
+
+**Example:** Notes in the margin; won by a narrow margin; profit margins.
+
+**RRGM bridge:** A margin is an edge, a gap, or a difference.
+
+**Invariant MI [INV]:** An edge, a difference, or a profit share.
+
+**Active domains:** [ECO], [FOR], [REL]
+
+**Domain entries:**
+
+- [ECO] Profit margins.
+- [FOR] Margin of error: the range a measurement could really be in.
+- [REL] "Marginalized" people are pushed to society's edges.
+
+**Count condition:** An edge, a difference, or profit.
+
+**Specific transfer boundary:** A lead smaller than the margin of error is not a lead.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0073 | moderate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Average in amount or degree; not extreme; as a verb, to make less extreme, or to oversee a discussion.
+
+**Example:** Moderate exercise; a moderate politician; moderate a forum.
+
+**RRGM bridge:** Moderate means middle, not extreme.
+
+**Invariant MI [INV]:** Medium, or to temper or oversee.
+
+**Active domains:** [REL], [DIG]
+
+**Domain entries:**
+
+- [REL] Political moderates seek middle ground; critics on each side call it weakness or compromise.
+- [DIG] Content moderation decides what stays online.
+
+**Count condition:** Medium, or to temper or oversee.
+
+**Specific transfer boundary:** The middle of two positions is not automatically the right one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0074 | mainstream
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The ideas, attitudes or activities shared by most people; as an adjective, widely accepted.
+
+**Example:** Mainstream media.
+
+**RRGM bridge:** Mainstream is the common current.
+
+**Invariant MI [INV]:** The majority view.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Mainstream and fringe shift over time.
+
+**Count condition:** The prevailing view.
+
+**Specific transfer boundary:** Mainstream is not always right and fringe is not always wrong; check each claim.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0075 | menu
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A list of dishes available in a restaurant; also a list of options on a computer screen.
+
+**Example:** The dinner menu; the settings menu.
+
+**RRGM bridge:** A menu lists choices.
+
+**Invariant MI [INV]:** A list of options.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Interface menus.
+
+**Count condition:** A list of choices.
+
+**Specific transfer boundary:** A menu frames choice; options not on it are still possible.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0076 | mama
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An informal or child's word for mother.
+
+**Example:** Mama's cooking.
+
+**RRGM bridge:** Mama is a child's word for mother.
+
+**Invariant MI [INV]:** Informal: mother.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Similar words for mother appear in many languages, from a baby's first sounds.
+
+**Count condition:** Mother, informally.
+
+**Specific transfer boundary:** Some of the oldest words are among the first a child says.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0077 | municipal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a town or city or its government.
+
+**Example:** Municipal elections.
+
+**RRGM bridge:** Municipal means of a city.
+
+**Invariant MI [INV]:** Of local government.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Local government.
+
+**Count condition:** Of a city.
+
+**Specific transfer boundary:** Municipal decisions often touch daily life more than national ones.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

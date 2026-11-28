@@ -1461,3 +1461,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0052 | intervention
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of stepping in to change what is happening; also a planned treatment or action.
+
+**Example:** Military intervention; a medical intervention.
+
+**RRGM bridge:** Intervention is stepping in.
+
+**Invariant MI [INV]:** Interference, or treatment.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Interventions by family or friends to confront a problem.
+- [FOR] Interventions should be tested against doing nothing.
+
+**Count condition:** Stepping in.
+
+**Specific transfer boundary:** Every intervention has side effects; weigh them against the harm prevented.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0053 | inspector
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An official who checks that rules are followed; also a police rank.
+
+**Example:** A building inspector.
+
+**RRGM bridge:** An inspector checks.
+
+**Invariant MI [INV]:** An official examiner.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Inspections catch faults before harm.
+
+**Count condition:** An official examiner.
+
+**Specific transfer boundary:** An inspection checks what is looked at; ask what was not inspected.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

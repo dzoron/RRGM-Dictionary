@@ -1950,3 +1950,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0069 | designate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To officially choose or name for a purpose; as an adjective, appointed but not yet in office.
+
+**Example:** Designated driver.
+
+**RRGM bridge:** To designate is to assign.
+
+**Invariant MI [INV]:** To appoint.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Designations carry legal effect.
+
+**Count condition:** To assign.
+
+**Specific transfer boundary:** A designated role makes responsibility clear.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0070 | destination
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The place someone or something is going to.
+
+**Example:** A travel destination.
+
+**RRGM bridge:** A destination is where one is headed.
+
+**Invariant MI [INV]:** An end point.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Journeys and goals.
+
+**Count condition:** An end point.
+
+**Specific transfer boundary:** The destination is not always the point; the route can teach.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0071 | dirt
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Loose earth or soil; also any unclean matter; also scandalous information.
+
+**Example:** Dirt road; dig up dirt on someone.
+
+**RRGM bridge:** Dirt is soil, or grime, or scandal.
+
+**Invariant MI [INV]:** Soil, filth, or scandal.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Soil life.
+- [REL] "Dirt" as gossip used to harm.
+
+**Count condition:** Soil, filth, or scandal.
+
+**Specific transfer boundary:** "Dirt cheap": very cheap.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0072 | diverse
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Showing a great deal of variety; including people of many backgrounds.
+
+**Example:** A diverse team; diverse interests.
+
+**RRGM bridge:** Diverse means varied.
+
+**Invariant MI [INV]:** Varied.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Diverse ecosystems are often more resilient.
+- [REL] Diversity in groups; debated in policy, valued in many contexts.
+
+**Count condition:** Varied.
+
+**Specific transfer boundary:** Diversity of views helps catch errors that a uniform group misses.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0073 | divine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Of or from God or a god; also excellent; as a verb, to discover by intuition or magic.
+
+**Example:** Divine will; the cake was divine.
+
+**RRGM bridge:** Divine means godly, or wonderful.
+
+**Invariant MI [INV]:** Godly, or delightful.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Divinity in many traditions. Faith claims are held in their own domain.
+
+**Count condition:** Godly, or wonderful.
+
+**Specific transfer boundary:** "Divine" as praise for food carries no belief claim.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

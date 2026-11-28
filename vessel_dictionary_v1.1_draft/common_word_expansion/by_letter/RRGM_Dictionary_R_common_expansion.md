@@ -2654,3 +2654,203 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0094 | refugee
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person forced to leave their country to escape war, persecution or disaster.
+
+**Example:** Refugee camps.
+
+**RRGM bridge:** A refugee flees for safety.
+
+**Invariant MI [INV]:** One who flees danger across borders.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Refugees have legal protections under international law.
+- [REL] How many to take in and how is debated; the right to seek safety is widely recognized.
+
+**Count condition:** One fleeing danger.
+
+**Specific transfer boundary:** A refugee is defined by what they fled, not where they came from.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0095 | rip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To tear quickly and forcefully; also to copy audio or video from a disc; RIP: rest in peace.
+
+**Example:** Rip the paper; rip a CD.
+
+**RRGM bridge:** To rip is to tear.
+
+**Invariant MI [INV]:** To tear, or to copy.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Ripping media.
+
+**Count condition:** To tear, or to copy.
+
+**Specific transfer boundary:** "Rip-off": a cheat or a copy; both take without fair return.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0096 | racism
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Prejudice, discrimination or hostility against people based on their race; also systems that disadvantage some racial groups.
+
+**Example:** Fighting racism.
+
+**RRGM bridge:** Racism treats people as lesser because of race.
+
+**Invariant MI [INV]:** Race-based prejudice or discrimination.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] Individual acts and systemic patterns both count.
+- [BIO] Human races are not distinct biological categories; racism invents a hierarchy.
+
+**Count condition:** Race-based prejudice.
+
+**Specific transfer boundary:** Racism can work through rules and habits even when no one in them means harm; measure outcomes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0097 | rating
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A measure of how good, popular or important something is; also a classification.
+
+**Example:** A five-star rating; TV ratings.
+
+**RRGM bridge:** A rating scores.
+
+**Invariant MI [INV]:** A score or grade.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Online ratings can be gamed.
+
+**Count condition:** A score.
+
+**Specific transfer boundary:** A rating summarizes many judgments into one number; it loses why.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0098 | rude
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Impolite or offensive; also rough or basic; also vulgar.
+
+**Example:** A rude remark; a rude awakening.
+
+**RRGM bridge:** Rude means impolite.
+
+**Invariant MI [INV]:** Impolite, or crude.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Rudeness rules vary by culture.
+
+**Count condition:** Impolite, or rough.
+
+**Specific transfer boundary:** Directness is not rudeness; what counts as rude depends on the culture.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0099 | relate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To show or make a connection between things; also to feel sympathy with or understand; also to tell.
+
+**Example:** How does this relate?; I can relate; she related the story.
+
+**RRGM bridge:** To relate is to connect, or to identify with.
+
+**Invariant MI [INV]:** To connect, to empathize, or to recount.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Relating builds connection.
+
+**Count condition:** To connect, empathize, or tell.
+
+**Specific transfer boundary:** "I can relate" claims shared experience; it may be close but not the same.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0100 | robot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A machine that can carry out tasks automatically, often programmed by a computer; also a person who acts mechanically.
+
+**Example:** Factory robots.
+
+**RRGM bridge:** A robot is a machine that acts.
+
+**Invariant MI [INV]:** An automated machine.
+
+**Active domains:** [DIG], [MYT], [REL]
+
+**Domain entries:**
+
+- [DIG] Robotics: sensing, planning and acting.
+- [MYT] From Čapek's play R.U.R. (1920), from the Czech for forced labor.
+- [REL] "Robotic" is used to call a person or a system mechanical and empty; whether any given system has inner experience is contested.
+
+**Count condition:** An automated machine.
+
+**Specific transfer boundary:** The word was born from forced labor; the name carries that history.
+
+**Epistemic status:** [DEF]; [REL] contested
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

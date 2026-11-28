@@ -1740,3 +1740,200 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0062 | earnings
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Money earned from work; also a company's profit over a period.
+
+**Example:** Quarterly earnings.
+
+**RRGM bridge:** Earnings are money earned.
+
+**Invariant MI [INV]:** Income or profit.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Earnings reports move stock prices.
+
+**Count condition:** Income or profit.
+
+**Specific transfer boundary:** Earnings can be shaped by accounting choices; read how they were counted.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0063 | exam
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A formal test of knowledge or ability; also a medical examination.
+
+**Example:** Final exams; an eye exam.
+
+**RRGM bridge:** An exam tests.
+
+**Invariant MI [INV]:** A test.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Testing as learning.
+
+**Count condition:** A test.
+
+**Specific transfer boundary:** An exam measures what it asks; it misses what it does not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0064 | emperor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The ruler of an empire.
+
+**Example:** The Roman emperor.
+
+**RRGM bridge:** An emperor rules an empire.
+
+**Invariant MI [INV]:** An imperial ruler.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Supreme rule.
+
+**Count condition:** An empire's ruler.
+
+**Specific transfer boundary:** "The emperor's new clothes": everyone agrees with what no one can see until someone speaks.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0065 | employer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or organization that pays people to work for them.
+
+**Example:** A large employer.
+
+**RRGM bridge:** An employer hires.
+
+**Invariant MI [INV]:** One who employs.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Employment relationships.
+
+**Count condition:** One who hires.
+
+**Specific transfer boundary:** The power between employer and employee is rarely equal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0066 | enormous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very large in size, amount or degree.
+
+**Example:** An enormous house.
+
+**RRGM bridge:** Enormous means huge.
+
+**Invariant MI [INV]:** Huge.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** Huge.
+
+**Specific transfer boundary:** Enormous compared to what?
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0067 | exclusively
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Only; to the exclusion of others.
+
+**Example:** Available exclusively online.
+
+**RRGM bridge:** Exclusively means only.
+
+**Invariant MI [INV]:** Solely.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Exclusive deals.
+
+**Count condition:** Only.
+
+**Specific transfer boundary:** "Exclusively" is a strong claim; one counterexample breaks it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0068 | export
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To send goods to another country for sale; also to save data in another format.
+
+**Example:** Canada exports lumber; export as PDF.
+
+**RRGM bridge:** To export is to send out.
+
+**Invariant MI [INV]:** To ship abroad, or to save out.
+
+**Active domains:** [ECO], [DIG]
+
+**Domain entries:**
+
+- [ECO] Trade balance.
+- [DIG] Data export.
+
+**Count condition:** To ship out, or to save out.
+
+**Specific transfer boundary:** Being able to export your data is part of owning it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

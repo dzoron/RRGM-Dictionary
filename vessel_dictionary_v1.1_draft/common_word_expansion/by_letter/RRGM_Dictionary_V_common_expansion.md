@@ -401,3 +401,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0015 | venture
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A risky or daring project, especially a business; as a verb, to dare to go or to say.
+
+**Example:** A new business venture; venture an opinion.
+
+**RRGM bridge:** A venture is a risky undertaking.
+
+**Invariant MI [INV]:** A risky project, or to dare.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Venture capital funds young companies.
+
+**Count condition:** A risky project, or to dare.
+
+**Specific transfer boundary:** "Nothing ventured, nothing gained."
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0016 | virtually
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Nearly; almost; also through computer technology.
+
+**Example:** Virtually impossible; meet virtually.
+
+**RRGM bridge:** Virtually means nearly, or online.
+
+**Invariant MI [INV]:** Almost, or online.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Two senses easily confused.
+
+**Count condition:** Nearly, or online.
+
+**Specific transfer boundary:** "Virtually impossible" is not impossible.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0017 | venue
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The place where an event happens.
+
+**Example:** A concert venue.
+
+**RRGM bridge:** A venue hosts events.
+
+**Invariant MI [INV]:** An event location.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Legal venue: where a case is heard.
+
+**Count condition:** An event place.
+
+**Specific transfer boundary:** The venue shapes the event; a room changes a talk.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -773,3 +773,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0028 | garage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building for keeping a car; also a place where cars are repaired; also a style of rock or dance music.
+
+**Example:** Park in the garage; a garage sale.
+
+**RRGM bridge:** A garage houses or fixes cars.
+
+**Invariant MI [INV]:** A car shelter, or a repair shop.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Garage startups.
+
+**Count condition:** A car shelter or repair shop.
+
+**Specific transfer boundary:** Many inventions started in garages; most garages hold cars.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0029 | guideline
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A general rule or piece of advice about how to do something.
+
+**Example:** Safety guidelines.
+
+**RRGM bridge:** A guideline guides.
+
+**Invariant MI [INV]:** Advice, a recommended rule.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Guidelines differ from laws; they leave room for judgment.
+
+**Count condition:** A recommended practice.
+
+**Specific transfer boundary:** A guideline followed without judgment can fail its own purpose.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0030 | grandfather
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The father of one's father or mother.
+
+**Example:** My grandfather taught me to fish.
+
+**RRGM bridge:** A grandfather is a parent's father.
+
+**Invariant MI [INV]:** A parent's father.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Family elders.
+- [FOR] "Grandfather clause": old cases exempt from a new rule; the term began as a way to keep Black Americans from voting.
+
+**Count condition:** A parent's father.
+
+**Specific transfer boundary:** A neutral-sounding term can carry an unjust origin.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

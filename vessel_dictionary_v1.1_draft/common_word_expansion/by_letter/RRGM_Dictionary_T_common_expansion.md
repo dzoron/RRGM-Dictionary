@@ -2514,3 +2514,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0089 | tune
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A melody; as a verb, to adjust an instrument or machine to work well.
+
+**Example:** Hum a tune; tune the guitar; fine-tune the model.
+
+**RRGM bridge:** A tune is a melody; to tune is to adjust.
+
+**Invariant MI [INV]:** A melody, or to adjust.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Fine-tuning adjusts a trained model.
+- [REL] "In tune with" someone: in agreement.
+
+**Count condition:** A melody, or to adjust.
+
+**Specific transfer boundary:** Fine-tuning changes behavior; what it changes inside is often unclear.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0090 | terror
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extreme fear; also violence used to cause fear for political ends.
+
+**Example:** In terror; a reign of terror.
+
+**RRGM bridge:** Terror is extreme fear, or violence meant to cause it.
+
+**Invariant MI [INV]:** Dread, or terrorism.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Extreme fear. Provisional domain.
+- [REL] Terror as a political tool by states and groups.
+
+**Count condition:** Dread, or political violence.
+
+**Specific transfer boundary:** Fear spread is part of what terror aims at; refusing panic resists it.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0091 | tribute
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something said or done to show respect or admiration; historically, payment made by one state to a more powerful one.
+
+**Example:** A tribute to her work; a tribute band.
+
+**RRGM bridge:** A tribute honors.
+
+**Invariant MI [INV]:** An honor, or a forced payment.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Tributes.
+
+**Count condition:** An honor, or a payment.
+
+**Specific transfer boundary:** A tribute band copies a sound; credit stays with the original.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1319,3 +1319,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0047 | hilarious
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely funny.
+
+**Example:** A hilarious story.
+
+**RRGM bridge:** Hilarious means very funny.
+
+**Invariant MI [INV]:** Very funny.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Laughter and delight. Provisional domain.
+
+**Count condition:** Very funny.
+
+**Specific transfer boundary:** What is hilarious to one is cruel to another; humor depends on who is the target.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0048 | homeless
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without a home.
+
+**Example:** Homeless shelters; people experiencing homelessness.
+
+**RRGM bridge:** Homeless means without a home.
+
+**Invariant MI [INV]:** Without housing.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Causes include housing costs, job loss, illness and family breakdown.
+- [REL] Many now say "people experiencing homelessness" to stress it is a situation, not an identity.
+
+**Count condition:** Without a home.
+
+**Specific transfer boundary:** Homelessness is something that happens to people; it can happen to many more than expect it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

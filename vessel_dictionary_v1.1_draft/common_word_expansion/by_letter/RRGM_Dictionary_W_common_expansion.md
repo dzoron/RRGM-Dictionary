@@ -916,3 +916,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0033 | weed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A wild plant growing where it is not wanted; informally, cannabis; as a verb, to remove weeds, or to remove unwanted things.
+
+**Example:** Pull the weeds; weed out errors.
+
+**RRGM bridge:** A weed is an unwanted plant.
+
+**Invariant MI [INV]:** An unwanted plant, or cannabis.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] "Weed" is a human label; the same plant is a weed in one place and a crop in another.
+
+**Count condition:** An unwanted plant, or cannabis.
+
+**Specific transfer boundary:** A weed is a plant in the wrong place by someone's standard.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0034 | wherever
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In or to whatever place; also no matter where.
+
+**Example:** Sit wherever you like.
+
+**RRGM bridge:** Wherever means any place.
+
+**Invariant MI [INV]:** In any place.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Open choice.
+
+**Count condition:** Any place.
+
+**Specific transfer boundary:** Wherever you go, your habits come too.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -6507,3 +6507,316 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0228 | stroke
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sudden loss of blood flow to part of the brain; also a hit; also a single movement in swimming or writing; also a gentle touch.
+
+**Example:** She had a stroke; a stroke of luck; a brush stroke.
+
+**RRGM bridge:** A stroke is a blow, a movement, or a brain emergency.
+
+**Invariant MI [INV]:** A brain attack, a hit, a movement, or a caress.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Stroke signs: face drooping, arm weakness, speech trouble; call emergency help quickly.
+
+**Count condition:** A brain event, a blow, a movement, or a touch.
+
+**Specific transfer boundary:** In a stroke, time lost is brain lost; act fast.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0229 | stunning
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely impressive or beautiful; also causing shock.
+
+**Example:** A stunning view; stunning news.
+
+**RRGM bridge:** Stunning means striking.
+
+**Invariant MI [INV]:** Gorgeous, or shocking.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Awe or shock. Provisional domain.
+
+**Count condition:** Striking.
+
+**Specific transfer boundary:** Stunning news can be good or bad; the word marks the impact.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0230 | segment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** One of the parts into which something is divided.
+
+**Example:** A market segment; a TV segment.
+
+**RRGM bridge:** A segment is a part.
+
+**Invariant MI [INV]:** A section.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Market segmentation.
+
+**Count condition:** A part.
+
+**Specific transfer boundary:** Results for one segment do not hold for the whole.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0231 | spectrum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A band of colors produced when light is split; also a range of related qualities or ideas.
+
+**Example:** The political spectrum; the visible spectrum.
+
+**RRGM bridge:** A spectrum is a continuous range.
+
+**Invariant MI [INV]:** A range.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] The electromagnetic spectrum; we see a small part.
+- [REL] On the autism spectrum; a range, not a single point.
+
+**Count condition:** A range.
+
+**Specific transfer boundary:** A spectrum is not a line with two good-and-bad ends; positions can vary in more than one direction.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0232 | screw
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A metal pin with a spiral thread, turned to fasten things; as a verb, to fasten with one; vulgar slang, to cheat, or to have sex.
+
+**Example:** Tighten the screw; we got screwed.
+
+**RRGM bridge:** A screw fastens by turning.
+
+**Invariant MI [INV]:** A fastener, or vulgar: to cheat.
+
+**Active domains:** [PHY], [LIN]
+
+**Domain entries:**
+
+- [PHY] A screw converts turning into straight-line force.
+- [LIN] Vulgar senses in informal speech.
+
+**Count condition:** A fastener, or vulgar for cheating.
+
+**Specific transfer boundary:** "A screw loose": slang for odd behavior.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0233 | seventh
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming after six others in order; also one of seven equal parts.
+
+**Example:** The seventh day.
+
+**RRGM bridge:** Seventh is number seven in order.
+
+**Invariant MI [INV]:** Ordinal of seven.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] The seventh day as rest in some traditions. Faith claims are held in their own domain.
+
+**Count condition:** Number seven in order.
+
+**Specific transfer boundary:** "Seventh heaven": great happiness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0234 | shelter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place giving protection from weather or danger; also a place for homeless people or animals.
+
+**Example:** Shelter from the storm; an animal shelter.
+
+**RRGM bridge:** A shelter protects.
+
+**Invariant MI [INV]:** A refuge.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shelters for people in need.
+
+**Count condition:** A refuge.
+
+**Specific transfer boundary:** Shelter, food and safety come before most other needs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0235 | signature
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person's name written in their own way; also a distinctive feature.
+
+**Example:** Sign here; a signature dish.
+
+**RRGM bridge:** A signature marks identity.
+
+**Invariant MI [INV]:** A written name, or a hallmark.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Digital signatures verify sender and integrity.
+
+**Count condition:** A name mark, or a hallmark.
+
+**Specific transfer boundary:** A signature shows who agreed, not that they understood.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0236 | spider
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An eight-legged creature that spins webs to catch insects.
+
+**Example:** A spider web.
+
+**RRGM bridge:** A spider spins webs.
+
+**Invariant MI [INV]:** An eight-legged arachnid.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Spiders are arachnids, not insects; most are harmless to humans.
+- [DIG] Web spiders (crawlers) index pages.
+
+**Count condition:** An eight-legged arachnid.
+
+**Specific transfer boundary:** Fear of spiders far exceeds their danger.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0237 | sacred
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Connected with God or a god and treated with deep respect; also highly valued and not to be violated.
+
+**Example:** Sacred texts; a sacred promise.
+
+**RRGM bridge:** Sacred means set apart as holy or inviolable.
+
+**Invariant MI [INV]:** Holy, or untouchable.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Sacred places and objects. Faith claims are held in their own domain.
+- [REL] Secular sacred: things treated as beyond question.
+
+**Count condition:** Holy, or inviolable.
+
+**Specific transfer boundary:** A "sacred cow" is protected from criticism; that is when to check it.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0238 | spy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who secretly gathers information about an enemy or competitor; as a verb, to watch secretly, or to catch sight of.
+
+**Example:** A Cold War spy; I spy.
+
+**RRGM bridge:** A spy watches in secret.
+
+**Invariant MI [INV]:** A secret agent, or to observe.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Spyware.
+- [FOR] Surveillance and privacy.
+
+**Count condition:** A secret observer.
+
+**Specific transfer boundary:** Watching someone without consent shifts power to the watcher.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

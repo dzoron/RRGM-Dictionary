@@ -1112,3 +1112,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0040 | lover
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A partner in a romantic or sexual relationship; also a person who greatly enjoys something.
+
+**Example:** A music lover.
+
+**RRGM bridge:** A lover loves someone, or loves something.
+
+**Invariant MI [INV]:** A romantic partner, or an enthusiast.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Romantic partnership.
+
+**Count condition:** A partner, or a fan.
+
+**Specific transfer boundary:** "Lover" of an activity carries no romance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0041 | lion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large wild cat of Africa and India; the males have a mane.
+
+**Example:** A pride of lions.
+
+**RRGM bridge:** A lion is a big cat.
+
+**Invariant MI [INV]:** A big maned cat.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Lions live in prides; lionesses do most of the hunting.
+- [MYT] Courage and royalty.
+
+**Count condition:** A big cat.
+
+**Specific transfer boundary:** "The lion's share": the largest part.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0042 | lazy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unwilling to work or use effort; also slow and relaxed.
+
+**Example:** A lazy afternoon.
+
+**RRGM bridge:** Lazy means avoiding effort.
+
+**Invariant MI [INV]:** Idle, or relaxed.
+
+**Active domains:** [DIG], [PEJ]
+
+**Domain entries:**
+
+- [DIG] Lazy evaluation computes only when needed.
+- [PEJ] "Lazy" is used to dismiss groups, and to dismiss people whose exhaustion or illness is unseen. The mechanism moralizes low output.
+
+**Count condition:** Idle, or unhurried.
+
+**Specific transfer boundary:** What looks like laziness may be fatigue, fear or a missing tool; ask first.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

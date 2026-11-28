@@ -1611,3 +1611,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0055 | bold
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Brave and willing to take risks; also strong and clear in appearance; (of type) printed thick.
+
+**Example:** A bold move; bold colors; bold text.
+
+**RRGM bridge:** Bold means daring, or strong-looking.
+
+**Invariant MI [INV]:** Daring, or striking.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Boldness can be courage or rudeness.
+
+**Count condition:** Daring, or striking.
+
+**Specific transfer boundary:** A bold claim needs bold evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0056 | bullet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small metal projectile fired from a gun; also a dot used to mark items in a list.
+
+**Example:** Bullet points.
+
+**RRGM bridge:** A bullet is a gun projectile, or a list dot.
+
+**Invariant MI [INV]:** A projectile, or a list marker.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Bullet points list items.
+
+**Count condition:** A projectile, or a list mark.
+
+**Specific transfer boundary:** "Bite the bullet": face something hard.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

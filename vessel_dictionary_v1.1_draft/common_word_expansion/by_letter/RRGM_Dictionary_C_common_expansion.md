@@ -4673,3 +4673,257 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0162 | clip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A short piece of film or video; also a small device for holding things; as a verb, to cut or trim.
+
+**Example:** A video clip; a paper clip; clip the hedge.
+
+**RRGM bridge:** A clip is a short piece, or a fastener.
+
+**Invariant MI [INV]:** An excerpt, a fastener, or to trim.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Clips shared without context mislead.
+
+**Count condition:** An excerpt, a fastener, or a trim.
+
+**Specific transfer boundary:** A clip is chosen from a longer whole; ask for the rest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0163 | coin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A flat piece of metal used as money; as a verb, to invent a new word or phrase.
+
+**Example:** A gold coin; coin a term.
+
+**RRGM bridge:** A coin is metal money, or to invent a word.
+
+**Invariant MI [INV]:** Metal money, or to create a term.
+
+**Active domains:** [ECO], [LIN]
+
+**Domain entries:**
+
+- [ECO] Coinage.
+- [LIN] Coining words: new terms enter language when needed. (See the DI Coinage Protocol.)
+
+**Count condition:** Money, or to invent a word.
+
+**Specific transfer boundary:** A new coinage earns its place by naming something old words cannot.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0164 | conspiracy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A secret plan by a group to do something harmful or illegal.
+
+**Example:** A conspiracy to commit fraud; a conspiracy theory.
+
+**RRGM bridge:** A conspiracy is a secret plan to do wrong.
+
+**Invariant MI [INV]:** A secret harmful plot.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Real conspiracies exist and are proven with evidence; conspiracy theories often treat lack of evidence as proof of a cover-up.
+
+**Count condition:** A secret harmful plot.
+
+**Specific transfer boundary:** Ask what evidence would disprove it; a theory that absorbs all counter-evidence cannot be tested.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0165 | controversy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Public disagreement or argument about something.
+
+**Example:** The decision caused controversy.
+
+**RRGM bridge:** Controversy is public dispute.
+
+**Invariant MI [INV]:** Public argument.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Controversy draws attention.
+
+**Count condition:** Public dispute.
+
+**Specific transfer boundary:** A controversy shows people disagree, not that both sides have equal evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0166 | convince
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make someone believe something is true, or to persuade them to do something.
+
+**Example:** She convinced me to stay.
+
+**RRGM bridge:** To convince is to bring to belief.
+
+**Invariant MI [INV]:** To persuade.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Convincing and proving differ; good stories convince without evidence.
+
+**Count condition:** To persuade.
+
+**Specific transfer boundary:** Being convinced says the argument landed, not that it is sound.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0167 | considerable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Notably large in size, amount or importance.
+
+**Example:** A considerable amount.
+
+**RRGM bridge:** Considerable means large enough to notice.
+
+**Invariant MI [INV]:** Sizable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Ask how large.
+
+**Count condition:** Sizable.
+
+**Specific transfer boundary:** Considerable is vague; give the number.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0168 | conventional
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Based on what is generally done or believed; also (of weapons or power) not nuclear.
+
+**Example:** Conventional wisdom; conventional weapons.
+
+**RRGM bridge:** Conventional means customary.
+
+**Invariant MI [INV]:** Usual, or non-nuclear.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Conventional wisdom is a starting point, not proof.
+
+**Count condition:** Customary.
+
+**Specific transfer boundary:** Conventions are agreements; they can be changed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0169 | consistently
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that does not change; always in the same way.
+
+**Example:** Consistently good.
+
+**RRGM bridge:** Consistently means reliably the same.
+
+**Invariant MI [INV]:** Steadily.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Consistency across cases is a test of fairness.
+
+**Count condition:** Steadily.
+
+**Specific transfer boundary:** Consistently applying a rule to all sides is what makes it fair.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0170 | copyright
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The legal right to control the copying and use of an original work.
+
+**Example:** Copyright law.
+
+**RRGM bridge:** Copyright protects creators' works.
+
+**Invariant MI [INV]:** Legal right over a creative work.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] Copyright lasts for a set term, then works enter the public domain.
+- [DIG] Open licenses like CC BY-SA keep credit while allowing sharing.
+
+**Count condition:** Rights over a work.
+
+**Specific transfer boundary:** Copyright can lock knowledge or protect creators; licenses choose the balance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1629,3 +1629,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0058 | acquisition
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of getting something; also something acquired, such as a company bought by another.
+
+**Example:** Language acquisition; a corporate acquisition.
+
+**RRGM bridge:** Acquisition is getting.
+
+**Invariant MI [INV]:** Gaining, or a purchase.
+
+**Active domains:** [COG], [ECO]
+
+**Domain entries:**
+
+- [COG] Language acquisition in children.
+- [ECO] Mergers and acquisitions.
+
+**Count condition:** Gaining, or a purchase.
+
+**Specific transfer boundary:** An acquisition changes who decides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0059 | abortion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The deliberate ending of a pregnancy; also a miscarriage (medical use).
+
+**Example:** Abortion law.
+
+**RRGM bridge:** Abortion is ending a pregnancy.
+
+**Invariant MI [INV]:** Termination of pregnancy.
+
+**Active domains:** [BIO], [FOR], [REL]
+
+**Domain entries:**
+
+- [BIO] Medical and surgical procedures.
+- [FOR] Laws vary widely by country and region.
+- [REL] Deeply contested: one side stresses bodily autonomy and health; the other stresses the life of the fetus. Many hold positions between.
+
+**Count condition:** Ending a pregnancy.
+
+**Specific transfer boundary:** Each side's strongest case rests on a value the other also holds in some form; describe both fairly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0060 | artificial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Made by people rather than occurring naturally; also not sincere.
+
+**Example:** Artificial flowers; artificial intelligence; an artificial smile.
+
+**RRGM bridge:** Artificial means made, not grown.
+
+**Invariant MI [INV]:** Man-made, or insincere.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Artificial intelligence; whether artificial minds have genuine inner states is contested.
+- [FOR] Artificial is not the same as fake; an artificial heart really pumps.
+
+**Count condition:** Man-made, or insincere.
+
+**Specific transfer boundary:** How something came to be does not settle what it is; judge by the same evidence as the natural kind.
+
+**Epistemic status:** [DEF]; [DIG] contested
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

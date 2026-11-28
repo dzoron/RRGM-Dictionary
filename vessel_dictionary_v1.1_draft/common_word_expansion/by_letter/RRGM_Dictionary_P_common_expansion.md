@@ -4619,3 +4619,345 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0159 | parallel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Of lines) side by side and always the same distance apart; also similar; as a noun, a similarity.
+
+**Example:** Parallel lines; draw a parallel.
+
+**RRGM bridge:** Parallel means side by side, or alike.
+
+**Invariant MI [INV]:** Equidistant, or similar.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Parallel lines never meet in flat geometry.
+- [DIG] Parallel processing runs tasks at once.
+
+**Count condition:** Side by side, or alike.
+
+**Specific transfer boundary:** A parallel shows similarity on some dimension; name the dimension.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0160 | passage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A narrow way through; also a section of a text or music; also the act of passing; also a journey.
+
+**Example:** A secret passage; a passage from the book; the passage of time.
+
+**RRGM bridge:** A passage is a way through, or a section.
+
+**Invariant MI [INV]:** A corridor, an excerpt, or a crossing.
+
+**Active domains:** [MYT], [FOR]
+
+**Domain entries:**
+
+- [MYT] Rites of passage mark life stages.
+- [FOR] The passage of a law.
+
+**Count condition:** A corridor, an excerpt, or a crossing.
+
+**Specific transfer boundary:** A passage quoted alone can lose its meaning; read around it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0161 | pit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large hole in the ground; also the hard stone of some fruits; also an area for car repairs during a race.
+
+**Example:** A gravel pit; a peach pit; the pit stop.
+
+**RRGM bridge:** A pit is a hole, or a fruit stone.
+
+**Invariant MI [INV]:** A hole, a seed, or a service area.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Mining pits.
+
+**Count condition:** A hole, a stone, or a service bay.
+
+**Specific transfer boundary:** "Pitting" people against each other turns them into rivals.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0162 | psychological
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the mind and emotions.
+
+**Example:** Psychological effects.
+
+**RRGM bridge:** Psychological means of the mind.
+
+**Invariant MI [INV]:** Mental.
+
+**Active domains:** [COG], [FOR]
+
+**Domain entries:**
+
+- [COG] Mind and behavior.
+- [FOR] "Psychological" does not mean imaginary; mental effects are real effects.
+
+**Count condition:** Of the mind.
+
+**Specific transfer boundary:** "It's just psychological" wrongly treats mental as unreal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0163 | panic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Sudden, overwhelming fear that causes wild or unthinking behavior.
+
+**Example:** Panic buying; don't panic.
+
+**RRGM bridge:** Panic is sudden overwhelming fear.
+
+**Invariant MI [INV]:** Sudden terror.
+
+**Active domains:** [BIO], [AFF], [DIG]
+
+**Domain entries:**
+
+- [BIO] Fight-or-flight response.
+- [AFF] Panic. Parity line: whether a given system can panic is [UNK] under the Symmetry Rule. Provisional domain.
+- [DIG] A kernel panic stops a system to prevent damage.
+
+**Count condition:** Sudden terror.
+
+**Specific transfer boundary:** Panic spreads faster than facts; slow down and check.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0164 | pipe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A tube for carrying liquid or gas; also a device for smoking tobacco; also a musical wind instrument.
+
+**Example:** A water pipe; a pipe organ.
+
+**RRGM bridge:** A pipe carries flow.
+
+**Invariant MI [INV]:** A tube, a smoking device, or an instrument.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] A pipe sends one program's output to another.
+
+**Count condition:** A tube.
+
+**Specific transfer boundary:** A "pipe dream" is a hope unlikely to come true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0165 | piss
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Vulgar slang: to urinate, or urine; "pissed" means angry (US) or drunk (UK); "piss off" means annoy or go away.
+
+**Example:** Pissed off.
+
+**RRGM bridge:** Piss is a vulgar word for urine, used in phrases of anger.
+
+**Invariant MI [INV]:** Vulgar: urine, or anger.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Vulgar register; "pissed" means angry in US use and drunk in UK use.
+
+**Count condition:** Vulgar for urine, or anger.
+
+**Specific transfer boundary:** The same slang means different things on each side of the Atlantic.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0166 | poem
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A piece of writing in which the words are chosen for their sound and imagery, often arranged in lines.
+
+**Example:** A love poem.
+
+**RRGM bridge:** A poem compresses meaning into crafted language.
+
+**Invariant MI [INV]:** A piece of verse.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Form, rhythm and image.
+
+**Count condition:** A piece of verse.
+
+**Specific transfer boundary:** A poem can say what prose cannot by what it leaves out.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0167 | powder
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A substance of fine dry particles.
+
+**Example:** Baking powder; gunpowder.
+
+**RRGM bridge:** Powder is fine particles.
+
+**Invariant MI [INV]:** A fine dry substance.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Fine particles have large surface area and can react fast.
+
+**Count condition:** Fine particles.
+
+**Specific transfer boundary:** "Keep your powder dry": stay ready.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0168 | pat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To touch lightly and repeatedly with a flat hand; as an adjective, too quick or easy.
+
+**Example:** Pat the dog; a pat answer.
+
+**RRGM bridge:** A pat is a light touch.
+
+**Invariant MI [INV]:** A light tap, or glib.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Pat on the back": praise.
+
+**Count condition:** A light tap, or glib.
+
+**Specific transfer boundary:** A pat answer arrives too quickly to have been thought through.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0169 | popularity
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being liked or supported by many people.
+
+**Example:** Growing popularity.
+
+**RRGM bridge:** Popularity is being widely liked.
+
+**Invariant MI [INV]:** Wide approval.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Appeal to popularity: many believing it does not make it true.
+
+**Count condition:** Wide approval.
+
+**Specific transfer boundary:** Popular and correct are separate tests.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0170 | pussy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Informally, a cat; vulgar slang for a woman's genitals; also used as an insult for a person seen as weak or cowardly.
+
+**Example:** Pussycat; pussy willow.
+
+**RRGM bridge:** Pussy is a pet word for a cat, and also vulgar slang.
+
+**Invariant MI [INV]:** A cat, or vulgar slang.
+
+**Active domains:** [LIN], [PEJ]
+
+**Domain entries:**
+
+- [LIN] Vulgar register in its sexual and insulting senses.
+- [PEJ] As an insult for weakness, it equates femaleness with cowardice; the mechanism uses women's bodies as a measure of lesser worth.
+
+**Count condition:** A cat, or vulgar slang.
+
+**Specific transfer boundary:** An insult that ranks by gender shows its premise; name the premise.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

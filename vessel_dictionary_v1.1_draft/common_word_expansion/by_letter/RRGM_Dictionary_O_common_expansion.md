@@ -716,3 +716,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0026 | opera
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A dramatic work set to music, in which most or all parts are sung.
+
+**Example:** An Italian opera.
+
+**RRGM bridge:** Opera is drama in song.
+
+**Invariant MI [INV]:** Sung drama.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Soap opera": a long-running melodrama, originally sponsored by soap makers.
+
+**Count condition:** Sung drama.
+
+**Specific transfer boundary:** Opera combines words, music and staging; any one alone loses part of it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0027 | offense
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A crime or breaking of a rule; also annoyance or hurt from someone's words or actions; in sport, the attacking side.
+
+**Example:** A criminal offense; no offense; the team's offense.
+
+**RRGM bridge:** An offense is a wrong, or a hurt felt, or an attack.
+
+**Invariant MI [INV]:** A crime, a hurt, or an attack.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Legal offenses.
+- [REL] Taking offense: the hurt is real, and is not by itself proof of wrongdoing.
+
+**Count condition:** A crime, a hurt, or an attack.
+
+**Specific transfer boundary:** "No offense, but" often comes before offense.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
