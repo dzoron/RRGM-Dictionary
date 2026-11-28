@@ -1,0 +1,110 @@
+@ C2-S-0344 | shallow
+cm: Of little depth; also not showing serious thought.
+ex: Shallow water; a shallow argument.
+br: Shallow means not deep.
+inv: Not deep.
+[BIO] Shallow-water life.
+cc: Not deep.
+tb: Shallow reading misses what deep reading finds.
+st: [DEF]
+k: discovery
+
+@ C2-S-0345 | sketch
+cm: A rough or unfinished drawing; also a brief description; also a short comic scene.
+ex: A pencil sketch; a comedy sketch.
+br: A sketch is a rough outline.
+inv: A rough drawing, a summary, or a skit.
+[LIN] A sketch of an argument.
+cc: A rough outline.
+tb: A sketch is a draft; judge it as one.
+st: [DEF]
+k: discovery
+
+@ C2-S-0346 | soda
+cm: A sweet carbonated drink; also carbonated water; also a compound of sodium.
+ex: A can of soda; baking soda.
+br: Soda is a fizzy drink, or a sodium compound.
+inv: A fizzy drink, or a sodium salt.
+[PHY] Sodium bicarbonate.
+cc: A fizzy drink.
+tb: Pop, soda and soft drink: regional words for one thing.
+st: [DEF]
+k: discovery
+
+@ C2-S-0347 | spite
+cm: A desire to hurt or annoy someone; used in "in spite of": despite.
+ex: Out of spite; in spite of the rain.
+br: Spite is malice; "in spite of" means despite.
+inv: Malice, or despite.
+[AFF] Malice. Provisional domain.
+cc: Malice, or despite.
+tb: Spite costs the spiteful too.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-S-0348 | sunset
+cm: The time when the sun goes down; also a set end date for a law or program.
+ex: Watch the sunset; a sunset clause.
+br: Sunset is day's end, or a planned end.
+inv: Dusk, or an expiry.
+[FOR] Sunset clauses make laws expire unless renewed.
+cc: Dusk, or an end date.
+tb: A sunset clause forces a law to justify itself again.
+st: [DEF]
+k: discovery
+
+@ C2-S-0349 | seize
+cm: To take hold of suddenly and forcibly; also to take by legal authority; also to take an opportunity.
+ex: Seize the moment; police seized the goods.
+br: To seize is to grab.
+inv: To grab, or to confiscate.
+[FOR] Legal seizure.
+cc: To grab, or confiscate.
+tb: "Seize the day": act on what is here.
+st: [DEF]
+k: discovery
+
+@ C2-S-0350 | semester
+cm: Half of an academic year.
+ex: Fall semester.
+br: A semester is a half-year term.
+inv: An academic term.
+[COG] Course terms.
+cc: A school term.
+tb: From Latin: six months.
+st: [DEF]
+k: discovery
+
+@ C2-S-0351 | sentiment
+cm: A view or attitude toward something; also feeling or emotion, sometimes excessive.
+ex: Public sentiment; sentimental value.
+br: Sentiment is feeling or opinion.
+inv: An attitude, or emotion.
+[AFF] Feeling. Provisional domain.
+[DIG] Sentiment analysis guesses tone from text, with errors.
+cc: A feeling, or a view.
+tb: Sentiment analysis reads words, not people; sarcasm fools it.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-S-0352 | sock
+cm: A garment for the foot worn inside a shoe; as a verb, informally, to hit hard.
+ex: A pair of socks.
+br: A sock covers the foot.
+inv: Footwear.
+[DIG] Sock puppet: a fake account used to deceive.
+cc: Footwear.
+tb: Sock puppets fake agreement; check who is really speaking.
+st: [DEF]
+k: discovery
+
+@ C2-S-0353 | supplement
+cm: Something added to complete or improve something else; as a verb, to add to.
+ex: Vitamin supplements; supplement your income.
+br: A supplement adds.
+inv: An addition.
+[BIO] Dietary supplements are less regulated than medicines.
+cc: An addition.
+tb: A supplement adds; it should not replace what is needed.
+st: [DEF]
+k: discovery

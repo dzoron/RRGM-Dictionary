@@ -14,8 +14,8 @@
 
 ## Progress
 
-- **Done:** 2195 headwords (2204 sense records) in 28 batches, most frequent first.
-- **Remaining:** 184 words. The queue is in `queue.json`.
+- **Done:** 2287 headwords (0 sense records) in 29 batches, most frequent first.
+- **Remaining:** 92 words. The queue is in `queue.json`.
 
 ## Entry format
 
