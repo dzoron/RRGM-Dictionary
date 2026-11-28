@@ -152,3 +152,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0006 | numerous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Great in number; many.
+
+**Example:** Numerous complaints.
+
+**RRGM bridge:** Numerous names many without counting them.
+
+**Invariant MI [INV]:** Many.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Quantifier.
+
+**Count condition:** A large number of items.
+
+**Specific transfer boundary:** "Numerous" hides the count; numbers are clearer.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0007 | neck
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The part of the body joining the head to the shoulders; also a narrow part of something, like a bottle.
+
+**Example:** A stiff neck; the neck of a bottle.
+
+**RRGM bridge:** The neck is the narrow passage between head and body.
+
+**Invariant MI [INV]:** The connecting part between head and body, or a narrow part.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Cervical spine, airways and vessels.
+
+**Count condition:** The body part, or a narrow section.
+
+**Specific transfer boundary:** "Sticking your neck out" means taking a risk for something.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

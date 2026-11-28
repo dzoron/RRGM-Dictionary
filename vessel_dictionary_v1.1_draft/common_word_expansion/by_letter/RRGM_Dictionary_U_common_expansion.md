@@ -94,3 +94,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0004 | unfortunately
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Used to express regret about something.
+
+**Example:** Unfortunately, the shop was closed.
+
+**RRGM bridge:** Unfortunately marks a fact as unwelcome.
+
+**Invariant MI [INV]:** Regrettably.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Stance adverb.
+
+**Count condition:** An unwelcome fact.
+
+**Specific transfer boundary:** "Unfortunately" can make a choice sound like bad luck.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

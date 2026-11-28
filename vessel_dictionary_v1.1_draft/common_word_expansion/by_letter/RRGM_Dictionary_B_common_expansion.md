@@ -529,3 +529,116 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0017 | basically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In the most important respects; fundamentally; also used as a filler.
+
+**Example:** Basically, we ran out of time.
+
+**RRGM bridge:** Basically strips a matter to its core, or seems to.
+
+**Invariant MI [INV]:** Fundamentally, in summary.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Often a discourse filler.
+
+**Count condition:** A summary of the essential point.
+
+**Specific transfer boundary:** "Basically" can simplify away the part that matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0018 | besides
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In addition to; apart from; also moreover.
+
+**Example:** Besides the cost, it's too far; besides, I'm tired.
+
+**RRGM bridge:** Besides adds another reason or item alongside.
+
+**Invariant MI [INV]:** In addition, or apart from.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Preposition and adverb.
+
+**Count condition:** An addition or exception.
+
+**Specific transfer boundary:** Stacking reasons with "besides" does not make each one strong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0019 | bird
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A warm-blooded egg-laying animal with feathers, wings and a beak, most able to fly.
+
+**Example:** Birds sang at dawn.
+
+**RRGM bridge:** Birds are the living descendants of dinosaurs, built for the air.
+
+**Invariant MI [INV]:** An animal of the class Aves.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Feathers, hollow bones, migration; descended from theropod dinosaurs.
+- [MYT] Birds as messengers and souls in many traditions.
+
+**Count condition:** A feathered animal of class Aves.
+
+**Specific transfer boundary:** Not all birds fly; penguins and ostriches are birds.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0020 | bright
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Giving out or reflecting much light; also vivid; also intelligent; also cheerful or promising.
+
+**Example:** A bright light; a bright student; a bright future.
+
+**RRGM bridge:** Bright names light, and minds and futures likened to it.
+
+**Invariant MI [INV]:** Luminous, vivid, clever, or hopeful.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] High luminance.
+
+**Count condition:** Strong light, vivid colour, intelligence or promise.
+
+**Specific transfer boundary:** Calling a child "bright" early can shape how they're treated; ability develops.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

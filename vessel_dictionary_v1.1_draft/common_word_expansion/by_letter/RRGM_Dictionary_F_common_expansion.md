@@ -959,3 +959,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0034 | fake
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not genuine; made to look like something else; as a verb, to pretend.
+
+**Example:** A fake passport; she faked a smile.
+
+**RRGM bridge:** Fake presents a copy as the real thing.
+
+**Invariant MI [INV]:** Counterfeit or feigned.
+
+**Active domains:** [DIG], [PEJ]
+
+**Domain entries:**
+
+- [DIG] Deepfakes and fabricated images.
+- [PEJ] "Fake" used to dismiss real things one dislikes ("fake news") without checking them.
+
+**Count condition:** An imitation passed off as real, or pretence.
+
+**Specific transfer boundary:** Calling something fake is a claim to check, not a finding.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0035 | finance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The management of large amounts of money, especially by governments or companies; also money resources; as a verb, to fund.
+
+**Example:** She works in finance; financed by a loan.
+
+**RRGM bridge:** Finance is how money is raised, moved and managed.
+
+**Invariant MI [INV]:** Management of money, or to fund.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Banking, investment, credit.
+
+**Count condition:** Money management or funding.
+
+**Specific transfer boundary:** Complex finance can hide risk; what can't be explained may not be understood.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0036 | flower
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The part of a plant that produces seeds, often brightly coloured; also the best of something.
+
+**Example:** She picked flowers; in the flower of youth.
+
+**RRGM bridge:** A flower is how a plant invites the help that makes its seeds.
+
+**Invariant MI [INV]:** The reproductive structure of a flowering plant.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Pollination by insects, birds and wind.
+- [REL] Flowers given for love, celebration and mourning.
+
+**Count condition:** A plant's blossom, or the best of something.
+
+**Specific transfer boundary:** Bright flowers evolved for pollinators' eyes, not ours.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

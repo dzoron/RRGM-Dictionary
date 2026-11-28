@@ -206,3 +206,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0008 | guilty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Responsible for a crime or wrong; also feeling bad about having done something wrong.
+
+**Example:** Found guilty; I feel guilty for forgetting.
+
+**RRGM bridge:** Guilty names fault: as a finding, or as a feeling.
+
+**Invariant MI [INV]:** Culpable, or feeling culpable.
+
+**Active domains:** [REL], [AFF]
+
+**Domain entries:**
+
+- [REL] A legal verdict of guilt follows procedure.
+- [AFF] Guilt as felt remorse. Provisional domain.
+
+**Count condition:** A finding of fault, or a feeling of it.
+
+**Specific transfer boundary:** Feeling guilty is not proof of fault, and lack of guilt is not innocence. A verdict is a legal finding, not certainty.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

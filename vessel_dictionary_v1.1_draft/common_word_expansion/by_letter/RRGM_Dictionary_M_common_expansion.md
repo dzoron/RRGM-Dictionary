@@ -1048,3 +1048,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0035 | meat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The flesh of an animal eaten as food; also the main or most important part of something.
+
+**Example:** She doesn't eat meat; the meat of the argument.
+
+**RRGM bridge:** Meat is animal flesh as food, and the substance of a thing.
+
+**Invariant MI [INV]:** Animal flesh as food, or the core.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Protein; animal farming.
+- [ECO] Meat industries and their environmental costs.
+
+**Count condition:** Animal flesh eaten, or the substance of something.
+
+**Specific transfer boundary:** Who counts as food is a choice made by culture, not by the animal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0036 | ministry
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A government department headed by a minister; also the work of a minister of religion.
+
+**Example:** The Ministry of Health.
+
+**RRGM bridge:** A ministry is a department of service, in state or church.
+
+**Invariant MI [INV]:** A government department, or religious service.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] State departments; religious vocation.
+
+**Count condition:** A department or a pastoral role.
+
+**Specific transfer boundary:** A ministry's name states its aim; its record shows its practice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0037 | mode
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A way or manner in which something happens; also a setting of a device; in statistics, the most common value.
+
+**Example:** Airplane mode; mode of transport.
+
+**RRGM bridge:** A mode is a setting a system runs in.
+
+**Invariant MI [INV]:** A manner of operating, or the most frequent value.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Device and software modes.
+- [FOR] The mode in a data set.
+
+**Count condition:** A manner, a setting, or the most frequent value.
+
+**Specific transfer boundary:** A system's behaviour can change by mode; "yes mode" or "denial mode" are failure modes, not character.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0038 | mayor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The elected head of a city or town council.
+
+**Example:** The mayor opened the new park.
+
+**RRGM bridge:** A mayor heads a town's government.
+
+**Invariant MI [INV]:** The chief officer of a municipality.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Local executive authority.
+
+**Count condition:** A town or city leader.
+
+**Specific transfer boundary:** Mayoral powers differ widely by country and city.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

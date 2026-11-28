@@ -460,3 +460,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0017 | literature
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Written works, especially those considered of lasting artistic value; also the published writing on a subject.
+
+**Example:** English literature; the medical literature.
+
+**RRGM bridge:** Literature is the written record, of art or of knowledge.
+
+**Invariant MI [INV]:** Written works of art, or the body of writing in a field.
+
+**Active domains:** [LIN], [FOR]
+
+**Domain entries:**
+
+- [LIN] Novels, poetry, drama.
+- [FOR] A research literature is checked by citation and replication.
+
+**Count condition:** Artistic writing, or a field's publications.
+
+**Specific transfer boundary:** What counts as literature was decided by those who taught and published it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

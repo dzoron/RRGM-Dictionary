@@ -292,3 +292,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0011 | orange
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A round citrus fruit with a tough bright reddish-yellow skin; also the colour of this fruit.
+
+**Example:** Orange juice; an orange sunset.
+
+**RRGM bridge:** Orange is a fruit that gave its name to a colour.
+
+**Invariant MI [INV]:** The citrus fruit, or the colour between red and yellow.
+
+**Active domains:** [BIO], [PHY]
+
+**Domain entries:**
+
+- [BIO] Citrus sinensis.
+- [PHY] Light around 590–620 nm.
+
+**Count condition:** The fruit or the colour.
+
+**Specific transfer boundary:** In English the fruit named the colour, not the other way round.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0012 | ourselves
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Reflexive and emphatic form of we.
+
+**Example:** We built it ourselves.
+
+**RRGM bridge:** Ourselves turns a group's action back onto the group.
+
+**Invariant MI [INV]:** Reflexive or emphatic pronoun for "we".
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Reflexive and intensifier.
+
+**Count condition:** A sentence in which we act on ourselves, or emphasis.
+
+**Specific transfer boundary:** Who counts as "we" is a choice; it can include or exclude.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

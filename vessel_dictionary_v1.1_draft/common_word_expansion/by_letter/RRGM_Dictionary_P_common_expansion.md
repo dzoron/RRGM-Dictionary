@@ -1854,3 +1854,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0062 | properly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Correctly or suitably; also thoroughly.
+
+**Example:** Do it properly.
+
+**RRGM bridge:** Properly marks doing something to its standard.
+
+**Invariant MI [INV]:** In a correct or thorough way.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner adverb.
+
+**Count condition:** An action done correctly or thoroughly.
+
+**Specific transfer boundary:** Whose standard of "properly" applies should be clear.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0063 | pure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not mixed with anything else; also free from contamination; also complete; also morally clean.
+
+**Example:** Pure gold; pure luck.
+
+**RRGM bridge:** Pure names a thing alone, unmixed.
+
+**Invariant MI [INV]:** Unmixed, uncontaminated, or utter.
+
+**Active domains:** [PHY], [PEJ]
+
+**Domain entries:**
+
+- [PHY] Chemical purity.
+- [PEJ] Ideas of "pure" people or blood have been used to exclude and persecute; the mechanism treats mixture as contamination.
+
+**Count condition:** Something unmixed, clean or complete.
+
+**Specific transfer boundary:** Purity of substances is measurable; purity of people is not a real category.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

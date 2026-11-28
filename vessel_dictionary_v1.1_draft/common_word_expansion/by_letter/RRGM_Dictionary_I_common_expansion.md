@@ -525,3 +525,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0019 | incredible
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Impossible to believe; also extraordinarily good.
+
+**Example:** An incredible story; incredible food.
+
+**RRGM bridge:** Incredible began as "not believable" and became praise.
+
+**Invariant MI [INV]:** Unbelievable, or remarkable.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** Something hard to believe or extremely good.
+
+**Specific transfer boundary:** An "incredible" claim may need more evidence, not less.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0020 | inspire
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To fill someone with the urge or ability to do or feel something; also to breathe in.
+
+**Example:** Her courage inspired others.
+
+**RRGM bridge:** To inspire is to breathe something into someone.
+
+**Invariant MI [INV]:** To stimulate creativity or action, or to inhale.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Inspiration passes between people.
+
+**Count condition:** An act of motivating or inhaling.
+
+**Specific transfer boundary:** Inspired by someone is not copied from them, nor is it owing them everything.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1793,3 +1793,319 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0061 | chain
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A series of connected metal links; also a series of connected things; also a group of shops or hotels owned by one company.
+
+**Example:** A bicycle chain; a chain of events; a coffee chain.
+
+**RRGM bridge:** A chain is links joined so each holds the next.
+
+**Invariant MI [INV]:** Connected links, a sequence, or a business group.
+
+**Active domains:** [PHY], [FOR], [ECO]
+
+**Domain entries:**
+
+- [PHY] A chain is as strong as its weakest link.
+- [FOR] Chains of reasoning: one bad step breaks the conclusion.
+- [ECO] Retail chains; supply chains.
+
+**Count condition:** Linked rings, a sequence, or a group of businesses.
+
+**Specific transfer boundary:** A long chain of reasoning is only as sound as its weakest step.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0062 | chapter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A main division of a book; also a period of a life or history; also a local branch of an organisation.
+
+**Example:** Read chapter three; a new chapter in her life.
+
+**RRGM bridge:** A chapter divides a story so it can be read in parts.
+
+**Invariant MI [INV]:** A section of a book, a period, or a branch.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Book structure.
+
+**Count condition:** A book section, a life period, or a local group.
+
+**Specific transfer boundary:** Starting a new chapter does not erase the earlier ones.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0063 | cook
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To prepare food by heating; as a noun, a person who cooks.
+
+**Example:** He cooked dinner; she's a great cook.
+
+**RRGM bridge:** Cooking transforms raw food with heat.
+
+**Invariant MI [INV]:** To prepare food with heat, or one who does.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Heat changes proteins and starches.
+- [REL] Shared cooking and meals.
+
+**Count condition:** Preparing food with heat, or a cook.
+
+**Specific transfer boundary:** "Cooking the books" means falsifying accounts.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0064 | cute
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Attractive in a pretty or endearing way; also (informally) clever in a shrewd way.
+
+**Example:** A cute puppy.
+
+**RRGM bridge:** Cute is the appeal of the small and soft.
+
+**Invariant MI [INV]:** Endearingly attractive.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Baby features trigger care responses.
+- [PEJ] Calling an adult's work or argument "cute" can belittle it.
+
+**Count condition:** Something endearing.
+
+**Specific transfer boundary:** "Cute" said of a serious point dismisses it.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0065 | corporate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a large company; also relating to a group acting as one body.
+
+**Example:** Corporate headquarters.
+
+**RRGM bridge:** Corporate names a body formed from many acting as one.
+
+**Invariant MI [INV]:** Of a corporation or collective body.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Corporate law and governance.
+- [REL] Corporate responsibility.
+
+**Count condition:** Something belonging to a company or collective body.
+
+**Specific transfer boundary:** A corporation acts through people; responsibility still lands on people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0066 | chicken
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A domestic bird kept for eggs and meat; also its meat; informally, a coward.
+
+**Example:** Roast chicken; don't be a chicken.
+
+**RRGM bridge:** The chicken is the most numerous bird on earth, raised by people.
+
+**Invariant MI [INV]:** A domestic fowl, its meat, or a coward.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Gallus gallus domesticus.
+- [ECO] Industrial poultry farming.
+
+**Count condition:** The bird, its meat, or a timid person.
+
+**Specific transfer boundary:** Calling someone chicken pressures them to take a risk they've weighed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0067 | coverage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The extent to which something is covered; also news reporting of an event; also the protection given by insurance.
+
+**Example:** News coverage; insurance coverage.
+
+**RRGM bridge:** Coverage is how much of something is reached or protected.
+
+**Invariant MI [INV]:** Extent of reach, reporting, or protection.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] What gets coverage gets attention.
+- [ECO] Insurance coverage limits.
+
+**Count condition:** Extent, reporting, or protection.
+
+**Specific transfer boundary:** Heavy coverage is not proportional importance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0068 | champion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who has won a competition; also a person who fights or argues for a cause or another person.
+
+**Example:** The world champion; a champion of the poor.
+
+**RRGM bridge:** A champion wins, or stands up for others.
+
+**Invariant MI [INV]:** A winner, or a defender of a cause.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Advocacy.
+
+**Count condition:** A title-holder or an advocate.
+
+**Specific transfer boundary:** Winning a title is not the same as championing anyone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0069 | cream
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The thick fatty part of milk; also a lotion; also a pale yellowish-white colour; also the best part of a group.
+
+**Example:** Strawberries and cream; hand cream.
+
+**RRGM bridge:** Cream rises to the top of milk, and the word follows.
+
+**Invariant MI [INV]:** Milk fat, a lotion, a pale colour, or the best.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Dairy fat.
+
+**Count condition:** Milk fat, a cosmetic, a colour, or the elite.
+
+**Specific transfer boundary:** "The cream of the crop" is chosen by someone's measure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0070 | combination
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A joining or mixing of different things; also the sequence of numbers that opens a lock.
+
+**Example:** A combination of factors.
+
+**RRGM bridge:** A combination brings parts together into a new whole.
+
+**Invariant MI [INV]:** A joining of elements, or a lock code.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Combinatorics: ways of choosing items.
+
+**Count condition:** A mixture, a set of joined parts, or a code.
+
+**Specific transfer boundary:** Outcomes with a combination of causes can't be pinned on one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0071 | conservative
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Averse to change and holding traditional values; in politics, favouring tradition, free markets or limited government, with meanings that differ by country; also cautious.
+
+**Example:** A conservative estimate; the Conservative Party.
+
+**RRGM bridge:** Conservative names keeping what works, and a family of political positions.
+
+**Invariant MI [INV]:** Inclined to preserve, cautious, or of conservative politics.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Conservative parties and movements vary by country.
+- [FOR] A conservative estimate errs on the safe side.
+
+**Count condition:** Caution, preservation, or a political position.
+
+**Specific transfer boundary:** The political meaning varies by country; used as a label it can stand in for argument on either side.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

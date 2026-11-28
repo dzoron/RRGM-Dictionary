@@ -1007,3 +1007,144 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0036 | talent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A natural ability or skill; also people with such ability; also an ancient unit of weight or money.
+
+**Example:** She has a talent for music.
+
+**RRGM bridge:** Talent is ability that shows early, which practice develops.
+
+**Invariant MI [INV]:** Natural aptitude, or skilled people.
+
+**Active domains:** [COG], [ECO]
+
+**Domain entries:**
+
+- [COG] Ability and practice interact.
+- [ECO] "Talent" in hiring.
+
+**Count condition:** An aptitude, or skilled people.
+
+**Specific transfer boundary:** Calling it talent can hide the practice and opportunity behind it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0037 | troops
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Soldiers or armed forces.
+
+**Example:** Troops were sent to the border.
+
+**RRGM bridge:** Troops are soldiers as a body.
+
+**Invariant MI [INV]:** Members of armed forces.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Deployment is a political decision.
+
+**Count condition:** Soldiers collectively.
+
+**Specific transfer boundary:** Troops carry out orders; those who issue them answer for them too.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0038 | truck
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large road vehicle for carrying goods; as a verb, to transport by truck.
+
+**Example:** A delivery truck.
+
+**RRGM bridge:** A truck hauls goods by road.
+
+**Invariant MI [INV]:** A large goods vehicle.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Road freight.
+
+**Count condition:** A goods vehicle.
+
+**Specific transfer boundary:** "Have no truck with" means refuse to deal with.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0039 | theme
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The subject or main idea of a talk, piece of writing or artwork; also a melody that recurs.
+
+**Example:** The theme of the book is loss.
+
+**RRGM bridge:** A theme is what a work keeps returning to.
+
+**Invariant MI [INV]:** A central subject or recurring idea.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Themes in literature and music.
+
+**Count condition:** A main subject or recurring motif.
+
+**Specific transfer boundary:** Readers can find themes the author did not intend; both readings are claims.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0040 | typically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In most cases; usually; also in a way typical of a person or thing.
+
+**Example:** Typically, the bus is late.
+
+**RRGM bridge:** Typically marks the usual case.
+
+**Invariant MI [INV]:** Usually, or characteristically.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] The typical case is not every case.
+
+**Count condition:** A usual pattern.
+
+**Specific transfer boundary:** Typical is not universal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -638,3 +638,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0023 | destroy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To damage something so badly that it no longer exists or cannot be repaired.
+
+**Example:** The fire destroyed the barn.
+
+**RRGM bridge:** To destroy is to undo a structure past repair.
+
+**Invariant MI [INV]:** To ruin completely.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Structural failure.
+- [REL] Destroying records, trust or reputations.
+
+**Count condition:** An act of ruining something entirely.
+
+**Specific transfer boundary:** Destroyed data may survive in copies; a destroyed record leaves a gap that should itself be recorded.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

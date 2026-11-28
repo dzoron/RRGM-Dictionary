@@ -520,3 +520,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0019 | whenever
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At any time that; every time that.
+
+**Example:** Call me whenever you like.
+
+**RRGM bridge:** Whenever leaves timing open, or marks every occasion.
+
+**Invariant MI [INV]:** At any or every time that.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Conjunction and adverb.
+
+**Count condition:** An open or recurring time.
+
+**Specific transfer boundary:** "Whenever" without a date can mean never.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

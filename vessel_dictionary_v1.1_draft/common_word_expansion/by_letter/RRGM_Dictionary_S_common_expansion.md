@@ -3234,3 +3234,344 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0113 | studio
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A room where an artist, photographer or musician works; also a place where films, broadcasts or recordings are made; also a small one-room flat.
+
+**Example:** A recording studio; she rents a studio.
+
+**RRGM bridge:** A studio is a room built for making.
+
+**Invariant MI [INV]:** A workroom for creative production, or a small apartment.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Film and music studios as companies.
+
+**Count condition:** A creative workspace, a production company, or a small flat.
+
+**Specific transfer boundary:** A studio's name on a work is not its makers' names.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0114 | specifically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a precise or particular way; for a particular purpose.
+
+**Example:** Specifically, I need the second file.
+
+**RRGM bridge:** Specifically narrows a statement to the exact point.
+
+**Invariant MI [INV]:** Precisely, or for a particular purpose.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Focusing adverb.
+
+**Count condition:** A narrowed, exact reference.
+
+**Specific transfer boundary:** Asking "specifically?" is how vague claims are tested.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0115 | split
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To break or divide into parts; also to share; as a noun, a division or crack.
+
+**Example:** Split the bill; the party split over the issue.
+
+**RRGM bridge:** To split is to divide a whole into parts.
+
+**Invariant MI [INV]:** To divide, or a division.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Splits in groups; splitting costs fairly.
+
+**Count condition:** A division, a sharing, or a crack.
+
+**Specific transfer boundary:** An even split is not always a fair split when needs differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0116 | secure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fixed or fastened so as not to give way; also safe; also certain; as a verb, to get or to protect.
+
+**Example:** Secure the door; a secure job.
+
+**RRGM bridge:** Secure names something held fast against loss.
+
+**Invariant MI [INV]:** Safe and stable, or to make so or obtain.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Secure systems resist attack.
+- [REL] Feeling secure in a relationship.
+
+**Count condition:** Safety, firmness, or obtaining.
+
+**Specific transfer boundary:** No system is fully secure; "secure" means secure against stated threats.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0117 | smile
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A facial expression with the corners of the mouth turned up, usually showing pleasure or friendliness.
+
+**Example:** She smiled at me.
+
+**RRGM bridge:** A smile is a signal of warmth, and sometimes of politeness or hiding.
+
+**Invariant MI [INV]:** An expression of pleasure or friendliness.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Facial muscles; genuine (Duchenne) smiles involve the eyes.
+- [REL] Smiles signal goodwill; expected smiling can be emotional labour.
+
+**Count condition:** The expression, or the act of making it.
+
+**Specific transfer boundary:** A smile is not proof of happiness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0118 | strange
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unusual or surprising; also unfamiliar.
+
+**Example:** A strange noise; a strange town.
+
+**RRGM bridge:** Strange marks the unfamiliar.
+
+**Invariant MI [INV]:** Unusual or unknown.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Strangers and strangeness: the unfamiliar is often treated with suspicion.
+
+**Count condition:** Something unusual or unfamiliar.
+
+**Specific transfer boundary:** Strange to me is not strange in itself; the barbarous is often just the unfamiliar.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0119 | shirt
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A garment for the upper body, usually with a collar and sleeves.
+
+**Example:** A white shirt.
+
+**RRGM bridge:** A shirt is the everyday upper garment.
+
+**Invariant MI [INV]:** A garment covering the torso.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Dress codes.
+
+**Count condition:** An upper-body garment.
+
+**Specific transfer boundary:** "Keep your shirt on" means stay calm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0120 | slowly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At a slow speed.
+
+**Example:** Walk slowly.
+
+**RRGM bridge:** Slowly stretches the time an act takes.
+
+**Invariant MI [INV]:** At low speed.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner adverb.
+
+**Count condition:** An action done at slow pace.
+
+**Specific transfer boundary:** Slow can be careful; speed and quality trade off.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0121 | stadium
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large sports ground with tiers of seats for spectators.
+
+**Example:** The stadium was full.
+
+**RRGM bridge:** A stadium gathers thousands to watch.
+
+**Invariant MI [INV]:** A large arena for sports or events.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Publicly funded stadiums are often debated.
+
+**Count condition:** A large venue for spectators.
+
+**Specific transfer boundary:** Crowd size shows interest, not merit.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0122 | surgery
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Medical treatment that involves cutting the body to repair or remove parts; also (British) a doctor's office or consultation hours.
+
+**Example:** She had knee surgery.
+
+**RRGM bridge:** Surgery repairs the body by entering it.
+
+**Invariant MI [INV]:** Operative medical treatment.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Anaesthesia, sterile technique, recovery.
+- [REL] Informed consent before surgery.
+
+**Count condition:** An operation, or a consulting room.
+
+**Specific transfer boundary:** Surgical success does not prove the theory behind the operation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0123 | struggle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make great efforts to get free or to do something difficult; as a noun, a hard effort or conflict.
+
+**Example:** She struggled with the heavy box; the struggle for rights.
+
+**RRGM bridge:** A struggle is effort against resistance.
+
+**Invariant MI [INV]:** Strenuous effort or conflict.
+
+**Active domains:** [REL], [AFF]
+
+**Domain entries:**
+
+- [REL] Collective struggles for rights.
+- [AFF] Strain and difficulty. Provisional domain.
+
+**Count condition:** A hard effort or a contest.
+
+**Specific transfer boundary:** Struggling is not failing; it is effort under load.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0124 | suicide
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of intentionally ending one's own life.
+
+**Example:** Suicide prevention programmes save lives.
+
+**RRGM bridge:** Suicide names a death that came from inside a person's suffering; prevention means reaching that suffering in time.
+
+**Invariant MI [INV]:** The intentional ending of one's own life.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] A public health concern; risk is linked to mental illness, crisis and access to means, and is reduced by support and treatment.
+- [REL] Each death affects family and community deeply. Language matters: "died by suicide" is preferred to "committed suicide", which implies a crime.
+
+**Count condition:** A death by one's own intentional act.
+
+**Specific transfer boundary:** Suicide is not a character failing. Help exists: crisis lines and services can be reached in most countries. Figurative uses ("political suicide") are separate.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -520,3 +520,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0019 | requirement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something that is needed or demanded.
+
+**Example:** Entry requirements.
+
+**RRGM bridge:** A requirement is a condition set before access.
+
+**Invariant MI [INV]:** A necessary condition.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A requirement should be stated in advance.
+
+**Count condition:** A condition that must be met.
+
+**Specific transfer boundary:** Requirements added after someone meets the old ones move the line.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0020 | resident
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who lives somewhere on a long-term basis; also a doctor in hospital training.
+
+**Example:** Local residents objected.
+
+**RRGM bridge:** A resident is one who lives in a place.
+
+**Invariant MI [INV]:** One who lives in a place, or a doctor in training.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Residents and citizens can have different rights.
+
+**Count condition:** A person living in a place, or a trainee doctor.
+
+**Specific transfer boundary:** Living somewhere and having a say there are not always the same.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0021 | revenue
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Income, especially of a company or government.
+
+**Example:** Tax revenue.
+
+**RRGM bridge:** Revenue is money coming in before costs.
+
+**Invariant MI [INV]:** Income received.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Revenue minus costs is profit.
+
+**Count condition:** Income from operations or taxes.
+
+**Specific transfer boundary:** High revenue is not profit.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

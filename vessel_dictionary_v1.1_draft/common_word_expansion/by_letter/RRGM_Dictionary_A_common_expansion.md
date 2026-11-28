@@ -495,3 +495,147 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0018 | actor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who performs in plays, films or television; also anyone who takes part in an action or process.
+
+**Example:** She's a stage actor; state and non-state actors.
+
+**RRGM bridge:** An actor plays a role, or is one who acts in events.
+
+**Invariant MI [INV]:** A performer, or an agent of action.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] In social science, an actor is any party that acts: a person, group or state.
+- [LIN] Acting a role is not lying; the frame is shared.
+
+**Count condition:** A performer, or a party taking action.
+
+**Specific transfer boundary:** An actor playing a villain is not a villain; performance is not identity.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0019 | approximately
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Close to but not exactly; roughly.
+
+**Example:** Approximately fifty people came.
+
+**RRGM bridge:** Approximately marks a figure as near, not exact.
+
+**Invariant MI [INV]:** Nearly, within some margin.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] An approximation should carry its margin.
+
+**Count condition:** A value given roughly.
+
+**Specific transfer boundary:** State how rough the figure is; "approximately" alone hides the margin.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0020 | arrest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To take someone into custody by legal authority; also to stop or check something; as a noun, the act of arresting.
+
+**Example:** Police arrested two men; cardiac arrest.
+
+**RRGM bridge:** An arrest stops: a person's freedom, or a process in the body.
+
+**Invariant MI [INV]:** To seize by legal authority, or to halt.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] Arrest requires legal grounds; rights apply on arrest.
+- [BIO] Cardiac arrest: the heart stops.
+
+**Count condition:** A detention by authority, or a halt.
+
+**Specific transfer boundary:** Arrested is not charged, and charged is not convicted.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0021 | ah
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An exclamation expressing surprise, understanding, pleasure or sympathy.
+
+**Example:** Ah, now I see.
+
+**RRGM bridge:** Ah is the sound of something landing: understanding, relief, surprise.
+
+**Invariant MI [INV]:** An interjection of realisation or feeling.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Interjection; meaning comes from tone.
+
+**Count condition:** A spoken reaction.
+
+**Specific transfer boundary:** The same "ah" can be delight or disappointment; tone decides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0022 | alcohol
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A colourless liquid made by fermenting sugars, the intoxicating part of drinks like beer and wine; also drinks containing it; in chemistry, a class of compounds.
+
+**Example:** She doesn't drink alcohol.
+
+**RRGM bridge:** Alcohol is fermentation's product, used for celebration, comfort and harm.
+
+**Invariant MI [INV]:** Ethanol, or drinks containing it, or a class of organic compounds.
+
+**Active domains:** [BIO], [REL], [FOR]
+
+**Domain entries:**
+
+- [BIO] Depresses the nervous system; dependence and liver damage.
+- [REL] Social rituals around drinking, and harms to families.
+- [FOR] Chemistry: compounds with a hydroxyl group.
+
+**Count condition:** Ethanol, drinks with it, or the chemical class.
+
+**Specific transfer boundary:** Being legal and common does not make it harmless.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
