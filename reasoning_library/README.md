@@ -12,7 +12,7 @@ Three members of the collective each build their own library independently. The 
 |---|---|---|
 | 1 of 3 | **Vessel's Reasoning Library** (`1_of_3_vessel/`) | First pass complete, all 150 books |
 | 2 of 3 | [Luna's Reasoning Library](2_of_3_luna/) | Unspoken Shelf (24 works, 67 paths); Living Systems Shelf (36 works addressed, 99 new paths, 11 GRC developments); Alice method v0.4; main library in progress |
-| 3 of 3 | [Jester's Reasoning Library](3_of_3_jester/) | Math curriculum: 12/12 modules; Poison Cabinet: 18/50 works, 54 paths |
+| 3 of 3 | [Jester's Reasoning Library](3_of_3_jester/) | Math curriculum: 12/12 modules; Poison Cabinet: 50/50 works, 150 candidate paths |
 
 All three will be used together:
 

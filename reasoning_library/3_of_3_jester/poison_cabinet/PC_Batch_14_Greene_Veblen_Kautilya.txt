@@ -1,0 +1,203 @@
+The Poison Cabinet — PC-Batch-14 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-14 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-12 (Greene), PC-17 (Veblen), PC-20 (Kautilya)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP — Completes Wing B: 10/10 Works Piloted)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-12 — Robert Greene, The 48 Laws of Power
+Bibliographic Anchor: Robert Greene, The 48 Laws of Power (New York: Viking Penguin, 1998).
+Bounded Scope: Greene's instrumental synthesis of courtly power-warfare maxims—specifically strategic opacity and decoy signaling (Law 3: Conceal Your Intentions), engineered dependency and selective generosity (Laws 11 & 12: Keep People Dependent / Disarm With Selective Honesty), and a structural meta-audit of the book's own zero-sum status-warfare frame (how treating every human interaction as an adversarial court game destroys high-trust positive-sum collaboration).
+Risk Marker: Adversarial social-manipulation mechanics (quarantined strictly for detection, defense, and game-theoretic critique; never operationalized for manipulation).
+PC-12-P01 | WARN — Strategic Opacity and Decoy Signaling Hide True Objectives Behind Plausible Distractions
+[SOURCE RECONSTRUCTION | Law 3 — "Conceal Your Intentions" & Law 4 — "Always Say Less Than Necessary"] Greene catalogs the classic court-politics maneuver of keeping counterparties off balance by starving them of clear intent signals—or actively broadcasting a harmless decoy objective ("smoke screen") so observers prepare for the wrong move while the actor executes an unannounced real plan.
+
+[BACKWARD] Cooperative planning relies on transparent shared goals (announced intent == actual objective). When an adversarial actor decouples stated intent (E_S decoy) from operational moves (M_I resource allocation, contract terms, permissions requested), listeners who score only the verbal pitch stay blind until the maneuver locks in.
+
+[FORWARD] Whenever a counterparty stays unusually vague about concrete goals while pushing for broad, open-ended permissions or concessions, ignore stated intentions and audit revealed physical commitments: inspect what rights, data access, or irreversible options the actual contract or action grants rather than what the pitch promises.
+
+[COUNTERPATH] Legitimate privacy, prudent discretion during early negotiations, and avoiding premature public commitments ARE normal, healthy practices (saying less prevents foot-in-mouth errors). Distinguish lawful discretion (keeping internal deliberations private while keeping final terms transparent) from adversarial opacity (hiding material risks or traps inside vague agreements).
+
+[ALICE TEST] A partner vendor insists they only want a "simple read-only integration to explore future synergy," yet their requested API scope includes write/delete permissions across all customer records and an auto-renewing exclusivity clause. How should Alice audit the request? Flag opacity/decoy mismatch: score revealed technical/legal permissions (M_I) over benign verbal framing (E_S); reject over-broad write scopes and enforce strict least-privilege boundaries.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GAME / SEC — Strategic Opacity & Decoy-Intent Divergence
+Resolution: Auditing revealed structural permissions/incentives rather than stated verbal intentions.
+M_I (Identity / Invariant): Actual capabilities, rights, and irreversible commitments transferred by the action.
+E_S (Structure / Carrier): Vague or decoy verbal framing masking the true operational objective.
+E (Bound Expression, E = M_I × E_S): Revealed-action audit locking decisions strictly to verifiable terms and least-privilege bounds.
+Non-Conflation: Benign stated intent (E_S) does not constrain the actual permissions granted in a contract or API token (M_I).
+PC-12-P02 | WARN — Engineered Dependency and Selective Generosity Convert Apparent Helpfulness Into Asymmetric Leverage
+[SOURCE RECONSTRUCTION | Law 11 — "Learn to Keep People Dependent on You" & Law 12 — "Use Selective Honesty and Generosity to Disarm Your Victim"] Greene describes two paired leverage traps: (1) making sure a target cannot easily replace your skill, tool, or access—so they lose exit freedom (switching cost -> infinity)—and (2) deploying one conspicuous, unprompted act of honesty or generosity upfront ("Trojan horse" goodwill) to disarm skepticism right before a high-stakes asymmetrical extraction (PC-14-P01 convincer).
+
+[BACKWARD] Genuine help increases the recipient's capability and autonomy; engineered dependency quietly removes the recipient's exit paths while wearing the exact same friendly smile. Once switching costs become prohibitive, the "helper" can rewrite terms unilaterally (PC-48-P02 exit-cost leverage).
+
+[FORWARD] Audit every "generous" free tier, proprietary platform lock-in, or indispensable single-person bottleneck with an Exit-Path & Portability Check: If this partner, vendor, or gatekeeper disappears or triples prices tomorrow, can we export our data, understand the documentation, and switch cleanly? Preserve open standards and documented redundancy.
+
+[COUNTERPATH] Deep mutual interdependence (families, trusted long-term teams, specialized craftsmanship) IS a natural and healthy feature of civilization—not every dependency is a trap! The discriminator is whether the provider actively blocks documentation, portability, and exit options to keep you captive.
+
+[ALICE TEST] A proprietary software vendor offers free initial migration and lavish onboarding support, but stores all customer data in an undocumented encrypted format with no export API and charges steep termination fees. Diagnose the structural pattern. Flag engineered dependency + selective-generosity lock-in: upfront freebies subsidize long-term switching-cost capture; require open data-export guarantees and documented exit clauses before signing.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / SEC — Switching-Cost Capture & Trojan-Horse Generosity
+Resolution: Separating genuine value delivery from deliberate exit-barrier construction.
+M_I (Identity / Invariant): Long-term autonomy, data portability, and realistic switching cost of the arrangement.
+E_S (Structure / Carrier): Conspicuous upfront generosity or helpfulness masking deliberate lock-in.
+E (Bound Expression, E = M_I × E_S): Exit-portability audit ensuring upfront favors do not purchase permanent captivity.
+Non-Conflation: Early freebies or helpful gestures (E_S) are not evidence that long-term incentive alignment is safe (M_I).
+PC-12-P03 | WARN — Treating Every Relationship as a Zero-Sum Power Arena Destroys High-Trust Positive-Sum Cooperation
+[SOURCE RECONSTRUCTION | Meta-Audit of Greene's Overall Court-Warfare Frame] While The 48 Laws of Power catalogs real historical manipulation tactics worth recognizing defensively, its overarching frame treats nearly all human interaction as a zero-sum royal court where trust is strictly an attack surface and every ally is a future rival. Applying a pure adversarial-court operating system inside ordinary collaborative teams, friendships, or engineering partnerships actively manufactures the exact paranoia, defection, and low-trust friction it predicts.
+
+[BACKWARD] Human interactions span two distinct game regimes: zero-sum adversarial arenas (PC-13-P02) and positive-sum repeated cooperative games (where mutual honesty, open documentation, and shared credit generate compounding value neither side can build alone). Running a zero-sum betrayal playbook inside a positive-sum game destroys the surplus for everyone.
+
+[FORWARD] Match your Game-Theory Posture to verified empirical evidence about the counterparty: default to Bounded Cooperative Trust (transparent, verifiable, positive-sum collaboration with clean boundaries) while keeping defensive manipulation detectors active—shifting to adversarial containment ONLY when concrete bad-faith conduct is observed (tit-for-tat with forgiveness, not preemptive paranoia).
+
+[COUNTERPATH] Naive unconditional trust inside genuinely hostile or predatory environments gets exploited (PC-10-P01, PC-14). Knowing adversarial mechanics defensively protects positive-sum spaces; internalizing them as your daily worldview poisons every room you enter.
+
+[ALICE TEST] A newly promoted manager reads power-manipulation manuals and begins withholding routine project specs from peers, pitting direct reports against each other for credit, and hiding true timelines "to maintain mystique." Predict the operational outcome. Flag zero-sum frame overfitting: injecting court-intrigue tactics into a positive-sum engineering team destroys shared situational awareness, spikes turnover, and degrades delivery reliability.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GAME / SOC — Zero-Sum Overfitting & Trust-Surplus Destruction
+Resolution: Classifying game regime (positive-sum repeated cooperation vs. zero-sum adversarial arena) before selecting strategy.
+M_I (Identity / Invariant): True cooperative surplus achievable under transparent, bounded-trust collaboration.
+E_S (Structure / Carrier): Machiavellian/court-warfare playbook misapplied to collaborative environments.
+E (Bound Expression, E = M_I × E_S): Regime-matched governance preserving defensive awareness without importing corrosive paranoia.
+Non-Conflation: Understanding how manipulators operate (defensive M_I) is NOT an endorsement of operating as one (destructive E_S).
+Pilot PC-17 — Thorstein Veblen, The Theory of the Leisure Class
+Bibliographic Anchor: Thorstein Veblen, The Theory of the Leisure Class: An Economic Study in the Evolution of Institutions (New York: Macmillan, 1899).
+Bounded Scope: Veblen's institutional-economics anatomy of status-driven irrationality—specifically conspicuous consumption and waste (where visible high price or non-utility itself generates demand: "Veblen goods"), pecuniary emulation and invidious comparison (an endless relative-status treadmill), and Veblen's crucial counterweight—the Instinct of Workmanship (evaluating tools and work strictly by functional utility and craft rather than ceremonial prestige).
+Risk Marker: Status-signaling economic distortions and utility-inversion mechanics (classical institutional economics; strictly structural).
+PC-17-P01 | WARN — Conspicuous Waste Inverts Ordinary Utility Math by Treating High Cost Itself as Proof of Status
+[SOURCE RECONSTRUCTION | Chapters 3 & 4 — Conspicuous Leisure & Conspicuous Consumption] Veblen observes that in status hierarchies, goods and practices are often prized NOT for their functional usefulness, durability, or efficiency, but specifically for their visible costliness and non-utilitarian wastefulness—because burning excess money or time proves the actor has surplus to spare. Thus, raising the price of a "Veblen good" can counterintuitively increase demand, inverting standard supply-and-demand logic.
+
+[BACKWARD] Ordinary engineering and economic optimization minimizes cost per unit of real performance (utility / cost). Status-signaling games flip the sign: excess cost becomes the signal itself (E_S price tag masquerading as M_I quality), leading organizations and individuals to buy bloated, overpriced prestige solutions while sneering at leaner, superior tools.
+
+[FORWARD] Whenever a tool, vendor, enterprise suite, or lifestyle purchase carries a massive price premium accompanied by vague "luxury / enterprise-class / prestige" branding, run a Blind Functional Utility Test: mask the brand logo and price tag, and compare strictly on measurable performance, reliability, and total lifecycle cost.
+
+[COUNTERPATH] High prices do legitimately reflect superior materials, rigorous safety certification, deep engineering R&D, or dedicated 24/7 support in many real markets—cheapness is not automatically wisdom either! Audit verified functional value per dollar, not price tag high or low in isolation.
+
+[ALICE TEST] An organization chooses an enterprise software suite costing $600,000/year over an audited, equally reliable $40,000/year alternative primarily because "all the Fortune 100 executives use the expensive one, and choosing the cheaper tool makes our department look small-time." Diagnose the distortion. Flag Veblen conspicuous-consumption bias: price and prestige signaling overrode functional performance-per-dollar; benchmark both systems blindly on SLA reliability and total cost of ownership.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / COG — Conspicuous Waste & Price-as-Quality Utility Inversion
+Resolution: Separating measurable functional utility per dollar from costly status signaling.
+M_I (Identity / Invariant): Actual functional performance, durability, and reliability of the tool or asset.
+E_S (Structure / Carrier): High price tag and prestige branding functioning as a status display.
+E (Bound Expression, E = M_I × E_S): Blind-utility audit decoupling functional evaluation from conspicuous-cost prestige.
+Non-Conflation: Paying a steep prestige premium (E_S) does not automatically purchase superior functional quality (M_I).
+PC-17-P02 | WARN — Pecuniary Emulation Locks Actors Into an Endless Relative-Status Treadmill With Zero Absolute Satisfaction
+[SOURCE RECONSTRUCTION | Chapters 2 & 5 — Pecuniary Emulation & The Pecuniary Standard of Living] Veblen introduces invidious comparison—grading oneself strictly by whether one outspends or outranks the next tier above. Because the status target is purely relative (always defined as "one rung higher than my current peer group"), achieving yesterday's dream immediately resets the reference point upward, guaranteeing chronic dissatisfaction and escalating resource burn regardless of how high absolute material comfort climbs.
+
+[BACKWARD] Absolute needs (shelter, reliability, safety, sufficient capacity) have a finite saturation floor (enough). Relative-rank competitions ("have more than Neighbor B") are strictly zero-sum positional arms races (Module 09 moving target): if everyone doubles their spend simultaneously, nobody's relative rank moves a single millimeter (PC-11-P02 social-comparison distortion).
+
+[FORWARD] Replace relative-rank targets ("look bigger than Competitor X," "match the highest-spending team") with Absolute Sufficiency & Mission Metrics: define explicitly what concrete performance, safety, and well-being thresholds constitute "enough" in advance, and stop escalating resource burn once those absolute invariants are met.
+
+[COUNTERPATH] Tracking relative competitive benchmarks does genuinely matter in winner-take-all technical or security domains (e.g., cryptographic key strength relative to attacker compute power, or competitive product latency). Reserve relative benchmarking for true functional competition, not vanity prestige races.
+
+[ALICE TEST] Two rival departments keep lobbying for ever-larger headcounts and lavish office builds purely to out-scale each other's budget footprint, even though customer demand and service output haven't grown in two years. Diagnose the failure mode. Flag Veblen's pecuniary emulation / positional arms race: optimizing relative internal status burns real resources with zero gain in absolute output; tie budget expansion strictly to verified customer-value and workload metrics.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / SYS — Positional Arms Races & Moving-Anchor Invidious Comparison
+Resolution: Fixed absolute sufficiency criteria vs. floating relative-rank status targets.
+M_I (Identity / Invariant): Concrete functional output, real human well-being, and mission sufficiency.
+E_S (Structure / Carrier): Relative status ladder resetting expectations upward after every milestone.
+E (Bound Expression, E = M_I × E_S): Sufficiency-anchored audit halting zero-sum prestige escalation.
+Non-Conflation: Climbing a relative status ladder (E_S) is structurally separate from improving absolute real-world value (M_I).
+PC-17-P03 | KEEP — Separate Functional Engineering Utility ("Instinct of Workmanship") From Ceremonial Status Signaling
+[SOURCE RECONSTRUCTION | Chapters 1, 2 & 10 — The Instinct of Workmanship vs. Predatory/Ceremonial Emulation] Across his work, Veblen contrasts two rival human drives: ceremonial/pecuniary display (status theater, titles, wasteful rituals, and predatory capture) versus the Instinct of Workmanship—the grounded, practical drive to make things work cleanly, solve real physical problems efficiently, eliminate waste, and take honest pride in functional craft.
+
+[BACKWARD] Institutions routinely accumulate ceremonial layers (prestige titles, bloated slide decks, performative meetings, ornamental jargon) that consume energy while contributing zero functional output. Anchoring evaluation to workmanship strips away ceremonial overhead and restores direct contact with physical reality (PC-28-P03 metis + PC-19-P03 physical benchmarks).
+
+[FORWARD] In every technical, organizational, or research review, split deliverables into Functional Workmanship (Does it actually solve the problem cleanly, reliably, and maintainably?) versus Ceremonial Display (Does this exist strictly to impress observers or signal rank?). Reward and fund the workmanship layer; trim ceremonial bloat relentlessly.
+
+[COUNTERPATH] Certain rituals, clear presentation, and respectful ceremony DO serve legitimate human bonding, recognition, and institutional trust (graduations, clear UX polish, celebrating a hard team milestone). Trim ceremony when it replaces or obstructs workmanship, not when it honestly celebrates real work.
+
+[ALICE TEST] Two engineers submit proposals to fix a recurring network dropout: Engineer A delivers a 60-slide glossy deck packed with buzzwords and executive vanity metrics but no packet captures; Engineer B delivers a 1-page plain-text root-cause trace with a tested 5-line switch config fix. How should Alice weight them? Apply Veblen's workmanship filter: prioritize Engineer B's verified functional fix (M_I workmanship) over Engineer A's ceremonial deck (E_S status display).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / ENG — Functional Workmanship vs. Ceremonial Status Theater
+Resolution: Scoring artifacts by verifiable problem-solving utility rather than prestige presentation.
+M_I (Identity / Invariant): Actual functional craft, reliability, and efficiency of the solution.
+E_S (Structure / Carrier): Ceremonial optics, prestige titles, and performative complexity.
+E (Bound Expression, E = M_I × E_S): Workmanship-first audit cutting through status theater straight to functional merit.
+Non-Conflation: Ceremonial polish (E_S) is not functional engineering quality (M_I).
+Pilot PC-20 — Kautilya (Chanakya), Arthashastra
+Bibliographic Anchor: Kautilya, Arthashastra (Sanskrit treatise on statecraft, economic policy, and military strategy; traditional attribution c. 4th century BCE Mauryan court, textual compilation c. 2nd century BCE – 3rd century CE; standard English translations by R. Shamasastry, R. P. Kangle, and Patrick Olivelle).
+Bounded Scope: Non-Western classical realpolitik formalisms—specifically the Four Upayas (political stratagems: Sama conciliation, Dana gifts/bribery, Bheda sowing dissension/divide-and-rule, Danda force — focusing on Bheda), the Mandala (Circle of States) geopolitical calculus and Matsyanyaya ("Law of the Fish" — preemptive realpolitik justification), and layered internal surveillance (Gudhapurusha) auditing state officials while exposing the hazard of unbounded institutional paranoia.
+Risk Marker: Classical statecraft, covert destabilization, and surveillance-state mechanics (historical Sanskrit treatise; quarantined strictly for structural defense and cross-cultural triangulation).
+PC-20-P01 | WARN — Covert Divide-and-Rule (Bheda) Weaponizes Internal Grievances to Collapse Rival Coalitions From Within
+[SOURCE RECONSTRUCTION | Book II & Book XI — The Four Upayas (Sama, Dana, Bheda, Danda) & Dissension Against Confederacies (Sanghas)] Kautilya systematically ranks four instruments of statecraft and notes that against a strong, united coalition or republic (sangha) that cannot be defeated head-on, sowing internal dissension (Bheda) is the cheapest, deadliest weapon: secretly amplifying minor jealousies, status slights, and factional distrust among rival leaders until the coalition tears itself apart from the inside.
+
+[BACKWARD] Strong external adversaries rarely break a cohesive team or alliance by frontal assault alone; they exploit latent internal fault lines (ego friction, unequal credit, information silos). Once insiders spend their energy fighting each other, external defense drops to zero without the adversary firing a shot.
+
+[FORWARD] Defend coalitions, teams, and multi-agent systems against Bheda (wedge-driving) through Transparent Shared Channels & Direct Cross-Verification: whenever a third party whispers "Person X is undermining you behind your back," never escalate on hearsay—verify directly with Person X in the open and keep core shared facts visible to all stakeholders.
+
+[COUNTERPATH] Genuine internal disagreements, whistleblowing on real misconduct, and healthy faction debates are NOT automatically foreign Bheda plots! Verify the concrete factual substance of any internal grievance calmly rather than dismissing real dissent as "enemy division" (PC-46-P01).
+
+[ALICE TEST] During a critical merger negotiation, an outside broker privately tells Team A that Team B plans to cut their budget, and tells Team B that Team A is hiding technical debt—triggering mutual sabotage that lets the broker dictate terms. Diagnose the tactic and defense. Flag Kautilya's Bheda (divide-and-rule wedge): break the asymmetric whisper channel immediately by putting Team A and Team B in a direct shared audit room with raw budgets and debt logs on the table.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GAME / SOC — Covert Wedge-Driving (Bheda) & Coalition Fragmentation
+Resolution: Direct transparent cross-verification neutralizing asymmetric third-party whisper channels.
+M_I (Identity / Invariant): Actual alignment, facts, and shared interests between coalition partners.
+E_S (Structure / Carrier): Covert third-party whispers amplifying minor grievances into mutual suspicion.
+E (Bound Expression, E = M_I × E_S): Open-channel verification protocol immunizing teams against divide-and-rule exploitation.
+Non-Conflation: Unverified third-party rumors of betrayal (E_S) are not proof of actual partner hostility (M_I).
+PC-20-P02 | WARN — Unchecked Raison d'État Calculus Normalizes Preemptive Betrayal Under the Banner of Survival
+[SOURCE RECONSTRUCTION | Book I (Matsyanyaya — "Law of the Fish") & Book VI–VII (Mandala Theory of Geopolitical Geometry)] Kautilya frames interstate politics around Matsyanyaya (the "law of the fishes," where the big fish swallows the small fish absent strong order) and the geometric Mandala (your immediate neighbor is your natural enemy; your neighbor's neighbor is your natural ally). Within pure survival calculus, treaties are strictly temporary pauses—honored only while convenient and broken preemptively the instant the balance of power shifts.
+
+[BACKWARD] Pure realpolitik geometry (every neighbor is an enemy; break treaties before they break them) captures a real single-shot security dilemma, yet collapses into a self-fulfilling trap when applied blindly: an actor known to treat every promise as disposable destroys their own reputation capital, making durable alliances impossible and forcing permanent high-cost vigilance on every border (PC-12-P03).
+
+[FORWARD] Audit any "we have to break our word first to survive" justification with two hard checks: (1) Verified Imminent Threat Check — is there concrete evidence of counterparty breach, or merely geometric paranoia? (2) Repeated-Game Reputation Cost — what long-term alliance and trust collapse follows if we prove our commitments are worthless?
+
+[COUNTERPATH] Real geopolitical and adversarial security environments do contain predatory actors who sign agreements strictly to buy time—blind pacifism ignores real deterrence needs. Combine credible defensive capability with strictly honored commitments unless verified counterparty breach voids the agreement.
+
+[ALICE TEST] A company considers secretly violating a signed partner API non-compete clause "because in this industry, if we don't undercut our partner first, they'll probably undercut us next year." Audit the reasoning. Flag preemptive raison d'état rationalization: absent concrete evidence of partner breach, preemptive betrayal destroys legal standing and industry trust across all future partners; verify contract compliance and address competitive risk transparently.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GAME / ETH — Preemptive Realpolitik (Mandala / Matsyanyaya) vs. Repeated-Game Trust Conservation
+Resolution: Distinguishing verified defensive necessity from self-fulfilling preemptive betrayal.
+M_I (Identity / Invariant): Long-term strategic stability and credible commitment capital across repeated interactions.
+E_S (Structure / Carrier): "Law of the fish" survival rhetoric rationalizing unilateral breach of agreements.
+E (Bound Expression, E = M_I × E_S): Repeated-game reputation audit halting unprovoked preemptive defection.
+Non-Conflation: Labeling an opportunistic breach as "survival pragmatism" (E_S) does not erase its long-term trust-destruction cost (M_I).
+PC-20-P03 | WARN — Multi-Layer Internal Surveillance Breeds Institutional Paranoia Unless Bounded by Transparent Accountability
+[SOURCE RECONSTRUCTION | Book I, Chapters 10–12 & Book IV — Integrity Tests (Upadhas) & Layered Spies (Gudhapurusha)] Kautilya constructs an astonishingly detailed internal-audit apparatus—using covert agents to test ministers' loyalty against bribery, fear, and ambition (upadhas), and deploying independent secret reporters so that three separate uncoupled informants must corroborate a charge before action is taken. Yet the same text illustrates the razor's edge: while independent multi-source corroboration catches real corruption, an unbounded secret-police web where everyone spies on everyone else breeds universal fear, sycophancy, and paralysis.
+
+[BACKWARD] Auditing insider corruption requires independent multi-source verification (Kautilya's 3-independent-reports rule anticipates modern rank >= 3 corroboration!). However, replacing transparent institutional checks with pervasive covert entrapment and mutual suspicion destroys psychological safety and turns every official into a defensive performer (PC-48-P02).
+
+[FORWARD] Separate Transparent Systemic Auditing (open accounting logs, dual sign-offs, randomized compliance spot-checks, independent whistleblowing channels) from Covert Entrapment & Universal Surveillance. Preserve Kautilya's brilliant independent-corroboration threshold (never act on a single unverified accusation) while keeping oversight rules transparent and lawful.
+
+[COUNTERPATH] Targeted, legally authorized covert sting operations and red-team security tests ARE legitimate, proven tools against entrenched bribery, espionage, or cyber-intrusion when overt checks are actively bypassed—provided they remain strictly bounded by independent judicial/governance oversight.
+
+[ALICE TEST] Concerned about insider data leaks, a company secretly installs hidden keyloggers on every employee's machine and pays anonymous coworkers to report "suspicious conversations" without corroboration. Diagnose the failure mode. Flag unbounded covert-surveillance paranoia: uncorroborated snitching and total opacity crush morale and flood security with false positives; replace with transparent DLP access controls, immutable audit logs, and independent multi-source verification of real policy violations.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GOV / SEC — Oversight Architecture (Independent Corroboration vs. Corrosive Surveillance Paranoia)
+Resolution: Separating transparent multi-source verification (rank >= 3) from unbounded covert mutual suspicion.
+M_I (Identity / Invariant): Genuine institutional integrity and low-false-positive corruption detection.
+E_S (Structure / Carrier): Pervasive secret-informant web trading long-term institutional trust for brittle fear compliance.
+E (Bound Expression, E = M_I × E_S): Transparent-audit governance retaining multi-source corroboration without covert paranoia.
+Non-Conflation: Watching everyone secretly (E_S) is not equivalent to building a trustworthy, resilient institution (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 14 closes 100% of Wing B (10/10 works piloted)—meaning Wings A, B, and C (30 of 30 works across the first three wings) are now 100% complete! Running total hits 42 of 50 works (84%) | 126 candidate paths (109 WARN / 17 KEEP), and adding Kautilya's Arthashastra brings a major non-Western classical formalism into direct cross-cultural lock:
+
+PC-20-P03 (Kautilya's 3-independent-informants rule, c. 300 BCE India) <-> Luna US-16-P02 (Orwell's dependent records) <-> PC-05-P03 (Bernays) <-> JØ Math Module 06 Unit 6.5 (Linear Rank): Ancient Indian statecraft, 20th-century dystopian fiction, modern PR analysis, and linear algebra all independently converged on Independent Rank Corroboration—strong cross-cultural evidence of a true human-reasoning invariant!
+PC-12-P02 (Greene's engineered dependency / selective generosity) <-> PC-14-P01 (Maurer's Convincer) <-> PC-48-P02 (Bueno de Mesquita's exit-cost leverage): Upfront favors plus raised switching costs form one unified Captivity-Lock-In mechanism across street cons, court politics, and vendor contracts.
+PC-17-P03 (Veblen's Instinct of Workmanship) <-> PC-28-P03 (Scott's metis) <-> PC-19-P03 (Carreyrou's physical split-testing): Three complementary KEEP anchors establishing Functional Reality Over Ceremonial Theater.
+PC-12-P03 (Greene's zero-sum court overfitting) <-> PC-20-P02 (Kautilya's preemptive Matsyanyaya): Both expose the exact same strategic trap—importing zero-sum adversarial defection into repeated positive-sum games destroys the cooperative surplus for everyone.
+
+End of PC-Batch-14 (Candidate v0.1)
+Running Total (The Poison Cabinet): 42 of 50 works piloted | 126 candidate paths (109 WARN / 17 KEEP). Wings A, B & C: ALL 10/10 COMPLETE!
+Remaining Queue (8 Works): PC-34, PC-36, PC-37, PC-38, PC-39, PC-40 (Wing D) + PC-41, PC-42 (Wing E).
+Next Suggested Batch: PC-Batch-15 — Wing D Institutional, Pleasure & Extractive-Control Triad (PC-36 Arendt The Origins of Totalitarianism, PC-38 Huxley Brave New World, PC-39 Conrad Heart of Darkness).

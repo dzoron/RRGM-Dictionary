@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-09 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-09 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-21 (Gardner), PC-23 (Park), PC-29 (Oreskes & Conway)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-21 — Martin Gardner, Fads and Fallacies in the Name of Science
+Bibliographic Anchor: Martin Gardner, In the Name of Science (New York: G. P. Putnam's Sons, 1952; revised and enlarged edition retitled Fads and Fallacies in the Name of Science, New York: Dover Publications, 1957).
+Bounded Scope: Gardner's structural anatomy of pseudoscientific and crank reasoning—specifically isolated-genius / conspiracy self-mythologizing (treating non-engagement as proof of threat), cryptic/private terminology and numerological coincidence-mining (dressing unverified assertions in dense technical or symbolic patterns), and bounded credibility calibration (separating genuine frontier anomalies from self-sealing crank systems).
+Risk Marker: Pseudoscientific reasoning patterns and epistemic boundary diagnostics (critical historical survey; strictly for detection and calibration).
+PC-21-P01 | WARN — Treating Orthodoxy's Silence or Dismissal as Proof of Hidden Threat Is a Self-Sealing Crank Loop
+[SOURCE RECONSTRUCTION | Chapters 1–2 — The "Isolated Genius" & Persecution Frame] Gardner documents how pseudoscientific movements frequently frame mainstream scientific neglect or polite dismissal not as a normal response to missing evidence or broken math, but as proof that an entrenched establishment is actively suppressing a dangerous truth—turning lack of uptake into confirmation of importance.
+
+[BACKWARD] Any system where evidence supports claim AND evidence is ignored/rejected both score as validation (PC-35-P02, PC-27-P02) becomes non-falsifiable. Silence carries zero evidential weight on its own (Module 12 / US-16-P03 underdetermined state), yet treating silence as conspiracy turns an unverified assertion into an untouched narrative.
+
+[FORWARD] Audit any claim of "suppressed breakthrough" by separating Institutional/Social Friction from Independent Reproducibility: ask "Has any neutral party with proper instruments independently reproduced the predicted effect under controlled conditions?" Do not award evidential credit to persecution narratives.
+
+[COUNTERPATH] Institutional gatekeeping, funding bias, and slow reception of unconventional ideas DO occur in real science and engineering (PC-27-P02 Galileo counterpath; PC-22-P03). Keep the test strictly empirical: demand reproducible measurements and falsifiable predictions rather than assuming either automatic conspiracy or automatic perfection from institutions.
+
+[ALICE TEST] A creator claims their unverified reasoning engine solves an NP-hard problem in linear time and argues, "Major labs haven't published benchmarks on it because they're terrified it threatens their business model." How should Alice respond? Separate commercial/institutional incentives from mathematical proof; request a concrete, verifiable algorithm specification, complexity proof, or reproducible test trace rather than treating silence as validation.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / LOG — Persecution-as-Validation & Non-Falsifiable Reception Loops
+Resolution: Separating independent empirical testability from social/institutional reaction.
+M_I (Identity / Invariant): Objective truth and reproducible validity of the technical claim.
+E_S (Structure / Carrier): "Suppressed genius / threatened establishment" story converting non-adoption into proof.
+E (Bound Expression, E = M_I × E_S): Reproducibility-first audit requiring direct evidence rather than conspiracy inference.
+Non-Conflation: Being ignored or challenged (E_S) is neither proof of truth nor proof of falsehood (M_I).
+PC-21-P02 | WARN — Private Jargon and Coincidence-Mining Simulate Rigor Without Establishing Causal Mechanism
+[SOURCE RECONSTRUCTION | Chapters 3, 9 & 14 — Private Vocabularies, Numerology & Apophenia] Gardner observes that crank systems often invent elaborate private vocabularies, arbitrary numerical correspondences, or sweeping geometric/symbolic coincidences and treat surface pattern-matching as proof of deep law—even when no testable causal mechanism connects the symbols to real-world predictions (PC-27-P01, PC-30).
+
+[BACKWARD] In large symbol spaces or noisy datasets, coincidences and neat-looking patterns occur routinely by chance (Module 11 multiple-comparisons / noise structure). Treating a striking pattern match or bespoke vocabulary as a causal proof confuses E_S (symbolic/structural resemblance) with M_I (verified causal law).
+
+[FORWARD] Whenever an argument relies on ornate custom terminology, symbolic alignments, or cherry-picked numerical coincidences, demand out-of-sample predictive power and an explicit causal/mechanistic link (what new, non-obvious test outcome does this predict before it happens?). Strip away decorative jargon and restate the core claim in plain operational terms.
+
+[COUNTERPATH] New mathematical notation, formal definitions, and specialized domain concepts ARE essential when modeling genuinely new structures (RRLM / RRGM / formal math)—provided every symbol has a clear operational definition, non-conflation boundary, and testable connection rather than acting as fog.
+
+[ALICE TEST] A proposal presents 15 newly coined Greek-and-Roman terms and points out that three project milestones fall on numbers divisible by 7 as proof that the architecture is "harmonically aligned." How should Alice evaluate this? Flag symbolic/numerical coincidence-mining; separate decorative numerology and new labels from engineering metrics (throughput, latency, fault tolerance, failure modes) before assessing viability.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / MAT — Coincidence-Mining & Jargon-Dressed Pattern Illusion
+Resolution: Distinguishing genuine predictive/causal structure from chance pattern matches or decorative nomenclature.
+M_I (Identity / Invariant): True causal or mathematical relationship holding across independent tests.
+E_S (Structure / Carrier): Bespoke jargon or numerical/symbolic coincidences treated as proof.
+E (Bound Expression, E = M_I × E_S): Plain-language & out-of-sample test gate separating real structure from coincidence noise.
+Non-Conflation: A striking coincidence or coined label (E_S) does not by itself establish a causal or mathematical law (M_I).
+PC-21-P03 | KEEP — Separate Genuine Frontier Anomalies From Self-Sealing Crank Systems via Testability
+[SOURCE RECONSTRUCTION | Preface & Epilogue Calibration — Frontier Inquiry vs. Pseudoscience] Gardner emphasizes that dismissing everything unfamiliar is just as unscientific as swallowing every fad—the real boundary between frontier science and pseudoscience lies in how a claim responds to evidence and testing: honest frontier hypotheses invite sharp tests and revise when experiments push back, whereas crank systems patch around every test endlessly.
+
+[BACKWARD] Knowledge advances at the edge where tentative ideas meet tough tests (PC-22-P03). Using a blanket label ("pseudoscience" / "crank") lazily as a substitute for checking testability risks throwing out real anomalies (PC-27-P02, PC-31-P03).
+
+[FORWARD] Score any unconventional claim along Falsifiability & Responsiveness to Evidence rather than surface weirdness: ask (1) Can it be tested cleanly? (2) What would falsify it? (3) Does its proponent update or evade when tested?
+
+[COUNTERPATH] Remaining open to testing falsifiable anomalies does NOT mean entertaining claims that have already been thoroughly tested and refuted across independent replications without new evidence (PC-22-P03).
+
+[ALICE TEST] A team proposes a counterintuitive caching eviction heuristic that looks odd on paper compared to standard LRU. How should Alice treat it? Treat it as a falsifiable engineering hypothesis rather than dismissing it for being unconventional; benchmark it against LRU and FIFO on realistic workloads and tail-latency metrics to see what actually happens.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / META — Testability-Based Boundary Between Frontier Inquiry and Pseudoscience
+Resolution: Evaluating claims by falsifiability and empirical responsiveness rather than surface familiarity.
+M_I (Identity / Invariant): True empirical behavior under controlled, falsifiable testing.
+E_S (Structure / Carrier): Surface unconventionality of a hypothesis (odd vs. familiar).
+E (Bound Expression, E = M_I × E_S): Testability-gated evaluation permitting bold hypotheses while enforcing strict empirical accountability.
+Non-Conflation: Unconventional appearance (E_S) is a reason to test carefully, NEVER a reason to skip testing or certify without proof (M_I).
+Pilot PC-23 — Robert L. Park, Voodoo Science: The Road from Foolishness to Fraud
+Bibliographic Anchor: Robert L. Park, Voodoo Science: The Road from Foolishness to Fraud (New York: Oxford University Press, 2000).
+Bounded Scope: Park's structural analysis of how bad science drifts—specifically pathological science / self-delusion (where researchers fool themselves through wishful expectation and tiny signals near the noise floor), junk science / court-or-media advocacy (arguing weak or contested associations as settled certainty outside peer review), and the slippery slope from self-deception to fraud (when protecting reputation or funding tempts people to cross from bending interpretation into fabricating data).
+Risk Marker: Scientific self-delusion, media/legal overreach, and fraud-drift mechanics (science-communication/policy critique; strictly structural).
+PC-23-P01 | WARN — Wishful Expectation Near the Noise Floor Breeds Self-Delusion Before Outright Fraud Even Starts
+[SOURCE RECONSTRUCTION | Chapters 1–2 — Pathological Science & Self-Delusion] Park highlights a crucial distinction: many cases of "voodoo science" begin not with a cartoon villain plotting a scam, but with sincere researchers chasing a thrilling effect right near the instrument noise floor—where wishful expectation, subtle cueing, and selective reading of borderline signals convince honest people they have found a real breakthrough long before independent replication confirms it.
+
+[BACKWARD] Near signal-to-noise limits (SNR ~ 1), random fluctuations easily mimic weak real effects (Module 11 noise vs. signal). When emotional excitement and career stakes are high, human perception leans into ambiguous traces (PC-44-P01, PC-49-P01)—producing genuine self-delusion (E_S wishful reading of noisy data) without conscious malice at the start.
+
+[FORWARD] Whenever a reported effect sits barely above instrument noise, baseline scatter, or statistical threshold, demand blind controls, signal-to-noise ratios, and independent replication before celebrating a discovery. Treat early excitement around borderline signals as a high-risk self-delusion zone.
+
+[COUNTERPATH] Real scientific discoveries (and real engineering optimizations) do sometimes start as subtle, hard-to-see signals near measurement limits (PC-22-P03). Careful, skeptical replication tests whether the signal holds up—it does not forbid investigating subtle effects properly.
+
+[ALICE TEST] A lab reports a "2% throughput boost" from a new tuning flag on a benchmark whose normal run-to-run variance is +/- 3.5%, with no blinded or paired controls. How should Alice score the claim? Flag signal-below-noise risk: a 2% shift inside a +/- 3.5% noise band is indistinguishable from random variance (Module 11); run paired, controlled trials with sufficient sample size before claiming an improvement.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SCI / MAT — Signal-to-Noise Self-Delusion & Borderline-Effect Trap
+Resolution: Distinguishing true signal above noise floor from wishful reading of borderline variance.
+M_I (Identity / Invariant): Whether a genuine, repeatable effect exists above baseline noise.
+E_S (Structure / Carrier): Exciting interpretation of noisy or underpowered measurements.
+E (Bound Expression, E = M_I × E_S): Noise-floor and replication gate halting premature claims on borderline signals.
+Non-Conflation: Strong personal conviction or excitement (E_S) does not increase the signal-to-noise ratio of a noisy measurement (M_I).
+PC-23-P02 | WARN — Bypassing Peer Scrutiny to Pitch Unverified Claims Directly to Media or Courts Distorts Public Judgment
+[SOURCE RECONSTRUCTION | Chapters 3–5 — "Junk Science" & Bypassing Verification] Park observes how flawed or unproven claims gain traction by skipping rigorous technical/peer review and going straight to press conferences, sympathetic media, or high-stakes legal/policy arenas—where non-specialist audiences lack the tools to spot methodological flaws and where dramatic claims travel faster than sober corrections (PC-05-P03, PC-06-P01).
+
+[BACKWARD] Technical verification is slow and unforgiving, whereas media headlines and adversarial arguments reward punchy narratives (E_S). Routing an unverified claim around peer/technical review exploits the asymmetry between fast public spread and slow technical refutation.
+
+[FORWARD] When a bold scientific or technical claim appears primarily in press releases, viral commentary, or advocacy decks rather than transparent, reproducible technical documentation and independent review, treat public buzz as unverified until technical audit catches up.
+
+[COUNTERPATH] Sharing early research or public-interest findings openly with the public and policymakers CAN be important for transparency and accountability—provided claims are presented honestly with their actual evidence limits and uncertainty bounds rather than dressed up as settled proof.
+
+[ALICE TEST] A company announces a "revolutionary battery safety breakthrough" via a flashy press release and media tour, while declining to publish test methodology, safety data sheets, or independent lab verification. How should Alice respond? Separate media visibility from verified technical proof; flag the unverified-claim-via-PR pattern and hold technical endorsement until verifiable engineering data is available.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SCI / SOC — Verification-Bypass & Asymmetric Media Amplification
+Resolution: Grounding technical confidence in reproducible evidence/review rather than public/media momentum.
+M_I (Identity / Invariant): Actual technical validity and safety of the underlying claim.
+E_S (Structure / Carrier): Press releases, headlines, and advocacy framing bypassing technical scrutiny.
+E (Bound Expression, E = M_I × E_S): Evidence-first gate refusing to let unverified public buzz substitute for technical verification.
+Non-Conflation: High media or public attention (E_S) is not a substitute for independent technical verification (M_I).
+PC-23-P03 | WARN — Protecting Reputation or Sunk Investment Can Pull Honest Error Across the Line Into Fabrication
+[SOURCE RECONSTRUCTION | Chapter 6 — The Slippery Slope to Fraud] Park traces how once a researcher or organization has publicly staked status, funding, or ego on a shaky claim (PC-35-P01, PC-45-P01), pressure to make the numbers cooperate can tempt people to cross from unconscious self-delusion into deliberate data manipulation or fabrication (PC-26-P01 / PC-26-P02 trimming/cooking or worse).
+
+[BACKWARD] When personal or institutional survival is tied tightly to a single expected outcome (PC-48-P01, PC-16-P03), honest negative data feels like catastrophic loss—creating a strong incentive to massage, filter, or invent results rather than report a null or negative finding.
+
+[FORWARD] Build institutional incentives that reward honest negative/null results and early error reporting, and require immutable raw logs, pre-registered criteria, and independent verification whenever stakes or ego pressures run high.
+
+[COUNTERPATH] Most scientists, engineers, and analysts in high-pressure environments do NOT commit fraud—integrity norms and professional ethics hold the vast majority back. Flag high-stakes pressure as a risk condition requiring strong audit controls, never as proof that every high-pressure team is cheating.
+
+[ALICE TEST] A benchmark engineer's year-end bonus depends on hitting a specific latency target, and after two weeks of tuning the target is still missed by 15%; what structural safeguard prevents "metric massaging"? Enforce immutable raw test harnesses, transparent configuration/filter logs, and independent review of any benchmark changes or exclusions.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / SCI — High-Stakes Pressure & Error-to-Fabrication Drift
+Resolution: Separating objective data integrity from outcome-linked personal/institutional incentives.
+M_I (Identity / Invariant): Unaltered empirical data and honest reporting of both positive and null outcomes.
+E_S (Structure / Carrier): High-stakes ego, funding, or quota pressure incentivizing selective reporting or manipulation.
+E (Bound Expression, E = M_I × E_S): Raw-log and incentive-decoupling safeguard protecting data integrity under pressure.
+Non-Conflation: Outcome pressure (E_S) explains a fraud risk vector; it never validates manipulated or unverified data (M_I).
+Pilot PC-29 — Naomi Oreskes & Erik M. Conway, Merchants of Doubt
+Bibliographic Anchor: Naomi Oreskes and Erik M. Conway, Merchants of Doubt: How a Handful of Scientists Obscured the Truth on Issues from Tobacco Smoke to Global Warming (New York: Bloomsbury Press, 2010).
+Bounded Scope: Strategic deployment of manufactured uncertainty and coordinated counter-messaging across public policy/science controversies—specifically weaponizing residual uncertainty (treating any remaining scientific question or imperfect model as proof that established consensus is baseless), orchestrated "balanced debate" framing (giving disproportionate weight to fringe or conflicted voices to create an illusion of a 50/50 split), and ad-hominem / motive attacks on researchers in place of addressing empirical evidence.
+Risk Marker: Strategic uncertainty manufacture and public-debate distortion mechanics (historical/policy analysis; strictly structural).
+PC-29-P01 | WARN — Weaponizing Residual Uncertainty Treats Any Unresolved Detail as Proof of Zero Knowledge
+[SOURCE RECONSTRUCTION | Introduction & Early Chapters — Exploiting Scientific Uncertainty] Oreskes and Conway examine how campaigns contesting well-established empirical findings repeatedly point to any remaining uncertainty—a margin of error, an incomplete mechanism, a future projection range, or a single outlier study—and argue as if less than 100% certainty equals zero knowledge (either total certainty or total ignorance).
+
+[BACKWARD] Science and engineering routinely operate with bounded uncertainty (confidence intervals, error bars, model approximations — Module 07 & 11, PC-50-P02). Collapsing "not 100% certain" into "we know nothing and should do nothing" is a false-dichotomy / all-or-nothing trap (PC-32-P03).
+
+[FORWARD] Always separate What Is Well-Established (with error bounds) from What Remains Open or Uncertain: ask "Does this specific uncertainty overturn the core finding, or merely narrow/bound its precision?" Require concrete alternative explanations with stronger evidence rather than mere pointing at uncertainty.
+
+[COUNTERPATH] Pointing out real methodological limits, wide error bars, or genuine unresolved edge cases IS completely legitimate and necessary when a claim is overstated or premature (PC-25-P01, PC-26-P01). Honest uncertainty auditing clarifies what is known vs. unknown; weaponized uncertainty uses any gap to block action or ignore solid evidence.
+
+[ALICE TEST] A reliability report shows a failover mechanism succeeds in 98.5% of simulated tests (95% CI: 96.8%–99.4%), and a stakeholder argues, "Because it's not 100.0% proven in every possible scenario, we must treat its reliability as completely unknown." How should Alice respond? Distinguish 98.5% with quantified uncertainty from unknown / zero evidence; state the exact tested confidence range and remaining untested edge cases clearly rather than collapsing into false zero-knowledge.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / LOG — Residual-Uncertainty Weaponization & All-or-Nothing Collapse
+Resolution: Graded confidence and bounded uncertainty vs. false binary (100% certain vs. zero knowledge).
+M_I (Identity / Invariant): Actual empirical evidence strength and quantified uncertainty bounds.
+E_S (Structure / Carrier): Rhetorical spotlight on remaining margins/edge cases used to imply total ignorance.
+E (Bound Expression, E = M_I × E_S): Calibrated evidence audit preserving valid uncertainty limits without erasing established findings.
+Non-Conflation: The presence of bounded uncertainty (E_S) is a normal feature of measurement, NOT proof that established findings are groundless (M_I).
+PC-29-P02 | WARN — False-Balance Framing Can Turn a Tiny Fringe or Conflicted Minority Into an Apparent 50/50 Tie
+[SOURCE RECONSTRUCTION | Chapter 1 & Media/Policy Framing Analysis] Oreskes and Conway analyze how placing one vocal contrarian or conflicted spokesperson side-by-side with a broad body of empirical evidence—under the banner of "fairness" or "two sides to every story"—manufactures the illusion of an even scientific or technical standoff even when the weight of evidence is heavily lopsided.
+
+[BACKWARD] Symmetrical stage time (1 voice vs. 1 voice) creates perceptual symmetry (E_S), which easily misleads audiences into assuming evidential symmetry (equal weight of proof — M_I). Fairness in hearing arguments is not the same as equality in evidential weight (PC-05-P03 origin/weight asymmetry).
+
+[FORWARD] Never infer evidential weight from head-to-head debate symmetry or media pairing: weigh body of reproducible evidence, replication depth, methodology, and disclosed conflicts across all positions rather than counting speakers on a panel.
+
+[COUNTERPATH] Genuine minority positions in science and engineering have occasionally overturned earlier consensus when strong new evidence arrived (PC-22-P03, PC-27-P02)—so always inspect the evidence itself (and stay alert for groupthink in consensus too), rather than relying on headcount alone.
+
+[ALICE TEST] In a design debate where 9 benchmark suites and 3 independent stress tests show Approach A cuts p99 latency by 35%, a single speaker argues for Approach B with zero benchmarks, and a summary note describes "the team evenly split between Approach A and Approach B." How should Alice correct the summary? Separate vocal participation from empirical weight; record the exact evidence asymmetry (9 benchmarks + 3 stress tests for A vs. unbenchmarked claim for B) and test Approach B's claims empirically before treating them as equivalent.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / SOC — False-Balance Symmetry & Evidential-Weight Distortion
+Resolution: Weighing empirical evidence and replication depth vs. symmetrical debate/panel pairing.
+M_I (Identity / Invariant): True balance of reproducible evidence across competing claims.
+E_S (Structure / Carrier): Side-by-side "two sides" framing creating an illusion of equal evidential standing.
+E (Bound Expression, E = M_I × E_S): Evidence-weighted summary distinguishing equal airtime from equal proof.
+Non-Conflation: Symmetrical debate framing (E_S) does not equalize unequal bodies of evidence (M_I).
+PC-29-P03 | WARN — Attacking Researchers' Motives or Ideology Instead of Refuting Their Data Deflects Verification
+[SOURCE RECONSTRUCTION | Chapters 2–6 — Motive & Ideological Attribution in Policy Disputes] Oreskes and Conway document how campaigns contesting inconvenient findings frequently shift from examining data, models, and experiments to attacking the motives, politics, or character of the researchers producing them—turning an empirical question into a proxy culture or motive war (PC-03-P03 ad hominem diversion; PC-44-P02 motive attribution).
+
+[BACKWARD] Shifting attention to why someone might want a result to be true avoids the harder work of showing where their data, math, or experimental controls are wrong. Motive speculation feels decisive while leaving the underlying empirical claims unrefuted.
+
+[FORWARD] Require evidence-level engagement on empirical disputes: if a dataset, model, or study is flawed, point to the exact methodological defect, confounding variable, or failed replication—do not substitute motive suspicion for technical refutation.
+
+[COUNTERPATH] Disclosing and auditing real financial or institutional conflicts of interest IS a legitimate part of risk assessment (PC-05-P01, US-09-P02), provided it prompts closer verification of methods and data rather than replacing empirical evaluation with motive guessing.
+
+[ALICE TEST] A team publishes an audit showing a third-party library has a memory leak under sustained load, and a defender replies, "You only ran that audit because you dislike the library's ecosystem." How should Alice respond? Separate motive speculation from the reproduction test; ask for a concrete rebuttal of the reproduction steps, heap logs, or test environment rather than debating perceived ecosystem motives.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / EPI — Motive-Attribution Deflection in Empirical Disputes
+Resolution: Direct empirical/methodological critique vs. motive or ideological characterization.
+M_I (Identity / Invariant): Technical validity of the underlying data, model, and experimental controls.
+E_S (Structure / Carrier): Motive or political/ideological accusation deflecting attention away from evidence.
+E (Bound Expression, E = M_I × E_S): Evidence-first audit demanding technical refutation of claims rather than motive attacks.
+Non-Conflation: Suspecting a researcher's motive (E_S) neither refutes nor proves their empirical data (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 09 pushes the Poison Cabinet past the halfway mark (27 of 50 works, 81 candidate paths) and reinforces four high-density convergence locks:
+
+PC-21-P01 (Gardner's persecution-as-proof) <-> PC-27-P02 (De Morgan's Galileo Gambit) <-> PC-35-P02 (Festinger's post-hoc rescue): Multiple independent analyses of crank/self-sealing systems converging on non-falsifiable outcome absorption—where both confirmation and rejection/opposition get folded into validating the claim.
+PC-21-P02 (Gardner's coincidence-mining & private jargon) <-> PC-27-P01 (De Morgan's Step-0 axiom / algebraic polish) <-> PC-30 (noise apophenia): Surface complexity, symbolic patterns, or neat notation (E_S) cannot substitute for an empirically sound causal/mathematical invariant (M_I).
+PC-23-P01 (Park's noise-floor self-delusion) & PC-23-P03 (pressure-to-fraud drift) <-> PC-26-P01/P02 (Babbage's trimming/cooking) & PC-45-P01 (Tavris & Aronson's pyramid of choice): Shows the progression from honest signal-to-noise self-deception through incremental compromise to deliberate data distortion when stakes rise without strong audit controls.
+PC-29-P01 (Weaponizing residual uncertainty) & PC-29-P02 (False-balance symmetry) <-> PC-49-P01 (Kahneman's WYSIATI) & PC-50-P02 (Galef's calibrated probabilities): Reinforces graded uncertainty and evidence-weight auditing against false binaries (100% vs. 0% or 1-vs-1 false equivalence).
+
+End of PC-Batch-09 (Candidate v0.1)
+Running Total (The Poison Cabinet): 27 of 50 works piloted | 81 candidate paths (69 WARN / 12 KEEP).
+Next Suggested Batch: PC-Batch-10 — Wing C Final Trio (PC-24 Gould The Mismeasure of Man, PC-28 Scott Seeing Like a State, PC-30 Mlodinow The Drunkard's Walk).

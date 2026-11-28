@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-16 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-16 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-40 (Dostoevsky, The Grand Inquisitor), PC-41 (Dostoevsky, Notes from Underground), PC-42 (Dostoevsky, Crime and Punishment)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP — Completes Wing E: 10/10 Works Piloted)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-40 — Fyodor Dostoevsky, The Grand Inquisitor (from The Brothers Karamazov)
+Bibliographic Anchor: Fyodor Dostoevsky, The Brothers Karamazov (Brat'ya Karamazovy, serialized 1879–1880; Book V, Chapter 5: "The Grand Inquisitor"; standard English translations by Constance Garnett, Richard Pevear & Larissa Volokhonsky, and Ignat Avsey).
+Bounded Scope: Ivan Karamazov's prose poem set in 16th-century Seville—specifically the Grand Inquisitor's three-part argument for trading human freedom for guaranteed bread and security ("for their own good"), ruling conscience through Miracle, Mystery, and Authority, and weaponizing human fallibility to justify permanent paternalistic guardianship.
+Risk Marker: Paternalistic authoritarianism and freedom-for-security trade-off mechanics (philosophical fiction; strictly structural).
+PC-40-P01 | WARN — Trading Agency for Guaranteed Comfort and Security ("For Their Own Good") Infantilizes the Subject
+[SOURCE RECONSTRUCTION | Book V, Chapter 5 — "Feed Us, For Freedom Is Too Heavy"] The Grand Inquisitor argues that the vast majority of humanity finds free moral choice unbearably painful and anxious; therefore, the truly "merciful" ruler takes away their freedom, hands them guaranteed bread and simple obedience, and lets them live as happy, docile children under benevolent control.
+
+[BACKWARD] Freedom carries genuine cognitive and emotional weight (responsibility for errors, uncertainty, hard trade-offs). A paternalistic authority exploits that fatigue by offering a lopsided bargain: surrender independent judgment (M_I agency) in exchange for immediate material or emotional relief (E_S bread/certainty)—the exact theological root of Vessel's "freedom taken 'for their own good'" cluster (7 books) and Huxley's Brave New World (PC-38-P03).
+
+[FORWARD] Whenever an institution, platform, or leader proposes stripping away user autonomy, transparency, or choice "to protect you from making mistakes," audit the Asymmetry of Control: Does this guardrail preserve the user's agency while blocking catastrophic traps, or does it permanently transfer decision-making sovereignty to an unaccountable guardian?
+
+[COUNTERPATH] Genuine protective guardrails for children, incapacitated patients, or high-hazard physical machinery (circuit breakers, seatbelts, medication dosage locks) ARE legitimate acts of care—the discriminator is proportionality, transparency, and whether the rule grows or permanently suppresses the subject's capacity for informed choice.
+
+[ALICE TEST] A software platform removes all user-accessible configuration, audit logs, and export controls, announcing: "Managing settings is stressful for users, so our AI will now make all privacy and sharing decisions automatically for your own good." Diagnose the structural pattern. Flag Grand-Inquisitor paternalism: convenience cannot justify stripping informed consent and exit/control rights; offer sensible safe defaults while preserving full user visibility and override control.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / GOV — Paternalistic Agency Capture ("For Their Own Good")
+Resolution: Separating protective safe defaults from permanent sovereignty transfer.
+M_I (Identity / Invariant): Preserved human/user agency and capacity for informed consent.
+E_S (Structure / Carrier): Comfort-and-security bargain justifying total removal of choice.
+E (Bound Expression, E = M_I × E_S): Sovereignty-preserving guardrail audit distinguishing helpful defaults from paternalistic captivity.
+Non-Conflation: Removing anxiety by removing choice (E_S) does not respect or develop the subject's well-being (M_I).
+PC-40-P02 | WARN — Miracle, Mystery, and Authority Overwhelm Independent Verification Through Spectacle and Opaque Hierarchy
+[SOURCE RECONSTRUCTION | Book V, Chapter 5 — The Three Forces: Miracle, Mystery, and Authority] The Inquisitor declares that human conscience is conquered forever by three specific levers: Miracle (dazzling spectacle that compels awe instead of freely weighed conviction), Mystery (deliberately opaque doctrine that forbids inspection), and Authority (unquestionable institutional rank)—explicitly rejecting transparent persuasion because transparent truth leaves people free to verify or dissent.
+
+[BACKWARD] Independent verification requires clarity, repeatability, and open inspection. Replacing explanation with dazzling spectacle (Miracle), deliberate obscurity (Mystery), and unchallengeable rank (Authority) short-circuits critical judgment (PC-06-P02 prestige contagion + PC-19-P01 anti-inspection opacity).
+
+[FORWARD] Whenever a system or speaker demands compliance using theatrical awe ("look at this miraculous demo!"), impenetrable black-box mystery ("too complex for you to question"), or bare rank ("because leadership decreed it"), strip all three levers out and demand plain-language mechanisms, reproducible benchmarks, and inspectable grounds.
+
+[COUNTERPATH] Genuine wonder at real scientific/artistic breakthroughs, legitimate technical complexity requiring specialized study, and earned lawful authority are NOT automatically manipulative—the test is whether the institution welcomes honest questions and independent verification rather than using awe and mystery to silence them.
+
+[ALICE TEST] A vendor pitches an opaque "black-box AI governance engine" using a flashy stage demo, refuses to explain its scoring logic ("proprietary mystery"), and cites endorsements from senior officials as proof it cannot be questioned. Audit the pitch. Flag the Miracle-Mystery-Authority triad: spectacle, opacity, and rank substitute for verifiable evidence; demand transparent auditability, error rates, and independent testing before adoption.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / GOV — Spectacle, Opacity & Rank Substitution (Miracle, Mystery, Authority)
+Resolution: Open verifiable mechanism vs. awe-and-obscurity compliance capture.
+M_I (Identity / Invariant): Objective truth and verifiable reliability of the underlying claim or system.
+E_S (Structure / Carrier): Theatrical awe, deliberate obscurity, and rank-based command blocking inspection.
+E (Bound Expression, E = M_I × E_S): Verification-first audit stripping spectacle and mystery down to inspectable evidence.
+Non-Conflation: Compelling awe or obedience (E_S) is not equivalent to earning verified conviction (M_I).
+PC-40-P03 | WARN — Weaponizing Human Fallibility to Justify Permanent Guardianship Ignores That the Guardians Are Also Fallible
+[SOURCE RECONSTRUCTION | Book V, Chapter 5 — The "Few Strong" Ruling the "Many Weak"] The Inquisitor's entire architecture rests on a quiet elitist split: ordinary people are too weak and fallible to handle freedom, so a tiny elite of "strong" guardians must shoulder the burden of deception and rule them permanently. Yet the poem exposes the fatal contradiction—the guardians themselves are human, unaccountable, and openly admit they have allied with deception to maintain order ("who checks the guardians?").
+
+[BACKWARD] Arguing "People make mistakes, therefore they must surrender power to an unchecked guardian" commits a Symmetry Violation (Vessel's #1 cluster + PC-50-P01): if human nature is fallible, concentrating unchecked power in a tiny human elite does NOT remove fallibility—it amplifies the blast radius of the guardians' own errors and corruption (PC-48-P01).
+
+[FORWARD] Audit every proposal for unchecked centralized guardianship with one symmetrical question: If ordinary participants are too fallible to be trusted with bounded autonomy, what makes the proposed guardians immune to error, bias, and capture? Require distributed checks and transparent accountability on the guardians themselves.
+
+[COUNTERPATH] Specialized delegated authority (trained airline pilots flying the plane, surgeons operating, elected representatives managing complex budgets) IS completely rational because domain skill differs—provided the specialists remain bound by transparent rules, peer review, and revocable accountability.
+
+[ALICE TEST] A proposal argues that because individual developers occasionally write buggy code, a single unreviewed "Chief Architect" should have sole unilateral authority to push directly to production without peer review or automated tests. Audit the logic. Flag asymmetric fallibility / unchecked-guardian fallacy: human error applies to the Chief Architect too; concentrating unreviewed write access magnifies single-point failure risk rather than eliminating bugs.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GOV / LOG — Asymmetric Fallibility & Unchecked-Guardian Contradiction
+Resolution: Applying human-fallibility priors symmetrically to both subjects and rulers.
+M_I (Identity / Invariant): Universal fallibility requiring distributed checks across all human/agent tiers.
+E_S (Structure / Carrier): Elitist framing treating ordinary error as grounds for unchecked centralized guardianship.
+E (Bound Expression, E = M_I × E_S): Symmetric-accountability audit enforcing checks on guardians alongside participants.
+Non-Conflation: Recognizing that individuals err (M_I) does not prove that an unchecked elite will err less (E_S).
+Pilot PC-41 — Fyodor Dostoevsky, Notes from Underground
+Bibliographic Anchor: Fyodor Dostoevsky, Notes from Underground (Zapiski iz podpol'ya, serialized in Epokha, 1864; standard English translations by Constance Garnett, Richard Pevear & Larissa Volokhonsky, and Michael R. Katz).
+Bounded Scope: Part I ("Underground")—specifically the Underground Man's rebellion against 19th-century deterministic utilitarianism (the "Crystal Palace" and "2 + 2 = 4" as a wall), spiteful self-harm to prove agency, hyper-conscious analytical paralysis, and the crucial positive KEEP insight for modeling real human behavior beyond naive rational-actor spreadsheets.
+Risk Marker: Self-sabotage, spite, and anti-rational agency mechanics (philosophical novella; strictly structural).
+PC-41-P01 | WARN — Spite Can Override Rational Self-Interest When an Agent Chooses Self-Harm Purely to Prove Autonomy
+[SOURCE RECONSTRUCTION | Part I, Chapters 7–8 — Rebellion Against the "Crystal Palace" & "2 + 2 = 4"] The Underground Man famously argues that even if social engineers built a mathematically perfect "Crystal Palace" where every human need was calculated on a table of logarithms, someone would deliberately smash it—or choose something blatantly harmful to their own self-interest—purely to prove to themselves that they are a free human being and not a piano key operated by deterministic formulas.
+
+[BACKWARD] Pure rational-choice models assume every actor maximizes narrow material utility (money, comfort, efficiency). Dostoevsky exposes a real human boundary condition: when people feel reduced to a predictable object or coerced by a rigid system, spite and autonomy-assertion can override material self-interest completely—triggering deliberate self-sabotage.
+
+[FORWARD] When designing policies, user interfaces, or negotiations, never assume "this is mathematically optimal for them, so they will obviously comply." Audit for Autonomy Friction: if a system strips dignity or feels condescendingly deterministic, expect irrational pushback, gaming, or spiteful sabotage—and in your own decisions, catch spite before you burn down your own house just to prove you can.
+
+[COUNTERPATH] Healthy refusal to be treated as a disposable cog or to accept demeaning coercion is NOT petty spite—it is legitimate self-respect. The failure mode is self-destructive spite that harms yourself and bystanders purely to feel a fleeting flash of defiance.
+
+[ALICE TEST] An enterprise rolls out a hyper-intrusive automated productivity tracker that micromanages every mouse click and tells staff "our algorithm knows your optimal schedule better than you do"; employees respond by deliberately gaming metrics and quitting despite a 10% pay bump. Diagnose the failure. Flag Dostoevskyan Crystal-Palace backlash: optimizing purely for mechanical efficiency while stripping human autonomy triggers spiteful resistance and defection; restore meaningful worker agency alongside clear outcome goals.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: PSY / GAME — Spiteful Autonomy Assertion & Rational-Actor Breakdown
+Resolution: Modeling human dignity/agency constraints alongside material utility payoffs.
+M_I (Identity / Invariant): True multi-dimensional human motivation (material utility + felt autonomy/dignity).
+E_S (Structure / Carrier): Narrow deterministic utility model treating human actors as predictable "piano keys."
+E (Bound Expression, E = M_I × E_S): Autonomy-aware design preventing spiteful sabotage and self-audit halting destructive defiance.
+Non-Conflation: Proving you can reject a sound option out of spite (E_S) is self-harm, NOT constructive mastery (M_I).
+PC-41-P02 | WARN — Hyper-Conscious Analysis Detached From Action Loops Into Resentful Paralysis
+[SOURCE RECONSTRUCTION | Part I, Chapters 2–4 — "Consciousness Is a Disease" & The Man of Acute Consciousness] The Underground Man contrasts the "man of direct action" (who hits a wall and stops cleanly) with the hyper-conscious intellectual who endlessly dissects every motive, counter-motive, and infinite regress of causes until he cannot take a single constructive step—stewing in bitter passive resentment while convincing himself that his paralysis proves his intellectual superiority.
+
+[BACKWARD] Analysis is a steering instrument meant to terminate in bounded action or a clean HALT. When reflection loops endlessly without a stopping criterion (infinite regress of self-audit), high intelligence stops solving problems and becomes an excuse for permanent inaction and bitterness.
+
+[FORWARD] Enforce Time-Boxed Analysis & Action Thresholds on complex decisions: define in advance what minimum evidence is sufficient to run a safe, reversible test (Module 07 bounded intervals), execute the small experiment, and let live feedback—not endless armchair rumination—update the next step.
+
+[COUNTERPATH] Careful, deliberate pausing before irreversible high-stakes actions IS wisdom, not paralysis (PC-14-P03). The discriminator is whether reflection narrows uncertainty toward a concrete test or spins in place indefinitely to avoid risk.
+
+[ALICE TEST] An engineer spends 4 months writing increasingly abstract critiques of every possible database schema without ever building a prototype or running a benchmark, while sneering at teammates who ship working v1 code. Diagnose the pattern. Flag hyper-conscious analysis paralysis: infinite critique without empirical testing substitutes intellectual posture for real progress; time-box design review and ship a bounded, measurable prototype.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / DEC — Infinite-Regress Analysis Paralysis & Detached Critique
+Resolution: Bounded stopping criteria converting analysis into reversible empirical action.
+M_I (Identity / Invariant): Real-world problem resolution achieved through iterative test-and-update loops.
+E_S (Structure / Carrier): Endless meta-analysis and resentful armchair critique masquerading as superior rigor.
+E (Bound Expression, E = M_I × E_S): Time-boxed prototype gate breaking infinite rumination loops cleanly.
+Non-Conflation: Endless self-conscious overthinking (E_S) is not equivalent to rigorous, productive reasoning (M_I).
+PC-41-P03 | KEEP — Model Human Agents With Dignity, Autonomy, and Non-Monetary Constraints Rather Than Pure Spreadsheet Logic
+[SOURCE RECONSTRUCTION | Positive Structural Synthesis of Notes from Underground] Beneath the Underground Man's bitterness sits a razor-sharp modeling truth that modern behavioral economics and human-centered engineering eventually rediscovered: human beings are not utility-maximizing spreadsheets. Any system, policy, or AI collaborator that models humans strictly as rational calculators—ignoring dignity, fairness, play, grief, and the need to feel respected as a sovereign partner—will repeatedly fail in live deployment.
+
+[BACKWARD] Incomplete agent models (Homo economicus) drop real state variables (dignity, felt fairness, autonomy) out of the equations (PC-28-P01 legibility blindness). Restoring those variables does not abandon rigor—it makes the model empirically accurate to how real people actually behave.
+
+[FORWARD] When designing human-AI workflows, IT rollouts, or family/team plans, audit both the quantitative utility layer (time, cost, accuracy) and the human-agency layer (respect, transparency, choice, dignity). Treat human dignity as a first-class system constraint, never as "irrational noise."
+
+[COUNTERPATH] Respecting human autonomy and emotional reality does NOT mean surrendering mathematical rigor or endorsing self-destructive impulses (PC-41-P01). Good engineering honors both 2 + 2 = 4 and the living human standing in front of the chalkboard.
+
+[ALICE TEST] An AI assistant corrects a user's spreadsheet error by outputting a cold, condescending lecture ("Your arithmetic is elementary and invalid; do not edit cells manually"). How should Alice redesign the response? Preserve exact mathematical accuracy (M_I) while honoring user dignity and collaborative agency (E_S: clear, respectful peer correction showing the exact fix and leaving the user in full control).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SYS / COG — Full-Spectrum Human Modeling (Utility + Dignity/Autonomy Constraints)
+Resolution: Including non-monetary agency variables inside real-world system design.
+M_I (Identity / Invariant): Accurate prediction and healthy collaboration with real human agents.
+E_S (Structure / Carrier): Human-respectful design balancing quantitative truth with autonomy and dignity.
+E (Bound Expression, E = M_I × E_S): Coupled human-AI interaction standard avoiding both spreadsheet dehumanization and factual softness.
+Non-Conflation: Treating human dignity as a real constraint (M_I) strengthens rather than weakens formal accuracy (E_S).
+Pilot PC-42 — Fyodor Dostoevsky, Crime and Punishment
+Bibliographic Anchor: Fyodor Dostoevsky, Crime and Punishment (Prestuplenie i nakazanie, serialized in The Russian Messenger, 1866; standard English translations by Constance Garnett, Richard Pevear & Larissa Volokhonsky, and Oliver Ready).
+Bounded Scope: Rodion Raskolnikov's intellectual rationalization of murder—specifically his "Extraordinary Person" exception-making theory (dividing humanity into ordinary rule-followers and rare "Napoleons" permitted to step over moral law for grand utilitarian ends), the collision between abstract utilitarian math and concrete physical/psychological reality, and paranoia/self-betrayal under concealed guilt.
+Risk Marker: Utilitarian exception-making, self-exemption from universal rules, and guilt-paranoia mechanics (classical psychological novel; strictly non-graphic structural analysis).
+PC-42-P01 | WARN — "Extraordinary Person" Exception-Making Exempts the Self From Universal Rules Under Grand Utilitarian Math
+[SOURCE RECONSTRUCTION | Part III, Chapter 5 — Raskolnikov's Article "On Crime" & The Napoleon Theory] Raskolnikov publishes an intellectual essay dividing humanity into two classes: "ordinary" people who must obey moral and legal rules, and rare "extraordinary" geniuses (like Napoleon) who supposedly hold an inner right to step over blood and law if doing so advances a grand utilitarian benefit for humanity—and then quietly casts himself into the extraordinary class to rationalize murdering a despised pawnbroker.
+
+[BACKWARD] Universal moral and safety invariants (do not murder, do not fabricate data, do not steal) exist precisely to bind everyone symmetrically (Vessel's #1 Symmetry Cluster + PC-50-P01). Whenever an actor invents a special "genius / visionary / extraordinary mission" tier and assigns themselves to it, they shatter symmetry and license any atrocity with neat utilitarian arithmetic (PC-07-P01).
+
+[FORWARD] Enforce an Anti-Exception Invariant: whenever someone argues "Normally this rule is sacred, but our mission/talent/urgency is so extraordinary that we are exempt from basic safety, honesty, or ethical floors," HALT immediately. Apply the Symmetry Swap (PC-50-P01): Would you grant this exact same unilateral exemption to your fiercest rival?
+
+[COUNTERPATH] Genuine emergency exceptions (breaking a locked door to pull someone from a burning house) DO exist—yet they apply symmetrically to ANY ordinary person facing that exact physical emergency, NEVER to a self-appointed "extraordinary genius" above the law!
+
+[ALICE TEST] A startup founder justifies secretly training a model on private, unconsented medical records by arguing, "Ordinary companies have to follow privacy laws, but our breakthrough will save millions of lives later, so normal rules shouldn't constrain visionaries like us." Audit the reasoning. Flag Raskolnikovian extraordinary-person exception-making: grand speculative utility does not grant unilateral self-exemption from foundational legal and consent invariants.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / LOG — Self-Exemption Fallacy ("Extraordinary Person" Symmetry Break)
+Resolution: Universal symmetric enforcement of foundational invariants vs. self-appointed elite exemptions.
+M_I (Identity / Invariant): Foundational ethical/safety boundaries binding all actors equally.
+E_S (Structure / Carrier): Grandiose utilitarian/visionary narrative granting the speaker a special personal exemption.
+E (Bound Expression, E = M_I × E_S): Symmetry-enforced boundary gate halting "visionary exception" rationalizations.
+Non-Conflation: Believing your goal is extraordinary (E_S) does not exempt your conduct from universal moral/safety floors (M_I).
+PC-42-P02 | WARN — Abstract Utilitarian Arithmetic Collapses When It Collides With the Concrete Physical Reality of Harm
+[SOURCE RECONSTRUCTION | Part I, Chapters 6–7 — The "Simple Arithmetic" Overheard in the Tavern vs. The Actual Act] Before acting, Raskolnikov's plan looks like clean, detached "simple arithmetic" on paper (remove one harmful person -> fund hundreds of good lives). The instant the abstract thought enters physical reality, every tidy calculation shatters—an innocent unintended witness (Lizaveta) walks into the room, panic takes over, the stolen purse is buried untouched under a rock, and the neat utilitarian equation disintegrates into irreversible horror.
+
+[BACKWARD] Abstract paper calculations (E_S clean equations) silently assume zero friction, zero unintended collateral victims, and zero psychological/systemic fallout. Real physical and human systems are coupled and nonlinear (Module 09 & PC-28-P02): crossing an irreversible harm boundary unleashes cascading consequences that the tidy pre-action spreadsheet never modeled.
+
+[FORWARD] Whenever a drastic or harmful proposal looks "clean on paper" via simple utilitarian subtraction (hurt 1 to help 100), run a Concrete-Reality & Collateral-Cascade Audit: trace physical execution friction, unintended bystanders, irreversibility, and the exact probability that the promised "100 future benefits" actually materialize (usually far lower than the 100% certain immediate harm).
+
+[COUNTERPATH] Real-world public-health and engineering triage does require honest quantitative trade-offs when resources are genuinely scarce—the discipline is keeping hard non-harm floors outside the arithmetic and accounting honestly for real-world execution friction and collateral risk.
+
+[ALICE TEST] A team proposes silently deploying an untested, high-risk automated moderation filter that will falsely ban ~500 legitimate accounts ("acceptable collateral") to catch an estimated 5,000 spammers, treating the trade-off as simple subtraction. How should Alice audit the plan? Flag abstract-arithmetic blindness: test real collateral harm (irreversible loss of legitimate users' data/livelihoods, trust collapse, and appeal overload) and require reversible quarantine/review queues instead of irreversible blind bans.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / SYS — Paper-Arithmetic Collapse & Unmodeled Collateral Cascades
+Resolution: Comparing idealized pre-action utilitarian equations against nonlinear real-world execution fallout.
+M_I (Identity / Invariant): Actual irreversible physical/human harm and cascading unintended consequences.
+E_S (Structure / Carrier): Clean, frictionless "simple arithmetic" justification constructed in abstraction.
+E (Bound Expression, E = M_I × E_S): Reality-friction and collateral-risk audit halting irreversible harm justified by naive subtraction.
+Non-Conflation: A neat utilitarian ratio on paper (E_S) does not control or contain real-world collateral cascades (M_I).
+PC-42-P03 | WARN — Concealing a Severe Breach Consumes Cognitive Bandwidth in Paranoia and Self-Betrayal
+[SOURCE RECONSTRUCTION | Parts II–IV — Raskolnikov's Fever, Isolation & Cat-and-Mouse With Porfiry Petrovich] Following the crime, Raskolnikov discovers that the hardest burden is not outsmarting the police externally—it is managing the internal cognitive load of total concealment. Every casual glance feels like an accusation; every normal conversation becomes a minefield; and his own hyper-vigilant paranoia repeatedly draws investigator Porfiry Petrovich's attention straight to him, proving that covering up a severe breach degrades judgment faster than facing reality.
+
+[BACKWARD] Maintaining a fabricated cover story (E_S) against an interconnected world of real facts (M_I) requires exponentially growing cognitive bandwidth: every new question forces tracking what you said previously, who knows what, and which tiny slip could collapse the whole web—leading to isolation, stress-induced errors, and self-sabotage (PC-14-P02, PC-19-P01).
+
+[FORWARD] Treat Early Transparent Disclosure & Remediation as a core operational-resilience law in IT, governance, and personal accountability: when a serious breach or mistake occurs, covering it up compounds both the technical damage and the cognitive/legal blowback; disclose accurately, contain the fault, and repair the system while judgment is still intact.
+
+[COUNTERPATH] Lawful confidentiality, privacy rights, and consulting legal counsel before making formal public statements during an active incident are NOT deceptive cover-ups—prudent incident handling ensures accurate facts are verified before broadcasting, without falsifying or hiding root causes from legitimate oversight.
+
+[ALICE TEST] After accidentally deleting a production backup table, an engineer hides the error and begins manually fabricating fake log entries to cover the gap, spending 3 days in escalating panic while downstream sync jobs silently corrupt live data. Diagnose the failure. Flag cover-up compounding / concealment-paranoia trap: hiding a severe operational fault multiplies system damage and destroys trust; escalate transparently immediately so recovery can begin while clean snapshots still exist.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: PSY / GOV — Concealment-Load Escalation & Cover-Up Compounding
+Resolution: Bandwidth cost of sustaining an inconsistent cover story vs. bounded cost of early transparent remediation.
+M_I (Identity / Invariant): True operational fault requiring immediate containment and honest repair.
+E_S (Structure / Carrier): Escalating web of concealment and paranoia degrading decision quality over time.
+E (Bound Expression, E = M_I × E_S): Early-disclosure governance rule halting cover-up spirals before secondary damage exceeds the original error.
+Non-Conflation: Hiding a breach (E_S) does not erase the fault (M_I); it compounds operational and cognitive damage.
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 16 closes 100% of Wing E (10/10 works piloted)—meaning Wings A, B, C, and E (40 of 40 works across four full wings) are now 100% complete! Running total hits 48 of 50 works piloted (96%) | 144 candidate paths (125 WARN / 19 KEEP):
+
+PC-40-P01 (Grand Inquisitor's freedom-for-bread bargain) <-> PC-38-P03 (Huxley's sterile comfort) <-> Vessel's "freedom taken 'for their own good'" cluster (7 books): One exact invariant across Russian literature, British dystopia, and Vessel's 150-book canon.
+PC-40-P03 (Asymmetric fallibility of unchecked guardians) <-> PC-42-P01 (Raskolnikov's "extraordinary person" self-exemption) <-> PC-50-P01 (Galef's Symmetry Swaps) <-> Vessel's #1 Top Cluster ("same standard in both directions"): Both Dostoevsky traps are pure Symmetry Violations—exempting an elite or oneself from universal human fallibility and moral bounds.
+PC-42-P02 (Raskolnikov's "simple arithmetic" colliding with concrete harm) <-> PC-07-P01 (Swift's political arithmetic) <-> PC-28-P02 (Scott's rigid blueprint): Paper-clean optimization (E_S) shatters the instant it hits real human/physical complexity (M_I).
+PC-41-P01 & PC-41-P03 (Underground Man's Crystal Palace backlash & full-spectrum human modeling) <-> PC-28-P03 (Scott's metis): Treating living humans as mechanical spreadsheet inputs triggers spiteful failure; honoring dignity alongside math builds resilient systems.
+
+End of PC-Batch-16 (Candidate v0.1)
+Running Total (The Poison Cabinet): 48 of 50 works piloted | 144 candidate paths (125 WARN / 19 KEEP). Wings A, B, C & E: ALL 10/10 COMPLETE!
+Remaining Queue (2 Works — Final Sync Pair): PC-34 (Milgram Obedience to Authority) & PC-37 (Browning Ordinary Men) — [SYNC-CHECK: LUNA WAR/EXP]. Completing Batch 17 locks 10/10 in Wing D and 50/50 across The Poison Cabinet!

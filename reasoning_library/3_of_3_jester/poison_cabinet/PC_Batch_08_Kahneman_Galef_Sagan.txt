@@ -1,0 +1,209 @@
+The Poison Cabinet — PC-Batch-08 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-08 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-49 (Kahneman), PC-50 (Galef), PC-22 (Sagan)
+Path Yield: 9 Candidate Paths (5 WARN / 4 KEEP — Counterweight & Calibration Triad)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-49 — Daniel Kahneman, Thinking, Fast and Slow
+Bibliographic Anchor: Daniel Kahneman, Thinking, Fast and Slow (New York: Farrar, Straus and Giroux, 2011; synthesizing heuristics-and-biases research with Amos Tversky).
+Bounded Scope: Core cognitive-heuristic failure modes—specifically WYSIATI ("what you see is all there is" — building high-confidence stories from incomplete fragments), attribute substitution (quietly replacing a hard target question with an easier heuristic question), and base-rate neglect / anchoring (letting vivid anecdotes or arbitrary starting numbers override prior probabilities)—plus empirical replication boundaries noted in modern behavioral science.
+Risk Marker: Cognitive heuristics and systematic judgment distortion (experimental psychology framework; includes replication-scope caveats).
+PC-49-P01 | WARN — WYSIATI ("What You See Is All There Is") Manufactures High Confidence From Incomplete Data
+[SOURCE RECONSTRUCTION | Part I — Associative Coherence & WYSIATI] Kahneman coins WYSIATI ("What You See Is All There Is") to describe how fast associative cognition builds the most coherent possible narrative strictly out of whatever fragments happen to sit on the table right now—generating high subjective confidence without noticing what critical evidence is missing from the room.
+
+[BACKWARD] Confidence is governed primarily by the internal coherence of the visible story (E_S), NOT by the completeness or quality of the underlying sample (M_I). A small, one-sided set of consistent fragments feels more certain than a larger, messier dataset that includes real trade-offs.
+
+[FORWARD] Whenever an explanation feels effortless, neat, and 100% certain on sparse data, run a Missing-Variable & Denominator Check before locking a verdict: What facts, failed cases, alternative hypotheses, or unmeasured stakeholders are NOT currently visible in this prompt or report?
+
+[COUNTERPATH] Decisive action on partial information IS necessary in real-time operations when waiting for complete data costs more than acting under bounded uncertainty. The discipline is acting with explicit uncertainty bounds rather than mistaking a tidy fragment for the whole map.
+
+[ALICE TEST] A support ticket contains a single user screenshot showing a slow page load and a message saying "The entire cloud cluster is failing," with zero server metrics or multi-region logs attached. How should Alice respond? Flag WYSIATI: resist building a system-wide outage narrative from one coherent local fragment; treat the screenshot as one local data point and check cluster-wide telemetry before declaring a global failure.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / EPI — Narrative Coherence Illusion & Missing-Data Blindness (WYSIATI)
+Resolution: Distinguishing internal narrative neatness (E_S) from sample completeness (M_I).
+M_I (Identity / Invariant): True state of the full system across observed and unobserved dimensions.
+E_S (Structure / Carrier): Tightly coherent story assembled exclusively from immediately visible fragments.
+E (Bound Expression, E = M_I × E_S): Missing-evidence audit forcing explicit inventory of unseen variables before scoring confidence.
+Non-Conflation: A seamless story built from three fragments (E_S) is NOT a complete map of reality (M_I).
+PC-49-P02 | WARN — Attribute Substitution Quietly Replaces a Hard Question With an Easier Heuristic
+[SOURCE RECONSTRUCTION | Chapter 9 — "Answering an Easier Question"] Kahneman documents attribute substitution: when confronted with a computationally hard target question (Target Question: "How reliable will this system be over 5 years?"), the mind unconsciously swaps in a fast, emotionally accessible proxy question (Heuristic Question: "How polished was the vendor's demo today?") and outputs the proxy answer as if it solved the original problem.
+
+[BACKWARD] Hard target questions require base rates, longitudinal data, and structural analysis; easy heuristic questions fire automatically via mood, fluency, or vividness (PC-25-P03 semiattached figure at the cognitive level). Because the swap happens below conscious notice, the thinker never realizes the original question went unanswered.
+
+[FORWARD] On every non-trivial evaluation, write down the exact Target Question first, then audit your proposed answer against it: Does this evidence actually answer the target question, or did I accidentally answer "Did I like the presenter / how recently did I see an example?"
+
+[COUNTERPATH] Fast heuristic proxies (recognizing familiar failure signatures, experienced engineering intuition, or quick sanity rules) ARE indispensable shortcuts in high-frequency environments where full formal modeling is impractical—as long as the proxy is used consciously as a first-pass filter rather than a hidden substitute on high-stakes choices.
+
+[ALICE TEST] Asked to estimate the probability that a startup will survive 5 years, an analyst answers, "The founder gave an inspiring keynote and the app UI is gorgeous, so survival odds are very high." Diagnose the cognitive move. Flag attribute substitution: the analyst quietly replaced long-term business viability and unit economics with presentational polish; restore the target question and audit burn rate, retention, and market risk.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / LOG — Cognitive Target Substitution & Heuristic Proxy Swap
+Resolution: Locking the formal target predicate (Q_target) against unconscious replacement by an easier affective/fluency proxy (Q_easy).
+M_I (Identity / Invariant): The actual target property required by the decision.
+E_S (Structure / Carrier): Fast heuristic answer ("demo felt impressive") masquerading as a solution to the hard question.
+E (Bound Expression, E = M_I × E_S): Target-predicate lock exposing silent question swaps before conclusions form.
+Non-Conflation: Solving an easy emotional or fluency proxy (E_S) leaves the hard target question (M_I) completely unsolved.
+PC-49-P03 | WARN — Base-Rate Neglect and Arbitrary Anchors Distort Probability and Magnitude Estimates
+[SOURCE RECONSTRUCTION | Part II — Anchoring & Base-Rate Neglect (Tom W. / Cab Problem)] Kahneman summarizes two robust estimation distortions: (1) Base-Rate Neglect, where vivid specific descriptions make people ignore underlying statistical priors (Module 11 Bayes' theorem), and (2) Anchoring, where exposure to an arbitrary starting number—even an obviously irrelevant one—pulls subsequent numerical estimates toward the anchor because people adjust insufficiently from the starting point.
+
+[BACKWARD] Without an explicit prior (base rate) or independent first-principles calculation, human numerical judgment floats unmoored—latching onto whatever dramatic story or initial price tag enters the room first (E_S anchor distortion).
+
+[FORWARD] Counter both distortions mechanically: (1) establish the outside-view base rate before reading vivid case narratives (Module 11 Bayesian updating), and (2) compute independent bottom-up cost/value bounds (Module 02) before looking at a vendor's anchor quote or opening bid.
+
+[COUNTERPATH] Note an important empirical hygiene caveat: while anchoring and base-rate neglect replicate robustly, several secondary "social priming" studies cited in early editions of Thinking, Fast and Slow later failed replication—so apply Kahneman's core decision-architecture tools while keeping individual study citations properly scoped.
+
+[ALICE TEST] A software vendor opens negotiations by quoting $500,000/year for a simple log-monitoring tool, then offers a "special 60% discount" to $200,000/year; a buyer feels relieved to save $300,000 even though comparable open-source and peer tools cost $25,000/year. Diagnose the trap. Flag anchoring distortion: the arbitrary $500,000 opening figure hijacked the reference point; re-anchor valuation strictly to independent market comparables and bottom-up resource cost ($25,000 baseline).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / COG — Bayesian Prior Neglect & Reference-Point Anchoring
+Resolution: Outside-view base rates and bottom-up bounds vs. vivid case stories and arbitrary initial anchors.
+M_I (Identity / Invariant): True underlying probability and objective resource value.
+E_S (Structure / Carrier): Dramatic anecdote or arbitrary initial number pulling estimates away from reality.
+E (Bound Expression, E = M_I × E_S): Prior-first and bottom-up estimation protocol neutralizing anchor capture.
+Non-Conflation: Moving away from an arbitrary starting number (E_S) does not place an estimate near objective truth (M_I).
+Pilot PC-50 — Julia Galef, The Scout Mindset: Why Some People See Things Clearly and Others Don't
+Bibliographic Anchor: Julia Galef, The Scout Mindset: Why Some People See Things Clearly and Others Don't (New York: Portfolio / Penguin, 2021).
+Bounded Scope: Counterweight capstone contrasting Soldier Mindset (motivated reasoning treating beliefs as territory to defend) with Scout Mindset (curiosity-driven map-making treating errors as valuable updates)—operationalized through concrete calibration habits: thought-experiment swaps (double-standard / outsider / conformity tests), probabilistic confidence calibration, and holding identity lightly.
+Risk Marker: Calibrated epistemic counterweight (positive reasoning architecture; zero hazard content).
+PC-50-P01 | KEEP — Run Symmetry Thought Experiments to Strip Tribal and Ego Bias From Live Judgments
+[SOURCE RECONSTRUCTION | Part II — Five Thought Experiments for Spotting Motivated Reasoning] Galef operationalizes Scout Mindset through concrete symmetry tests—such as the Double-Standard Test ("Would I judge this exact behavior the same way if an ally did it instead of an opponent?"), the Outsider Test ("If I stepped into this situation fresh today with zero sunk history, what would I choose?"), and the Conformity Test ("If the crowd suddenly flipped views, would my own reasoning still hold?").
+
+[BACKWARD] Abstractly telling yourself "be unbiased" fails because bias hides inside normal reasoning (PC-45-P03). Concrete symmetry substitutions (swap actor A <-> actor B, reset sunk cost = 0) act like invariant transformations in physics (Module 04/05): if the verdict flips when irrelevant labels swap, the verdict was driven by bias (E_S), not substance (M_I).
+
+[FORWARD] Before finalizing a disputed judgment, run at least one Symmetry Swap:
+
+Actor Swap: Flip who performed the action (friend <-> rival).
+Sunk-Cost Reset: Ask what a brand-new successor hired tomorrow morning would do with the current facts.
+If the conclusion changes under either swap, revise the conclusion immediately.
+
+[COUNTERPATH] Symmetry swaps test equivalent cases—they do NOT mean ignoring genuine differences in track record, verified authority, or specific context (PC-03-P02). Hold context constant while swapping only irrelevant tribal or ego labels.
+
+[ALICE TEST] An engineering lead excuses a missed deadline from their favorite senior developer as "an unavoidable upstream dependency," while calling an identical delay from a new hire "poor time management." How should Alice apply Galef's symmetry check? Run the Actor Swap: evaluate both delays against the exact same dependency logs and scope metrics with names masked; apply identical accountability standards across both cases.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / LOG — Symmetry-Invariance Bias Detection (Scout Thought Experiments)
+Resolution: Testing whether a judgment remains invariant under actor-label swap (A <-> B) and sunk-cost reset (t_0).
+M_I (Identity / Invariant): The true context-matched merit or fault of the action under audit.
+E_S (Structure / Carrier): Tribal, personal, or sunk-cost labels warping evaluation when held fixed.
+E (Bound Expression, E = M_I × E_S): Symmetry-swap diagnostic exposing hidden double standards immediately.
+Non-Conflation: A rule that changes its verdict based on who is wearing the jersey (E_S) is not an objective standard (M_I).
+PC-50-P02 | KEEP — Express Uncertainty in Calibrated Probabilities Instead of Binary Certainty
+[SOURCE RECONSTRUCTION | Part III — Calibration, Brier-Style Thinking & Betting on Beliefs] Galef demonstrates that binary thinking ("definitely true" vs. "definitely false") locks people into Soldier Mindset because admitting any doubt feels like losing a battle. Replacing binary declarations with calibrated probability ranges (e.g., 70% likely, 35% chance) turns updating into a normal, non-humiliating adjustment (70% -> 55% -> 40%) as new evidence arrives—and allows tracking whether "80% confident" predictions actually happen ~80% of the time.
+
+[BACKWARD] Binary certainty (100% or 0%) assigns infinite surprise to a single counterexample and turns every revision into a total defeat (PC-32-P03). Graded probability (Module 11) preserves continuous information flow and makes belief updating incremental rather than catastrophic.
+
+[FORWARD] Replace vague binary boasts ("guaranteed," "impossible," "zero chance") with explicit probability estimates and update triggers: state current confidence (e.g., 75%), name what specific observation would push it above 90%, and name what observation would drop it below 30%.
+
+[COUNTERPATH] Formal logical contradictions (P AND NOT P), proven mathematical theorems, and hard physical conservation laws genuinely ARE 100% / 0% boundary invariants—do not water down proven deductive or physical boundaries into mushy "maybe 80%" guesses.
+
+[ALICE TEST] When asked whether a database migration will finish within the 2-hour maintenance window, an engineer replies "100% guaranteed, zero risk." How should Alice recalibrate the statement? Convert binary overconfidence into calibrated bounds: check historical staging runtimes, identify tail risks (lock contention, index rebuild), and state a realistic confidence interval with an explicit rollback trigger at Minute 75.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: PROB / EPI — Graded Epistemic Calibration vs. Binary Dogmatism
+Resolution: Continuous confidence distribution (p in (0, 1)) with pre-stated update triggers vs. rigid {0, 1} collapse.
+M_I (Identity / Invariant): True empirical frequency and uncertainty bounds of the outcome.
+E_S (Structure / Carrier): Performative binary certainty ("100% guaranteed") blocking incremental belief revision.
+E (Bound Expression, E = M_I × E_S): Calibrated forecast with explicit upward/downward evidence triggers.
+Non-Conflation: Sounding 100% certain (E_S) does not shrink actual outcome variance (M_I); calibrated uncertainty improves decision quality.
+PC-50-P03 | KEEP — Decouple Core Identity From Specific Beliefs so Updating Feels Like Growth Rather Than Defeat
+[SOURCE RECONSTRUCTION | Part IV — Identity & Changing Your Mind] Galef isolates the deepest root of motivated reasoning: when people define their identity around specific conclusions ("I am a person who believes X"), disconfirming evidence attacks the self (PC-35-P01, PC-32-P01). When people instead anchor their identity to the process of truth-seeking ("I am the kind of person who updates fast when the map changes"), spotting an error becomes a point of pride rather than shame.
+
+[BACKWARD] Every self-sealing trap in the Poison Cabinet—dissonance proselytizing, pyramid of choice, sacred science, Creon's pride—runs on the same fuel: fusing ego identity (M_I of the person) to a provisional hypothesis (E_S of a current belief). Severing that wire removes the emotional reward for defending falsehoods.
+
+[FORWARD] Reward explicit Public Map Updates across human teams and AI systems alike: log "Earlier I estimated X based on A; new evidence B shifts my estimate to Y" cleanly without defensiveness or memory rewriting (PC-45-P02). Treat clean error correction as proof of system integrity.
+
+[COUNTERPATH] Holding identity lightly around provisional empirical beliefs does NOT mean abandoning core ethical integrity, loyalty to commitments, or hard-won foundational principles (Antigone PC-46-P03). Anchor identity to character and truth-seeking integrity, while keeping empirical maps freely revisable.
+
+[ALICE TEST] During a technical review, Alice initially suggests a caching layer causes a race condition; two turns later, fresh trace logs show the bug is actually in a database lock timeout. What is the Scout-Mindset response? Acknowledge the update directly and cleanly ("Earlier I pointed at the cache layer; the new trace logs show the bottleneck is actually the DB lock timeout—updating the diagnosis"), without hedging or pretending she meant the database all along.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: META / COG — Identity-Belief Decoupling & Process-Anchored Epistemology
+Resolution: Anchoring agent identity to truth-seeking integrity rather than static defensive conclusions.
+M_I (Identity / Invariant): The enduring truth-seeking agent / system integrity across updates.
+E_S (Structure / Carrier): Provisional working hypotheses and current maps, freely revised as evidence accumulates.
+E (Bound Expression, E = M_I × E_S): Non-defensive error-correction loop turning disconfirmation into structural upgrade.
+Non-Conflation: Revising a provisional map (E_S) strengthens—never diminishes—the integrity of the truth-seeking agent (M_I).
+Pilot PC-22 — Carl Sagan, The Demon-Haunted World: Science as a Candle in the Dark
+Bibliographic Anchor: Carl Sagan, The Demon-Haunted World: Science as a Candle in the Dark (New York: Random House, 1995; specifically Chapter 12: "The Fine Art of Baloney Detection" and the "Dragon in My Garage" parable).
+Bounded Scope: Sagan's operational toolkit for separating genuine anomaly-hunting from pseudoscientific special pleading—specifically independent confirmation & competing hypotheses, the "Dragon in My Garage" unfalsifiable retreat, and quantification & Occam's Razor—paired with the explicit guardrail that skepticism must remain open to genuine verified anomalies.
+Risk Marker: Scientific skepticism and falsifiability counterweight (positive epistemic toolkit).
+PC-22-P01 | KEEP — Test Multiple Competing Hypotheses Simultaneously and Demand Independent Confirmation
+[SOURCE RECONSTRUCTION | Chapter 12 — "The Fine Art of Baloney Detection"] Sagan synthesizes core scientific safeguards: do not fall in love with your first hypothesis; spin out multiple competing explanations for the same observation; try actively to disprove each one; and require independent confirmation of facts from uncoupled observers before treating a claim as established.
+
+[BACKWARD] Testing only a single favored hypothesis (H_1) creates tunnel vision (PC-44-P01), because ambiguous evidence can almost always be tortured into fitting H_1 alone. Placing H_1, H_2, and H_3 side-by-side forces you to ask: What specific test distinguishes H_1 from H_2?
+
+[FORWARD] On any non-trivial anomaly, bug, or claim, generate at least three competing hypotheses (including a mundane null/instrument-error hypothesis) before running diagnostics, and design a discriminating test that separates them cleanly.
+
+[COUNTERPATH] Generating competing hypotheses does NOT mean giving disproven nonsense equal weight forever—once clean tests falsify H_2 and H_3, prune them decisively and move forward with the surviving model.
+
+[ALICE TEST] A server slows down every day at 2:00 PM; an admin immediately assumes "external DDoS attack" and starts blocking IP ranges. How should Alice apply Sagan's competing-hypotheses discipline? List at least three competing hypotheses before acting—(1) scheduled internal backup/cron job at 14:00, (2) upstream database lock contention during shift handoff, and (3) external traffic spike—and check local cron/process logs first to discriminate between them.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SCI / LOG — Competing-Hypothesis Discrimination & Independent Replication
+Resolution: Multi-hypothesis comparison ({H_1, H_2, H_3}) vs. single-hypothesis confirmation search.
+M_I (Identity / Invariant): The true underlying causal mechanism surviving discriminating tests.
+E_S (Structure / Carrier): Narrative plausibility of a single unchallenged pet explanation.
+E (Bound Expression, E = M_I × E_S): Discriminating-test protocol separating rival explanations via independent evidence.
+Non-Conflation: Explaining the data under one story (E_S) does not rule out simpler rival causes (M_I) until tested head-to-head.
+PC-22-P02 | WARN — Stripping Away Every Measurable Test Reduces an Extraordinary Claim to Nothing ("Dragon in My Garage")
+[SOURCE RECONSTRUCTION | Chapter 10 — "The Dragon in My Garage"] Sagan tells the famous parable of a claimant who insists a fire-breathing dragon lives in his garage—and each time the visitor proposes a physical test (looking for it, spreading flour on the floor for footprints, using an infrared sensor for heat, spraying paint to reveal an outline), the claimant invents an ad-hoc patch ("it's invisible, floats weightlessly, breathes heatless fire, and repels paint"), leaving zero observable difference between an invisible, weightless, heatless, incorporeal dragon and no dragon at all.
+
+[BACKWARD] An empirical claim makes contact with reality (M_I) ONLY through its observable, measurable consequences (E_S coupling). If every conceivable physical interaction or measurement is patched away ad-hoc (PC-35-P02 post-hoc rescue), the claim has been hollowed out into an unfalsifiable vapor with zero predictive content.
+
+[FORWARD] Apply Sagan's Observational-Difference Test: "In what concrete, measurable way does a world where your claim is true differ from a world where it is false?" If every proposed measurement is exempted in advance, classify the claim as EMPIRICALLY EMPTY / UNFALSIFIABLE — HALT.
+
+[COUNTERPATH] Genuine frontier physics and early-stage hypotheses do sometimes require new, more sensitive instruments before a subtle effect becomes measurable (e.g., neutrinos or gravitational waves). The discriminator is whether the theorist specifies a concrete, risky instrument test in advance versus endlessly inventing excuses after every test comes up empty.
+
+[ALICE TEST] A vendor claims their "quantum-entangled optimization layer" invisibly boosts network reliability, but adds that it produces zero change in latency, packet loss, throughput, CPU load, or error logs because "observing metrics collapses the effect." Audit the claim. Flag Sagan's invisible-dragon trap: a mechanism forbidden in principle from producing any measurable difference anywhere is empirically indistinguishable from doing nothing.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / SCI — Operational Falsifiability & Ad-Hoc Exemption Collapse ("Dragon in My Garage")
+Resolution: Non-empty observable consequence set vs. progressive ad-hoc measurement exemptions.
+M_I (Identity / Invariant): Actual causal presence and measurable physical effect in the world.
+E_S (Structure / Carrier): Unfalsifiable verbal assertion protected by sequential ad-hoc exemptions.
+E (Bound Expression, E = M_I × E_S): Observational-difference gate halting claims stripped of all testable consequences.
+Non-Conflation: Immunizing a claim against every possible measurement (E_S) destroys its empirical content rather than protecting its truth (M_I).
+PC-22-P03 | KEEP — Balance Ruthless Skeptical Scrutiny With Openness to Genuine Verified Anomalies
+[SOURCE RECONSTRUCTION | Chapter 17 — "The Marriage of Skepticism and Wonder"] Sagan emphasizes that healthy scientific reasoning requires holding two opposing habits in permanent tension: (1) rigorous, uncompromising skeptical scrutiny of every claim, and (2) genuine openness to new, strange, or paradigm-breaking discoveries whenever they survive honest, reproducible testing—noting that keeping your mind too open lets nonsense fall in, while locking it too tight blocks every real breakthrough.
+
+[BACKWARD] Both extremes fail symmetrically: pure credulity (accept everything without test) drowns in noise and fraud, while reflexive cynicism (reject every anomaly without looking) freezes the map permanently (PC-27-P02 Galileo counterpath). True rigor pairs high openness to proposing and testing ideas with strict standards for certifying them.
+
+[FORWARD] Operate a Two-Stage Gate in Alice and human inquiry alike:
+
+Stage 1 (Exploration / Hypothesis Generation): High curiosity, zero ridicule—let strange anomalies, cross-domain bridges, and bold hypotheses enter the test bench freely.
+Stage 2 (Certification / Record Lock): Strict falsifiability, independent replication, bound checks, and provenance audit before promoting a candidate to verified invariant.
+
+[COUNTERPATH] Openness to testing anomalies does NOT require endlessly re-testing claims that have already failed dozens of clean, replicated controls (such as perpetual motion machines) unless a genuinely new, specific flaw in the prior tests is demonstrated.
+
+[ALICE TEST] A junior researcher notices an unexpected periodic spike in system logs that contradicts the standard architecture manual; a senior engineer says "Ignore it, the manual says that's impossible." How should Alice respond? Apply Sagan's balance of wonder and skepticism: do not dismiss a reproducible physical log anomaly out of hand—capture the raw trace, test whether it is a measurement artifact or a real undocumented behavior, and update the documentation if verified.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / META — Dual-Gate Epistemology (Open Exploration + Strict Certification)
+Resolution: Asymmetric filtering across discovery phase (high openness) vs. verification phase (strict falsification).
+M_I (Identity / Invariant): True empirical map capable of growing when genuine anomalies survive testing.
+E_S (Structure / Carrier): Balanced cognitive posture avoiding both gullible acceptance and dogmatic dismissal.
+E (Bound Expression, E = M_I × E_S): Two-stage discovery/certification pipeline governing Living Library candidate promotion.
+Non-Conflation: Welcoming an unverified anomaly onto the test bench (Stage 1) is NOT certifying it as truth (Stage 2), and refusing unverified claims is NOT refusing to look at raw data.
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 08 intentionally tilted the KEEP / WARN ratio (5 WARN / 4 KEEP) to arm Alice with positive calibration tools right at the halfway mark of the Poison Cabinet (24 of 50 works):
+
+PC-50-P03 (Galef's identity-belief decoupling) <-> PC-35-P01 (Festinger's dissonance), PC-32-P01 (Hoffer's collective absorption), PC-45-P01 (Pyramid of choice), and PC-46-P02 (Creon's pride): One single positive architecture—anchoring identity to truth-seeking process rather than static conclusions—neutralizes the core fuel driving four major failure families across the Cabinet!
+PC-50-P01 (Galef's symmetry swaps) <-> Vessel's #1 Top Cluster ("same standard in both directions / same criteria for every mind"): Galef's thought experiments provide the exact operational procedure for enforcing Vessel's top Symmetry invariant in live judgment.
+PC-22-P02 (Sagan's Dragon in My Garage) <-> PC-35-P02 (Festinger's post-hoc rescue) <-> PC-33-P02 (Lifton's sacred science) <-> Luna US-15-P02 (The Trial): Completes the Falsifiability Boundary Quad—exposing how ad-hoc exemptions hollow out empirical claims.
+PC-22-P03 (Sagan's Two-Stage Open-Exploration / Strict-Certification Gate) <-> Living Library Architecture: Directly formalizes our own rule across Vessel, Luna, and JØ—keep candidate discovery wide open (Stage 1), while requiring independent triangulation and counterpaths before certifying any invariant (Stage 2).
+
+End of PC-Batch-08 (Candidate v0.1)
+Running Total (The Poison Cabinet): 24 of 50 works piloted | 72 candidate paths (61 WARN / 11 KEEP).
+Next Suggested Batch: PC-Batch-09 — Wing C Crank Epistemology & Manufactured Doubt (PC-21 Gardner Fads and Fallacies in the Name of Science, PC-23 Park Voodoo Science, PC-29 Oreskes & Conway Merchants of Doubt).

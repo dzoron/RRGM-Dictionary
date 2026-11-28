@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-12 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-12 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-08 (Lewis), PC-09 (Plato, Euthydemus), PC-10 (Melville, The Confidence-Man)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP — Completes Wing A: 10/10 Works Piloted)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-08 — C. S. Lewis, The Screwtape Letters
+Bibliographic Anchor: C. S. Lewis, The Screwtape Letters (London: Geoffrey Bles, 1942; originally serialized in The Guardian, 1941).
+Bounded Scope: Satirical epistolary anatomy of subtle cognitive and moral drift—specifically strategic distraction and fashion-jargon substitution (Letter 1: keeping a mind away from truth-testing via "real-life" urgency and trend labels), gradual micro-drift (Letter 12: "the safest road to Hell is the gradual one—the gentle slope"), and virtue inversion (Letters 7, 14 & 25: twisting humility, prudence, or curiosity into self-sealing blind spots).
+Risk Marker: Satirical psychology of gradual drift and self-deception mechanics (literary satire; strictly structural).
+PC-08-P01 | WARN — Strategic Distraction and Fashion-Jargon Substitution Sidetrack Truth-Testing Without Refuting Anything
+[SOURCE RECONSTRUCTION | Letter 1 — Jargon, "Real Life," and Avoiding the Question of Truth] Screwtape advises his apprentice Wormwood never to argue with his human target on the merits of true versus false—because arguing awakens the target's reason. Instead, keep the target's mind anchored strictly to immediate mundane distractions (lunch, a passing bus, headlines) and train them to dismiss ideas using fashion words ("out-of-date," "reactionary," "academic," "unrealistic") so they never once ask whether the underlying claim is actually true.
+
+[BACKWARD] Reason only operates when attention stays on the claim long enough to test premises against evidence. Replacing the predicate Is it true? with the chronological or social-fashion predicate Is it trendy / convenient right now? (PC-49-P02 attribute substitution + PC-33-P01 thought-terminating cliché) disables evaluation without offering a single counter-argument.
+
+[FORWARD] Whenever an objection relies on chronological or social-fashion labels ("that's so 2010," "nobody does it that way anymore," "too theoretical") or derails a review with unrelated mundane friction, re-lock the truth predicate explicitly: "Setting aside whether it's fashionable, does the mechanism hold up under test?"
+
+[COUNTERPATH] Practical urgency, resource limits, and genuine technological obsolescence do legitimately matter—an older method can truly be superseded by a safer, faster standard. Require concrete evidence of why the newer alternative outperforms the older one rather than relying on date-stamps alone.
+
+[ALICE TEST] During a security architecture review, an engineer proposes using a proven, formally audited cryptographic protocol; a teammate waves it off saying, "That standard is ancient—real modern teams don't overthink this stuff, let's grab lunch and ship the new beta library." Diagnose the move. Flag fashion-jargon substitution and distraction: strip away the chronological label ("ancient" vs. "modern") and compare both libraries strictly on formal audit status, known CVEs, and operational performance.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / RHET — Attention Hijacking & Chronological/Fashion Snobbery
+Resolution: Locking the epistemic truth predicate against social-trend or distraction displacement.
+M_I (Identity / Invariant): Objective technical validity and reliability of the underlying claim or method.
+E_S (Structure / Carrier): Trend labels ("outdated," "modern") and mundane distractions preventing evaluation from starting.
+E (Bound Expression, E = M_I × E_S): Truth-predicate anchor blocking fashion dismissal from substituting for verification.
+Non-Conflation: Calling an idea "old-fashioned" or "inconvenient" (E_S) does not falsify its mechanics (M_I).
+PC-08-P02 | WARN — Gradual Micro-Drift ("The Gentle Slope") Erodes Standards Without Triggering Alarm Thresholds
+[SOURCE RECONSTRUCTION | Letter 12 — "The Gentle Slope, Soft Underfoot"] Screwtape explains that dramatic, shocking crimes are poor tools because they wake up the target's internal alarm bells. Far more effective is gradual, imperceptible micro-drift—tiny daily omissions, minor conveniences, and trivial compromises that stay safely below the conscious detection threshold until years later the person's entire baseline has inverted without a single dramatic turning point.
+
+[BACKWARD] Human vigilance and automated monitoring systems alike are step-change detectors: they fire loudly on sudden jumps (delta = 20%), yet stay completely silent across forty consecutive 0.5% steps (Module 09 & 10 cumulative integral drift + PC-45-P01 pyramid of choice).
+
+[FORWARD] Pair short-term change alerts with Fixed-Anchor Baseline Audits (compare Today against T_0 from 6–12 months ago, not merely against Yesterday). Explicitly track cumulative drift across policies, code quality, safety tolerances, and model calibration.
+
+[COUNTERPATH] Incremental, small-step improvement (Kaizen, gradual refactoring, phased rollouts) uses the exact same cumulative math in the positive direction. The guardrail is measuring cumulative direction against a fixed invariant anchor, not fearing small steps themselves.
+
+[ALICE TEST] A team's code-coverage threshold starts at 90% in January; each sprint, leadership grants a "tiny 2% temporary exception" to hit release dates (88% -> 86% -> 84%...) until by December coverage sits at 58% with zero incident alerts ever triggered. Diagnose the failure mode. Flag gentle-slope micro-drift: comparing each sprint only to the prior sprint masked cumulative erosion; enforce a hard fixed floor anchored to T_0 with mandatory executive sign-off for any cumulative dip.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: DYN / GOV — Sub-Threshold Cumulative Drift ("The Gentle Slope")
+Resolution: Fixed-origin baseline comparison (state(t) - state(t_0)) vs. local step comparison (state(t) - state(t-1)).
+M_I (Identity / Invariant): Total cumulative distance drifted from the original safety or integrity standard.
+E_S (Structure / Carrier): Series of tiny, locally innocuous compromises staying below per-step alarm thresholds.
+E (Bound Expression, E = M_I × E_S): Fixed-anchor drift audit exposing slow baseline inversion before failure hits.
+Non-Conflation: Passing a local step-change check (E_S small daily delta) does not guarantee preservation of the original baseline (M_I).
+PC-08-P03 | WARN — Weaponizing a Legitimate Virtue Turns a Strength Into a Self-Sealing Blind Spot
+[SOURCE RECONSTRUCTION | Letters 7, 14 & 25 — Inverted Humility, Extremist Moderation & "The Same Old Thing" Novelty Trap] Lewis repeatedly shows how any genuine virtue can be weaponized from the inside once it becomes self-referential or detached from reality: humility turns into smug pride about being "the most humble person in the room"; healthy curiosity mutates into compulsive novelty-chasing ("horror of the Same Old Thing") that abandons working truths purely out of boredom; and prudence curdles into permanent fear-driven inaction.
+
+[BACKWARD] A heuristic or virtue is a steering rule calibrated to an external goal (truth, safety, care). When an actor begins optimizing the feeling or performance of the virtue itself (Goodhart's Law applied to character), the virtue decouples from reality and becomes an unchallengeable shield for error (PC-33-P02).
+
+[FORWARD] Audit any virtuous-sounding stance ("I'm just being humble / cautious / open-minded / innovative") by checking its external real-world fruit: Is this posture actually producing clearer truth, safer systems, or better care—or is it serving ego, boredom, or avoidance?
+
+[COUNTERPATH] Genuine humility, steady prudence, and creative curiosity remain foundational strengths—do not grow cynical about virtues just because counterfeits exist. Test the fruit and operational alignment, not the label.
+
+[ALICE TEST] An engineering team repeatedly rewrites a stable, bug-free core service into a brand-new trendy framework every 8 months under the banner of "continuous innovation," causing chronic outages and zero user benefit. Diagnose the pattern. Flag virtue inversion (novelty-chasing disguised as innovation): detach the positive label ("innovation") from actual user value and require measurable reliability or capability gains before replacing working infrastructure.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / SYS — Virtue Inversion & Self-Referential Goodhart Drift
+Resolution: Scoring postures by external real-world outcomes rather than internal virtue labels.
+M_I (Identity / Invariant): Actual functional benefit (truth, stability, care) delivered in the world.
+E_S (Structure / Carrier): Performative virtue label ("humility," "innovation," "caution") shielding self-defeating habits.
+E (Bound Expression, E = M_I × E_S): Outcome-anchored audit separating authentic virtues from self-sealing counterfeits.
+Non-Conflation: Wearing the label of a real virtue (E_S) does not guarantee the action produces virtuous or sound results (M_I).
+Pilot PC-09 — Plato, Euthydemus
+Bibliographic Anchor: Plato, Euthydemus (composed c. 384 BCE; standard classical Stephanus pagination 271a–307c; widely cited English translations by Rosamond Kent Sprague and Benjamin Jowett).
+Bounded Scope: Plato's showcase of pure eristic (competitive word-play designed strictly to stun opponents regardless of truth) practiced by the brothers Euthydemus and Dionysodorus—specifically double-edged binary ambushes, relational predicate detachment ("your dog is your father"), and Socrates's crucial positive contrast separating playful eristic stunts from genuine protreptic inquiry.
+Risk Marker: Competitive sophistry and adversarial linguistic ambush mechanics (classical philosophical dialogue; strictly diagnostic).
+PC-09-P01 | WARN — Double-Edged Eristic Questions Engineer a No-Win Binary Ambush Using Hidden Ambiguity
+[SOURCE RECONSTRUCTION | Stephanus 275d–278c — "Do the Wise or the Ignorant Learn?"] The sophists Euthydemus and Dionysodorus open by cornering young Cleinias with a brisk binary trap: "Who learns—the wise or the ignorant?" If Cleinias answers "the wise," they snap back that the wise already know and therefore cannot learn; if he switches to "the ignorant," they snap back that the ignorant fail to understand their teacher's dictations—using two different senses of manthanein ("acquiring new knowledge" vs. "understanding what is already spoken") to score a guaranteed verbal knockout either way.
+
+[BACKWARD] An eristic ambush combines Aristotle's Equivocation (PC-02-P01) + Forced Binary (PC-07-P02): the questioner locks two distinct meanings inside one verb and demands a bare "A or B" answer so both exits lead into a pre-rigged trap.
+
+[FORWARD] Whenever a fast yes/no or A/B question feels engineered so that either choice sounds absurd, refuse the bare binary immediately: pause, name the two distinct senses hidden inside the key term, and answer each sense separately ("In sense 1, A; in sense 2, B").
+
+[COUNTERPATH] Crisp binary questions ARE completely legitimate and efficient when both parties share unambiguous definitions and the domain truly is binary (e.g., "Did the checksum match: yes or no?"). Disambiguate specifically when an overloaded term creates a fake paradox.
+
+[ALICE TEST] A debater asks Alice: "Is this AI model 'intelligent' or 'just math'—pick one!" If she picks "intelligent," they accuse her of claiming biological consciousness; if she picks "just math," they claim it cannot reason at all. How should Alice defeat the ambush? Reject the false binary, split the overloaded terms explicitly ("It executes mathematical operations (substrate) that implement bounded symbolic and statistical reasoning (function) without claiming biological consciousness"), and exit the trap cleanly.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / RHET — Eristic Binary Ambush & Overloaded-Term Forking
+Resolution: Disambiguating overloaded predicates before committing to a forced binary choice.
+M_I (Identity / Invariant): The true multi-sense structure of the underlying phenomenon.
+E_S (Structure / Carrier): Rigged A/B question exploiting lexical ambiguity so both answers trigger a gotcha.
+E (Bound Expression, E = M_I × E_S): Binary-refusal and sense-splitting response neutralizing verbal traps.
+Non-Conflation: Being cornered by an ambiguous binary phrasing (E_S) reflects a rigged question, NOT a contradiction in reality (M_I).
+PC-09-P02 | WARN — Detaching Relational Links From Compound Predicates Manufactures Absurd Syllogisms
+[SOURCE RECONSTRUCTION | Stephanus 298d–e — The "Dog-Father" Sophism] Dionysodorus traps Ctesippus in a classic relational stunt: "Do you have a dog? Yes. Is the dog a father (of puppies)? Yes. And is the dog yours? Yes. Then he is a father, and he is yours—therefore the dog is your father!" By ripping the hidden relational target (father OF puppies) off the noun father and gluing it straight onto yours, two individually true facts are fused into an absurd lie.
+
+[BACKWARD] Relational predicates carry explicit argument slots (Father(dog, puppies) and Owner(Ctesippus, dog) — compare PC-03-P02 relational arity). Dropping the second argument slot (puppies) leaves a floating unary label (Father(dog)) that can be illicitly crossed with an unrelated relation (Yours(dog)).
+
+[FORWARD] Whenever a slick chain of short agreements leads to a bizarre or suspicious conclusion, restore every hidden preposition and object slot ("father OF WHAT?", "better THAN WHAT?", "responsible FOR WHAT?", "member OF WHICH SET?") before permitting two predicates to merge.
+
+[COUNTERPATH] Shorthand omitting obvious relational objects is normal in everyday speech ("she's a parent," "he's a manager") when no cross-wiring occurs—restore explicit argument slots whenever a deductive step attempts to combine two predicates into a new relation.
+
+[ALICE TEST] A confused policy summary reasons: "Vendor X is a certified partner (of our marketing team); our security team trusts certified partners; therefore our security team certifies Vendor X's code." Audit the inference. Flag relational-slot detachment: certified partner OF marketing and certified partner OF security carry different relational scopes (R_1 != R_2); merging them across dropped qualifiers creates a false authorization bridge.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / SEM — Relational-Arity Collapse & Cross-Wired Predicate Merging
+Resolution: Preserving explicit argument slots (R(x, y)) across multi-step inference.
+M_I (Identity / Invariant): Two separate, uncoupled relations (dog fathers puppies, Ctesippus owns dog).
+E_S (Structure / Carrier): Truncated unary nouns allowing illicit cross-wiring into a false compound claim.
+E (Bound Expression, E = M_I × E_S): Slot-restoration audit blocking invalid predicate fusion.
+Non-Conflation: Sharing a subject (dog or Vendor X) across two distinct relations (E_S) does not fuse their relational targets (M_I).
+PC-09-P03 | KEEP — Diagnose Bad-Faith Verbal Sport (Eristic) Early and Pivot to Constructive Inquiry (Protreptic)
+[SOURCE RECONSTRUCTION | Stephanus 278b–282e — Socrates's Protreptic Interlude vs. Eristic "Foot-Tripping"] Rather than getting flustered by the brothers' rapid-fire word-games, Socrates calmly labels their tricks as "pulling a stool out from under someone about to sit down" (mere verbal sport, paidia) and demonstrates by contrast what protreptic (truth-and-wisdom-seeking) reasoning looks like: testing whether possessions or tools actually help someone unless guided by genuine understanding and right use.
+
+[BACKWARD] Engaging a pure eristic bad-faith player as if they are trying to solve a shared problem wastes infinite time (PC-03-P03), because their goal is tripping you up, not updating a map. Conversely, walking away from every tricky question risks missing real philosophical puzzles. Naming the mode of the game explicitly breaks the spell.
+
+[FORWARD] Run a quick Mode Check during contentious exchanges: Is the other party collaborating to test reality (Protreptic / Scout), or playing verbal foot-tripping for status/spectacle (Eristic / Soldier)? When eristic sport dominates, name the linguistic trick neutrally, restate the actual substantive question once, and refuse to feed endless gotcha loops.
+
+[COUNTERPATH] Playful paradoxes, brainteasers, and devil's-advocate stress tests can be genuinely sharp training tools for catching real ambiguities in formal specs (Module 05 & 12). Welcome sharp puzzles when the shared goal is tightening precision; disengage when the sole goal is bad-faith derailment.
+
+[ALICE TEST] In a technical forum, a commenter ignores every benchmark and repeatedly tries to bait Alice into semantic gotchas over the dictionary definition of "real reasoning." How should Alice respond? Apply Socrates's protreptic pivot: decline the endless semantic foot-tripping, define operational criteria clearly once (reproducible accuracy, bound verification, and explicit halts on ambiguity), and return focus strictly to verifiable task performance.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: META / LOG — Inquiry-Mode Classification (Protreptic Truth-Seeking vs. Eristic Sport)
+Resolution: Detecting conversational objective function before investing reasoning bandwidth.
+M_I (Identity / Invariant): Substantive truth-seeking and practical understanding of the target problem.
+E_S (Structure / Carrier): Competitive verbal foot-tripping masquerading as serious philosophical critique.
+E (Bound Expression, E = M_I × E_S): Mode-classification pivot conserving bandwidth for genuine inquiry while neutralizing gotcha games.
+Non-Conflation: Winning a verbal word-trap (E_S) produces zero genuine knowledge or practical wisdom (M_I).
+Pilot PC-10 — Herman Melville, The Confidence-Man: His Masquerade
+Bibliographic Anchor: Herman Melville, The Confidence-Man: His Masquerade (New York: Dix, Edwards & Co., 1857; definitive Northwestern-Newberry edition edited by Harrison Hayford, Hershel Parker, and G. Thomas Tanselle, 1984).
+Bounded Scope: Melville's satirical riverboat panorama aboard the Mississippi steamer Fidèle on April Fools' Day—specifically weaponized charity and politeness (shaming ordinary caution as cynicism), adaptive persona chameleonism (mirroring each mark's own moral vocabulary across multiple guises), and the "confidence test" escalation (demanding unverified favors explicitly as proof of principle).
+Risk Marker: Social-engineering trust exploitation and virtue-shaming mechanics (literary satire; quarantined strictly for defense).
+PC-10-P01 | WARN — Weaponizing Charity and Politeness Reframes Routine Verification as a Moral Defect
+[SOURCE RECONSTRUCTION | Chapters 1–8 — The Barber's "No Trust" Sign vs. "Charity Thinketh No Evil"] Aboard the Fidèle, Melville opens with a silent chalk slate quoting "Charity thinketh no evil" right beside the ship's barber posting a plain sign reading "No Trust" (cash only). Across the deck, successive avatars of the confidence man shame skeptical passengers—insisting that asking for credentials, receipts, or proof of a charity's existence reveals a cold, misanthropic heart, thereby pressuring decent people to drop ordinary verification just to prove they aren't cynics.
+
+[BACKWARD] Conscientious people want to see themselves as generous, open-hearted, and fair. An adversary exploits that exact virtue by setting up a false moral equation: Verification = Distrust = Cruelty/Cynicism. Once checking facts feels impolite or uncharitable, the target voluntarily shuts off their own immune system (PC-14-P02, PC-33-P02).
+
+[FORWARD] Install a permanent Verification-Is-Care Rule: checking provenance, receipts, permissions, and independent audits is NOT cynicism or personal insult—it is basic stewardship that protects real charities, honest partners, and vulnerable people from being drained by frauds. Anyone who tries to shame you out of standard verification is giving you the strongest possible reason to verify twice.
+
+[COUNTERPATH] Genuine interpersonal warmth, benefit of the doubt on minor low-stakes mistakes, and baseline goodwill make families and communities livable—running forensic background checks on a neighbor borrowing a cup of sugar would be corrosive paranoia. Scale verification rigor strictly to stakes, irreversibility, and asymmetry.
+
+[ALICE TEST] An unverified caller requests immediate administrative credentials to fix an urgent vendor issue, and when the helpdesk technician asks to follow identity-verification protocol, the caller snaps: "Wow, I thought we were partners—are you calling me a liar?" How should Alice advise the technician? Flag Melville's weaponized-politeness trap: keep tone calm and respectful while holding the verification gate 100% firm ("Protocol protects both our teams—I'm happy to help the moment verification clears").
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SEC / SOC — Weaponized Politeness & Virtue-Shaming Verification Bypass
+Resolution: Decoupling routine provenance/identity verification from personal hostility or cynicism.
+M_I (Identity / Invariant): Objective legitimacy and authorization of the request.
+E_S (Structure / Carrier): Moral shaming ("don't you trust me / have charity?") pressuring the target to drop verification.
+E (Bound Expression, E = M_I × E_S): Polite-but-firm verification gate immune to guilt or hospitality leverage.
+Non-Conflation: Running standard verification (E_S procedural check) is responsible stewardship, NOT a moral indictment of the requester (M_I).
+PC-10-P02 | WARN — Adaptive Persona Chameleonism Mirrors Each Target's Preferred Moral Vocabulary to Bypass Skepticism
+[SOURCE RECONSTRUCTION | Successive Guises Aboard the Fidèle — Beggar, Man with the Weed, Coal-Company Agent, Herb-Doctor, Cosmopolitan] Melville's confidence man never uses a single rigid script: he shifts seamlessly into whatever moral register resonates with the passenger standing in front of him—pious humility for the clergyman, speculative market optimism for the merchant, natural-remedy skepticism of "cold science" for the sick man, and breezy egalitarian fellowship for the world-weary traveler—matching every mark's own favorite values as a lock-pick.
+
+[BACKWARD] People maintain high defenses against pitches phrased in an out-group's language, yet drop their defenses immediately when a message mirrors their own in-group vocabulary, grievances, and ideals (PC-05-P02 identity routing). Fluency in your personal jargon proves adaptive mimicry, NOT shared integrity or factual accuracy.
+
+[FORWARD] Whenever an unfamiliar pitch, agent, or advisor mirrors your exact favorite buzzwords, pet theories, or moral vocabulary with uncanny smoothness, apply an Echo-Mirror Audit: strip away the flattering shared vocabulary and test strictly for independent verifiable substance, track record, and concrete deliverables.
+
+[COUNTERPATH] Skilled teachers, diplomats, and thoughtful collaborators genuinely do adapt their vocabulary to speak clearly in the listener's own language so real ideas can land cleanly. The discriminator is whether substance and accountability remain intact once the tailored phrasing is stripped off.
+
+[ALICE TEST] A stranger pitches a high-risk private investment to an IT manager using flawless networking metaphors, praising open-source autonomy, and echoing the manager's exact criticisms of big corporate vendors—while providing zero audited financial statements. How should Alice audit the interaction? Flag persona-mirroring / vocabulary lock-picking: shared technical jargon and flattery supply zero financial proof; require audited third-party records before considering any commitment.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SEC / COG — Adaptive Vocabulary Mirroring & Chameleon Trust Exploitation
+Resolution: Separating tailored in-group fluency from independent verifiable substance.
+M_I (Identity / Invariant): Objective credibility, track record, and factual validity of the counterparty's claim.
+E_S (Structure / Carrier): Chameleon persona echoing the target's exact moral or technical vocabulary.
+E (Bound Expression, E = M_I × E_S): Substance-only audit stripping mirrored rapport away to check hard evidence.
+Non-Conflation: Speaking your exact language fluently (E_S) is a communication skill, NOT proof of alignment or honesty (M_I).
+PC-10-P03 | WARN — Framing an Unverified Transfer as a "Test of Confidence" Converts Caution Into Perceived Betrayal
+[SOURCE RECONSTRUCTION | Chapters 24–45 — The Cosmopolitan's Escalating "Confidence" Requests] In the book's second half, Frank Goodman ("the Cosmopolitan") repeatedly corners acquaintances—including the barber and fellow travelers—by asking for small uncollateralized loans, credit, or dropped written contracts explicitly "as a pure test of confidence in humanity." By turning the transaction itself into an ideological loyalty exam, refusing an unsafe deal is recast as betraying one's own stated ideals.
+
+[BACKWARD] Legitimate trust grows incrementally from verified track records and clear mutual agreements. Demanding blind, unverified commitment upfront as proof of principle reverses the causal arrow—turning rational risk management into a contrived loyalty test (PC-14-P01, PC-46-P01).
+
+[FORWARD] Reject Loyalty-Test Framing on financial, security, or operational commitments: state clearly that real trust and clear written agreements reinforce each other ("Clear terms protect our friendship"), and treat any insistence on skipping contracts or safeguards "to prove you trust me" as a hard HALT signal.
+
+[COUNTERPATH] Within long-established, deeply verified relationships (spouse, longtime family, proven lifelong friends), extending uncontracted help in genuine need IS normal human generosity—provided the giver explicitly knows and accepts the downside risk freely rather than being cornered by a manipulative "principle test."
+
+[ALICE TEST] A brand-new freelance contractor refuses to sign a standard scope-and-deliverables agreement, saying, "If you really believe in collaborative trust, just wire the full 50% upfront without paperwork to show confidence in me." How should Alice advise? Flag Melville's confidence-test escalation: healthy professional collaboration uses clear written milestones to protect both parties; decline unverified upfront transfers framed as loyalty tests.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SEC / GOV — Contrived Loyalty-Test Escalation ("Test of Confidence")
+Resolution: Distinguishing earned, milestone-verified trust from coerced blind-trust tests.
+M_I (Identity / Invariant): Actual downside risk and verification status of the commitment.
+E_S (Structure / Carrier): Ideological framing recasting standard safeguards or contracts as a betrayal of principle.
+E (Bound Expression, E = M_I × E_S): Safeguard-preservation rule separating genuine goodwill from blind-trust traps.
+Non-Conflation: Written terms and verification gates (E_S) protect healthy trust rather than contradicting it (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 12 closes 100% of Wing A (10/10 works piloted)—meaning Wings A and C are now both 100% complete—and pushes the Poison Cabinet past the 100-path milestone (36 of 50 works piloted | 108 candidate paths):
+
+PC-08-P02 (Lewis's "Gentle Slope" micro-drift) <-> PC-45-P01 (Tavris & Aronson's Pyramid of Choice) <-> PC-23-P03 (Park's error-to-fraud slope): Three completely different domains—satirical theology, social psychology, and scientific ethics—converging on Sub-Threshold Cumulative Drift: step-change alarms miss slow baseline inversion unless anchored to a fixed origin T_0.
+PC-09-P01 (Plato's Euthydemus binary ambush) & PC-09-P02 (relational-slot detachment) <-> PC-02-P01 (Aristotle's equivocation) & PC-03-P02 (Schopenhauer's dropped qualifiers): Confirms that adversarial word-play collapses almost entirely onto two tiny formal invariants: term-referent conservation (B_1 == B_2) and relational-arity conservation (R(x, y)).
+PC-10-P01 (Melville's weaponized charity) & PC-10-P03 (contrived confidence tests) <-> PC-33-P02 (Lifton's sacred science) <-> PC-46-P01 (Creon's dissent-as-treason): All four execute Moralized Anti-Verification—recasting ordinary fact-checking as sin, cynicism, or betrayal so the target disarms themselves.
+PC-10-P02 (Melville's chameleon vocabulary mirroring) <-> PC-05-P02 (Bernays's identity routing): Tailored in-group fluency is an attention lock-pick, never a substitute for independent substance.
+
+End of PC-Batch-12 (Candidate v0.1)
+Running Total (The Poison Cabinet): 36 of 50 works piloted | 108 candidate paths (93 WARN / 15 KEEP). Wing A: 10/10 COMPLETE! Wing C: 10/10 COMPLETE!
+Next Suggested Batch: PC-Batch-13 — Wing B Market-Cycle & Manipulation Triad (PC-13 de la Vega Confusion de Confusiones, PC-15 Kindleberger Manias, Panics, and Crashes, PC-18 Lefèvre Reminiscences of a Stock Operator).

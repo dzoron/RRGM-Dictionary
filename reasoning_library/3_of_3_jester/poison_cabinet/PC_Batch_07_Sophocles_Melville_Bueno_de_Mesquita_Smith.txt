@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-07 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-07 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-46 (Sophocles), PC-47 (Melville), PC-48 (Bueno de Mesquita & Smith)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-46 — Sophocles, Antigone
+Bibliographic Anchor: Sophocles, Antigone (first performed in Athens c. 441 BCE; standard classical editions and translations including Richard Jebb, H. D. F. Kitto, and Robert Fagles).
+Bounded Scope: Creon's decree forbidding burial of Polynices and the ensuing collision between positive statutory edict and unwritten foundational obligations—specifically equating all dissent with treason/bribery, refusing counsel until irreversible catastrophe locks in, and the reciprocal trap where rigid absolutism on either side destroys its own house.
+Risk Marker: Statutory-vs.-foundational norm collision and ruler-rigidity mechanics (classical tragedy; strictly structural analysis).
+PC-46-P01 | WARN — Treating All Objections to a Rule as Disloyalty or Corruption Eliminates Early Course Correction
+[SOURCE RECONSTRUCTION | Creon's Confrontations With the Guard, Haemon, and Tiresias] In Sophocles's Antigone, King Creon responds to every warning—from the trembling sentry, his own son Haemon, and the blind prophet Tiresias—by accusing the messenger of bribery, treason, or personal subversion rather than testing whether his decree actually violates deeper civic and religious obligations.
+
+[BACKWARD] A ruler or system designer who frames an edict as synonymous with personal authority (Critique of Edict = Attack on Ruler) disables every external feedback sensor (PC-32-P01, PC-33-P02). Once dissent is criminalized as disloyalty, advisors fall silent or flatter—leaving the leader blind until physical consequences arrive.
+
+[FORWARD] Separate Policy Audit from Personal Loyalty: when a subordinate, user, or domain specialist flags a conflict between a new rule and foundational invariants, evaluate the content of the conflict first before questioning motives. Treat early warnings as low-cost safety telemetry rather than insubordination.
+
+[COUNTERPATH] Genuine sabotage, bad-faith obstruction, and self-interested lobbying do occasionally masquerade as principled objection (PC-05-P01, PC-03-P03). Audit the factual merit of the objection independently so neither genuine warnings nor bad-faith obstruction get misclassified.
+
+[ALICE TEST] A new automated access policy accidentally blocks emergency responders from read-only medical records; when an on-call engineer flags the lock-out, a manager replies, "Stop undermining leadership's security rollout and follow the policy." Diagnose the failure. Flag loyalty-framing suppression: reclassifying an urgent operational boundary conflict as insubordination silences critical feedback; isolate the emergency-access conflict immediately and patch the exception rule.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GOV / LOG — Dissent-as-Treason Framing & Feedback-Sensor Destruction
+Resolution: Separating normative/operational rule testing from authority-loyalty attribution.
+M_I (Identity / Invariant): Whether the enacted rule produces an actual contradiction or severe downstream harm.
+E_S (Structure / Carrier): Authority-defense framing recoding factual warnings as disloyalty or corruption.
+E (Bound Expression, E = M_I × E_S): Feedback-preserving audit evaluating the objection's concrete consequences first.
+Non-Conflation: Challenging a flawed directive (E_S) is not equivalent to attacking legitimate governance (M_I).
+PC-46-P02 | WARN — Mistaking Stubborn Persistence for Strength Locks in Irreversible Losses
+[SOURCE RECONSTRUCTION | Haemon's Counsel & Creon's Late Reversal] Haemon warns Creon that trees that bend in a winter torrent keep their branches, whereas rigid trunks are torn out by the roots, and urges him to yield while reversal is still possible. Creon refuses out of pride—fearing that backing down will look weak—and relents only after Antigone, Haemon, and Eurydice are already dead, when reversal can no longer undo the damage.
+
+[BACKWARD] Reversibility is a time-decaying resource (Module 09 & 10 horizon sensitivity; PC-45-P01 sunk-cost escalation). Confusing consistency of command (never admit error) with strength of leadership delays cheap early correction until the system crosses an irreversible boundary (point of no return).
+
+[FORWARD] Price reversibility and stopping-time explicitly into every high-stakes decision: ask "At what threshold does this action become irreversible, and what signal triggers an immediate halt BEFORE we cross it?" Reward leaders and systems that reverse an error early while the cost is small.
+
+[COUNTERPATH] Steadfastness and refusing to cave to transient panic or bullying ARE vital virtues when a plan rests on sound evidence and faces temporary friction. The discriminator is new disconfirming evidence: holding steady against noise is strength; holding steady against proven catastrophic collision is rigidity.
+
+[ALICE TEST] During a database schema migration, error logs show silent data truncation on 3% of customer records at Minute 10 (when rollback takes 2 minutes), but the lead refuses to abort "because rolling back makes our team look indecisive"—waiting until Hour 4 when live writes make rollback impossible. Diagnose the failure. Flag rigidity-as-strength fallacy across an irreversibility threshold; abort and roll back immediately while the reversible window remains open.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: DEC / DYN — Irreversibility Horizons & Rigidity-vs.-Strength Conflation
+Resolution: Time-dependent reversal cost (cheap early abort vs. irreversible post-threshold loss).
+M_I (Identity / Invariant): True system preservation and net outcome quality.
+E_S (Structure / Carrier): Pride-driven refusal to revise a failing directive before an irreversible threshold.
+E (Bound Expression, E = M_I × E_S): Reversibility-gated abort rule valuing timely course correction over theatrical consistency.
+Non-Conflation: Refusing to back down (E_S) is a posture, NOT proof of sound direction or leadership strength (M_I).
+PC-46-P03 | KEEP — Audit Conflicts Between Written Rules and Foundational Invariants Before Enforcing Either Blindly
+[SOURCE RECONSTRUCTION | The Central Collision of Antigone] Sophocles refuses to make Antigone a simple cartoon of pure good versus pure evil: Creon defends civic order and statutory authority against civil war, while Antigone defends sacred kinship and unwritten human duty—and the Chorus warns that both sides pursue their single principle with zero regard for context, consequences, or collision boundaries, destroying the entire family and city.
+
+[BACKWARD] Complex governance operates across tiered constraint layers: positive local rules/statutes (E_S operational layer) and deeper foundational invariants (M_I human safety, basic rights, physical reality). When a local rule collides head-on with a foundational invariant, blind literal enforcement of the local rule breaks the deeper foundation—while unilateral lawlessness without transparent justification erodes shared order.
+
+[FORWARD] Whenever a written rule, policy, or automated constraint collides with a core safety or ethical invariant, HALT routine execution and escalate the conflict explicitly: document the exact collision between Rule A and Invariant B, preserve foundational safety first, and seek formal rule revision rather than pretending no conflict exists.
+
+[COUNTERPATH] Routine statutory laws, contracts, and system permissions MUST normally be enforced consistently even when inconvenient—if every operator unilaterally ignores rules whenever they dislike them, predictability and fairness collapse (Module 12 & Luna US-20-P02). Escalation applies specifically to genuine foundational invariant collisions, not casual preference.
+
+[ALICE TEST] A hospital billing script automatically suspends life-support device telemetry for an ICU patient because an insurance pre-authorization token expired at midnight. How should Alice resolve the conflict? Flag a tiered collision between a local administrative rule (expired billing token) and a foundational invariant (immediate patient life safety); preserve telemetry unconditionally and route the billing exception to human review.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GOV / META — Tiered Constraint Hierarchy & Statutory-vs.-Invariant Conflict Resolution
+Resolution: Distinguishing subordinate procedural rules from foundational safety/ethical invariants.
+M_I (Identity / Invariant): Core foundational obligations (life safety, non-harm, basic integrity) overriding subordinate rules on collision.
+E_S (Structure / Carrier): Positive statutory decree or automated rule script applied without boundary context.
+E (Bound Expression, E = M_I × E_S): Escalation-and-override gate halting subordinate enforcement when foundational invariants are threatened.
+Non-Conflation: A valid local rule inside normal bounds (E_S) does not outrank a foundational invariant (M_I) during an extreme collision.
+Pilot PC-47 — Herman Melville, Billy Budd, Sailor
+Bibliographic Anchor: Herman Melville, Billy Budd, Sailor (An Inside Narrative) (manuscript left unfinished at Melville's death in 1891; first published posthumously in 1924; definitive scholarly text edited by Harrison Hayford and Merton M. Sealts Jr., University of Chicago Press, 1962).
+Bounded Scope: Captain Edward Vere's drumhead court-martial reasoning aboard HMS Bellipotent during the 1797 naval mutiny crisis—specifically strict statutory formalism overriding substantive moral innocence, fear of crew precedent forcing immediate lethal execution, and separating institutional duty from personal conscience.
+Risk Marker: Wartime legal formalism, precedent fear, and procedural-over-substantive justice mechanics (literary tragedy; strictly structural analysis).
+PC-47-P01 | WARN — Rigid Legal Formalism Can Sacrifice Substantive Justice to Preserve Procedural Uniformity
+[SOURCE RECONSTRUCTION | Captain Vere's Address to the Drumhead Court] Melville presents Captain Vere acknowledging privately and before the drumhead court that Billy Budd is morally innocent of mutinous intent—provoked by John Claggart's false accusation and unable to speak due to a stammer—yet insisting that under the Articles of War aboard a warship at sea, the court must look only at the outward fatal blow and execute Billy immediately, treating individual intent and equity as irrelevant sentiment.
+
+[BACKWARD] Rules are compressed proxies designed to serve substantive justice and safety (PC-25-P03 / PC-28). When an administrator treats the literal letter of a rigid rule as an absolute end in itself—even when everyone in the room agrees the outcome is substantively unjust—the rule carrier (E_S) has cannibalized the very purpose (M_I) it was created to protect.
+
+[FORWARD] Whenever strict literal application of a rule produces a flagrantly disproportionate or substantively unjust outcome, audit Rule Purpose vs. Literal Text: check whether existing legal/governance mechanisms (clemency, referral to higher authority, mitigated charge, documented exception) exist specifically to handle edge cases where strict liability diverges from actual intent.
+
+[COUNTERPATH] Predictable, uniform enforcement of clear rules does prevent favoritism, arbitrary mercy for the well-connected, and erosion of deterrence—especially in high-stakes environments. The failure in Billy Budd is not taking rules seriously, but refusing even to refer an extraordinary edge case to normal higher review when the immediate danger had already passed.
+
+[ALICE TEST] An automated academic-integrity system permanently expels a top student because a citation-formatting script accidentally stripped quotation marks from one properly attributed bibliography footnote, and the appeals board refuses to consider intent because "the rule text triggers automatic expulsion on missing quotes." Audit the decision. Flag formalistic letter-over-purpose failure; distinguish clerical formatting error from intentional plagiarism and apply proportional review.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LAW / GOV — Strict Formalism vs. Substantive Justice & Proportional Intent
+Resolution: Separating literal rule-trigger mechanics from underlying normative purpose and mens rea.
+M_I (Identity / Invariant): Substantive justice, actual intent, and proportional accountability.
+E_S (Structure / Carrier): Rigid strict-liability statute applied mechanically without exception or referral.
+E (Bound Expression, E = M_I × E_S): Equity-and-referral audit preventing literal rule execution from destroying substantive fairness.
+Non-Conflation: Mechanical adherence to statutory wording (E_S) is not synonymous with achieving justice (M_I).
+PC-47-P02 | WARN — Fear of How a Crowd Might Misread Mercy Can Drive Disproportionate Severity
+[SOURCE RECONSTRUCTION | Vere's Argument About Crew Perception & Mutiny Precedent] Vere argues to the reluctant officers that if they spare Billy or delay judgment until rejoining the fleet, the ordinary sailors will mistake clemency for cowardice or weakness in the wake of the Spithead and Nore mutinies—turning an individual human life into an instrument of public deterrence signaling.
+
+[BACKWARD] Punishing or sacrificing an individual beyond what their actual conduct warrants in order to send a psychological signal to third parties (exemplary severity) converts a human subject into a pure communication medium (PC-07-P01 instrumentalization). Worse, visible injustice often breeds the very cynicism and resentment it claims to prevent.
+
+[FORWARD] Audit punitive or high-cost decisions for Signaling Inflation: ask "Is this severity justified by the actor's actual conduct and direct risk, or are we inflating the penalty to impress an audience?" Keep individual accountability proportional to actual fault rather than using individuals as theatrical billboards.
+
+[COUNTERPATH] Deterrence and consistent precedent ARE legitimate considerations in law, security policy, and organizational governance—consistent consequences deter repeat violations. The boundary is proportionality: deterrence operates through predictable, fair enforcement, never by inflicting disproportionate harm on an innocent or mitigated party for theater.
+
+[ALICE TEST] A manager fires a junior technician publicly over a minor, first-time configuration mistake—normally handled with a coaching note—specifically "to scare the rest of the team into being more careful before an audit." Diagnose the failure mode. Flag exemplary-severity signaling: inflating punishment beyond proportional fault to manipulate observers undermines trust and creates fear-driven hiding of future errors.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / GOV — Exemplary Severity & Deterrence-Theater Instrumentalization
+Resolution: Proportional individual accountability vs. audience-signaling penalty inflation.
+M_I (Identity / Invariant): Proportional responsibility matched to the individual's actual intent and conduct.
+E_S (Structure / Carrier): Escalated public punishment deployed as a theatrical deterrent message to third parties.
+E (Bound Expression, E = M_I × E_S): Proportionality gate blocking third-party signaling from overriding individual fairness.
+Non-Conflation: Using a person as a deterrent billboard (E_S) violates individual justice (M_I) and frequently backfires into institutional distrust.
+PC-47-P03 | WARN — Compartmentalizing "Official Role" From "Personal Conscience" Enables Harm Without Feeling Responsible
+[SOURCE RECONSTRUCTION | Vere's "Buttons of the King" Speech] Vere tells his officers that as men of nature their hearts properly pity Billy, but because they wear the King's uniform ("these buttons"), their private conscience must be completely subordinate to imperial code—splitting the human being into a feeling private person and a purely mechanical official agent.
+
+[BACKWARD] Role-splitting (Private Self != Official Role) is the legal/professional twin of Arendt's bureaucratic workflow outsourcing (PC-31-P01) and Bandura's responsibility displacement (PC-43-P02). By locating agency inside the uniform rather than the wearer, the actor experiences sorrow while still executing an unjust act with zero personal ownership.
+
+[FORWARD] Reject total conscience-amputation inside professional or institutional roles: legitimate role duties define jurisdiction and proper procedure, NOT an exemption from basic human accountability. When an official command requires a severe, irreversible injustice, the officeholder retains personal agency to refuse, resign, or escalate.
+
+[COUNTERPATH] Professional impartiality—setting aside personal friendships, prejudices, or private gain when judging a case or enforcing fair rules—IS essential to trustworthy governance (Luna US-08-P02). Impartiality means not favoring yourself or your friends, NOT amputating fundamental ethical judgment.
+
+[ALICE TEST] A compliance officer approves a predatory contract clause targeting elderly customers, saying "Personally I find this clause repugnant, but wearing my corporate counsel hat my sole duty is maximizing legal leverage." Audit the reasoning. Flag role-conscience splitting: fiduciary or professional role duty operates inside basic ethical and legal integrity floors, not outside them.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / GOV — Role-Conscience Splitting ("Buttons of the King")
+Resolution: Distinguishing impartial professional judgment from total moral-agency surrender.
+M_I (Identity / Invariant): Undivided human/agent accountability for irreversible harm caused by one's actions.
+E_S (Structure / Carrier): Institutional uniform or role title used to wall off personal conscience from official acts.
+E (Bound Expression, E = M_I × E_S): Integrated-agency check refusing to treat role titles as moral-immunity shields.
+Non-Conflation: Professional impartiality (E_S) excludes personal bias; it does not extinguish foundational ethical responsibility (M_I).
+Pilot PC-48 — Bruce Bueno de Mesquita & Alastair Smith, The Dictator's Handbook
+Bibliographic Anchor: Bruce Bueno de Mesquita and Alastair Smith, The Dictator's Handbook: Why Bad Behavior Is Almost Always Good Politics (New York: PublicAffairs, 2011; popular synthesis of the formal selectorate theory developed with Randolph M. Siverson and James D. Morrow in The Logic of Political Survival, MIT Press, 2003).
+Bounded Scope: Selectorate theory's structural incentive model—specifically how the ratio of the Winning Coalition (W) to the Selectorate (S) shapes whether leaders invest in broad public goods versus narrow private payoffs, why seemingly "irrational" economic ruin can be locally optimal for staying in office, and how shrinking W entrenches loyalty through fear of replacement.
+Risk Marker: Institutional incentive math and political-economy analysis (analytical model; quarantined strictly for diagnosing perverse institutional incentives).
+PC-48-P01 | WARN — Seemingly "Irrational" Destructive Policy Can Be Locally Optimal Under Narrow Winning-Coalition Math
+[SOURCE RECONSTRUCTION | Core Selectorate Theory — W / S Ratio & Private vs. Public Goods] Bueno de Mesquita and Smith model political survival around two nested sets: the Selectorate (S), those with formal standing to participate in choosing leadership, and the Winning Coalition (W), the essential subset whose support keeps a leader in power. When W is small relative to S, buying loyalty with private goods (cash, monopolies, crony rents) directed strictly to W is far cheaper than funding public goods (infrastructure, education, rule of law) that benefit everyone—making national economic decline rational for the ruler so long as resource extraction keeps paying W.
+
+[BACKWARD] Whenever an organization, government, or platform repeatedly makes choices that look "stupid" or self-destructive from the outside (shrinking user base, crumbling infrastructure), analysts often misdiagnose the problem as mere ignorance (if only we explained the data better!). Selectorate math shows that if the decision-maker's survival depends on a tiny coalition W, destroying broad public value to feed W is incentive-compatible (locally optimal).
+
+[FORWARD] Before assuming a bad institutional policy stems from ignorance or bad math, map its Selectorate & Winning Coalition (S and W): Who actually decides whether this leader stays in power, and are they paid in broad public outcomes or narrow private rents? Fix the incentive structure (expand W / align rewards with public outcomes) rather than merely sending better slide decks.
+
+[COUNTERPATH] Not every destructive policy is clever rent-extraction—genuine incompetence, ideological blindness (PC-32), and bad forecasting (PC-16) also ruin organizations and states even when leaders want broad success. Test both hypotheses: check who benefits materially and who holds replacement power.
+
+[ALICE TEST] A legacy software division keeps killing popular, profitable customer features to build bespoke one-off customizations for two internal VP sponsors while overall customer retention collapses. Why does presenting customer-churn charts fail to change leadership's behavior? Map the selectorate: the division head's survival (W) depends on those two internal VPs rather than external customers; real change requires realigning promotion/funding metrics (W) with customer retention.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / SYS — Selectorate Incentive Geometry (W / S Coalition Math)
+Resolution: Distinguishing cognitive ignorance from locally optimal survival incentives under narrow coalitions.
+M_I (Identity / Invariant): The true incentive payoff keeping the decision-maker in power.
+E_S (Structure / Carrier): Public rhetoric claiming "for the good of all" masking private-goods distribution to a narrow W.
+E (Bound Expression, E = M_I × E_S): Coalition-structure audit diagnosing perverse incentives before prescribing informational fixes.
+Non-Conflation: A policy that harms the broad public (M_I public loss) is not necessarily an error from the ruler's survival perspective (E_S narrow coalition payoff).
+PC-48-P02 | WARN — Large Selectorate With Tiny Winning Coalition Maximizes Loyalty Through Fear of Easy Replacement
+[SOURCE RECONSTRUCTION | The Loyalty Norm — Small W Inside Large S] Bueno de Mesquita and Smith derive a sharp structural asymmetry: when the Winning Coalition W is tiny while the pool of interchangeable replacements S is huge (W / S very small), any member of W who defects risks losing massive private privileges with almost zero chance of being included in a challenger's new coalition—producing fierce, terrified loyalty to the incumbent even as the broader system decays.
+
+[BACKWARD] When replacement candidates are abundant (large S) and inner-circle seats are scarce (small W), insiders face an asymmetric cliff: obedience preserves rare rents, while dissent triggers total exile. That structural geometry explains why dictatorships with sham mass elections (huge S, tiny W) often prove far more stable than fragile juntas where S is also small.
+
+[FORWARD] When auditing governance resilience or whistleblower safety in an institution, check the Replacement & Exit Cost (W / S leverage): if insiders depend on rare discretionary patronage from one leader and can be replaced effortlessly from a large pool, expect self-censorship and sycophancy unless independent tenure, transparent rules, or protected reporting channels exist.
+
+[COUNTERPATH] High organizational cohesion and low turnover in well-run institutions can also reflect genuine shared mission, fair meritocratic advancement, and strong mutual trust rather than fear of arbitrary replacement. Distinguish fear-locked loyalty from healthy retention by checking whether insiders can dissent safely without losing their livelihood.
+
+[ALICE TEST] In a corporate department where 50 contractors compete for 3 lucrative annual renewals awarded solely at the director's personal discretion, none of the 3 incumbents ever report safety or schedule risks in review meetings. Diagnose the structural cause. Flag small-W / large-S loyalty lock-in: discretionary patronage amid high replacement pressure suppresses honest risk reporting; replace arbitrary renewal discretion with objective criteria and protected escalation channels.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GOV / GAME — Loyalty-Norm Asymmetry & Patronage Replacement Risk
+Resolution: Strategic incentive ratio (W / S) governing insider dissent vs. self-preserving compliance.
+M_I (Identity / Invariant): True risk-reward payoff facing an insider considering dissent.
+E_S (Structure / Carrier): Apparent unanimous insider loyalty generated by high replacement risk rather than genuine agreement.
+E (Bound Expression, E = M_I × E_S): Governance-audit rule insulating risk reporters from arbitrary patronage removal.
+Non-Conflation: Silent compliance under high replacement threat (E_S) is survival behavior, NOT genuine endorsement (M_I).
+PC-48-P03 | WARN — Foreign Aid or Windfall Revenue Without Coalition Accountability Strengthens Extraction Instead of Reform
+[SOURCE RECONSTRUCTION | Resource Curse & Unconditional Aid Dynamics] Bueno de Mesquita and Smith explain why unconditional windfalls (oil discoveries, foreign aid grants, or unearned budget bailouts) flowing into a narrow-coalition system frequently worsen governance and public welfare: because the ruler no longer needs tax revenue from productive citizens to pay W, the ruler can ignore public productivity, pay W directly from the windfall, and suppress dissent even harder.
+
+[BACKWARD] Broad accountability (taxation -> representation / service quality) exists when a leader relies on the productivity and consent of a wide base (large W). Injecting an external, non-earned resource stream directly into the top of a closed hierarchy decouples leadership survival from actual user/citizen value (PC-16-P01 cash-vs.-value detachment).
+
+[FORWARD] Never inject unconditional funding, compute credits, or bailouts into a failing or unaccountable system without verifiable milestone gating and expanded stakeholder accountability. Ensure resources are tied to measurable public outputs rather than handed directly to an unchecked gatekeeper.
+
+[COUNTERPATH] Targeted emergency relief, seed grants, and unconditional basic humanitarian aid do save lives and unlock genuine innovation when delivered transparently with direct end-recipient verification or clear governance guardrails. The failure occurs when windfalls flow unconditionally into narrow, unaccountable distribution bottlenecks.
+
+[ALICE TEST] A chronically underperforming IT program repeatedly misses user-reliability targets, yet receives an automatic, no-strings-attached budget increase every year from central corporate reserves regardless of user satisfaction. Predict the outcome. Flag windfall-decoupling failure: guaranteed funding independent of user value eliminates pressure to fix core reliability; tie tranche releases to verified user-facing uptime and defect-reduction milestones.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / GOV — Windfall Decoupling & Unconditional Resource-Curse Dynamics
+Resolution: Coupling resource inflows to broad stakeholder productivity vs. unchecked top-down windfalls.
+M_I (Identity / Invariant): Whether leadership survival depends on delivering genuine broad value.
+E_S (Structure / Carrier): Unconditional external windfall or bailout funding narrow coalition loyalty without performance feedback.
+E (Bound Expression, E = M_I × E_S): Milestone-gated allocation rule preserving feedback between resource inflow and real-world output.
+Non-Conflation: Increasing funding volume (E_S) into an unaccountable bottleneck does not repair misaligned incentives (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 07 closes out the core failure-mode wings of Wing E and exposes four sharp structural bridges linking classical tragedy (441 BCE), 19th-century naval fiction (1924), and modern formal game theory (2011):
+
+PC-47-P03 (Melville's "Buttons of the King" role-conscience split) <-> PC-31-P01 (Arendt's bureaucratic agency outsourcing) <-> PC-43-P02 (Bandura's responsibility displacement): Three independent traditions converging on Role-Shielded Agency Amputation—hiding personal moral accountability inside a uniform, SOP, or chain of command.
+PC-46-P01 (Creon treating dissent as treason) <-> PC-32-P01 (Hoffer's collective infallibility) <-> PC-33-P02 (Lifton's sacred science): Recoding an operational warning as disloyalty or heresy destroys the organization's error-correction sensors before catastrophe strikes.
+PC-46-P02 (Creon's pride-driven refusal to reverse before the point of no return) <-> PC-45-P01 (Tavris & Aronson's pyramid of choice) <-> PC-35-P01 (Festinger's sunk commitment): Refusing early, cheap course correction to save face converts recoverable slips into irreversible disasters.
+PC-48-P01 & PC-48-P03 (Selectorate W / S math & windfall decoupling) <-> PC-07-P01 (Swift's objective-function audit) <-> PC-16-P03 (Enron's captured gatekeepers): What looks like "irrational stupidity" from outside is often locally optimal behavior under a broken incentive function—fix the selectorate/reward graph rather than merely lecturing the actor.
+
+End of PC-Batch-07 (Candidate v0.1)
+Running Total (The Poison Cabinet): 21 of 50 works piloted | 63 candidate paths (56 WARN / 7 KEEP).
+Next Suggested Batch: PC-Batch-08 — The Epistemic Counterweight & Cognitive Calibration Triad (PC-49 Kahneman Thinking, Fast and Slow, PC-50 Galef The Scout Mindset, PC-22 Sagan The Demon-Haunted World).

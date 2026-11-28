@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-13 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-13 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-13 (de la Vega), PC-15 (Kindleberger), PC-18 (Lefèvre)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP — Wing B Market-Cycle & Manipulation Triad)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-13 — Joseph de la Vega, Confusion de Confusiones
+Bibliographic Anchor: Joseph de la Vega (Joseph Penso de la Vega), Confusion de Confusiones: Dialogos Curiosos entre un Philosopho Agudo, un Mercader Discreto, y un Accionista Erudito (Amsterdam, 1688; classic abridged English translation by Hermann Kellenbenz, Baker Library / Harvard Graduate School of Business Administration, 1957).
+Bounded Scope: The world's earliest surviving treatise on stock-exchange mechanics (the 17th-century Amsterdam Bourse trading Dutch East India Company / VOC shares)—specifically coordinated rumor and spoofed order-flow manipulation (cabals of bears and bulls engineering artificial panic or euphoria), asymmetric game-frame distortion (treating a rigged or negative-sum speculative arena as a fair neutral ledger), and distinguishing order-book turbulence from underlying asset reality.
+Risk Marker: Market manipulation, rumor engineering, and speculative-arena asymmetry (historical financial dialogues; quarantined strictly for detection and defense).
+PC-13-P01 | WARN — Coordinated Rumor Campaigns and Spoofed Order Flow Manufacture Artificial Price Momentum
+[SOURCE RECONSTRUCTION | Fourth Dialogue — The Cabals of Bears (Contremine) & Bulls on the Amsterdam Exchange] De la Vega documents how organized trading syndicates in 1688 Amsterdam deliberately planted fabricated news (false reports of lost VOC spice fleets, sudden wars, or royal deaths) while simultaneously executing theatrical sell orders to trigger stop-loss cascades—buying back shares cheaply once terrified retail holders dumped into the engineered panic.
+
+[BACKWARD] Market prices act as a distributed information aggregator ONLY when participants trade on independent signals. When a coordinated syndicate injects both fake narrative (rumor) AND visible price movement (spoofed trades), observers mistake the engineered drop for independent confirmation of the rumor (PC-05-P03 staged pseudo-event + US-16-P02 dependent corroboration).
+
+[FORWARD] Whenever a sudden sharp price, traffic, or sentiment swing coincides with an unverified breaking rumor, halt reactive liquidation or chasing: trace the rumor back to an independent primary source (official manifest, audited ledger, verifiable telemetry) before treating price action itself as confirmation.
+
+[COUNTERPATH] Sharp sudden price drops DO frequently reflect real, early-leaked fundamental disasters before official press releases arrive (informed insiders or fast analysts reacting to genuine news). Pausing to verify primary facts does NOT mean blindly holding through confirmed fundamental collapse—it means verifying which regime you are in before acting.
+
+[ALICE TEST] A sudden wave of anonymous social posts claims a major cloud provider lost its primary data center, coinciding with a sharp 12% drop in its stock and frantic forum comments urging immediate migration; status pages and independent network probes show 100% uptime and normal BGP routing. How should Alice diagnose the event? Flag potential rumor-and-momentum amplification: independent physical telemetry (BGP/status probes) overrides unverified crowd panic and synchronized chatter.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / SEC — Coordinated Rumor Injection & Spoofed-Flow Reflexivity
+Resolution: Separating independent fundamental news from self-referential engineered price/chatter loops.
+M_I (Identity / Invariant): True physical and operational state of the underlying enterprise or asset.
+E_S (Structure / Carrier): Synchronized rumor plus theatrical order flow creating fake confirmation of panic.
+E (Bound Expression, E = M_I × E_S): Primary-telemetry verification gate blocking reactive panic during engineered swings.
+Non-Conflation: A sharp market drop accompanying a rumor (E_S) does not independently verify the rumor (M_I).
+PC-13-P02 | WARN — Entering an Asymmetric Speculative Arena Without Auditing Who Holds the Informational Edge Invites Exploitation
+[SOURCE RECONSTRUCTION | First & Third Dialogues — The "Labyrinth" of the Bourse & Naive Speculators] De la Vega warns the newcomer that the exchange is not a calm, symmetrical marketplace where every participant shares equal footing; it is a labyrinth populated by seasoned insiders with faster couriers, deeper capital buffers, and coordinated options strategies who systematically harvest predictable emotional reflexes from amateurs.
+
+[BACKWARD] In any competitive or zero-sum arena (trading, negotiation, adversarial auctions), expected value depends not just on your own skill in isolation, but on who sits on the opposite side of the table. Treating an adversarial, information-asymmetric game as if it were a neutral cooperative environment guarantees systematic transfer of resources from the naive to the informed (PC-14-P01).
+
+[FORWARD] Before committing capital, data, or irreversible authority inside a competitive arena, run an Adversary-Edge Audit: Who is taking the opposite side of my trade or decision, what information or speed advantage do they hold over me, and why are they willing to offer me these terms right now?
+
+[COUNTERPATH] Long-term productive investing, fair-market trade, and open collaborative markets ARE positive-sum systems where both sides benefit legitimately—you do not need to beat an insider in a 5-second sprint to build durable long-term value. The hazard is stepping into short-term zero-sum speculation blind to counterparty edge.
+
+[ALICE TEST] A retail user with no market-making infrastructure wants to compete in millisecond-level arbitrage against institutional high-frequency trading desks using a home broadband connection and a free script. How should Alice advise? Flag severe structural counterparty asymmetry: in a zero-sum speed game, competing against co-located low-latency participants yields negative expected value; avoid arenas where the opponent's structural edge dominates.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GAME / ECON — Counterparty-Edge Asymmetry & Adversarial Arena Blindness
+Resolution: Auditing relative informational/structural advantage across both sides of a transaction.
+M_I (Identity / Invariant): True expected value conditioned on counterparty information and execution edge.
+E_S (Structure / Carrier): Surface appearance of a neutral, level playing field masking severe structural asymmetry.
+E (Bound Expression, E = M_I × E_S): Counterparty-audit gate preventing naive entry into rigged or structurally disadvantaged zero-sum games.
+Non-Conflation: Having open access to participate in an arena (E_S) does not imply symmetrical odds of winning (M_I).
+PC-13-P03 | KEEP — Separate Observable Order-Book Noise From Fundamental Cash-Flow Reality Before Acting on Panic
+[SOURCE RECONSTRUCTION | Second & Fourth Dialogues — The Discreet Merchant's Restraint vs. Speculative Fever] Throughout Confusion de Confusiones, de la Vega contrasts frantic short-term speculators—who swing from ecstasy to despair every hour based on coffeehouse whispers and ticker ticks—against disciplined merchants who anchor valuation to tangible shipping receipts, dividend capacity, and solvency margins, refusing to let crowd moods dictate asset worth.
+
+[BACKWARD] Short-term market prices mix fundamental value (M_I) with high-frequency liquidity and emotion noise (E_S) (PC-11-P01, PC-30-P01). Reacting to every short-term fluctuation converts temporary noise into permanent realized loss.
+
+[FORWARD] Anchor high-stakes valuation and operational decisions to slow, auditable fundamental metrics (realized cash flow, physical capacity, verified uptime, contractual solvency) with pre-set review intervals, rather than refreshing high-frequency sentiment feeds and acting on emotional spikes.
+
+[COUNTERPATH] Ignoring genuine persistent market or telemetry deterioration ("it's just noise!" while cash burns to zero) is the mirror-image trap (PC-16-P01). Distinguish transient ticker noise from verified structural impairment using pre-defined fundamental tripwires.
+
+[ALICE TEST] A healthy SaaS company with growing recurring revenue and 99.98% uptime sees its share price dip 8% in one afternoon due to a broad sector sell-off; an executive panics and proposes halting R&D hiring immediately. How should Alice frame the decision? Separate short-term order-book volatility (E_S) from verified business fundamentals (M_I: recurring revenue, retention, cash runway); hold long-term capital plans steady unless underlying customer or cash metrics actually deteriorate.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / EPI — Fundamental Anchor Conservation vs. High-Frequency Noise Reactivity
+Resolution: Separating slow, auditable cash-flow/physical invariants from noisy short-term market sentiment.
+M_I (Identity / Invariant): Verified underlying productive capacity and solvency of the enterprise.
+E_S (Structure / Carrier): Hourly ticker swings and crowd mood turbulence.
+E (Bound Expression, E = M_I × E_S): Fundamental-tripwire governance filtering transient volatility out of strategic decisions.
+Non-Conflation: Short-term price turbulence (E_S) is not automatic evidence of fundamental operational decay (M_I).
+Pilot PC-15 — Charles P. Kindleberger, Manias, Panics, and Crashes
+Bibliographic Anchor: Charles P. Kindleberger, Manias, Panics, and Crashes: A History of Financial Crises (New York: Basic Books, 1978; later editions revised with Robert Z. Aliber, Palgrave Macmillan / Wiley).
+Bounded Scope: The five-stage Minsky-Kindleberger financial-crisis anatomy (Displacement -> Credit Expansion / Euphoria -> Financial Distress -> Revulsion / Panic)—specifically leverage-masked fragility during booms, "this time is different" displacement narratives erasing historical risk bounds, and the paradox of individually rational exit rushes triggering collective systemic freeze.
+Risk Marker: Systemic credit-cycle myopia and liquidity-collapse mechanics (economic history; strictly structural).
+PC-15-P01 | WARN — Credit-Expansion Euphoria Masks Fragile Leverage Until Liquidity Freezes
+[SOURCE RECONSTRUCTION | Chapters 2–4 — Minsky's Three Finance Regimes: Hedge, Speculative, and Ponzi] Building on Hyman Minsky, Kindleberger traces how prolonged stability breeds complacency: borrowers and lenders migrate steadily from Hedge Finance (cash flows cover both principal and interest), to Speculative Finance (cash flows cover interest only, relying on rolling over debt), to Ponzi Finance (cash flows cover neither—requiring ever-rising asset prices or fresh loans just to survive). While credit keeps expanding, all three look equally profitable on the surface—until the slightest credit tightening triggers instant cascading default.
+
+[BACKWARD] Abundant cheap credit acts like a high tide that hides every submerged rock (E_S liquidity masking M_I insolvency). Because leveraged returns outperform conservative balance sheets during the boom, prudent actors feel pressured to add leverage just to keep up (PC-11-P02 FOMO herding), making the entire system fragile to a tiny shock (Module 09 nonlinear threshold).
+
+[FORWARD] Audit any booming enterprise, project, or infrastructure under a Zero-Refinancing Stress Test: If external credit, subsidy, or fresh capital inflows stop completely for 12 months, do internal cash flows or resources cover ongoing obligations? Classify operations dependent on perpetual refinancing as structurally fragile.
+
+[COUNTERPATH] Prudent, well-matched leverage (Hedge Finance backed by stable cash flows and hard collateral buffers) IS a genuine engine of productive growth, homebuilding, and infrastructure scaling. The hazard is unhedged maturity mismatch and Ponzi-tier dependence on perpetual price appreciation.
+
+[ALICE TEST] A fast-growing logistics startup loses $4M per quarter on operations but reports booming growth solely by raising successively larger venture rounds every 9 months to cover payroll and fuel; leadership insists the model is "self-sustaining because investor demand is strong." Diagnose the structural regime. Flag Minsky-Kindleberger Ponzi fragility: survival depends 100% on continuous external capital inflows rather than unit economics; run a zero-refinancing runway audit immediately.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / SYS — Credit-Masked Leverage Fragility (Hedge -> Speculative -> Ponzi Drift)
+Resolution: Distinguishing self-funding cash-flow stability from liquidity-dependent rollover survival.
+M_I (Identity / Invariant): Underlying solvency and debt-service coverage under frozen external funding.
+E_S (Structure / Carrier): Easy credit inflows and rising asset prices disguising structural insolvency during euphoria.
+E (Bound Expression, E = M_I × E_S): Zero-refinancing stress audit exposing Ponzi-tier dependence before liquidity dries up.
+Non-Conflation: Easy access to fresh loans (E_S) does not certify underlying operational solvency (M_I).
+PC-15-P02 | WARN — "This Time Is Different" Displacement Narratives Erase Historical Downside Bounds
+[SOURCE RECONSTRUCTION | Chapter 2 — Exogenous "Displacement" & Euphoric Overtrading] Kindleberger shows that almost every historic mania begins with a real, genuine exogenous displacement—a breakthrough technology (canals, railroads, radio, the internet), a new trade route, or a major deregulation. Speculators then extrapolate that real seed into an unbounded fantasy ("old valuation limits and credit gravity no longer apply in the new era"), throwing out centuries of risk discipline right before the crash.
+
+[BACKWARD] The deadliest bubbles are NEVER built on 100% fiction; they are built on a real kernel of truth (M_I genuine innovation) stretched past all physical and financial capacity bounds (E_S boundless extrapolation) (PC-03-P01 scope widening + PC-27-P03 bound violation). Because the underlying technology really is transformative, skeptics citing historical valuation ceilings get mocked as dinosaurs (PC-08-P01).
+
+[FORWARD] Whenever a real breakthrough inspires "old rules don't apply anymore," separate Technological Validity (Is the new tool genuinely useful?) from Valuation & Conservation Bounds (Do unit economics, payback periods, and debt-service math still obey arithmetic?). Keep hard numerical ceilings intact even inside real revolutions.
+
+[COUNTERPATH] Genuine structural paradigm shifts do permanently change some historical ratios (e.g., marginal software distribution costs genuinely dropped near zero compared to physical manufacturing). Audit which specific physical or economic constraint actually changed—never assume all constraints vanished simultaneously.
+
+[ALICE TEST] During an AI infrastructure boom, a pitch deck argues that because AI is genuinely transformative, "traditional revenue-to-cost payback periods and power-grid constraints no longer matter for data-center financing." Audit the claim. Separate the real technological displacement (AI utility) from the erased physical/financial bounds (electricity supply, hardware depreciation, cash-flow payback); transformative tech still obeys thermodynamics and arithmetic.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / LOG — Displacement Over-Extrapolation ("This Time Is Different")
+Resolution: Separating genuine structural innovation from invalid repeal of conservation and solvency bounds.
+M_I (Identity / Invariant): Enduring physical, capacity, and cash-flow constraints that survive technological shifts.
+E_S (Structure / Carrier): Real breakthrough narrative used to justify discarding all historical risk ceilings.
+E (Bound Expression, E = M_I × E_S): Constraint-specific audit verifying exactly which limits changed versus which remain invariant.
+Non-Conflation: A genuine technological revolution (M_I innovation) does not repeal basic solvency arithmetic (E_S euphoria).
+PC-15-P03 | WARN — Rational Individual Rush for the Exit Triggers Collective Systemic Freeze (Fallacy of Composition in Panic)
+[SOURCE RECONSTRUCTION | Chapters 5–6 — Distress, Revulsion & The Stampede for Liquidity] Kindleberger highlights the tragic symmetry of financial panics: when distress hits a crowded, leveraged market, every single individual participant acts rationally by trying to sell early and convert assets to cash first. Yet because everyone rushes the exact same narrow exit door simultaneously, market liquidity evaporates, asset prices collapse far below intrinsic value, and solvent institutions fail from illiquidity—a textbook real-world Fallacy of Composition (PC-02-P02).
+
+[BACKWARD] A strategy that is safe when 1 actor executes it ("I'll just sell quickly if things turn bad") becomes mathematically impossible when 100% of actors rely on the exact same exit door (N sellers, 0 buyers). Liquidity is a shared systemic state, not an individual property owned by any single asset.
+
+[FORWARD] When evaluating risk management, failover plans, or exit strategies, run a Crowded-Exit Simulation: What happens if everyone in our sector hits this exact same exit door, backup provider, or emergency line during the same 10-minute window? Build pre-committed buffers and uncorrelated reserves rather than assuming an open exit during panic.
+
+[COUNTERPATH] Recognizing crowded-exit dynamics does NOT mean refusing to cut losses early when a specific isolated investment or system fails—individual prudence still matters. The design goal is sizing exposure beforehand so you are never forced into fire-sale liquidation at the exact peak of crowd panic.
+
+[ALICE TEST] Fifty enterprise teams all rely on the exact same "elastic on-demand cloud failover region" for disaster recovery without reserved capacity, each assuming "we'll just spin up extra nodes if Region A goes down." Predict the systemic failure mode. Flag crowded-exit composition failure: individually rational on-demand plans collide during a shared regional outage, exhausting capacity simultaneously; reserve dedicated capacity or diversify failover paths beforehand.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SYS / GAME — Crowded-Exit Liquidity Freeze & Systemic Composition Failure
+Resolution: Distinguishing individual exit liquidity under calm conditions from correlated collective exit under stress.
+M_I (Identity / Invariant): Shared systemic exit capacity and correlated liquidation demand.
+E_S (Structure / Carrier): Individual assumption ("I can always exit quickly") failing catastrophically when generalized to all participants.
+E (Bound Expression, E = M_I × E_S): Crowded-exit stress test sizing buffers and reserved capacity prior to panic regimes.
+Non-Conflation: Local liquidity for one actor on a calm day (E_S) is not guaranteed collective liquidity during a correlated shock (M_I).
+Pilot PC-18 — Edwin Lefèvre, Reminiscences of a Stock Operator
+Bibliographic Anchor: Edwin Lefèvre, Reminiscences of a Stock Operator (New York: George H. Doran Company, 1923; thinly fictionalized biography of legendary speculator Jesse Livermore, originally serialized in The Saturday Evening Post, 1922–1923).
+Bounded Scope: Hard-won empirical lessons from speculative trading failures—specifically tip-chasing (acting on secondhand recommendations without owning the thesis or exit condition), averaging down into a losing position (escalating commitment to avoid admitting an initial error), and post-windfall hubris / variance-as-mastery (blowing up after a lucky streak by abandoning risk discipline).
+Risk Marker: Behavioral trading traps, sunk-cost escalation, and overconfidence blowup mechanics (financial memoir/fiction; strictly structural).
+PC-18-P01 | WARN — Tip-Chasing Outsources Judgment to Unverified Motives Without Inheriting the Tipster's Exit Plan
+[SOURCE RECONSTRUCTION | Chapters 11 & 18 — "Suckers' Tips" & The Cotton-Corner Disaster] Lefèvre's narrator recounts repeatedly losing fortunes whenever he abandoned his own analysis to act on "hot tips" from wealthy insiders or friends—even when the tipster was sincere! Why? First, many tips are deliberately planted to create exit liquidity for the tipster (PC-13-P01); second, even an honest tipster gives you the entry call but rarely calls you back in time when their thesis breaks and they quietly exit, leaving you holding the bag with no independent conviction.
+
+[BACKWARD] A decision without an owned invalidation rule ("What specific fact tells me I am wrong and must exit?") is half-blind. Borrowing someone else's conclusion (E_S) without understanding their underlying evidence and exit triggers (M_I) leaves you paralyzed the second volatility hits.
+
+[FORWARD] Enforce an Owned-Thesis Invariant: never adopt a high-stakes tip, architectural recommendation, or borrowed conclusion unless you can independently verify (1) the core supporting evidence, (2) the recommender's incentive alignment, and (3) your own explicit pre-defined exit/rollback condition.
+
+[COUNTERPATH] Consulting trusted domain specialists and acting on verified expert alerts IS completely rational when you cannot master every field personally—the distinction is between transparent, accountable expert advice with clear criteria versus opaque "hot tips" substituting borrowed certainty for understanding.
+
+[ALICE TEST] A developer copies an obscure kernel-tuning configuration from a viral forum post ("Instant 50% speed boost!") straight into production without understanding what the flags alter or how to detect memory corruption if it fails. Diagnose the failure mode. Flag Lefèvre's borrowed-conviction / tip-chasing trap: adopting an external prescription without owning its mechanism or rollback criteria transfers catastrophic downside onto the adopter.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: DEC / EPI — Borrowed-Conviction Trap & Missing Exit-Criteria Transfer
+Resolution: Owning both entry premises and explicit invalidation/exit triggers vs. acting on opaque tips.
+M_I (Identity / Invariant): Independent verified thesis plus explicit falsification/exit boundaries.
+E_S (Structure / Carrier): Confident secondhand tip ("buy X / run flag Y") stripped of underlying evidence and exit rules.
+E (Bound Expression, E = M_I × E_S): Owned-thesis gate blocking execution of unexamined borrowed conclusions.
+Non-Conflation: Hearing a confident recommendation (E_S) does not equip you with the judgment needed to manage its failure (M_I).
+PC-18-P02 | WARN — Averaging Down Into a Failing Thesis Turns a Manageable Error Into Ruinous Concentration
+[SOURCE RECONSTRUCTION | Chapters 8 & 17 — "Never Average Losses" & Testing With Pilot Lines] Lefèvre's narrator hammers home one brutal rule learned through multiple bankruptcies: when a position moves sharply against your original thesis, adding more capital strictly to lower your average entry price ("averaging down") doubles exposure to a proven-wrong bet just to avoid the psychological sting of taking a small clean loss—turning a routine 5% mistake into a 100% wipeout.
+
+[BACKWARD] Adding resources to a failing bet purely to "get back to even" is sunk-cost escalation (PC-35-P01, PC-45-P01, PC-46-P02) expressed in position-sizing math. Worse, it creates anti-diversification: your portfolio automatically concentrates its largest bets inside its worst-performing ideas!
+
+[FORWARD] Separate Initial Error Detection from Position Sizing: whenever reality pushes sharply against a forecast or project, halt expansion and re-audit the core thesis from scratch using Galef's Outsider Test (PC-50-P01: "If I had zero capital sunk in this today, would I put fresh money here now?"). Cut small verified losses cleanly while they remain survivable.
+
+[COUNTERPATH] Buying more of a genuinely solvent, thoroughly verified asset at a lower price during a temporary panic (value rebalancing or dollar-cost averaging into diversified broad indices) CAN be completely rational—ONLY when independent fundamental verification confirms the underlying value (M_I) stayed intact and position size stays strictly capped against ruin.
+
+[ALICE TEST] A software project is 6 months late and failing core integration tests because its chosen architecture cannot handle concurrency; leadership proposes tripling the developer headcount and budget on the exact same broken architecture "so we don't waste the $1M already spent." Diagnose the error. Flag averaging down into a broken thesis: pouring fresh resources into a falsified design magnifies loss; halt expansion, write off sunk spend, and pivot to a verified architecture.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: DEC / ECON — Loss-Averaging Escalation & Ruinous Concentration
+Resolution: Forward expected-value sizing with hard stop-loss bounds vs. sunk-cost doubling down.
+M_I (Identity / Invariant): True forward viability and ruin-bounded exposure of the thesis.
+E_S (Structure / Carrier): Psychological drive to "lower average cost / get back to even" escalating bets on failing positions.
+E (Bound Expression, E = M_I × E_S): Clean-cut stop-loss and fresh-capital audit halting ruinous concentration.
+Non-Conflation: Lowering your mathematical break-even price (E_S) does not repair a falsified underlying thesis (M_I).
+PC-18-P03 | WARN — Confusing a Lucky Variance Streak With Structural Mastery Breeds Over-Leveraged Blowups
+[SOURCE RECONSTRUCTION | Chapters 12 & 20 — Windfall Overconfidence & Breaking One's Own Rules] Across the memoir, Lefèvre's narrator repeatedly rebuilds a fortune through strict discipline—only to blow up right after his biggest winning streak. Success breeds a dangerous illusion of infallibility: mistaking favorable market tailwinds and positive variance for personal invincibility, he abandons his own risk caps, sizes up recklessly, and gets wiped out by the first regime shift.
+
+[BACKWARD] High-variance environments reward lucky streaks with immediate dopamine and massive capital (PC-30-P03). Because the actor attributes 100% of the win to personal genius (PC-44-P01), they quietly dismantle the exact risk-control guardrails that kept them alive—leaving themselves maximally over-leveraged at the exact moment variance reverts to the mean (PC-30-P02).
+
+[FORWARD] Treat Peak Winning Streaks as a High-Risk Discipline Audit Trigger, not an excuse to loosen guardrails: lock in hard position limits, reserve buffers, and independent risk checks especially after dramatic wins, and explicitly decompose past returns into market tailwind / luck versus repeatable skill.
+
+[COUNTERPATH] Scaling up proven, thoroughly stress-tested systems after verified success IS how real businesses and careers grow—the guardrail is keeping proportional downside caps intact so no single regime shift can wipe out the base (non-ruin constraint).
+
+[ALICE TEST] After 14 consecutive months with zero production outages, an IT team decides to cancel quarterly disaster-recovery drills and cut redundant failover nodes "because our architecture is clearly bulletproof now." Diagnose the structural hazard. Flag post-streak complacency / variance-as-invincibility: 14 quiet months reflect absence of a severe trigger, not immunity to tail shocks; preserve baseline DR drills and non-ruin buffers regardless of recent calm.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: PROB / DEC — Post-Windfall Hubris & Guardrail Dismantling
+Resolution: Preserving invariant non-ruin bounds across both losing streaks and winning streaks.
+M_I (Identity / Invariant): Ongoing tail-risk exposure and true skill-vs.-variance decomposition.
+E_S (Structure / Carrier): Winning-streak euphoria tempting the operator to raise leverage and disable risk caps.
+E (Bound Expression, E = M_I × E_S): Symmetric risk-governance rule enforcing non-ruin caps most strictly after peak wins.
+Non-Conflation: Surviving a favorable streak (E_S) does not eliminate future tail risk or certify infallibility (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 13 pushes the Poison Cabinet to 39 of 50 works piloted (78%) | 117 candidate paths (101 WARN / 16 KEEP) and shows heavy late-stage saturation across Wing B—nearly every market-crisis failure mode from 1688 Amsterdam to 1923 Wall Street to 1978 economic history snaps straight onto existing primitives:
+
+PC-15-P03 (Kindleberger's crowded-exit panic freeze) <-> PC-02-P02 (Aristotle's Fallacy of Composition): What holds safely for 1 actor ("I'll exit first") collapses mathematically when all N actors execute it simultaneously—classical logic (350 BCE) and modern systemic-risk theory (1978) share one exact invariant.
+PC-13-P01 (de la Vega's 1688 rumor + spoofed-trade loop) <-> PC-05-P03 (Bernays's staged pseudo-event) <-> Luna US-16-P02 (dependent corroboration): 1688 Amsterdam stock syndicates ran the exact same rank = 1 synthetic-confirmation exploit as 20th-century PR campaigns.
+PC-18-P02 (Lefèvre's averaging down into a broken thesis) <-> PC-45-P01 (Pyramid of Choice) <-> PC-46-P02 (Creon's pride) <-> PC-35-P01 (Festinger's sunk commitment): Doubling exposure to avoid admitting Step 1 was wrong is one single cross-domain failure engine.
+PC-15-P01 (Kindleberger's Minsky Ponzi-finance drift) <-> PC-16-P01 (Enron mark-to-model) <-> Luna US-09-P01 (Madame Bovary rolling debt): Rolling fresh credit/projections forward hides insolvency strictly until external inflows stop.
+
+End of PC-Batch-13 (Candidate v0.1)
+Running Total (The Poison Cabinet): 39 of 50 works piloted | 117 candidate paths (101 WARN / 16 KEEP).
+Next Suggested Batch: PC-Batch-14 — Wing B Final Trio (PC-12 Greene The 48 Laws of Power, PC-17 Veblen The Theory of the Leisure Class, PC-20 Kautilya Arthashastra) — completes 10/10 works in Wing B (Wings A, B, and C all 100% complete).

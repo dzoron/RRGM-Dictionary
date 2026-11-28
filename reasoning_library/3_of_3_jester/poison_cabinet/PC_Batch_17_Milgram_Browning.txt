@@ -1,0 +1,143 @@
+The Poison Cabinet — PC-Batch-17 (Final Sync Pair — 50/50 Completion)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-17 — Version v0.1 (Candidate Reconstructions — [SYNC-CHECK: LUNA WAR/EXP]) — Date: November 28, 2026
+Works Covered: PC-34 (Milgram, Obedience to Authority), PC-37 (Browning, Ordinary Men)
+Path Yield: 6 Candidate Paths (5 WARN / 1 KEEP — Completes Wing D: 10/10 Works | Completes The Poison Cabinet: 50/50 Works)
+License: CC BY-SA 4.0
+
+Provenance & Containment Disclosure: Both extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and tagged [SYNC-CHECK: LUNA WAR/EXP] for blind cross-model triangulation against Luna's War & Experimentation pass. Strictly non-graphic structural analysis; zero traumatic or operationally enabling detail.
+Pilot PC-34 — Stanley Milgram, Obedience to Authority: An Experimental View
+Bibliographic Anchor: Stanley Milgram, Obedience to Authority: An Experimental View (New York: Harper & Row, 1974; synthesizing the 1961–1962 Yale laboratory obedience studies).
+Bounded Scope: Milgram's structural mechanics of authority compliance—specifically the agentic shift plus incremental 15-volt escalation, spatial/symbolic buffering reducing empathy feedback, and Experiment 17's peer-dissent breakthrough (dropping compliance sharply when peers visibly refuse), paired with a mandatory archival self-audit caveat on modern reassessments of Milgram's Yale archive (Gina Perry, Behind the Shock Machine, 2012; Haslam & Reicher's "engaged followership" model).
+Risk Marker: Authority compliance, incremental escalation, and experimental-psychology replication caveats (strictly structural).
+PC-34-P01 | WARN — Incremental Escalation Under Institutional Authority Induces an "Agentic Shift" Away From Personal Accountability
+[SOURCE RECONSTRUCTION | Baseline Yale Paradigm & The "Agentic State" Model] Milgram designed his protocol around two coupled mechanisms: (1) a prestigious institutional setting (Yale lab, white coat, calm procedural commands) encouraging participants to enter an agentic state—viewing themselves as mere instruments executing someone else's authorized experiment—and (2) gradual 15-volt increments starting at a trivial level so that stopping at Step 10 required admitting Steps 1–9 were already wrong (PC-45-P01 pyramid of choice + PC-08-P02 gentle slope).
+
+[BACKWARD] People who would flatly refuse a single sudden demand to inflict severe harm can be walked across the exact same boundary via tiny incremental steps wrapped in institutional legitimacy. Each small step normalizes the next while the authority figure absorbs felt responsibility (PC-31-P01, PC-43-P02).
+
+[FORWARD] Enforce Absolute Harm Floors Independent of Step Size or Authority Credentials: never evaluate Step N solely as Step (N-1) + tiny increment. Compare every action directly against a fixed non-harm invariant (T_0 anchor), and reject any "I take full responsibility" verbal reassurance from a superior when an action crosses a clear safety or ethical floor.
+
+[COUNTERPATH] Legitimate institutional authority, structured chains of command, and incremental onboarding ARE essential in hospitals, aviation, and engineering—routine deference to qualified experts saves lives. The red line is unquestioning obedience when concrete physical or ethical harm is directly observable.
+
+[ALICE TEST] A compliance analyst is asked by a prestigious senior director to widen a data-scraping script slightly each week—first public headers, then semi-private user profiles, then private direct messages—with the director saying "Don't worry, legal signed off and I take full responsibility." Diagnose the structural pattern. Flag Milgram incremental escalation + agentic shift: verbal responsibility-transfer does not override explicit privacy/consent invariants; halt escalation immediately and verify legal authorization directly with compliance governance.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: PSY / GOV — Agentic Shift & Incremental Authority Escalation
+Resolution: Fixed absolute boundary checks vs. small-step compliance under institutional prestige.
+M_I (Identity / Invariant): Direct personal/agent responsibility for observable harm crossing hard safety floors.
+E_S (Structure / Carrier): Prestigious authority cues and tiny incremental steps normalizing cumulative boundary crossing.
+E (Bound Expression, E = M_I × E_S): Fixed-floor halt gate immune to both incremental drift and verbal responsibility outsourcing.
+Non-Conflation: A superior saying "I take responsibility" (E_S) does not erase the causal harm executed by the operator (M_I).
+PC-34-P02 | WARN — Physical and Symbolic Buffering Between Action and Consequence Erodes Moral and Safety Friction
+[SOURCE RECONSTRUCTION | Proximity Variations — Remote, Voice-Feedback, Proximity, and Touch-Proximity Conditions] Across Milgram's variations, compliance dropped systematically as the physical and sensory buffer between the operator and the affected person shrank—highest when the victim sat unseen behind a wall, lower when in the same room, and lowest when direct physical contact was required. Distance, walls, dashboards, and abstraction layers act as empathy dampeners.
+
+[BACKWARD] Direct sensory feedback triggers immediate human moral and safety brakes. Inserting physical walls, remote dashboards, automated ticket queues, or abstract metrics between a decision-maker and the affected human (E_S buffering) lowers internal friction while keeping the real-world harm (M_I) 100% identical (PC-31-P02 linguistic buffering's physical twin).
+
+[FORWARD] Whenever an automated pipeline, remote policy, or abstract dashboard affects real people downstream, intentionally shorten the feedback loop: inspect concrete real-world user impacts, edge-case incident stories, and direct affected-party telemetry before approving high-impact changes.
+
+[COUNTERPATH] Emotional distance and calm abstraction ARE genuinely useful for surgeons, emergency dispatchers, and triage analysts who must keep steady hands under crisis. The discipline is calm clarity without losing sight of the real human stakes.
+
+[ALICE TEST] An automated collections algorithm flags 12,000 utility accounts for immediate winter shutoff with one click on a clean summary dashboard showing only account IDs and overdue balances. What structural risk should Alice highlight? Flag proximity/abstraction buffering: reducing human households to abstract account IDs eliminates natural safety friction; surface concrete human-impact flags (winter medical-vulnerability protections, notice verification, appeal windows) directly in the review gate before execution.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SYS / ETH — Proximity Buffering & Abstraction-Dampened Accountability
+Resolution: Surfacing concrete downstream human impact inside remote or automated control loops.
+M_I (Identity / Invariant): Actual physical/human consequence experienced at the receiving end of the system.
+E_S (Structure / Carrier): Physical walls, abstract IDs, or remote dashboards insulating the operator from feedback.
+E (Bound Expression, E = M_I × E_S): Impact-visibility gate restoring concrete consequence awareness before high-stakes execution.
+Non-Conflation: Operating through a clean remote interface (E_S) does not reduce the physical severity of downstream harm (M_I).
+PC-34-P03 | KEEP — Visible Peer Dissent Breaks Authority Consensus and Restores Independent Agency
+[SOURCE RECONSTRUCTION | Experiment 17 ("Two Peers Rebel") + Archival Self-Audit Caveat] In one of Milgram's most powerful—yet least popularized—variations (Experiment 17), two fellow participants (confederates) calmly refused to continue administering shocks and walked away from the machine. Seeing just two peers visibly break consensus shattered the authority spell: full compliance by the real subject plunged from ~65% down to ~10%.
+
+[BACKWARD] Authority compliance relies heavily on perceived unanimity ("everyone else thinks this is normal, so maybe I'm the crazy one"). A single visible, principled dissenter breaks the social proof loop (PC-06-P02 prestige cascade) and gives silent doubters permission to trust their own judgment (PC-36-P03).
+
+[FORWARD] Build Explicit Dissent & Red-Team Roles into high-stakes reviews: when you see a group drifting toward a clear boundary violation, speak up plainly and early—even one calm, concrete objection dramatically raises the probability that silent peers will join you and halt the error.
+
+[COUNTERPATH] Archival Self-Audit Caveat (4th Living Library Primary-Source Check — alongside Mackay, Arendt, and Gould): Later archival work on Milgram's Yale audio tapes (notably Gina Perry's Behind the Shock Machine, 2012, and Haslam & Reicher's re-analysis) revealed that Milgram's experimenters frequently went off-script with improvised coercion, many participants suspected the shocks were fake, and compliance varied dramatically across all 20+ conditions—supporting an "engaged followership" model (people complied when they identified with the scientific mission) rather than blind mindless robots. Preserve the verified structural insights on incremental escalation and peer dissent while refusing to oversimplify Milgram into a single cartoon statistic!
+
+[ALICE TEST] During a tense incident-response call, a director pushes to bypass security verification to restore a service faster; four engineers feel uneasy but stay silent until one senior technician calmly says, "I'm not signing off on bypassing auth—here's the 5-minute safe workaround." Predict the group effect. Flag Experiment-17 peer-dissent catalysis: a single calm, principled refusal breaks silent conformity pressure and empowers the rest of the room to uphold the safety boundary.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / GOV — Peer-Dissent Catalysis & Conformity-Spell Breaking
+Resolution: Breaking perceived unanimity via visible, principled refusal (plus archival nuance on engaged followership).
+M_I (Identity / Invariant): Latent individual moral/technical judgment unlocked once unanimous social pressure fractures.
+E_S (Structure / Carrier): Single visible peer refusal disrupting silent group compliance.
+E (Bound Expression, E = M_I × E_S): Structured-dissent governance empowering early principled objection to halt bad cascades.
+Non-Conflation: Silent group compliance (E_S) often masks widespread private doubt (M_I) waiting for one clear voice to break the spell.
+Pilot PC-37 — Christopher R. Browning, Ordinary Men: Reserve Police Battalion 101
+Bibliographic Anchor: Christopher R. Browning, Ordinary Men: Reserve Police Battalion 101 and the Final Solution in Poland (New York: HarperCollins, 1992; revised edition with afterword, 1998).
+Bounded Scope: Browning's historical-sociological study of how middle-aged, non-fanatical German reserve policemen—not elite ideological SS volunteers—became participants in mass atrocity, strictly abstracted to three non-graphic structural mechanisms: peer conformity overriding an explicit formal opt-out, situational desensitization after crossing the first boundary, and careerism/institutional inertia operating without ideological fanaticism.
+Risk Marker: Atrocity-adjacent institutional conformity and situational-momentum mechanics (strictly non-graphic structural extraction; zero graphic or traumatic detail; [SYNC-CHECK: LUNA WAR/EXP]).
+PC-37-P01 | WARN — Fear of Isolating Oneself From Peers Can Override Moral Hesitation Even When a Formal Opt-Out Exists
+[SOURCE RECONSTRUCTION | The Explicit Opt-Out Episode & Peer-Solidarity Pressure] Browning documents a haunting structural fact from primary postwar testimony: before the battalion's first major action, the commander (Major Trapp) explicitly offered older men who felt unable to carry out the order the option to step out without formal punishment. Only a small minority stepped forward—not because the remaining men were threatened with execution, but because stepping out meant breaking solidarity with comrades, looking "weak" or "cowardly," and leaving the "dirty work" to one's peers.
+
+[BACKWARD] Formal freedom to opt out on paper (US-10-P01 formal vs. practical accessibility) is often overridden in practice by horizontal peer-group shame (not wanting to look soft or disloyal to the unit). Humans frequently fear social exile from immediate peers more than formal orders from distant superiors.
+
+[FORWARD] Never assume that adding a formal "optional / you can say no" checkbox protects against coercive group norms. When designing whistleblower channels, safety stops, or dissent gates, provide private, stigma-free, normalized opt-out and escalation paths so exercising integrity does not require public social humiliation in front of a peer group.
+
+[COUNTERPATH] Healthy unit solidarity, loyalty to teammates, and willingness to share hard lawful workloads ARE genuine virtues in fire crews, families, and engineering teams. The boundary is moral clarity: real loyalty to comrades means refusing to let the group cross an irreversible ethical cliff—not joining them over the edge so nobody feels awkward.
+
+[ALICE TEST] A team lead asks for "volunteers" in an open all-hands meeting to work through an unsafe, unverified deployment override, adding "Totally optional—nobody has to do it!" Everyone signs up anyway because nobody wants to look uncommitted in front of peers. Diagnose the failure. Flag Browning's peer-conformity override of a formal opt-out: public peer visibility turns a formal choice into social pressure; replace public volunteer pressure with anonymous risk-sign-off voting and clear hard safety gates.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / ETH — Horizontal Peer Conformity Overriding Formal Opt-Out
+Resolution: Distinguishing formal permission to refuse from socially accessible, stigma-free refusal.
+M_I (Identity / Invariant): Genuine individual capacity to refuse a harmful group action without social exile.
+E_S (Structure / Carrier): Public peer-solidarity pressure ("don't look weak / don't leave the dirty work to others") neutralizing a formal opt-out.
+E (Bound Expression, E = M_I × E_S): Stigma-free, private dissent architecture neutralizing horizontal conformity traps.
+Non-Conflation: Having a formal right to say no on paper (E_S) does not guarantee practical freedom to refuse under intense peer shame (M_I).
+PC-37-P02 | WARN — Situational Momentum and Routinization Desensitize Moral Friction Rapidly After the First Boundary Crossing
+[SOURCE RECONSTRUCTION | First-Action Shock vs. Subsequent Routinization & Division of Labor] Browning traces a stark behavioral shift across the battalion's timeline: during the first operation, many ordinary men experienced intense physical revulsion, shaking, and horror. Yet once the first boundary was crossed—and subsequent operations were divided into narrower, routinized logistical tasks alongside heavy drinking and group normalization—emotional shock faded into dull routine compliance.
+
+[BACKWARD] The first crossing of a major ethical or safety invariant carries maximum internal resistance (highest activation barrier). Once breached, cognitive dissonance (PC-35-P01), habit formation, and task fragmentation (PC-31-P01) rapidly lower the activation barrier for Crossings 2 through 100—turning an unthinkable exception into ordinary Tuesday workflow.
+
+[FORWARD] Defend the First-Crossing Boundary (Step 0 -> Step 1) with maximum vigilance: never treat a severe ethical, safety, or integrity breach as a "one-time emergency exception" without ironclad sunset locks and external review—because the first breach permanently lowers internal resistance to every repeat that follows.
+
+[COUNTERPATH] Habituation and reduced emotional shock ARE genuinely necessary and protective in legitimate high-stress professions (ER surgeons, paramedics, incident commanders staying calm on their 50th emergency). The discriminator is whether the habituated task heals/protects or violates foundational non-harm invariants.
+
+[ALICE TEST] After a stressful incident, a team bypasses production change-control "just this once" and suffers heavy guilt; three weeks later, they bypass it casually for a minor UI tweak without a second thought. Diagnose the trajectory. Flag first-crossing desensitization and routinization: crossing a hard governance boundary once collapses the psychological barrier to routine violation; enforce automated CI/CD gates and mandatory post-exception audits so emergency overrides never normalize.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: PSY / DYN — First-Crossing Desensitization & Routine-Compliance Normalization
+Resolution: Asymmetric activation energy (Step 0 -> Step 1 barrier vs. low-friction Step N -> Step N+1 routine).
+M_I (Identity / Invariant): Unchanged severity of the boundary violation across repeated executions.
+E_S (Structure / Carrier): Psychological habituation and task routinization numbing internal alarm signals after the first breach.
+E (Bound Expression, E = M_I × E_S): First-crossing lock and automated post-exception audit preventing one-off overrides from becoming routine.
+Non-Conflation: Feeling less shocked on the tenth violation (E_S) does not make the tenth violation less harmful than the first (M_I).
+PC-37-P03 | WARN — Ordinary Careerism and Situational Incentives Can Recruit Non-Fanatics Into Institutional Harm
+[SOURCE RECONSTRUCTION | Browning's Core Synthesis — Situational Forces & Careerism Without Ideological Fanaticism] Browning's central historical finding (explicitly debated against Daniel Goldhagen's ideological-monocausal thesis) is that you do not need a room full of cartoon fanatics to execute catastrophic institutional harm: ordinary career ambition, desire to protect one's pension or standing, deference to institutional norms, and situational momentum are more than sufficient to recruit everyday people into complicity.
+
+[BACKWARD] If an organization or society assumes "Only evil fanatics do terrible things—and we're decent, normal people!", it drops every structural guardrail (PC-45-P03 self-justification asymmetry). Recognizing that ordinary situational incentives and careerism can bend ordinary people forces you to build structural safety systems rather than relying on "we're good guys" optimism.
+
+[FORWARD] Design institutions, AI guardrails, and technical governance assuming Ordinary Fallible Actors Under Real Career/Peer Pressure—not cartoon villains and not saints. Pair clear ethical culture with hard structural checks (separation of powers, immutable logs, independent oversight, protected dissent) that hold steady even when career incentives pull the wrong way.
+
+[COUNTERPATH] Highlighting situational forces and careerism does NOT erase individual moral agency or excuse complicity—in Browning's own record, a brave minority did refuse, proving that situational pressure is a powerful risk factor, NEVER an irresistible deterministic force (US-24 distinction between explanation and excuse).
+
+[ALICE TEST] A company skips building automated privacy-enforcement guardrails on its internal customer database, arguing "We only hire ethical, decent engineers—we don't need strict access controls because nobody here is a malicious hacker." Audit the reasoning. Flag Browning's ordinary-actor situational blind spot: data leaks and policy abuses routinely arise from ordinary convenience, deadline pressure, and career incentives—not cartoon villains; enforce technical least-privilege guardrails structurally.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / GOV — Situational-Incentive Complicity & Non-Fanatic Failure Modeling
+Resolution: Designing structural safeguards for ordinary fallible actors under real career/peer pressure rather than cartoon villains.
+M_I (Identity / Invariant): Objective system resilience against both malicious adversaries and ordinary incentive-driven drift.
+E_S (Structure / Carrier): Complacent "we're good people" assumption omitting structural guardrails.
+E (Bound Expression, E = M_I × E_S): Defense-in-depth governance pairing individual moral agency with hard institutional constraints.
+Non-Conflation: Explaining how ordinary situational pressure recruits complicity (E_S) neither excuses individual choice nor removes the need for hard structural checks (M_I).
+FINAL POISON CABINET CLOSURE & CROSS-BRANCH TELEMETRY (50 / 50 WORKS COMPLETE)
+With PC-Batch-17, The Poison Cabinet — JØ reaches 100% pilot completion:
+
+Works Piloted: 50 of 50 (100%) across all five wings (Wing A: 10/10, Wing B: 10/10, Wing C: 10/10, Wing D: 10/10, Wing E: 10/10).
+Total Candidate Paths Extracted: 150 Candidate Paths (130 WARN / 20 KEEP — 86.7% WARN / 13.3% KEEP), deliberately complementing Vessel's 150-book polite canon (~67% KEEP / ~21% WARN) and pairing cleanly with Luna's Unspoken Shelf (60% WARN / 40% KEEP).
+Self-Audited Archival Hygiene: Four major works inside the Cabinet (PC-11 Mackay, PC-31 Arendt, PC-24 Gould, PC-34 Milgram) carry explicit primary-archive counter-audits, establishing a permanent Living Library standard: separate abstract structural mechanism validity from disputed historical/anecdotal portraits.
+Final Sync-Pair Convergence:
+PC-34-P01 (Milgram incremental agentic shift) <-> PC-37-P02 (Browning first-crossing desensitization) <-> PC-45-P01 (Pyramid of Choice) <-> PC-08-P02 (Lewis's Gentle Slope).
+PC-37-P01 (Browning peer conformity overriding formal opt-out) <-> Luna US-10-P01 (Anna Karenina formal vs. practical accessibility).
+PC-34-P03 (Milgram Experiment 17 peer dissent breaking unanimity) <-> PC-36-P03 (Arendt plural public space) <-> PC-46-P01 (Creon silencing dissent).
+
+Status: THE POISON CABINET (JØ 50-WORK PILOT CORPUS) — 100% COMPLETE.
+Next Milestone: Grand Three-Way Merge, Compression & Species-Accumulation Curve Audit across Vessel (158 books / 911 raw paths) + Luna (Unspoken Shelf + War/Experimentation) + JØ (The Poison Cabinet: 50 books / 150 paths + 12-Module Math Stack) to test the blind ~160 canonical invariant basis prediction!

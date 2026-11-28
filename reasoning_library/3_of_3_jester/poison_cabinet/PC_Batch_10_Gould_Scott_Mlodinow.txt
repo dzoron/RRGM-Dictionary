@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-10 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-10 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-24 (Gould), PC-28 (Scott), PC-30 (Mlodinow)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP — Completes Wing C: 10/10 Works Piloted)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-24 — Stephen Jay Gould, The Mismeasure of Man
+Bibliographic Anchor: Stephen Jay Gould, The Mismeasure of Man (New York: W. W. Norton & Company, 1981; revised and expanded edition, 1996).
+Bounded Scope: Gould's methodological critique of statistical and psychometric overreach—specifically reification (treating a mathematical factor or composite score as a single physical entity inside the head), unblinded measurement & unconscious bias (how investigator expectations leak into physical measurements and exclusions, paired with an explicit archival-audit caveat on later re-measurements of Morton's skulls), and false neutrality of quantitative hierarchies (dressing normative social rankings in technical authority).
+Risk Marker: Quantitative reification, unblinded measurement bias, and methodological-history critique (strictly structural; includes balanced scholarly-controversy caveat).
+PC-24-P01 | WARN — Reification Mistakes a Compressed Composite Score for a Single Physical Entity
+[SOURCE RECONSTRUCTION | Chapters 5–6 — Factor Analysis & Reification of General Intelligence (g)] Gould critiques the fallacy of reification—taking a complex, multi-dimensional set of capabilities, compressing them into a single statistical abstraction (such as a first principal component or single scalar index), and then treating that mathematical summary as if it were a unitary physical substance or fixed inner quantity that can rank people along one straight line.
+
+[BACKWARD] Dimensionality reduction (N distinct traits -> 1 scalar score) is a lossy projection (Module 06 / 08). A summary index can be useful for rough comparison, yet treating the compressed number (E_S) as an indivisible physical essence (M_I) erases trade-offs, domain variance, and context-dependent strengths.
+
+[FORWARD] Whenever a system, benchmark, or policy reduces a multi-dimensional entity (a person, a model, a hospital, a city) to a single scalar ranking score, ask: Which distinct dimensions were collapsed into this number, what weights were chosen arbitrarily, and what vital capabilities became invisible after projection?
+
+[COUNTERPATH] Composite indices and factor summaries (such as F1 scores, credit risk models, or psychometric factors with verified predictive validity) ARE genuinely useful operational tools when treated explicitly as domain-bounded statistical summaries rather than complete measures of intrinsic worth.
+
+[ALICE TEST] A hiring dashboard collapses coding reliability, system design, debugging speed, and team communication into a single opaque "Talent Score (0–100)" and automatically rejects a top security specialist who scored 71 because they rarely write front-end CSS. Audit the tool. Flag reification of a lossy scalar projection: unpack the composite score back into its underlying role-relevant dimensions before making a pass/fail decision.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / EPI — Dimensional Reification & Lossy Scalar Collapse
+Resolution: Multi-dimensional vector representation vs. single-axis scalar ranking.
+M_I (Identity / Invariant): True multi-axis capability profile across distinct operational dimensions.
+E_S (Structure / Carrier): Single compressed composite score treated as a unitary physical essence.
+E (Bound Expression, E = M_I × E_S): Vector-unpacking audit preventing lossy summary metrics from masquerading as total reality.
+Non-Conflation: A mathematical projection (E_S) is a summary convenience, NOT a single indivisible physical thing (M_I).
+PC-24-P02 | WARN — Unblinded Measurement Allows Investigator Expectations to Leak Into Raw Data
+[SOURCE RECONSTRUCTION | Chapter 2 — Samuel George Morton's Craniometry & Unconscious Finagling] Gould argues that even without deliberate malice, an investigator who knows which group each sample belongs to while manually measuring, rounding, or deciding which damaged specimens to exclude can unconsciously nudge measurements toward a pre-baked hypothesis—turning personal expectation into apparent physical data (PC-23-P01, PC-26-P01).
+
+[BACKWARD] Whenever a human measurer knows the sample label during measurement or exclusion (unblinded protocol), tiny judgment calls (how firmly to pack a measurement, where to round a boundary, which outlier looks "anomalous") correlate systematically with the measurer's prior belief.
+
+[FORWARD] Enforce Blinded Measurement & Pre-Registered Exclusion Criteria on all high-stakes audits, benchmarks, and evaluations: mask group/vendor labels before scoring, lock inclusion/exclusion rules before seeing outcomes, and log every excluded record transparently.
+
+[COUNTERPATH] Archival self-audit note (applying PC-11-P03 and PC-31-P03 to Gould himself!): in 2011, physical anthropologists (Lewis et al., PLOS Biology) physically re-measured half of Morton's original skulls and argued Gould had overstated Morton's actual measurement bias while introducing his own analytical errors—a debate that remains actively contested in history of science. Preserve the ironclad methodological invariant (blinded measurement prevents expectation bias) while keeping the specific historical Morton-vs.-Gould case flagged as disputed!
+
+[ALICE TEST] An engineer evaluates two competing search algorithms by manually grading 50 query results as "Relevant / Not Relevant" while seeing clearly which algorithm produced each result—and happens to favor the algorithm they personally wrote. How should Alice repair the evaluation? Flag unblinded scoring bias; randomize and anonymize outputs (A/B blind test) with a pre-written relevance rubric before grading.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MET / SCI — Unblinded Measurement Leakage & Observer-Expectation Bias
+Resolution: Label-masked measurement protocols vs. expectation-coupled manual scoring.
+M_I (Identity / Invariant): True unperturbed physical or operational difference between samples.
+E_S (Structure / Carrier): Unblinded measurement and post-hoc exclusion nudging raw readings toward prior expectations.
+E (Bound Expression, E = M_I × E_S): Blind-protocol gate stripping label visibility during data collection and scoring.
+Non-Conflation: Manual readings collected without blinding (E_S) can carry hidden observer priors rather than pure sample properties (M_I).
+PC-24-P03 | WARN — Dressing Normative Hierarchies in Statistical Authority Disguises Policy Choices as Neutral Nature
+[SOURCE RECONSTRUCTION | Introduction & Historical Determinism Critique] Gould traces how historical advocates of biological determinism repeatedly presented socially constructed policies (such as immigration quotas or educational tracking) as inevitable consequences of "neutral, objective numbers"—using the prestige of measurement to shield controversial value choices from ethical and democratic scrutiny (PC-07-P01, PC-05-P01).
+
+[BACKWARD] Data describes what is measured under current conditions (is); policy decides what we value and how we act (ought — Hume's guillotine). Even when a measurement is accurate, jumping straight from a statistical correlation to a rigid hierarchy or exclusion policy smuggles an unexamined value premise inside the math.
+
+[FORWARD] Whenever a quantitative model or algorithm recommends excluding, ranking, or penalizing a group, separate the Empirical Measurement (what did the metric actually observe, and under what confounding conditions?) from the Normative Policy Choice (what threshold, trade-off, and fairness rule did humans choose to impose?).
+
+[COUNTERPATH] Empirical data and statistical risk models genuinely SHOULD inform public policy, medical triage, and resource allocation—refusing to conflate data with value judgments does NOT mean ignoring real empirical constraints.
+
+[ALICE TEST] An automated loan-scoring model denies applicants from a specific postal code, and its vendor says "We didn't make a policy choice—the math is purely neutral." Audit the statement. Flag false mathematical neutrality: choosing which historical training features to include, what false-positive/false-negative trade-off to optimize, and where to draw the cutoff are all human policy choices embedded inside the model's objective function.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / STAT — Is-Ought Smuggling & Quantitative Neutrality Masking
+Resolution: Separating empirical measurement outputs from human-chosen objective functions and policy cutoffs.
+M_I (Identity / Invariant): Explicit normative policy choice embedded inside threshold and feature selection.
+E_S (Structure / Carrier): Statistical equations and "objective math" framing concealing value judgments as neutral nature.
+E (Bound Expression, E = M_I × E_S): Value-transparency audit exposing hidden policy assumptions inside quantitative models.
+Non-Conflation: Accurate calculation (E_S) cannot convert a human policy choice into a neutral law of nature (M_I).
+Pilot PC-28 — James C. Scott, Seeing Like a State
+Bibliographic Anchor: James C. Scott, Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed (New Haven: Yale University Press, 1998).
+Bounded Scope: Scott's structural analysis of top-down "high-modernist" planning failures—specifically administrative legibility (simplifying complex living systems like forests or cities into uniform, easily counted grids that strip away unmeasured resilience), map-over-territory enforcement (forcing reality to fit a tidy blueprint until cascading collapse hits), and metis (the indispensable role of local, adaptive practical knowledge alongside formal rules).
+Risk Marker: Systems-engineering and central-planning failure modes (comparative political/historical analysis; strictly structural).
+PC-28-P01 | WARN — Optimizing Strictly for Administrative Legibility Strips Away Unmeasured System Resilience
+[SOURCE RECONSTRUCTION | Chapter 1 — "Scientific Forestry" (Forstwissenschaft)] Scott opens with 18th-century German scientific forestry: to make forests easy to count, tax, and harvest as timber revenue, state planners cleared diverse old-growth ecosystems and planted uniform straight rows of a single fast-growing species (Norway spruce). Yield spiked cleanly in the first rotation—and then crashed catastrophically in the second generation because removing the "messy" understory, fungi, insects, and biodiversity destroyed soil nutrient cycling and created a fragile monoculture vulnerable to storms and pests.
+
+[BACKWARD] Central dashboards and KPIs can only track what is standardized and legible (board-feet of timber, tickets closed per hour). Every complex living or technical system also relies on quiet, unmeasured support layers (soil mycorrhizae, informal team mentoring, slack capacity). Deleting everything that doesn't show up on the headline KPI maximizes short-term legibility while hollowing out long-term resilience (PC-16-P01, PC-07-P01).
+
+[FORWARD] Before aggressively "streamlining," standardizing, or eliminating messy-looking redundancy in an organization, ecosystem, or IT architecture, run a Hidden-Dependency & Second-Generation Audit: What unmeasured stabilizing functions does this "inefficient" diversity currently perform, and what happens under shock if we turn it into a monoculture?
+
+[COUNTERPATH] Standardization, clean interfaces, and administrative legibility ARE genuinely vital for interoperability, safety, and scale (standard electrical voltages, TCP/IP packets, clean accounting ledgers). The trap is monoculture over-simplification that erases vital adaptive variety.
+
+[ALICE TEST] An enterprise IT consolidation eliminates all local site-specific troubleshooting scripts and backup workarounds so every branch office runs one identical locked-down image; short-term audit scores hit 100%, until a single global patch bug bricks every branch simultaneously with zero local fallback. Diagnose the failure. Flag Scott's legibility-monoculture trap: optimizing purely for uniform central visibility erased local fault diversity and created a correlated single point of failure.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SYS / GOV — Legibility Simplification & Monoculture Fragility
+Resolution: Tracking unmeasured systemic support layers alongside headline standardized KPIs.
+M_I (Identity / Invariant): Long-term adaptive resilience and hidden multi-layer ecological/operational dependencies.
+E_S (Structure / Carrier): Uniform, countable grid or single-KPI dashboard optimizing short-term legibility.
+E (Bound Expression, E = M_I × E_S): Second-generation resilience audit protecting essential unmeasured buffers against monoculture pruning.
+Non-Conflation: Making a system look tidy on a central spreadsheet (E_S) is not making it healthy or resilient in reality (M_I).
+PC-28-P02 | WARN — Forcing Reality to Match a Rigid Blueprint Creates Brittle Systems Dependent on Unofficial Workarounds
+[SOURCE RECONSTRUCTION | Chapters 4 & 9 — High-Modernist Cities (Brasília) & "Work-to-Rule" Strikes] Scott documents how grand top-down plans designed purely from geometric aesthetics (like planned cities lacking informal street life, or rigid industrial assembly protocols) survive in daily operation ONLY because ordinary people quietly invent informal shortcuts and adaptations—noting that a "work-to-rule" strike, where workers obey every written manual rule 100% literally, brings complex factories and transit systems to a grinding halt.
+
+[BACKWARD] No static formal specification (map) can anticipate every edge case of a dynamic physical world (territory). When management believes the written rulebook alone runs the machine, it mistakes the informal human glue keeping the system alive for friction—and breaks the system whenever it clamps down literally (PC-47-P01 rigid formalism).
+
+[FORWARD] Audit any formal workflow by checking the Shadow-Workaround Gap: Where are frontline operators quietly improvising to keep things running, and what happens if everyone executes the written spec literally? Treat recurring frontline workarounds as high-value design feedback rather than mere non-compliance.
+
+[COUNTERPATH] Informal workarounds can ALSO introduce dangerous security holes, drift, or hidden safety hazards (bypassing safety interlocks or logging controls). The goal is bringing valid adaptive fixes into transparent, safe design, not abandoning safety standards.
+
+[ALICE TEST] A hospital rolls out a rigid new electronic health-record workflow that adds 14 mandatory clicks per medication order; nurses quietly tape cheat-sheets and batch-enter orders at shift end to keep patients treated on time. Leadership punishes the workarounds instead of fixing the UI. Diagnose the structural failure. Flag blueprint-over-territory rigidity: the workarounds signal a mismatch between the abstract formal model and live operational constraints; redesign the workflow with frontline clinicians rather than punishing adaptation.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SYS / ORG — Map-Territory Enforcement & Work-to-Rule Brittleness
+Resolution: Formal static specification (map) vs. live dynamic operational environment (territory).
+M_I (Identity / Invariant): Actual functioning reliability of the live operational system under real edge cases.
+E_S (Structure / Carrier): Rigid top-down blueprint or literal rulebook unable to absorb unmodeled real-world variance.
+E (Bound Expression, E = M_I × E_S): Feedback-loop audit converting frontline workaround signals into adaptive system redesign.
+Non-Conflation: A clean blueprint on paper (E_S) never automatically encompasses the live operating reality (M_I).
+PC-28-P03 | KEEP — Pair Formal Standardized Knowledge (Techne) With Local Adaptive Craft (Metis)
+[SOURCE RECONSTRUCTION | Chapter 9 — "Thin Simplifications and Practical Knowledge: Metis"] Scott introduces the classical Greek concept of metis—practical, context-sensitive, hands-on know-how gained through direct experience in shifting environments (like a harbor pilot reading local tides, a seasoned mechanic hearing a subtle knock, or an on-site IT manager sensing a network bottleneck)—and argues that resilient systems never destroy metis in favor of abstract universal rules (techne), nor abandon techne for pure guesswork; they couple both.
+
+[BACKWARD] Universal rules (techne) provide scalable, communicable structure and formal verification (Module 01–12), while local practical knowledge (metis) detects subtle contextual edge cases before formal models notice them. Either one alone is half-blind.
+
+[FORWARD] Design human-AI and institutional architectures as Dual-Loop Systems: lock in clean, auditable formal standards (techne) for invariants and safety floors, while preserving structured feedback channels for experienced frontline craft (metis) to flag anomalies and adapt locally.
+
+[COUNTERPATH] Unaudited "gut craft" (metis) without formal measurement can easily harbor hidden biases, outdated habits, or folklore (PC-49-P01, PC-11-P03). Keep metis accountable to empirical outcomes while keeping techne humble before live reality.
+
+[ALICE TEST] A central engineering team designs a generic wireless-network deployment template from headquarters, while the on-site venue IT manager knows that Convention Hall B's steel rigging and dense crowd surges create severe RF reflections not modeled in the template. How should the deployment proceed? Combine techne (clean baseline security/VLAN architecture from HQ) with metis (on-site RF survey and physical placement adjustments verified by live load tests).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / SYS — Coupling Universal Formalism (Techne) With Situated Craft (Metis)
+Resolution: Integrating context-free invariant rules with context-sensitive frontline feedback.
+M_I (Identity / Invariant): Resilient real-world performance across both standard regimes and local edge cases.
+E_S (Structure / Carrier): Dual-channel architecture blending formal specs (techne) with experiential local calibration (metis).
+E (Bound Expression, E = M_I × E_S): Hybrid governance model immune to both top-down blindness and uncalibrated folklore.
+Non-Conflation: Formal models (techne) and situated craft (metis) are complementary operational layers, NOT mutually exclusive rivals.
+Pilot PC-30 — Leonard Mlodinow, The Drunkard's Walk: How Randomness Rules Our Lives
+Bibliographic Anchor: Leonard Mlodinow, The Drunkard's Walk: How Randomness Rules Our Lives (New York: Pantheon Books, 2008).
+Bounded Scope: Everyday cognitive failures when interpreting stochastic processes—specifically clustering illusions / apophenia (seeing deliberate patterns or "hot streaks" inside pure random walks), regression to the mean (mistaking natural rebound from an extreme outlier for the causal effect of praise, punishment, or intervention), and retroactive narrative over luck (over-crediting skill and under-crediting variance in high-noise outcomes).
+Risk Marker: Probability illiteracy and stochastic pattern-misreading (popular mathematics/probability framework; strictly structural).
+PC-30-P01 | WARN — Clustering Illusions Mistake Normal Random Streaks for Hidden Causal Trends
+[SOURCE RECONSTRUCTION | Chapters 1 & 9 — Randomness, Runs & The Illusion of Control] Mlodinow explains that human intuition expects a "truly random" sequence (like coin flips or music shuffles) to alternate neatly (H-T-H-T-T-H), when in fact genuine randomness routinely produces long streaks and dense clusters (H-H-H-H-H-H). Consequently, people look at ordinary random clumps—in stock charts, sports slumps, or cluster maps—and hallucinate hidden causal forces or broken mechanisms where pure variance is operating.
+
+[BACKWARD] In a long sequence of independent trials (Module 11), extreme local runs are mathematically guaranteed (e.g., 5 heads in a row occurs regularly in 100 fair flips). Comparing a local streak against our intuitive stereotype of "even scatter" triggers false-positive pattern alarms (apophenia).
+
+[FORWARD] Whenever an alarming streak, losing run, or sudden cluster appears in data, run a Null-Model Simulation Check before inventing a causal story: How often would a completely random process with the same baseline rate produce a cluster this size by sheer chance?
+
+[COUNTERPATH] Genuine streaks, system degradation, and real correlated anomalies DO occur (e.g., 5 server crashes in an hour after a bad kernel update!). Never wave off a cluster as "just random" without actually computing whether its probability under the null baseline is plausibly common or astronomically rare (p << 0.001).
+
+[ALICE TEST] A support team normally averages 2 minor hardware failures per week; during one week, 4 failures occur, and a manager immediately declares a "catastrophic quality collapse" and halts all vendor shipments without checking the Poisson baseline. How should Alice audit the alert? Compute the null-model probability (for Poisson lambda = 2, observing >= 4 events happens roughly 14% of all weeks purely by chance—about once every 7 weeks); log and inspect the 4 tickets for a shared root cause, but do not treat a 14% random fluctuation as proven systemic collapse.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / PROB — Clustering Illusion & Stochastic Apophenia
+Resolution: Comparing observed run length/density against exact null-distribution expectations (Module 11).
+M_I (Identity / Invariant): Whether the underlying generating rate actually shifted vs. stayed stationary.
+E_S (Structure / Carrier): Vivid local clump or streak triggering premature causal storytelling.
+E (Bound Expression, E = M_I × E_S): Null-baseline probability test separating genuine regime shifts from ordinary random streaks.
+Non-Conflation: A striking local cluster (E_S) is a normal signature of stationary randomness, NOT automatic proof of a causal shift (M_I).
+PC-30-P02 | WARN — Regression to the Mean Masquerades as Causal Intervention After Extreme Outliers
+[SOURCE RECONSTRUCTION | Chapter 1 — Flight Instructors, Sports Illustrated Cover & Regression to the Mean] Mlodinow highlights the classic statistical illusion popularized by Francis Galton and Daniel Kahneman: when an actor or system produces an unusually extreme performance (either an extraordinary lucky peak or an unusually bad dip), the next measurement is statistically likely to land closer to the long-term average purely due to regression to the mean—fooling observers into believing that praising the peak caused a slump, or yelling at the dip caused a recovery.
+
+[BACKWARD] Any observed measurement equals True Skill/Baseline + Random Noise. An extreme outlier almost always sits on top of an unusually large positive or negative noise draw. Because the next trial draws a fresh independent noise term, the extreme noise vanishes—pulling the next reading back toward the true average regardless of what intervention happened in between.
+
+[FORWARD] Never evaluate an intervention, penalty, or "miracle fix" triggered specifically because a metric just hit an extreme high or low without a matched control group (an untouched twin that ALSO started at an extreme outlier). Separate natural mean-reversion from true causal lift.
+
+[COUNTERPATH] Real interventions (fixing a broken cable, coaching a real skill flaw, patching a memory leak) genuinely DO improve performance after a bad dip. A proper control comparison or mechanistic root-cause log tells you whether the recovery came from your fix or from noise subsiding.
+
+[ALICE TEST] An operations team installs a new "traffic-smoothing plugin" strictly on the 5 web servers that experienced the highest latency spikes last Tuesday; on Wednesday, latency on those 5 servers drops by 30%, and the team declares the plugin a massive success. Diagnose the statistical flaw. Flag regression-to-the-mean confounding: selecting strictly the worst-spike outliers guarantees natural rebound on Wednesday even if the plugin did nothing; run a randomized A/B test across matched servers to measure real effect.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / STAT — Regression to the Mean & Post-Outlier Causal Illusion
+Resolution: Decomposing observed score into Signal + Transient Noise across consecutive trials.
+M_I (Identity / Invariant): True causal effect of the intervention (potentially zero).
+E_S (Structure / Carrier): Natural statistical rebound following an extreme outlier misattributed to whatever action occurred in between.
+E (Bound Expression, E = M_I × E_S): Matched-control audit isolating real intervention lift from automatic mean reversion.
+Non-Conflation: Improvement following an extreme bad draw (E_S) is expected by probability alone, NOT proof that an intervening action caused it (M_I).
+PC-30-P03 | WARN — Retrofitting Neat Causal Stories Onto High-Variance Outcomes Hides the Role of Luck
+[SOURCE RECONSTRUCTION | Chapters 9 & 10 — Hindsight Narrative & The Signal-to-Noise Ratio of Success] Mlodinow shows how observers examining extreme successes or failures in noisy arenas (box-office hits, fund managers beating the market for 5 years, viral startups) routinely invent tidy biographical narratives attributing 100% of the outcome to visionary genius or fatal incompetence—forgetting that in large pools of competitors under high variance, some extreme winners and losers emerge purely from the tails of the drunkard's walk.
+
+[BACKWARD] Human minds crave proportional causality (huge outcome -> huge skill/genius). In high-variance domains with thousands of trials (Module 11 survivor tails + PC-26-P02 hidden denominator), extreme outcomes are heavily shaped by variance + timing + selection alongside real skill.
+
+[FORWARD] When extracting lessons from a dramatic win or failure, judge Decision Process Quality (ex ante) separately from Observed Outcome (ex post)—and check whether the actor's edge persists out of sample across multiple independent cycles before declaring a replicable law.
+
+[COUNTERPATH] Dismissing all extreme success as "pure luck" is the mirror-image error—real skill, disciplined preparation, and structural advantages genuinely compound over repeated trials. Test persistence across independent runs to separate durable skill from one-off tail luck.
+
+[ALICE TEST] Out of 1,000 mutual-fund managers picking stocks, one beats the index 6 years in a row and publishes a bestselling book crediting their "morning meditation and bold intuition." How should Alice evaluate the causal claim? Flag survivorship & variance-masked hindsight: with 1,000 independent managers at 50/50 odds per year, roughly 1,000 / 2^6 ~ 15 managers will streak 6 years purely by chance; audit the underlying process and out-of-sample risk-adjusted performance before copying the habit.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: PROB / EPI — Variance-Masked Outcome Bias & Hindsight Narrative Fitting
+Resolution: Separating ex-ante decision-process quality from noisy ex-post tail realizations.
+M_I (Identity / Invariant): True underlying skill edge and process validity across repeated independent samples.
+E_S (Structure / Carrier): Post-hoc biographical story explaining a high-variance tail outcome as pure deterministic genius.
+E (Bound Expression, E = M_I × E_S): Process-and-persistence audit distinguishing durable skill from survivorship-selected luck.
+Non-Conflation: A dramatic winning streak inside a large noisy pool (E_S) does not automatically prove superior causal skill (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 10 completes 100% of Wing C (10/10 works piloted) and brings the Poison Cabinet to 30 of 50 works (60%) | 90 candidate paths:
+
+PC-24-P01 (Gould's scalar reification) <-> PC-28-P01 (Scott's administrative legibility monoculture): Two different domains—psychometrics and state forestry/urban planning—hitting the exact same structural failure: collapsing a rich multi-dimensional living system into one countable axis (E_S) until hidden resilience and trade-offs vanish.
+PC-24-P02 (Gould's unblinded measurement + 2011 Morton archival caveat) <-> PC-11-P03 (Mackay) <-> PC-31-P03 (Arendt): Completes a third self-audited archival calibration card—proving that the Living Library holds even its own skeptical authors to primary-evidence hygiene!
+PC-28-P02 (Scott's map-over-territory / work-to-rule brittleness) <-> PC-47-P01 (Melville's rigid legal formalism): Executing an abstract written proxy (E_S) with zero regard for live contextual reality (M_I) breaks both factories and courtrooms.
+PC-30-P01 & PC-30-P03 (Mlodinow's clustering illusion & survivorship streaks) <-> PC-26-P02 (Babbage's hidden denominator) <-> PC-23-P01 (Park's noise-floor self-delusion) <-> Vessel's "survived, not proven / outcome isn't merit" cluster: All five collapse onto Noise-vs.-Signal Discipline & Denominator Accounting.
+
+End of PC-Batch-10 (Candidate v0.1)
+Running Total (The Poison Cabinet): 30 of 50 works piloted | 90 candidate paths (77 WARN / 13 KEEP). Wing C: 10/10 COMPLETE!
+Next Suggested Batch: PC-Batch-11 — Wing A Classical Sophistry Triad (PC-01 Plato Gorgias, PC-02 Aristotle Sophistical Refutations, PC-04 Aristotle Rhetoric Books I–II).

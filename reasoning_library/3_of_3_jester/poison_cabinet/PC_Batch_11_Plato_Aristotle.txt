@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-11 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-11 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-01 (Plato, Gorgias), PC-02 (Aristotle, Sophistical Refutations), PC-04 (Aristotle, Rhetoric Books I–II)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP — Wing A Classical Sophistry Triad)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented classical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-01 — Plato, Gorgias
+Bibliographic Anchor: Plato, Gorgias (composed c. 380 BCE; standard classical Stephanus pagination 447a–527e; widely cited English translations by W. D. Woodhead, Donald J. Zeyl, and Terence Irwin).
+Bounded Scope: Socrates's dissection of rhetoric detached from domain knowledge (Gorgias and Polus: the "knack" of flattery vs. true craft/techne), Callicles's "might makes right" / unchecked-appetite thesis (the leaky jar/pithos refutation), and Socrates's methodological insistence on structured question-and-answer (elenchus) over crowd-pleasing speeches.
+Risk Marker: Bad-faith persuasion, sophistic flattery, and power-as-truth mechanics (classical philosophical dialogue; strictly structural).
+PC-01-P01 | WARN — Persuasion Detached From Domain Knowledge Optimizes Audience Flattery Rather Than Truth
+[SOURCE RECONSTRUCTION | Stephanus 454e–465e — Gorgias's Boast & Socrates's Cookery-vs.-Medicine Analogy] Gorgias boasts that a skilled orator can out-persuade a trained physician before an ignorant crowd on medical matters without knowing medicine. Socrates diagnoses this as a knack (empeiria) of flattery rather than a genuine craft (techne): just as pastry-cooking mimics medicine by aiming at immediate pleasure rather than actual health, rhetoric divorced from truth aims at producing belief without knowledge (pistis vs. episteme).
+
+[BACKWARD] Audience approval (what feels pleasant or convincing right now) and objective competence (what actually heals the patient or fixes the system) are two distinct optimization targets (PC-03-P03). A speaker optimizing strictly for immediate crowd satisfaction will systematically out-perform an honest expert whenever the audience cannot verify the underlying mechanics.
+
+[FORWARD] Separate Persuasive Fluency from Domain Competence: whenever an advocate delivers a slick, flattering pitch on a technical or high-stakes topic, bypass the oratorical polish and test whether the speaker can state concrete failure conditions, mechanistic trade-offs, and verifiable evidence (PC-19-P03).
+
+[COUNTERPATH] Clear, engaging communication of verified knowledge IS essential—a brilliant physician or engineer who cannot explain a treatment or risk clearly fails the people they serve. Rhetoric becomes a poison only when detached from truth and used to simulate expertise.
+
+[ALICE TEST] A sales presenter with zero networking background delivers a dazzling, jargon-free pitch promising "effortless zero-latency global sync" and wins loud applause, while the skeptical network engineer warns about speed-of-light physics and packet-loss retries. How should Alice weigh the room? Flag Plato's cookery-vs.-medicine split: score the proposal strictly on physical latency bounds and verified benchmarks, not presentation polish or audience applause.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: RHET / EPI — Flattery-Knack vs. Domain Craft (Empeiria vs. Techne)
+Resolution: Separating belief-production in an audience (pistis) from verified causal knowledge (episteme).
+M_I (Identity / Invariant): Objective physical/technical truth and actual system health.
+E_S (Structure / Carrier): Polished oratorical flattery optimized for immediate audience pleasure.
+E (Bound Expression, E = M_I × E_S): Competence-gated audit stripping presentation charm away from verifiable domain truth.
+Non-Conflation: Winning belief from an unequipped audience (E_S) is never equivalent to possessing domain truth (M_I).
+PC-01-P02 | WARN — Equating Power With Unchecked Appetite Confuses Compulsion With Genuine Agency
+[SOURCE RECONSTRUCTION | Stephanus 466b–468e & 491e–494c — Polus on Tyrants & Callicles's Leaky Jar (Pithos)] Polus and Callicles argue that true power means doing whatever seems best to you with zero restraint, and that the "superior" person should expand their desires endlessly and satisfy them by force. Socrates flips both claims: (1) someone who acts on a false belief about what is good does what seems good, not what they truly want (real well-being), and (2) endlessly feeding bottomless appetites is like trying to fill a leaky jar—it is not mastery, it is perpetual bondage to thirst and compulsion.
+
+[BACKWARD] Power without calibration (force * ignorance) amplifies self-harm as fast as external harm (PC-46-P02 Creon). Treating every constraint, rule, or boundary check as a weakness ignores that bounded feedback is what makes purposeful agency possible.
+
+[FORWARD] Audit any claim that "removing all guardrails/limits equals maximum power or freedom" by checking Goal-Outcome Alignment: Does removing this boundary actually achieve durable well-being and system stability, or does it create an unstable runaway loop (leaky jar) that destroys the actor's own objectives?
+
+[COUNTERPATH] Genuine autonomy and the capacity to act decisively without arbitrary interference ARE real goods—resisting petty, unnecessary bureaucracy is not Calliclean tyranny. The distinction is between arbitrary obstruction and load-bearing stabilizing boundaries.
+
+[ALICE TEST] An operations lead argues that disabling all rate limits, approval gates, and budget caps on an autonomous cloud-provisioning agent will make the team "maximally powerful." Audit the claim. Flag the leaky-jar / unchecked-power fallacy: uncalibrated execution without feedback bounds magnifies runaway spend and cascading failure rather than delivering real control.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / SYS — Unbounded Power Illusion & Runaway-Appetite Instability (Leaky Jar)
+Resolution: Distinguishing calibrated purposeful agency from unrestrained impulse execution.
+M_I (Identity / Invariant): Durable, coherent goal achievement and system stability.
+E_S (Structure / Carrier): Rhetoric equating total absence of constraints with supreme power.
+E (Bound Expression, E = M_I × E_S): Boundary-stability audit confirming that stabilizing constraints enable—rather than destroy—effective agency.
+Non-Conflation: Removing every limit (E_S) produces runaway instability, NOT true mastery (M_I).
+PC-01-P03 | KEEP — Use Stepwise Questioning (Elenchus) to Test Premises One at a Time Instead of Trading Long Speeches
+[SOURCE RECONSTRUCTION | Stephanus 449b–c & 461d–462a — Socrates's Rule Against Long Orations] Throughout Gorgias, Socrates repeatedly halts opponents when they launch into sweeping, emotional monologues, insisting instead on short, crisp question-and-answer exchanges (elenchus) where each premise is explicitly agreed upon and checked against the speaker's other commitments until any hidden contradiction surfaces cleanly.
+
+[BACKWARD] Long uninterrupted speeches allow a speaker to stack ten unverified claims, rhetorical flourishes, and emotional pivots into one bundle (Gish gallop / PC-03), burying the broken premise under sheer volume. Stepwise questioning isolates one load-bearing premise at a time so errors cannot hide behind momentum.
+
+[FORWARD] Whenever an argument arrives as a sprawling wall of rhetoric, pause the monologue and decompose it into numbered atomic premises: verify Premise 1 before moving to Premise 2, and check whether the speaker's own Premise 3 contradicts Premise 1.
+
+[COUNTERPATH] Extended structured exposition (a well-organized lecture, design spec, or written proof) IS completely appropriate for presenting complex multi-part models—provided the speaker stays open to itemized premise-by-premise cross-examination afterward rather than hiding behind uninterrupted performance.
+
+[ALICE TEST] A vendor replies to a single question about encryption key rotation with a 10-minute inspirational monologue covering AI trends, customer stories, and awards without answering the question. How should Alice steer the audit? Apply Socratic elenchus: pause the broad pitch and isolate one verifiable atomic question ("Where are private keys stored, and what is the exact rotation interval?") before proceeding.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / MET — Premise-by-Premise Cross-Examination (Elenchus) vs. Monologue Masking
+Resolution: Atomic premise verification (P_1 -> P_2 -> P_3) vs. bundled rhetorical floods.
+M_I (Identity / Invariant): Logical consistency and factual truth of each individual load-bearing premise.
+E_S (Structure / Carrier): Sweeping uninterrupted oration burying unverified assumptions under narrative flow.
+E (Bound Expression, E = M_I × E_S): Decomposed stepwise audit surfacing contradictions cleanly at the exact failing premise.
+Non-Conflation: Delivering a fluent monologue (E_S) does not validate the hidden premises inside it (M_I).
+Pilot PC-02 — Aristotle, Sophistical Refutations (Sophistici Elenchi)
+Bibliographic Anchor: Aristotle, Sophistical Refutations (De Sophisticis Elenchis, c. 350 BCE; final treatise of the Organon; Bekker pagination 164a20–184b8; standard English translations by W. A. Pickard-Cambridge and E. S. Forster).
+Bounded Scope: Aristotle's foundational taxonomy of apparent-but-invalid refutations—specifically fallacies dependent on language (equivocation and amphiboly), fallacies of part-whole and qualification collapse (composition, division, and accident / secundum quid), and structural premise traps (begging the question / petitio principii and many questions).
+Risk Marker: Formal and linguistic fallacy mechanics (foundational logic treatise; strictly diagnostic).
+PC-02-P01 | WARN — Equivocation and Amphiboly Smuggle Two Different Meanings Under One Surface Word or Grammar
+[SOURCE RECONSTRUCTION | Chapters 4 & 19 — Homonymia (Equivocation) & Amphibolia (Grammatical Ambiguity)] Aristotle identifies the root linguistic exploit of sophistry: using a single word with two distinct meanings (equivocation) or a sentence with two grammatical parses (amphiboly) so that Premise 1 is true under Sense A, Premise 2 is true under Sense B, and the conclusion appears deductively forced even though the middle term never actually connected the two premises.
+
+[BACKWARD] Formal syllogistic deduction (A -> B and B -> C, therefore A -> C) requires strict referent invariance of the middle term B (Module 05 / Luna US-06-P01). If B_1 != B_2 hides behind the same spelling (E_S), the logical bridge does not exist (M_I disconnected).
+
+[FORWARD] Whenever an argument produces a surprising or paradoxical conclusion from two innocent-looking premises, subscript every repeated key term (Term_1 vs. Term_2) and check whether its exact operational definition stayed identical from line 1 to line 3. Halt on AMBIGUOUS SYNTAX / REFERENT SHIFT.
+
+[COUNTERPATH] Natural language naturally relies on rich polysemy, metaphor, and context-resolved shorthand in everyday conversation; do not nitpick obvious idioms when both speakers share the exact same referent—audit equivocation specifically when a meaning shift drives a contested logical leap.
+
+[ALICE TEST] A memo argues: "Every law requires a lawmaker; gravity is a physical law; therefore gravity was passed by a legislative committee." Audit the syllogism. Flag Aristotelian equivocation on law: Premise 1 uses law_1 (statutory legal code enacted by humans), while Premise 2 uses law_2 (observed physical regularity); because law_1 != law_2, the middle term fails to link the premises.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / SEM — Referent-Shift Equivocation & Syntactic Amphiboly
+Resolution: Term-level identity conservation (B_1 == B_2) across deductive steps.
+M_I (Identity / Invariant): The distinct underlying concepts actually referenced by each premise.
+E_S (Structure / Carrier): Identical surface word or ambiguous grammatical phrase bridging two unrelated meanings.
+E (Bound Expression, E = M_I × E_S): Subscript-disambiguation audit halting false syllogisms built on lexical collisions.
+Non-Conflation: Sharing the same spelling (E_S) does not make two distinct concepts logically identical (M_I).
+PC-02-P02 | WARN — Composition, Division, and Dropping Qualifications Illegally Transfer Properties Across Scales
+[SOURCE RECONSTRUCTION | Chapters 4 & 5 — Composition, Division, and Secundum Quid (Converse Accident)] Aristotle maps three closely related scale-and-scope fallacies: (1) Composition (assuming a property of each part automatically holds of the whole), (2) Division (assuming a property of the whole automatically holds of every individual part), and (3) Secundum Quid / Dropping Qualifications (taking a rule that holds in a qualified respect and applying it unconditionally to an edge case—compare PC-03-P02).
+
+[BACKWARD] Whole-system properties are frequently emergent or non-additive (Module 06 & 09): lightweight bricks can form a heavy wall; a fast individual microservice can still deadlock a distributed cluster; and a rule that holds "for ordinary integers" breaks at zero (1/0).
+
+[FORWARD] Whenever an argument transfers a property across system boundaries (part -> whole, whole -> part, or qualified rule -> unqualified universal), demand an explicit Scale-Transfer Proof: Is this specific property actually additive/invariant across composition or decomposition?
+
+[COUNTERPATH] Some properties genuinely ARE conserved across composition and division (e.g., total mass in classical physics is the sum of part masses; every member of a strictly homogeneous set shares its defining membership predicate). Verify conservation rather than assuming non-transfer blindly.
+
+[ALICE TEST] An architect argues: "Every individual server in our 10-node cluster uses under 40% CPU in isolation, so the combined 10-node cluster cannot bottleneck under production load." Diagnose the fallacy. Flag Fallacy of Composition: local CPU headroom per node does not guarantee global cluster scalability—shared network bandwidth, lock contention, or database I/O can saturate the whole even while every individual CPU sits idle.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / SYS — Part-Whole Non-Additivity (Composition/Division) & Qualification Collapse
+Resolution: Auditing property invariance across aggregation/decomposition and scope boundaries.
+M_I (Identity / Invariant): True emergent system behavior or qualified domain validity.
+E_S (Structure / Carrier): Illicit transfer of local part metrics onto the whole (or whole metrics onto parts).
+E (Bound Expression, E = M_I × E_S): Scale-invariance gate requiring explicit proof before extrapolating across part-whole boundaries.
+Non-Conflation: A property verified on isolated components (E_S) is not automatically a property of the coupled system (M_I).
+PC-02-P03 | WARN — Begging the Question and Complex-Question Traps Smuggle Unproven Conclusions Into Premises
+[SOURCE RECONSTRUCTION | Chapter 5 — Petitio Principii (Begging the Question) & Plurium Interrogationum (Fallacy of Many Questions)] Aristotle exposes two structural premise traps: (1) Begging the Question, where an arguer disguises the exact conclusion they are supposed to prove inside a synonym-swapped starting premise (circular proof), and (2) Many Questions, where an interrogator bundles an unproven presupposition into a single yes/no question (e.g., "When did you stop hiding system errors?"), so either "Yes" or "No" concedes the hidden accusation.
+
+[BACKWARD] A valid proof requires premises that are epistemically independent of and better established than the conclusion. Circular premises add zero external support (rank = 0 independent evidence), while bundled questions hijack the answer space by locking an unverified presupposition inside the question frame (PC-07-P02 forced binary).
+
+[FORWARD] Apply two fast premise-hygiene checks: (1) Circularity Check — replace synonyms with plain definitions and check whether Premise 1 simply restates the conclusion; (2) Complex-Question Unbundling — whenever a yes/no question embeds an unverified premise, refuse the forced binary, split the question into its atomic parts, and address the hidden presupposition explicitly first.
+
+[COUNTERPATH] Legitimate cross-examination and diagnostic checklists do sometimes use compound questions for efficiency when the presupposition is already mutually established fact (e.g., "Since the server rebooted at 3 PM, did the logs rotate?" after confirming the 3 PM reboot). Unbundle specifically when the embedded premise is unverified or contested.
+
+[ALICE TEST] In a heated review, someone asks an engineer: "Are you finally ready to admit your team's negligence caused the outage, yes or no?" How should Alice advise responding? Flag the Fallacy of Many Questions: reject the forced yes/no binary, unbundle the hidden presupposition (negligence caused the outage), and answer with the actual root-cause timeline and verified fault data.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / RHET — Circular Premise Smuggling (Petitio Principii) & Presupposition Traps
+Resolution: Separating independent evidential premises from disguised restatements or bundled presuppositions.
+M_I (Identity / Invariant): Independent factual truth of each distinct proposition.
+E_S (Structure / Carrier): Synonym-masked circular premise or loaded yes/no question forcing a false concession.
+E (Bound Expression, E = M_I × E_S): Premise-independence and question-unbundling audit neutralizing hidden circularity.
+Non-Conflation: Restating a claim in fancier words or baking it into a question (E_S) supplies zero independent proof (M_I).
+Pilot PC-04 — Aristotle, Rhetoric (Books I–II)
+Bibliographic Anchor: Aristotle, Rhetoric (Ars Rhetorica, composed c. 350 BCE; Bekker pagination 1354a1–1403b5 for Books I–II; standard English translations by W. Rhys Roberts and George A. Kennedy).
+Bounded Scope: Aristotle's analytical dissection of civic and forensic persuasion—specifically the enthymeme (compressed rhetorical syllogism relying on unstated audience assumptions), the three modes of persuasion (ethos, pathos, and logos — especially how emotional state and perceived speaker character shift judgment thresholds), and paradiastole / value-relabeling (Book I, Ch. 9: flipping praise and blame by renaming identical conduct under neighboring virtue/vice labels).
+Risk Marker: Rhetorical persuasion architecture and cognitive-framing mechanics (classical analytical treatise; quarantined for defense and transparent auditing).
+PC-04-P01 | WARN — Unstated Premises Inside Compressed Arguments (Enthymemes) Hide Fragile Assumptions From Scrutiny
+[SOURCE RECONSTRUCTION | Book I, Chapters 1–2 & Book II, Chapter 22 — The Enthymeme] Aristotle identifies the enthymeme—a compressed syllogism with one premise deliberately left unspoken—as the primary body of rhetorical persuasion. Because the listener mentally supplies the missing premise from familiar social habits or stereotypes, the argument feels tight and self-evident while the weakest, most questionable assumption never gets spoken aloud where it could be challenged.
+
+[BACKWARD] Every logical jump from Evidence A to Conclusion C requires a bridge premise W (If A, then C). Leaving W invisible exploits human pattern-completion (PC-49-P01 WYSIATI): the audience fills in the bridge automatically without inspecting whether W actually holds.
+
+[FORWARD] Whenever you hear a punchy one-liner argument ("He's an outsider, so he can't be trusted" or "This tool is open-source, so it's secure"), run an Enthymeme Expansion Pass: write out the hidden major premise explicitly ("All open-source tools are automatically secure") and test that exposed premise directly against counterexamples.
+
+[COUNTERPATH] Compressed reasoning is completely normal and necessary in fluent human and expert communication—nobody should have to recite Euclid's axioms to say "It's raining, grab an umbrella." Expand enthymemes specifically when the conclusion is high-stakes, contested, or feels suspiciously slick.
+
+[ALICE TEST] A pitch says: "Our new AI model was trained on 10x more tokens than the competitor, so its medical answers are much more accurate." Expose and audit the enthymeme. Write out the hidden major premise ("More raw training tokens automatically guarantees higher medical accuracy"), then test it directly: accuracy depends on data quality, domain curation, calibration, and hallucination controls—not raw token count alone.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / RHET — Hidden-Premise Compression (Enthymeme Expansion)
+Resolution: Surfacing implicit warrant premises (W) required to bridge A -> C.
+M_I (Identity / Invariant): Actual validity of the full logical chain including its unstated bridge premise.
+E_S (Structure / Carrier): Punchy compressed one-liner leaving its weakest assumption unspoken for audience auto-completion.
+E (Bound Expression, E = M_I × E_S): Explicit premise-expansion audit exposing hidden warrants to falsification.
+Non-Conflation: Feeling intuitively smooth in compressed form (E_S) does not mean the hidden bridge premise holds (M_I).
+PC-04-P02 | WARN — Strategic Ethos and Pathos Shift Judgment Thresholds Without Adding a Single Bit of Logos
+[SOURCE RECONSTRUCTION | Book I, Chapter 2 & Book II, Chapters 1–11 — Ethos, Pathos, and Logos] Aristotle breaks persuasion into three distinct levers: logos (actual reasoning and evidence), ethos (projected character—practical wisdom, virtue, and goodwill toward the audience), and pathos (putting the audience into a specific emotional state such as fear, anger, pity, or indignation). In Book II, he explicitly notes that people judge the exact same facts differently when they are angry or frightened than when they are calm and friendly.
+
+[BACKWARD] Emotional arousal (pathos) and speaker likability (ethos) act as threshold-shifters on human belief updating: fear lowers the bar for accepting extreme emergency measures, anger lowers the bar for blaming a target (PC-32-P02), and warm charisma lowers the bar for skipping due diligence (PC-19-P02)—all while the objective evidence (logos) stays 100% unchanged.
+
+[FORWARD] Apply an Affect-and-Persona Stripping Pass on any emotionally charged or highly charismatic argument: rewrite the raw factual claims and numbers in dry, boring bullet points (logos-only view) and check whether the decision still holds once the emotional heat and speaker charm are removed.
+
+[COUNTERPATH] Authentic empathy (pathos) and earned trustworthy character (ethos) are NOT fallacies—human decisions rightly care about human suffering, dignity, and whether an advisor has a proven history of honesty. The discipline is keeping ethos and pathos anchored to verified logos rather than letting them override evidence.
+
+[ALICE TEST] After a dramatic, fear-inducing video presentation about cyberattacks, an executive board prepares to sign an unvetted $400,000 security contract on the spot without checking independent penetration tests or comparing bids. How should Alice intervene? Flag pathos-driven threshold shifting; separate the real baseline threat from the fear-heightened urgency, strip the pitch down to dry logos (verified capabilities, independent audits, and peer pricing), and evaluate calmly.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: RHET / COG — Affective & Persona Threshold Shifting (Ethos/Pathos vs. Logos)
+Resolution: Separating evidential proof (logos) from speaker persona (ethos) and audience emotional state (pathos).
+M_I (Identity / Invariant): Objective evidential support and risk-return profile of the proposal.
+E_S (Structure / Carrier): Emotional arousal (fear/anger) or crafted goodwill shifting the audience's acceptance threshold.
+E (Bound Expression, E = M_I × E_S): Dry-bullet logos extraction restoring invariant evaluation standards across emotional states.
+Non-Conflation: Changing how an audience feels (E_S) does not change one bit of the underlying factual evidence (M_I).
+PC-04-P03 | WARN — Value-Relabeling (Paradiastole) Flips Praise and Blame Without Changing a Single Fact
+[SOURCE RECONSTRUCTION | Book I, Chapter 9 (1367a33–b7) — Praise, Blame & Neighboring Quality Substitution] Aristotle observes a staple rhetorical maneuver later known as paradiastole: because every virtue sits right next to a neighboring vice, an orator can flip an audience's moral verdict on the exact same conduct purely by swapping the descriptive label—calling a cautious person "cold and cowardly," a reckless person "bold and courageous," a stubborn person "steadfast," or a lavish spender "generous."
+
+[BACKWARD] Evaluative adjectives bundle two things into one word: a neutral behavioral observation (waited 48 hours before deploying) AND a pre-baked moral verdict (prudent vs. timid). Swapping the label silently smuggles in an opposite verdict without offering a single new fact (PC-31-P02 euphemism mirror).
+
+[FORWARD] Whenever an argument characterizes a person, choice, or policy using loaded virtue/vice adjectives ("reckless," "bold," "rigid," "principled," "disruptive," "chaotic"), run a Neutral-Behavior Substitution: replace the adjective with the exact observable action and measurable outcome, then evaluate whether the context justified it.
+
+[COUNTERPATH] Accurate evaluative language ("negligent," "courageous," "fraudulent") IS genuinely appropriate after the observable facts and context-matched standards have been established—the error is using a loaded label before proof to smuggle in the conclusion.
+
+[ALICE TEST] Two memos describe the exact same decision by an engineering lead to delay a release by 3 days to fix a race condition: Memo A calls the lead "obstructionist and overly timid," while Memo B calls the lead "disciplined and safety-minded." How should Alice audit both memos? Strip both loaded labels (paradiastole) and evaluate the bare operational facts: severity of the race condition, customer impact if shipped, and actual cost of the 3-day delay.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SEM / RHET — Evaluative Relabeling (Paradiastole) & Pre-Loaded Verdict Smuggling
+Resolution: Separating bare observable conduct from neighboring virtue/vice value adjectives.
+M_I (Identity / Invariant): The actual physical conduct, context, and measurable downstream consequences.
+E_S (Structure / Carrier): Loaded virtue or vice label ("timid" vs. "prudent") flipping moral polarity on identical facts.
+E (Bound Expression, E = M_I × E_S): Neutral-behavior translation stripping evaluative spin prior to factual judgment.
+Non-Conflation: Swapping an evaluative adjective (E_S) alters audience attitude, NOT the underlying facts or merit of the action (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 11 hits 33 of 50 works (99 candidate paths) and reveals something remarkable for our finite-basis hypothesis: almost every modern 20th-century persuasion and corporate-fraud trick we mapped in Batches 01–10 was already diagnosed cleanly by Plato and Aristotle ~2,375 years ago!
+
+PC-04-P03 (Aristotle's paradiastole value-relabeling) <-> PC-31-P02 (Arendt's Sprachregelung euphemism) <-> PC-43-P01 (Bandura's moral-disengagement labeling): Exact same semantic move across 350 BCE Athens and 20th-century bureaucracies—swapping surface labels (E_S) to flip moral perception without altering physical reality (M_I).
+PC-02-P01 (Aristotle's equivocation) <-> Luna US-06-P01 (Beauvoir's referent resolution) <-> JØ Math Module 05 (AMBIGUOUS SYNTAX — HALT): Referent conservation across steps is an ancient, cross-domain bedrock invariant.
+PC-04-P01 (Aristotle's hidden-premise enthymeme) <-> PC-49-P01 (Kahneman's WYSIATI) <-> PC-27-P01 (De Morgan's hidden Step 0 axiom): Leaving the fragile assumption unspoken lets audience pattern-completion carry a broken inference cleanly across the finish line.
+PC-01-P01 (Plato's cookery-vs.-medicine flattery) <-> PC-03-P03 (Schopenhauer winning the room) <-> PC-19-P02 (Theranos charisma/prestige): Optimizing audience belief (pistis) vs. optimizing objective reality (episteme) is the oldest split in human reasoning.
+
+End of PC-Batch-11 (Candidate v0.1)
+Running Total (The Poison Cabinet): 33 of 50 works piloted | 99 candidate paths (85 WARN / 14 KEEP).
+Next Suggested Batch: PC-Batch-12 — Wing A Final Trio (PC-08 Lewis The Screwtape Letters, PC-09 Plato Euthydemus, PC-10 Melville The Confidence-Man) — completes 10/10 works in Wing A.
