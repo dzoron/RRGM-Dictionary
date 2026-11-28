@@ -790,3 +790,203 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0026 | mad
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Mainly North American) angry; (mainly British) mentally ill, or extremely foolish; also wildly enthusiastic.
+
+**Example:** She's mad at me; a mad idea; mad about football.
+
+**RRGM bridge:** Mad names a mind out of its usual bounds: in anger, folly or passion.
+
+**Invariant MI [INV]:** Angry, irrational, or intensely enthusiastic.
+
+**Active domains:** [AFF], [PEJ]
+
+**Domain entries:**
+
+- [AFF] Anger. Provisional domain.
+- [PEJ] Used to dismiss people as irrational, or as a slur on people with mental illness; the mechanism discredits the person instead of answering them.
+
+**Count condition:** Anger, apparent irrationality, or strong enthusiasm.
+
+**Specific transfer boundary:** Calling someone mad answers nothing they said; and mental illness is not a fault.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0027 | magazine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A regular publication with articles and pictures; also a store for ammunition, or the part of a gun holding cartridges.
+
+**Example:** A fashion magazine.
+
+**RRGM bridge:** A magazine is a storehouse: of articles, or of ammunition.
+
+**Invariant MI [INV]:** A periodical publication, or an ammunition store.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Periodical journalism.
+
+**Count condition:** A periodical or an ammunition store or holder.
+
+**Specific transfer boundary:** Magazine articles range from reporting to advertising; check which.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0028 | medicine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The science of preventing and treating disease; also a substance used to treat illness.
+
+**Example:** She studied medicine; take your medicine.
+
+**RRGM bridge:** Medicine is care for the body, practised and tested.
+
+**Invariant MI [INV]:** The practice of healing, or a remedy.
+
+**Active domains:** [BIO], [FOR], [MYT]
+
+**Domain entries:**
+
+- [BIO] Diagnosis, treatment, pharmacology.
+- [FOR] Evidence-based medicine relies on trials.
+- [MYT] Traditional healing systems hold their own claims, held in their own domain.
+
+**Count condition:** The healing profession, or a drug.
+
+**Specific transfer boundary:** A traditional remedy can work while its explanation is wrong; test the remedy separately.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0029 | mail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Letters and parcels sent by post; also email; as a verb, to send.
+
+**Example:** Check the mail; I'll mail it tomorrow.
+
+**RRGM bridge:** Mail carries messages between places.
+
+**Invariant MI [INV]:** Postal or electronic messages, or to send.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Email.
+
+**Count condition:** Postal or electronic correspondence.
+
+**Specific transfer boundary:** Delivered is not read.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0030 | massive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Large and heavy; also exceptionally great.
+
+**Example:** A massive rock; a massive success.
+
+**RRGM bridge:** Massive marks great mass or scale.
+
+**Invariant MI [INV]:** Of great mass or size.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Having mass.
+
+**Count condition:** Something very large or heavy.
+
+**Specific transfer boundary:** "Massive" without numbers can exaggerate.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0031 | mix
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To combine substances or things; also to socialise; as a noun, a combination.
+
+**Example:** Mix the flour and water; a mix of people.
+
+**RRGM bridge:** To mix is to bring different things into one blend.
+
+**Invariant MI [INV]:** To combine, or a combination.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Mixtures versus compounds.
+- [REL] Mixing socially across groups.
+
+**Count condition:** An act of combining, or a blend.
+
+**Specific transfer boundary:** A mix keeps its parts; it does not erase them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0032 | museum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building where objects of historical, scientific or artistic interest are kept and displayed.
+
+**Example:** The natural history museum.
+
+**RRGM bridge:** A museum keeps the past on display for the present.
+
+**Invariant MI [INV]:** An institution preserving and exhibiting objects.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Museums shape how history is told; some hold objects taken without consent.
+
+**Count condition:** An institution displaying collections.
+
+**Specific transfer boundary:** A museum shows what it collected and chose to display; how objects were acquired matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -526,3 +526,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0019 | hundred
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The number 100.
+
+**Example:** A hundred people.
+
+**RRGM bridge:** A hundred is a round count and a unit of scale.
+
+**Invariant MI [INV]:** Ten times ten.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] 10^2; percent means "per hundred".
+
+**Count condition:** A count of one hundred.
+
+**Specific transfer boundary:** "A hundred percent sure" claims more certainty than most evidence gives.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

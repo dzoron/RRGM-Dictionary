@@ -495,3 +495,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0018 | democratic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to democracy, government by the people; also supporting equality; also (capitalised) relating to a political party of that name.
+
+**Example:** Democratic elections.
+
+**RRGM bridge:** Democratic marks power that flows from the governed.
+
+**Invariant MI [INV]:** Of rule by the people or equal participation.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Democratic institutions: elections, free press, rule of law.
+
+**Count condition:** A system or practice of popular rule.
+
+**Specific transfer boundary:** Holding elections is not enough to be democratic; rights and checks matter too. Party names are names, not descriptions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

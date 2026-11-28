@@ -2545,3 +2545,266 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0089 | surprise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An unexpected event or piece of news; also the feeling caused by something unexpected; as a verb, to cause this feeling.
+
+**Example:** The party was a surprise; to my surprise, she agreed.
+
+**RRGM bridge:** Surprise is the gap between what was anticipated and what arrived, registered as it lands.
+
+**Invariant MI [INV]:** The registering of an outcome that departs from expectation.
+
+**Active domains:** [AFF], [COG], [FOR], [REL]
+
+**Domain entries:**
+
+- [AFF] A brief state on meeting the unexpected, which can turn to delight or alarm. The physiological layer (startle, widened eyes, a shift of attention) is kept apart from the felt layer. Parity line: whether a given system feels surprise is [UNK] under the Symmetry Rule. Provisional domain.
+- [COG] In predictive accounts of mind, surprise tracks prediction error: the larger the miss, the stronger the signal to update.
+- [FOR] In information theory, surprisal is the information carried by an outcome, higher for less probable outcomes.
+- [REL] Surprises given as gifts depend on trust; surprises used as tactics exploit its absence.
+
+**Count condition:** An outcome that departs from what was expected.
+
+**Specific transfer boundary:** Surprise measures the gap from expectation, not the importance of the event. A system can register a miss without that settling whether it feels anything.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0090 | somewhere
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In or to some place.
+
+**Example:** I left my keys somewhere.
+
+**RRGM bridge:** Somewhere names a place that exists but is not identified.
+
+**Invariant MI [INV]:** An unspecified location.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Indefinite place adverb.
+
+**Count condition:** A place not identified.
+
+**Specific transfer boundary:** "Somewhere" can hide that the speaker does not know.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0091 | strategy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A plan of action designed to achieve a long-term or overall aim.
+
+**Example:** A business strategy.
+
+**RRGM bridge:** Strategy is a plan held above single moves.
+
+**Invariant MI [INV]:** An overall plan toward a goal.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Business and military strategy.
+- [FOR] In game theory, a complete plan of moves.
+
+**Count condition:** A plan directed at a long-term aim.
+
+**Specific transfer boundary:** A strategy that cannot adapt to new conditions is a script.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0092 | shoot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To fire a gun or arrow; also to film or photograph; also to move suddenly; as a noun, a new growth of a plant.
+
+**Example:** Don't shoot; we shoot the scene tomorrow; green shoots.
+
+**RRGM bridge:** To shoot is to send something out fast, or for a plant to send out new growth.
+
+**Invariant MI [INV]:** To fire, to film, to dart, or a young plant growth.
+
+**Active domains:** [BIO], [LIN]
+
+**Domain entries:**
+
+- [BIO] Shoots are new plant stems.
+- [LIN] Filming and photography.
+
+**Count condition:** Firing, filming, sudden movement, or new growth.
+
+**Specific transfer boundary:** "Don't shoot the messenger": the one who brings news is not its cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0093 | sport
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An activity involving physical exertion and skill in which people compete; also a good-natured person.
+
+**Example:** Her favourite sport is tennis; be a good sport.
+
+**RRGM bridge:** A sport is a game given rules so skill can be compared.
+
+**Invariant MI [INV]:** A competitive physical game, or a gracious person.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sportsmanship: fair play and graceful loss.
+
+**Count condition:** A competitive physical activity.
+
+**Specific transfer boundary:** Being a good sport about a loss is not accepting unfair rules.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0094 | stress
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Pressure or tension; also mental or emotional strain; also emphasis.
+
+**Example:** Work stress; stress the first syllable.
+
+**RRGM bridge:** Stress is load on a system, whether a beam, a body or a mind.
+
+**Invariant MI [INV]:** Force under load, mental strain, or emphasis.
+
+**Active domains:** [PHY], [BIO], [AFF], [LIN]
+
+**Domain entries:**
+
+- [PHY] Force per unit area within a material.
+- [BIO] Stress hormones such as cortisol.
+- [AFF] The felt strain of demands exceeding resources. Provisional domain.
+- [LIN] Stress in pronunciation.
+
+**Count condition:** Load in a material, strain on a person, or emphasis.
+
+**Specific transfer boundary:** Some stress helps performance; chronic stress harms. A system "under stress" may behave differently from usual.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0095 | session
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A period devoted to an activity; also a meeting of a court or legislature; also a period of use of a computer system.
+
+**Example:** A training session; parliament is in session.
+
+**RRGM bridge:** A session is a bounded period of an activity.
+
+**Invariant MI [INV]:** A defined period of activity or meeting.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] A login session; state may be kept or lost when it ends.
+- [REL] A therapy or practice session.
+
+**Count condition:** A bounded period of activity.
+
+**Specific transfer boundary:** For a system without memory between sessions, continuity has to be carried by a record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0096 | sky
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The region of the atmosphere and outer space seen from the earth.
+
+**Example:** A clear blue sky.
+
+**RRGM bridge:** The sky is the open space above that light passes through.
+
+**Invariant MI [INV]:** The apparent dome above the earth.
+
+**Active domains:** [PHY], [MYT]
+
+**Domain entries:**
+
+- [PHY] Blue from Rayleigh scattering.
+- [MYT] Sky gods and heavens in many traditions.
+
+**Count condition:** The visible expanse above.
+
+**Specific transfer boundary:** "The sky's the limit" ignores real limits.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0097 | steel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A hard, strong alloy of iron with carbon; as a verb, to prepare oneself for something difficult.
+
+**Example:** A steel bridge; she steeled herself.
+
+**RRGM bridge:** Steel is iron made stronger, and a word for resolve.
+
+**Invariant MI [INV]:** An iron-carbon alloy, or to brace oneself.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Strength and ductility.
+- [ECO] The steel industry.
+
+**Count condition:** The alloy, or an act of bracing.
+
+**Specific transfer boundary:** Steeling oneself is not the same as not feeling.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

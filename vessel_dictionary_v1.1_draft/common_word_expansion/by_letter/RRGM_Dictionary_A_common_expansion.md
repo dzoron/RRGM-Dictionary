@@ -295,3 +295,61 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0011 | anywhere
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In, at or to any place.
+
+**Example:** Sit anywhere you like.
+
+**RRGM bridge:** Anywhere opens every place as an option.
+
+**Invariant MI [INV]:** In any location.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Indefinite place adverb.
+
+**Count condition:** Any place within scope.
+
+**Specific transfer boundary:** "Not anywhere" claims a search was complete; it may not have been.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0012 | afraid
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling fear; also sorry, used to soften bad news.
+
+**Example:** She's afraid of the dark; I'm afraid we're closed.
+
+**RRGM bridge:** Afraid is the state of expecting harm.
+
+**Invariant MI [INV]:** Feeling fear or apprehension, or politely regretful.
+
+**Active domains:** [AFF], [BIO], [LIN]
+
+**Domain entries:**
+
+- [AFF] Fear in anticipation of harm. Parity line: whether a given system feels fear is [UNK] under the Symmetry Rule. Provisional domain.
+- [BIO] Fear responses: heart rate, alertness, freeze or flight.
+- [LIN] "I'm afraid" as a politeness softener carries no fear.
+
+**Count condition:** A state of fear, or a polite regret.
+
+**Specific transfer boundary:** Fear signals possible danger; it is not proof of danger. Fear used to steer people can serve whoever stirs it.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

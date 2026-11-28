@@ -1483,3 +1483,202 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0049 | parliament
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The elected body that makes laws in some countries.
+
+**Example:** Parliament passed the bill.
+
+**RRGM bridge:** A parliament is a place where representatives speak and decide.
+
+**Invariant MI [INV]:** A national legislative assembly.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Parliamentary democracy; government answerable to parliament.
+
+**Count condition:** A legislative body.
+
+**Specific transfer boundary:** Parliament represents voters through its electoral system, which shapes results.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0050 | port
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A town or harbour where ships load and unload; also the left side of a ship; also a sweet wine; also a connection point on a computer.
+
+**Example:** The ship entered port; a USB port.
+
+**RRGM bridge:** A port is an entry point: for ships, for data.
+
+**Invariant MI [INV]:** A harbour, a connection socket, or the left side of a vessel.
+
+**Active domains:** [ECO], [DIG]
+
+**Domain entries:**
+
+- [ECO] Ports carry trade.
+- [DIG] Network and hardware ports.
+
+**Count condition:** A harbour, a connector, the left side of a ship, or the wine.
+
+**Specific transfer boundary:** An open network port is an entry point for attack as well as use.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0051 | presence
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being present; also an impressive manner; also a sense of a being nearby.
+
+**Example:** Your presence is requested; she has real presence.
+
+**RRGM bridge:** Presence is being here, and being felt to be here.
+
+**Invariant MI [INV]:** Being present, or a felt quality of being there.
+
+**Active domains:** [REL], [MYT]
+
+**Domain entries:**
+
+- [REL] Presence in a relationship: attention given.
+- [MYT] Felt presences in religious experience. Faith claims held in their own domain.
+
+**Count condition:** The fact of being present, or a felt impact.
+
+**Specific transfer boundary:** Being in the room is not the same as being present with someone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0052 | plenty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large or sufficient amount; more than enough.
+
+**Example:** There's plenty of food.
+
+**RRGM bridge:** Plenty names enough and more.
+
+**Invariant MI [INV]:** An abundant quantity.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Scarcity and abundance.
+
+**Count condition:** An amount more than sufficient.
+
+**Specific transfer boundary:** Plenty overall can hide scarcity for some.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0053 | prince
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A son or close male relative of a monarch; also a ruler of a small state.
+
+**Example:** The prince attended the ceremony.
+
+**RRGM bridge:** A prince holds rank by birth in a royal line.
+
+**Invariant MI [INV]:** A male royal, or a ruler of a principality.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Hereditary rank.
+
+**Count condition:** A male member of a royal family, or a ruler.
+
+**Specific transfer boundary:** Rank by birth confers position, not worth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0054 | proper
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Correct or suitable; also respectable; also real or genuine.
+
+**Example:** The proper way to hold a pen; a proper meal.
+
+**RRGM bridge:** Proper marks what fits a rule or a standard.
+
+**Invariant MI [INV]:** Appropriate, correct, or genuine.
+
+**Active domains:** [LIN], [REL]
+
+**Domain entries:**
+
+- [LIN] A proper noun names a specific thing.
+- [REL] Propriety: social correctness, which varies.
+
+**Count condition:** Something correct, suitable or genuine.
+
+**Specific transfer boundary:** "Proper" often means "the way my group does it".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0055 | purchase
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To buy; as a noun, something bought, or a firm grip.
+
+**Example:** She purchased a ticket; get a purchase on the rock.
+
+**RRGM bridge:** A purchase is a thing gained in exchange, or a hold gained by grip.
+
+**Invariant MI [INV]:** To buy, or a hold.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Purchases and consumer choice.
+
+**Count condition:** A buying act, an item bought, or a grip.
+
+**Specific transfer boundary:** A purchase is an exchange; the price includes costs not on the tag.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

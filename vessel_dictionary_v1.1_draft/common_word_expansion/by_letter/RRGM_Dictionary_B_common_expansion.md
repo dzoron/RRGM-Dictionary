@@ -500,3 +500,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0016 | beer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An alcoholic drink made from fermented grain, usually flavoured with hops.
+
+**Example:** He ordered a beer.
+
+**RRGM bridge:** Beer is grain turned by yeast into one of the oldest drinks.
+
+**Invariant MI [INV]:** A fermented alcoholic drink brewed from cereal grain.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Fermentation by yeast; alcohol's effects on the body.
+- [REL] Beer shared in social rituals.
+
+**Count condition:** The drink, or a serving of it.
+
+**Specific transfer boundary:** Alcohol harms as well as pleases; social acceptance is not safety.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

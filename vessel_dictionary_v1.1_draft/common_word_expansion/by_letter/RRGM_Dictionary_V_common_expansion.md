@@ -90,3 +90,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0004 | victory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of winning a battle, game or struggle.
+
+**Example:** A narrow victory.
+
+**RRGM bridge:** Victory is the outcome a contest ranks as winning.
+
+**Invariant MI [INV]:** Success in a contest.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Victors often write the record.
+
+**Count condition:** A win in a contest.
+
+**Specific transfer boundary:** Victory shows who prevailed, not who was right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0005 | vice
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Immoral or wicked behaviour; also a bad habit; also a tool that holds things firmly; as a prefix, deputy (vice-president).
+
+**Example:** Greed is a vice; tighten the vice; the vice-chair.
+
+**RRGM bridge:** Vice names a habit of wrongdoing, a gripping tool, or a second-in-command.
+
+**Invariant MI [INV]:** Wrongdoing or a fault, a clamping tool, or deputy.
+
+**Active domains:** [REL], [PEJ]
+
+**Domain entries:**
+
+- [REL] Vice laws target gambling, drink and sex work, and vary widely.
+- [PEJ] Labelling people by their vices reduces them to one fault.
+
+**Count condition:** A moral fault, a tool, or a deputy role.
+
+**Specific transfer boundary:** What counts as vice changes across cultures and eras.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

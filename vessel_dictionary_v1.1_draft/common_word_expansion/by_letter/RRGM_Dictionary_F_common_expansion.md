@@ -757,3 +757,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0027 | forever
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** For all future time; also for a very long time.
+
+**Example:** I'll remember this forever; the queue took forever.
+
+**RRGM bridge:** Forever stretches a state without end, often as a promise or a complaint.
+
+**Invariant MI [INV]:** For all time, or a very long time.
+
+**Active domains:** [LIN], [DIG]
+
+**Domain entries:**
+
+- [LIN] Hyperbole in everyday use.
+- [DIG] Online, posts can last far longer than intended: the internet's "forever".
+
+**Count condition:** An unlimited or very long duration.
+
+**Specific transfer boundary:** Promises of forever are intentions, not guarantees.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0028 | festival
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A day or period of celebration, often religious; also an organised series of performances or events.
+
+**Example:** A music festival; the harvest festival.
+
+**RRGM bridge:** A festival marks time with shared celebration.
+
+**Invariant MI [INV]:** A period of celebration or organised events.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Festivals mark seasons, faiths and communities.
+
+**Count condition:** A celebration or event series.
+
+**Specific transfer boundary:** Festivals of one group may be invisible to others in the same place.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0029 | flat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Level and smooth, without bumps; also (British) an apartment; also (of a tyre) without air; also (of a drink) without fizz; also dull.
+
+**Example:** A flat road; a flat in London; a flat tyre.
+
+**RRGM bridge:** Flat names the absence of rise: in land, in tone, in fizz.
+
+**Invariant MI [INV]:** Level, deflated, or an apartment.
+
+**Active domains:** [PHY], [LIN], [AFF]
+
+**Domain entries:**
+
+- [PHY] A plane surface.
+- [LIN] "Flat" refusal: plain and final.
+- [AFF] Flat mood or affect: reduced emotional expression. Provisional domain.
+
+**Count condition:** A level surface, an apartment, or something deflated or dull.
+
+**Specific transfer boundary:** Flat affect in expression is not proof of no feeling inside.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0030 | fantastic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely good; also imaginative or fanciful, far from reality.
+
+**Example:** A fantastic meal; fantastic creatures.
+
+**RRGM bridge:** Fantastic began as "from fantasy" and became strong praise.
+
+**Invariant MI [INV]:** Excellent, or imaginary.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] The fantastic in stories: the invented and the impossible.
+
+**Count condition:** Something excellent or imagined.
+
+**Specific transfer boundary:** A "fantastic" claim may be too good to be true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0031 | forest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large area covered chiefly with trees and undergrowth.
+
+**Example:** The forest stretched to the hills.
+
+**RRGM bridge:** A forest is a living system of trees and everything they shelter.
+
+**Invariant MI [INV]:** A large area dominated by trees.
+
+**Active domains:** [BIO], [ECO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Forest ecosystems; carbon storage.
+- [ECO] Logging, conservation and land use.
+- [MYT] The forest as a place of danger and transformation in folk tales.
+
+**Count condition:** A large tree-covered area.
+
+**Specific transfer boundary:** A tree plantation is not a forest ecosystem; counting trees is not counting a forest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

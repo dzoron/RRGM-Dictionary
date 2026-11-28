@@ -382,3 +382,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0014 | iron
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A strong hard metal used to make steel; also a device for smoothing clothes; as an adjective, very firm.
+
+**Example:** An iron gate; iron your shirt; an iron will.
+
+**RRGM bridge:** Iron is the metal that made tools and empires, and a word for unbending strength.
+
+**Invariant MI [INV]:** The metal Fe, or a pressing device, or firmness.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Element 26; magnetic.
+- [BIO] Iron carries oxygen in blood haemoglobin.
+
+**Count condition:** The metal, a clothes iron, or firmness.
+
+**Specific transfer boundary:** "Iron-clad" guarantees often have gaps.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0015 | initial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Existing or happening at the beginning; as a noun, the first letter of a name.
+
+**Example:** The initial results look good; sign your initials.
+
+**RRGM bridge:** Initial marks the first stage, before revision.
+
+**Invariant MI [INV]:** First, or a first letter.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Initial results are often revised.
+
+**Count condition:** A first stage, or a name's first letter.
+
+**Specific transfer boundary:** Initial findings are not final; follow-ups may overturn them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0016 | industrial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to industry, especially manufacturing.
+
+**Example:** An industrial estate; the Industrial Revolution.
+
+**RRGM bridge:** Industrial marks production at scale.
+
+**Invariant MI [INV]:** Of industry.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Industrialisation transformed labour and cities.
+- [BIO] Industrial pollution.
+
+**Count condition:** Something relating to manufacturing industry.
+
+**Specific transfer boundary:** Industrial growth brought wealth and costs that fell on different people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

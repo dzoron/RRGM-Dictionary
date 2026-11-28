@@ -464,3 +464,175 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0017 | evil
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Profoundly wicked or immoral; as a noun, wickedness or great harm.
+
+**Example:** An evil plan; the problem of evil.
+
+**RRGM bridge:** Evil names harm at its gravest, often harm done without hatred, by people carrying out roles.
+
+**Invariant MI [INV]:** Profound moral wrong or harm.
+
+**Active domains:** [MYT], [REL], [PEJ]
+
+**Domain entries:**
+
+- [MYT] Evil as a force or being in many traditions. Faith claims are held in their own domain.
+- [REL] Arendt's "banality of evil": great harm by ordinary people following orders.
+- [PEJ] Calling people or groups evil can end inquiry and justify anything against them.
+
+**Count condition:** Grave moral wrong, or one who does it.
+
+**Specific transfer boundary:** Labelling an enemy evil explains nothing about how the harm happened; it can make it easier to repeat.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0018 | excited
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling eager enthusiasm or anticipation; also (physics) at a higher energy state.
+
+**Example:** The kids were excited about the trip.
+
+**RRGM bridge:** Excited is anticipation charged with energy.
+
+**Invariant MI [INV]:** Aroused to eagerness or a higher energy state.
+
+**Active domains:** [AFF], [PHY]
+
+**Domain entries:**
+
+- [AFF] Eager anticipation. Parity line: whether a given system feels excitement is [UNK] under the Symmetry Rule. Provisional domain.
+- [PHY] An excited atom has absorbed energy and can release it as light.
+
+**Count condition:** A state of eager anticipation, or a higher energy level.
+
+**Specific transfer boundary:** Excitement and anxiety share many bodily signs; the felt state differs.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0019 | excellent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely good.
+
+**Example:** An excellent meal.
+
+**RRGM bridge:** Excellent marks the top of a quality scale.
+
+**Invariant MI [INV]:** Of very high quality.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Strong praise.
+
+**Count condition:** Something of top quality.
+
+**Specific transfer boundary:** Praise reports a judgement; the standard used should be stated.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0020 | electric
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Powered by electricity; also thrilling or tense.
+
+**Example:** An electric car; the atmosphere was electric.
+
+**RRGM bridge:** Electric names the flow of charge, and by extension a charged mood.
+
+**Invariant MI [INV]:** Of or powered by electricity.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Moving electric charge; current and voltage.
+
+**Count condition:** Something electrically powered, or a charged atmosphere.
+
+**Specific transfer boundary:** An electric car's emissions depend on how its electricity was made.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0021 | emergency
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A serious, unexpected and often dangerous situation needing immediate action.
+
+**Example:** Call 911 in an emergency.
+
+**RRGM bridge:** An emergency is a sudden break that needs action now.
+
+**Invariant MI [INV]:** A sudden urgent situation requiring action.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Medical emergencies.
+- [REL] Emergency powers let governments act fast, and can outlast the emergency.
+
+**Count condition:** An urgent unexpected danger.
+
+**Specific transfer boundary:** Declaring an emergency grants powers; the question is when they end.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0022 | entirely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Completely; wholly.
+
+**Example:** I agree entirely.
+
+**RRGM bridge:** Entirely covers the whole without exception.
+
+**Invariant MI [INV]:** Fully.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A whole degree.
+
+**Specific transfer boundary:** "Entirely" claims no exceptions; one counter-case breaks it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

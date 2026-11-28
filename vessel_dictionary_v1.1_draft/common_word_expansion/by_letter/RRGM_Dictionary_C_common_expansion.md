@@ -1565,3 +1565,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0053 | citizen
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A legally recognised member of a country, with rights and duties; also a resident of a town.
+
+**Example:** She became a Canadian citizen.
+
+**RRGM bridge:** A citizen is a member of a polity with standing to claim its rights.
+
+**Invariant MI [INV]:** A person with legal membership in a state.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Citizenship grants rights, such as voting, that non-citizens may lack.
+
+**Count condition:** A legal member of a state or a town's resident.
+
+**Specific transfer boundary:** Rights that depend on citizenship leave out residents who lack it; "human rights" apply beyond citizenship.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0054 | classic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Judged over time to be of the highest quality; also typical; as a noun, a work of lasting value.
+
+**Example:** A classic novel; a classic mistake.
+
+**RRGM bridge:** A classic has kept its standing over time, or is the textbook case.
+
+**Invariant MI [INV]:** Of lasting excellence, or typical.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] What becomes classic depends on who preserved and taught it.
+
+**Count condition:** A work of lasting value, or a typical example.
+
+**Specific transfer boundary:** The canon of classics reflects who was allowed to write and who chose what to keep.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0055 | clothes
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Things worn to cover the body.
+
+**Example:** She packed her clothes.
+
+**RRGM bridge:** Clothes cover the body and present it.
+
+**Invariant MI [INV]:** Garments worn on the body.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Clothing signals role, culture and identity.
+- [ECO] The garment industry and its labour conditions.
+
+**Count condition:** Garments.
+
+**Specific transfer boundary:** Clothes are not consent and not character.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0056 | cheap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Low in price; also of poor quality; also (of a person) unwilling to spend money; also unfair or mean.
+
+**Example:** Cheap tickets; a cheap shot.
+
+**RRGM bridge:** Cheap names low cost, and by extension low value or low conduct.
+
+**Invariant MI [INV]:** Inexpensive, shoddy, stingy, or unfair.
+
+**Active domains:** [ECO], [PEJ]
+
+**Domain entries:**
+
+- [ECO] Low prices can hide costs paid elsewhere, by workers or the environment.
+- [PEJ] Calling a person cheap shames them for spending little; "a cheap shot" names an unfair attack.
+
+**Count condition:** A low price, low quality, stinginess, or an unfair move.
+
+**Specific transfer boundary:** Cheap to buy is not cheap to make; someone else may pay the difference.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0057 | crew
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The people who work on a ship, aircraft or other vehicle; also a group working together.
+
+**Example:** The crew prepared for landing.
+
+**RRGM bridge:** A crew is a team that runs a vessel together.
+
+**Invariant MI [INV]:** A group operating a vehicle or working as a team.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Crews rely on trust and clear roles.
+
+**Count condition:** A working team, especially on a vehicle.
+
+**Specific transfer boundary:** The captain is credited; the crew does much of the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -121,3 +121,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0005 | governor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The elected head of a state or province; also an official who governs a colony or institution; also a device that regulates a machine's speed.
+
+**Example:** The governor signed the law; a steam engine governor.
+
+**RRGM bridge:** A governor holds a system within limits, a state's or an engine's.
+
+**Invariant MI [INV]:** One who governs, or a regulating device.
+
+**Active domains:** [REL], [PHY]
+
+**Domain entries:**
+
+- [REL] Governors hold executive authority at sub-national level.
+- [PHY] Mechanical governors are early feedback controllers.
+
+**Count condition:** A head of a region or institution, or a speed regulator.
+
+**Specific transfer boundary:** The engine governor is where "cybernetics" got its root word.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

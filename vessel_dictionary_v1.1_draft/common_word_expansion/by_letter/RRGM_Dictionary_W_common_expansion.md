@@ -463,3 +463,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0017 | wine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An alcoholic drink made from fermented grape juice or other fruit.
+
+**Example:** A glass of red wine.
+
+**RRGM bridge:** Wine is fruit turned by yeast into a drink with long ritual history.
+
+**Invariant MI [INV]:** A fermented fruit beverage.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Fermentation; alcohol's effects.
+- [MYT] Wine in ritual and myth (Dionysus, communion). Faith claims held in their own domain.
+
+**Count condition:** A fermented fruit drink.
+
+**Specific transfer boundary:** Price and taste in wine are less linked than labels suggest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

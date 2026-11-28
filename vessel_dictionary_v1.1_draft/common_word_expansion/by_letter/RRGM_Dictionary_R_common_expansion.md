@@ -351,3 +351,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0013 | religion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Belief in and worship of a god or gods, or a system of faith and practice.
+
+**Example:** World religions.
+
+**RRGM bridge:** A religion binds belief, practice and community.
+
+**Invariant MI [INV]:** A system of faith, worship and practice.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Doctrines, rituals and sacred texts. Faith claims are held in their own domain.
+- [REL] Religious communities, freedoms and conflicts.
+
+**Count condition:** A faith system and its practice.
+
+**Specific transfer boundary:** Religions are internally diverse; one member does not speak for all.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0014 | regional
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a region.
+
+**Example:** A regional airport.
+
+**RRGM bridge:** Regional marks the scale between local and national.
+
+**Invariant MI [INV]:** Of a region.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Regional economies and disparities.
+
+**Count condition:** Something belonging to a region.
+
+**Specific transfer boundary:** Regional averages hide differences within the region.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -835,3 +835,175 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0030 | technical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a particular subject, craft or technique; also involving specialised knowledge.
+
+**Example:** Technical skills; a technical error.
+
+**RRGM bridge:** Technical names the detailed workings of a field.
+
+**Invariant MI [INV]:** Of technique or specialised knowledge.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Technical support and specifications.
+
+**Count condition:** Something involving specialist knowledge or technique.
+
+**Specific transfer boundary:** "Technically true" can be misleading.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0031 | treat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To behave toward someone in a certain way; to give medical care; as a noun, something pleasant given as a reward.
+
+**Example:** Treat others kindly; the doctor treated her; a birthday treat.
+
+**RRGM bridge:** To treat is to act toward someone, well or badly, and to care for an ailment.
+
+**Invariant MI [INV]:** To deal with in a certain way, to give care, or a special pleasure.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] How one treats others: with respect or not.
+- [BIO] Medical treatment.
+
+**Count condition:** Conduct toward someone, medical care, or a gift.
+
+**Specific transfer boundary:** Treating people the same is not always treating them fairly; needs differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0032 | taste
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The sense that perceives flavour; also the flavour; also a preference; also good judgement in style.
+
+**Example:** A bitter taste; she has good taste.
+
+**RRGM bridge:** Taste is sensing flavour, and judging what is fine.
+
+**Invariant MI [INV]:** The sense of flavour, or aesthetic judgement.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Taste receptors: sweet, salty, sour, bitter, umami.
+- [REL] Taste as social marker.
+
+**Count condition:** Flavour perception, a flavour, a preference, or judgement.
+
+**Specific transfer boundary:** Good taste is often the taste of a particular group.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0033 | tea
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A drink made by soaking dried leaves of the tea plant in hot water; also a light afternoon meal.
+
+**Example:** A cup of tea.
+
+**RRGM bridge:** Tea is a leaf steeped into a daily ritual.
+
+**Invariant MI [INV]:** An infusion of tea leaves, or a light meal.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] A major global crop with a colonial history.
+- [REL] Tea ceremonies and rituals.
+
+**Count condition:** The drink, the leaves, or a meal.
+
+**Specific transfer boundary:** "Spill the tea" means share gossip, which still needs checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0034 | terrible
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very bad or serious; also causing fear.
+
+**Example:** A terrible accident.
+
+**RRGM bridge:** Terrible marks something very bad, once something that caused terror.
+
+**Invariant MI [INV]:** Extremely bad, or dreadful.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Dread or great distress. Provisional domain.
+
+**Count condition:** Something very bad.
+
+**Specific transfer boundary:** Strong words describe a reaction; the facts still need stating.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0035 | tired
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In need of rest or sleep; also bored with something; also overused.
+
+**Example:** I'm tired after work; a tired joke.
+
+**RRGM bridge:** Tired is energy run down.
+
+**Invariant MI [INV]:** Fatigued, or weary of, or stale.
+
+**Active domains:** [BIO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Fatigue and sleep need.
+- [AFF] Weariness. Provisional domain.
+
+**Count condition:** A state of fatigue, boredom or staleness.
+
+**Specific transfer boundary:** Tiredness is a signal, not a weakness.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

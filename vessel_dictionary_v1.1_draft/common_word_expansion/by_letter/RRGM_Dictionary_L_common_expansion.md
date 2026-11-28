@@ -292,3 +292,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0011 | lovely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very beautiful or attractive; also very pleasant.
+
+**Example:** A lovely garden; lovely to see you.
+
+**RRGM bridge:** Lovely names warm approval, of looks or of experience.
+
+**Invariant MI [INV]:** Pleasing or delightful.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Warm pleasure. Provisional domain.
+
+**Count condition:** Something delightful.
+
+**Specific transfer boundary:** Polite "lovely" can be a formula, not a judgement.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
