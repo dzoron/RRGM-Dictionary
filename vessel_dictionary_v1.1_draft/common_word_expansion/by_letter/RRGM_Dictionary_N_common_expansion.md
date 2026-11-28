@@ -490,3 +490,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0018 | nowhere
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not in or to any place.
+
+**Example:** The keys were nowhere; a road to nowhere.
+
+**RRGM bridge:** Nowhere is no place at all.
+
+**Invariant MI [INV]:** No place.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Out of nowhere" means suddenly; "getting nowhere" means no progress.
+
+**Count condition:** No place.
+
+**Specific transfer boundary:** Things that seem to come "out of nowhere" usually have causes no one tracked.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0019 | nurse
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person trained to care for the sick or injured; as a verb, to care for, to breastfeed, or to hold a feeling for a long time.
+
+**Example:** The nurse took my blood pressure; nursing a grudge.
+
+**RRGM bridge:** A nurse tends; to nurse is to tend.
+
+**Invariant MI [INV]:** A trained caregiver, or to tend.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Clinical care.
+- [REL] Nursing is skilled labor often undervalued because it is care.
+
+**Count condition:** A caregiver, or tending.
+
+**Specific transfer boundary:** Nursing a grudge keeps a hurt alive by tending it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

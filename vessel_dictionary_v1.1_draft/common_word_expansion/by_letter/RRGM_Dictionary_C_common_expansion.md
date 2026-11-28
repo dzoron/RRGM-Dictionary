@@ -3619,3 +3619,345 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0125 | congratulations
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Words expressing pleasure at someone's success or good fortune.
+
+**Example:** Congratulations on the new job.
+
+**RRGM bridge:** Congratulations share in someone's good news.
+
+**Invariant MI [INV]:** An expression of joy at another's success.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] A social ritual of shared joy; sometimes said through gritted teeth.
+
+**Count condition:** Praise for another's success.
+
+**Specific transfer boundary:** Congratulations can be sincere or polite; the words are the same.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0126 | convinced
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Completely certain about something.
+
+**Example:** I'm convinced she's right.
+
+**RRGM bridge:** Convinced means persuaded to certainty.
+
+**Invariant MI [INV]:** Certain, persuaded.
+
+**Active domains:** [COG], [FOR]
+
+**Domain entries:**
+
+- [COG] Certainty is a feeling and does not prove truth.
+- [FOR] Being convinced is not evidence; the reasons are.
+
+**Count condition:** Fully persuaded.
+
+**Specific transfer boundary:** The more convinced you are, the more carefully you should check what would change your mind.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0127 | crap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Vulgar slang for excrement; also nonsense, or something of very poor quality.
+
+**Example:** That's a load of crap; a crap movie.
+
+**RRGM bridge:** Crap is a crude word for waste, or for worthless things or talk.
+
+**Invariant MI [INV]:** Vulgar: waste, nonsense, or junk.
+
+**Active domains:** [LIN], [FOR]
+
+**Domain entries:**
+
+- [LIN] Vulgar register; acceptable among friends, offensive in formal settings.
+- [FOR] "Crap" dismisses without arguing; it signals a judgment without giving reasons.
+
+**Count condition:** Vulgar for nonsense or junk.
+
+**Specific transfer boundary:** Calling something crap tells you the speaker's view, not why.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0128 | compete
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To try to win or be better than others.
+
+**Example:** Companies compete for customers.
+
+**RRGM bridge:** To compete is to strive against others.
+
+**Invariant MI [INV]:** To vie.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Market competition.
+- [BIO] Competition for resources in nature.
+
+**Count condition:** To strive to win.
+
+**Specific transfer boundary:** Competition can drive quality or waste effort; cooperation is the other option.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0129 | consist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To be made up of; also to have as its essential feature.
+
+**Example:** The team consists of five people.
+
+**RRGM bridge:** To consist is to be made of parts.
+
+**Invariant MI [INV]:** To be composed of.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Consist of" (parts) differs from "consist in" (essence).
+
+**Count condition:** To be made of.
+
+**Specific transfer boundary:** Listing the parts is not always explaining the whole.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0130 | contribute
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To give something, such as money, time or ideas, to help achieve something; also to be one of the causes.
+
+**Example:** She contributed to the report; stress contributed to the illness.
+
+**RRGM bridge:** To contribute is to add to a shared result.
+
+**Invariant MI [INV]:** To give or to help cause.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Contributions to a shared project deserve credit.
+- [FOR] A contributing cause is one of several, not the only one.
+
+**Count condition:** To give toward, or to help cause.
+
+**Specific transfer boundary:** "Contributed to" does not mean "caused alone".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0131 | cricket
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small jumping insect that chirps by rubbing its wings; also a bat-and-ball sport played between two teams of eleven.
+
+**Example:** Crickets chirping; a cricket match.
+
+**RRGM bridge:** Cricket names an insect and a sport.
+
+**Invariant MI [INV]:** An insect, or a sport.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Crickets chirp faster in warmer weather.
+- [REL] The sport, and "not cricket" meaning unfair.
+
+**Count condition:** An insect or a sport.
+
+**Specific transfer boundary:** "Crickets" as a reply means silence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0132 | critic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who expresses a negative opinion of something; also a person who reviews books, films, art or food.
+
+**Example:** A film critic; critics of the policy.
+
+**RRGM bridge:** A critic judges and finds fault.
+
+**Invariant MI [INV]:** A reviewer, or one who criticizes.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Good criticism names what is wrong and why.
+
+**Count condition:** A reviewer, or one who finds fault.
+
+**Specific transfer boundary:** A critic's view is evidence of a view, not of quality; check the reasons.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0133 | commonly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Usually, often, or by many people.
+
+**Example:** Commonly used words.
+
+**RRGM bridge:** Commonly means often or widely.
+
+**Invariant MI [INV]:** Usually.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Commonly believed" is a fact about belief, not about truth.
+
+**Count condition:** Often or widely.
+
+**Specific transfer boundary:** Common belief can be common error.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0134 | commerce
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The buying and selling of goods and services, especially on a large scale.
+
+**Example:** E-commerce.
+
+**RRGM bridge:** Commerce is trade.
+
+**Invariant MI [INV]:** Trade.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Markets and exchange.
+
+**Count condition:** Trade.
+
+**Specific transfer boundary:** Commerce shapes what gets made and who can get it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0135 | creek
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small stream; in some regions, a narrow inlet of the sea.
+
+**Example:** We swam in the creek.
+
+**RRGM bridge:** A creek is a small stream.
+
+**Invariant MI [INV]:** A stream.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Creek habitats.
+
+**Count condition:** A small stream.
+
+**Specific transfer boundary:** "Up the creek" means in trouble.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0136 | currency
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The money used in a country; also the state of being widely accepted or current.
+
+**Example:** Foreign currency; the idea gained currency.
+
+**RRGM bridge:** Currency is money in use, or acceptance.
+
+**Invariant MI [INV]:** Money, or general acceptance.
+
+**Active domains:** [ECO], [DIG]
+
+**Domain entries:**
+
+- [ECO] Currencies and exchange rates.
+- [DIG] Digital and crypto currencies.
+
+**Count condition:** Money, or wide acceptance.
+
+**Specific transfer boundary:** An idea gaining currency means it spreads, not that it is true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

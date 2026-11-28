@@ -1441,3 +1441,173 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0051 | forth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Forward or onward; out into view.
+
+**Example:** Back and forth; he set forth.
+
+**RRGM bridge:** Forth means onward or out.
+
+**Invariant MI [INV]:** Forward, onward.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Mostly in fixed phrases: "and so forth", "back and forth".
+
+**Count condition:** Onward or outward.
+
+**Specific transfer boundary:** "And so forth" hides items; ask what they are when it matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0052 | fitness
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The condition of being physically healthy and strong; also suitability for a purpose; in biology, success at surviving and reproducing.
+
+**Example:** Fitness training; fitness for office; evolutionary fitness.
+
+**RRGM bridge:** Fitness is being fit: in body, for a job, or for survival.
+
+**Invariant MI [INV]:** Health, suitability, or reproductive success.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Evolutionary fitness is about reproduction, not strength.
+
+**Count condition:** Health, suitability, or survival success.
+
+**Specific transfer boundary:** "Survival of the fittest" means best fitted to conditions, not strongest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0053 | finding
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something discovered through study or inquiry; also a court's decision on a fact.
+
+**Example:** The study's findings.
+
+**RRGM bridge:** A finding is what was found.
+
+**Invariant MI [INV]:** A discovery or conclusion.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] One finding is a data point; replication makes it stronger.
+
+**Count condition:** A result.
+
+**Specific transfer boundary:** A finding holds under the conditions it was found in.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0054 | forum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place or online space where ideas are discussed; originally a public square in ancient Rome.
+
+**Example:** An online forum.
+
+**RRGM bridge:** A forum is a place for discussion.
+
+**Invariant MI [INV]:** A discussion space.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Message boards.
+
+**Count condition:** A place to discuss.
+
+**Specific transfer boundary:** Forum posts are voices, not verified sources.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0055 | fraud
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Deception intended to gain money or advantage illegally; also a person who pretends to be what they are not.
+
+**Example:** Bank fraud; he's a fraud.
+
+**RRGM bridge:** Fraud is deception for gain.
+
+**Invariant MI [INV]:** Deceit for gain, or an impostor.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Financial fraud.
+- [FOR] Fraud needs intent to deceive; an honest error is not fraud.
+
+**Count condition:** Deceit for gain, or a fake.
+
+**Specific transfer boundary:** Calling an honest mistake fraud confuses error with intent.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0056 | funeral
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A ceremony held after a person dies, usually before burial or cremation.
+
+**Example:** The funeral is on Friday.
+
+**RRGM bridge:** A funeral marks a death and gathers the living.
+
+**Invariant MI [INV]:** A ceremony for the dead.
+
+**Active domains:** [REL], [MYT]
+
+**Domain entries:**
+
+- [REL] Mourning rituals vary by culture and faith.
+- [MYT] Many traditions place beliefs about death within the rite. Faith claims are held in their own domain.
+
+**Count condition:** A death ceremony.
+
+**Specific transfer boundary:** A funeral serves the living as much as it honors the dead.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

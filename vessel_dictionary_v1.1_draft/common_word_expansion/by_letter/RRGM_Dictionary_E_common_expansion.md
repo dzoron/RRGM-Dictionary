@@ -1315,3 +1315,173 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0047 | elite
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small group of people considered the best or most powerful in a society; as an adjective, of the highest class or skill.
+
+**Example:** Elite athletes; the political elite.
+
+**RRGM bridge:** The elite are the few at the top.
+
+**Invariant MI [INV]:** The top group, or top-level.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Elites hold disproportionate power; "the elite" is also used as a political attack.
+- [ECO] Wealth concentration.
+
+**Count condition:** The best or most powerful few.
+
+**Specific transfer boundary:** "Elite" as skill (an elite surgeon) and as power (the elite) are different claims.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0048 | entrance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A door or opening by which one enters; also the act of entering; as a verb (stress on second syllable), to fill with wonder.
+
+**Example:** The main entrance; she made an entrance; entranced by the music.
+
+**RRGM bridge:** An entrance is a way in; to entrance is to enchant.
+
+**Invariant MI [INV]:** A way in, or to enchant.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Barriers to entry decide who gets in.
+
+**Count condition:** A way in, an arrival, or to captivate.
+
+**Specific transfer boundary:** Who controls the entrance controls the room.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0049 | equally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In the same amount or degree; also in the same way.
+
+**Example:** Share it equally; equally important.
+
+**RRGM bridge:** Equally means the same for each.
+
+**Invariant MI [INV]:** To the same degree.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Equal shares and fair shares are not always the same.
+
+**Count condition:** In the same measure.
+
+**Specific transfer boundary:** Treating people equally and treating them fairly can differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0050 | enterprise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A business or company; also a project, especially a bold one; also initiative.
+
+**Example:** A small enterprise; a risky enterprise.
+
+**RRGM bridge:** An enterprise is a venture or a business.
+
+**Invariant MI [INV]:** A business, venture, or initiative.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Enterprise software; free enterprise.
+
+**Count condition:** A business or venture.
+
+**Specific transfer boundary:** "Enterprise" tiers often mean more control for the buyer, and higher price.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0051 | experiment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A test done to find out something, or to test a hypothesis; also trying something new.
+
+**Example:** A lab experiment; experimenting with recipes.
+
+**RRGM bridge:** An experiment tests by trying.
+
+**Invariant MI [INV]:** A test, or a try.
+
+**Active domains:** [FOR], [PHY]
+
+**Domain entries:**
+
+- [FOR] A good experiment can fail; one that cannot fail tests nothing.
+- [PHY] Controlled conditions.
+
+**Count condition:** A test or trial.
+
+**Specific transfer boundary:** Before the experiment, name what result would prove you wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0052 | exhibition
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A public display of art or other items; also a display of a quality.
+
+**Example:** An art exhibition.
+
+**RRGM bridge:** An exhibition shows things to the public.
+
+**Invariant MI [INV]:** A public display.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Museums and shows.
+
+**Count condition:** A display.
+
+**Specific transfer boundary:** What an exhibition leaves out shapes the story it tells.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

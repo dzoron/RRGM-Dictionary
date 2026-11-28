@@ -490,3 +490,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0018 | organic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to living things; also (of food or farming) produced without synthetic chemicals; also developing naturally.
+
+**Example:** Organic matter; organic vegetables; organic growth.
+
+**RRGM bridge:** Organic means of life, or grown naturally.
+
+**Invariant MI [INV]:** Living, carbon-based, natural, or chemical-free farming.
+
+**Active domains:** [PHY], [BIO], [ECO]
+
+**Domain entries:**
+
+- [PHY] Organic chemistry studies carbon compounds.
+- [BIO] Organic matter from living things.
+- [ECO] "Organic" labels are regulated and sold at a premium.
+
+**Count condition:** Living, carbon-based, or naturally grown.
+
+**Specific transfer boundary:** "Organic" in chemistry and on a food label mean different things; "natural" does not mean safe.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0019 | occasionally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Sometimes but not often.
+
+**Example:** We occasionally eat out.
+
+**RRGM bridge:** Occasionally means now and then.
+
+**Invariant MI [INV]:** At times.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Vague frequency word; numbers are clearer.
+
+**Count condition:** Now and then.
+
+**Specific transfer boundary:** "Occasionally" means different rates to different people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0020 | occasion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A particular time or event; also a special event; also a reason.
+
+**Example:** On that occasion; a special occasion.
+
+**RRGM bridge:** An occasion is a moment or an event.
+
+**Invariant MI [INV]:** A time, event, or reason.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Occasions mark shared time.
+
+**Count condition:** A time or event.
+
+**Specific transfer boundary:** The occasion for an action is not always its cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

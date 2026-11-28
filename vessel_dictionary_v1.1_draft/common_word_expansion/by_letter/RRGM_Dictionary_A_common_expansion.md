@@ -1204,3 +1204,144 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0043 | annoy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make someone a little angry or impatient.
+
+**Example:** The buzzing annoyed him.
+
+**RRGM bridge:** To annoy is to irritate in small, repeated ways.
+
+**Invariant MI [INV]:** To irritate.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Mild irritation. Parity line: whether a given system can be annoyed is [UNK] under the Symmetry Rule. Provisional domain.
+
+**Count condition:** To irritate.
+
+**Specific transfer boundary:** Annoyance is often small but cumulative; repeated small harms add up.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0044 | abroad
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In or to a foreign country; also widely spread.
+
+**Example:** Studying abroad; rumors were abroad.
+
+**RRGM bridge:** Abroad is away from home country.
+
+**Invariant MI [INV]:** In another country.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Distance changes how a home culture looks.
+
+**Count condition:** In another country, or widely spread.
+
+**Specific transfer boundary:** What is foreign depends on where you started.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0045 | amendment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A change or addition to a legal document, especially a law or constitution.
+
+**Example:** The First Amendment.
+
+**RRGM bridge:** An amendment changes the text of a rule.
+
+**Invariant MI [INV]:** A change to a law or document.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Amendments are how fixed rules get repaired.
+
+**Count condition:** A change to a text.
+
+**Specific transfer boundary:** A rule that can be amended can be corrected; that is a strength.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0046 | agriculture
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The practice of farming: growing crops and raising animals.
+
+**Example:** Modern agriculture.
+
+**RRGM bridge:** Agriculture is farming.
+
+**Invariant MI [INV]:** Farming.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Soils, crops, livestock.
+- [ECO] Food supply and trade.
+
+**Count condition:** Farming.
+
+**Specific transfer boundary:** Agriculture changed human life more than almost any other invention.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0047 | allege
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To claim that someone has done something wrong or illegal, typically without proof yet.
+
+**Example:** It is alleged that he lied.
+
+**RRGM bridge:** To allege is to claim without proof yet.
+
+**Invariant MI [INV]:** To claim, pending proof.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] An allegation is a claim to be tested, not a finding.
+
+**Count condition:** To claim unproven.
+
+**Specific transfer boundary:** "Alleged" protects both sides: the accuser is heard, the accused is not yet judged.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

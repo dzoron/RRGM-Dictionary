@@ -1291,3 +1291,205 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0046 | dean
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A senior official in a university or college in charge of a faculty or students; also a senior clergy member in some churches.
+
+**Example:** The dean of engineering.
+
+**RRGM bridge:** A dean heads a faculty or a church body.
+
+**Invariant MI [INV]:** A head of a faculty, or a senior cleric.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Academic and church hierarchy.
+
+**Count condition:** A faculty head or senior cleric.
+
+**Specific transfer boundary:** Titles vary in power between institutions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0047 | decent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Of an acceptable standard; also honest, kind and morally good; also suitably dressed.
+
+**Example:** A decent meal; a decent person; are you decent?
+
+**RRGM bridge:** Decent means good enough, or good in character.
+
+**Invariant MI [INV]:** Acceptable, or morally good.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Common decency: basic respect owed to anyone.
+
+**Count condition:** Acceptable, kind, or properly dressed.
+
+**Specific transfer boundary:** "Decent" can be faint praise or a real moral compliment; context decides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0048 | decline
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To become smaller, weaker or worse; also to politely refuse.
+
+**Example:** Sales declined; she declined the invitation.
+
+**RRGM bridge:** Decline is going down, or saying no politely.
+
+**Invariant MI [INV]:** To fall, or to refuse.
+
+**Active domains:** [ECO], [REL], [BIO]
+
+**Domain entries:**
+
+- [ECO] Economic or population decline.
+- [REL] Declining an offer is a boundary; it needs no excuse.
+- [BIO] Physical decline with age or illness.
+
+**Count condition:** Falling off, or refusing.
+
+**Specific transfer boundary:** A decline in one measure is not decline overall; name the dimension.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0049 | desert
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A dry region with little rain and few plants; as a verb (stress on second syllable), to abandon someone or something, especially a duty.
+
+**Example:** The Sahara desert; he deserted the army; "just deserts" means what one deserves.
+
+**RRGM bridge:** A desert is a dry land; to desert is to abandon.
+
+**Invariant MI [INV]:** Arid land, or to abandon.
+
+**Active domains:** [PHY], [BIO], [REL]
+
+**Domain entries:**
+
+- [PHY] Low rainfall defines a desert, not heat; Antarctica is a desert.
+- [BIO] Desert life adapts to scarce water.
+- [REL] Deserting a person or duty breaks trust.
+
+**Count condition:** Dry land, or abandonment.
+
+**Specific transfer boundary:** "Desert" (dry land) and "dessert" (sweet course) are different words.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0050 | downtown
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The central business area of a city; as an adverb, in or toward it.
+
+**Example:** We went downtown.
+
+**RRGM bridge:** Downtown is a city's center.
+
+**Invariant MI [INV]:** The central part of a city.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Commerce and offices cluster downtown.
+
+**Count condition:** The city center.
+
+**Specific transfer boundary:** Which part counts as downtown varies by city.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0051 | disaster
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sudden event causing great damage or loss of life; also a complete failure.
+
+**Example:** A natural disaster; the party was a disaster.
+
+**RRGM bridge:** A disaster is great harm, or total failure.
+
+**Invariant MI [INV]:** A catastrophe, or a flop.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Floods, quakes, storms.
+- [ECO] Disaster costs and recovery.
+
+**Count condition:** A catastrophe or a fiasco.
+
+**Specific transfer boundary:** Many "natural" disasters are worsened by human choices about where and how to build.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0052 | defensive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Intended to protect; also very anxious to protect oneself from criticism.
+
+**Example:** Defensive walls; he got defensive.
+
+**RRGM bridge:** Defensive means protecting, or bracing against criticism.
+
+**Invariant MI [INV]:** Protective, or quick to resist criticism.
+
+**Active domains:** [REL], [AFF]
+
+**Domain entries:**
+
+- [REL] Defensiveness can block repair.
+- [AFF] Feeling defensive. Provisional domain.
+
+**Count condition:** Protective, or resistant to critique.
+
+**Specific transfer boundary:** A correction is about the output, not the person; defensiveness treats it as an attack.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

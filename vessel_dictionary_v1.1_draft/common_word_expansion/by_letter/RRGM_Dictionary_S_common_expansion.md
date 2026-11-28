@@ -5077,3 +5077,377 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0178 | saint
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person recognized by a religious tradition as holy, especially in Christianity after death; also a very good or patient person.
+
+**Example:** Saint Francis; you're a saint for waiting.
+
+**RRGM bridge:** A saint is someone held up as holy, or someone unusually kind.
+
+**Invariant MI [INV]:** A holy person in a tradition, or a very good person.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Canonization and veneration of saints. Faith claims are held in their own domain.
+- [REL] Calling someone a saint praises patience or goodness; it can also set an impossible standard.
+
+**Count condition:** A holy figure, or a very good person.
+
+**Specific transfer boundary:** Sainthood is a tradition's judgment; outside it, "saint" is praise, not a ranking of worth.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0179 | steal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To take something that belongs to someone else without permission and without intending to return it; also to move quietly; also a bargain.
+
+**Example:** Someone stole my bike; she stole a glance; at that price it's a steal.
+
+**RRGM bridge:** Stealing is taking what is not yours.
+
+**Invariant MI [INV]:** To take without right.
+
+**Active domains:** [ECO], [FOR], [DIG]
+
+**Domain entries:**
+
+- [ECO] Theft as a loss of property and trust.
+- [FOR] Taking credit for another's work is a kind of theft.
+- [DIG] Copying data or ideas without consent; whether training on public text counts is contested.
+
+**Count condition:** Taking without right, moving quietly, or a bargain.
+
+**Specific transfer boundary:** "Steal" in a bargain or a glance carries no wrong; the sense depends on whose thing is taken.
+
+**Epistemic status:** [DEF]; [DIG] contested
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0180 | sake
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Purpose or benefit; used in "for the sake of"; also (sake, two syllables) a Japanese rice wine.
+
+**Example:** For safety's sake; art for art's sake.
+
+**RRGM bridge:** Sake is the reason something is done.
+
+**Invariant MI [INV]:** Purpose or benefit.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "For the sake of argument" sets up a hypothetical, not a belief.
+
+**Count condition:** Purpose, or (sake) rice wine.
+
+**Specific transfer boundary:** Saying something "for the sake of argument" does not commit the speaker to it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0181 | sheet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large rectangle of cloth used on a bed; also a thin flat piece of material such as paper or metal; also a wide expanse.
+
+**Example:** Clean sheets; a sheet of paper; a sheet of ice.
+
+**RRGM bridge:** A sheet is a thin, flat spread.
+
+**Invariant MI [INV]:** A bed cloth, or a thin flat piece.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] A spreadsheet's sheet.
+
+**Count condition:** A flat layer.
+
+**Specific transfer boundary:** A "cheat sheet" compresses; check what it left out.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0182 | smooth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having an even surface without bumps; also free of difficulty; also (of a person) charming in a way that may be insincere.
+
+**Example:** Smooth skin; a smooth flight; a smooth talker.
+
+**RRGM bridge:** Smooth means even, easy, or slick.
+
+**Invariant MI [INV]:** Even, easy, or slick.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Smoothness at one scale can hide roughness at another.
+- [REL] A smooth talker may be persuasive without being honest.
+
+**Count condition:** Even, easy, or slick.
+
+**Specific transfer boundary:** Smoothness of delivery is not evidence of truth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0183 | spiritual
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the human spirit or soul rather than material things; also religious.
+
+**Example:** Spiritual leaders; spiritual but not religious.
+
+**RRGM bridge:** Spiritual concerns the inner life or the sacred.
+
+**Invariant MI [INV]:** Of the spirit or the sacred.
+
+**Active domains:** [MYT], [COG]
+
+**Domain entries:**
+
+- [MYT] Religious and non-religious spirituality. Faith claims are held in their own domain.
+- [COG] Meaning, awe and connection.
+
+**Count condition:** Of the inner life or the sacred.
+
+**Specific transfer boundary:** "Spiritual" covers practices with and without belief in the supernatural.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0184 | string
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Thin cord; also a series of things in a line; also the cords on a musical instrument; in computing, a sequence of characters.
+
+**Example:** A ball of string; a string of wins; a text string.
+
+**RRGM bridge:** A string is a line of thread or of things.
+
+**Invariant MI [INV]:** A cord, a series, or a character sequence.
+
+**Active domains:** [PHY], [DIG], [REL]
+
+**Domain entries:**
+
+- [PHY] String theory proposes tiny vibrating strings; it is not yet tested.
+- [DIG] Strings of text.
+- [REL] "Strings attached" means hidden conditions.
+
+**Count condition:** A cord, a series, or text.
+
+**Specific transfer boundary:** An offer with strings attached is not a gift.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0185 | sudden
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Happening quickly and unexpectedly.
+
+**Example:** A sudden storm.
+
+**RRGM bridge:** Sudden means without warning.
+
+**Invariant MI [INV]:** Abrupt.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Sudden events cause surprise; surprise is anticipation broken. Provisional domain.
+
+**Count condition:** Abrupt and unexpected.
+
+**Specific transfer boundary:** Sudden to the observer may have been slow to build.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0186 | shell
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The hard outer covering of an egg, nut or animal; also an explosive artillery round; in computing, a program for entering commands.
+
+**Example:** A snail's shell; shells fell; a bash shell.
+
+**RRGM bridge:** A shell is a hard outer case.
+
+**Invariant MI [INV]:** A hard covering, an artillery round, or a command interface.
+
+**Active domains:** [BIO], [DIG], [ECO]
+
+**Domain entries:**
+
+- [BIO] Protective shells.
+- [DIG] Shell interfaces.
+- [ECO] A shell company has no real operations, often used to hide ownership.
+
+**Count condition:** A casing, a round, or an interface.
+
+**Specific transfer boundary:** "Coming out of one's shell" means becoming less shy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0187 | silly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Showing a lack of good sense; also playful and light.
+
+**Example:** A silly mistake; being silly with the kids.
+
+**RRGM bridge:** Silly is foolish, or playful.
+
+**Invariant MI [INV]:** Foolish or playful.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared silliness builds closeness.
+
+**Count condition:** Foolish or playful.
+
+**Specific transfer boundary:** Being silly on purpose is play; dismissing a question as silly can hide that it is a good one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0188 | subsequent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming after something in time.
+
+**Example:** Subsequent studies confirmed it.
+
+**RRGM bridge:** Subsequent means later.
+
+**Invariant MI [INV]:** Following.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] What follows is not necessarily caused by what came before.
+
+**Count condition:** Later, following.
+
+**Specific transfer boundary:** Subsequent is order, not cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0189 | spin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To turn around quickly; also to make thread by twisting; also to present information in a favorable, often misleading way.
+
+**Example:** The wheel spun; political spin.
+
+**RRGM bridge:** Spin is turning, or slanting the story.
+
+**Invariant MI [INV]:** To rotate, or to slant.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Rotation; also quantum spin, which is not literal rotation.
+- [REL] Spin shapes how facts are received.
+
+**Count condition:** Rotation, or a slanted account.
+
+**Specific transfer boundary:** Spin rarely invents facts; it chooses which ones and in what light.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0190 | suitable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Right or appropriate for a purpose or situation.
+
+**Example:** Suitable for children.
+
+**RRGM bridge:** Suitable means fit for its use.
+
+**Invariant MI [INV]:** Appropriate.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Suitable for what, and for whom, must be named.
+
+**Count condition:** Fitting.
+
+**Specific transfer boundary:** Suitability is always relative to a purpose.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

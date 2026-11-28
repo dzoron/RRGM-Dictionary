@@ -1728,3 +1728,143 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0059 | marry
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To become the husband or wife of someone; also to join two things closely.
+
+**Example:** They married in June; the design marries form and function.
+
+**RRGM bridge:** To marry is to join, legally and personally.
+
+**Invariant MI [INV]:** To wed, or to combine.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Marriage as a legal, social and often religious bond; who may marry has changed over time.
+
+**Count condition:** To wed or to join.
+
+**Specific transfer boundary:** Marriage laws differ by place and era; a marriage is a contract and a relationship.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0060 | makeup
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Cosmetics applied to the face; also the way something is composed; also a test taken later.
+
+**Example:** She wore makeup; the makeup of the committee; a makeup exam.
+
+**RRGM bridge:** Makeup is cosmetics, or composition.
+
+**Invariant MI [INV]:** Cosmetics, composition, or a retake.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Makeup as self-expression or social expectation.
+
+**Count condition:** Cosmetics, composition, or retake.
+
+**Specific transfer boundary:** Who is on a committee (its makeup) shapes what it decides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0061 | medal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A metal disk given as an award for achievement or bravery.
+
+**Example:** A gold medal.
+
+**RRGM bridge:** A medal marks an honor.
+
+**Invariant MI [INV]:** An award disc.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Public recognition.
+
+**Count condition:** An award.
+
+**Specific transfer boundary:** A medal records recognition, which is not the same as all the merit there was.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0062 | mortgage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A loan to buy property, with the property as security that the lender can take if the loan is not repaid.
+
+**Example:** A 25-year mortgage.
+
+**RRGM bridge:** A mortgage is a home loan secured by the home.
+
+**Invariant MI [INV]:** A secured property loan.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Interest, terms, and foreclosure risk.
+
+**Count condition:** A property loan.
+
+**Specific transfer boundary:** The word comes from "death pledge": the deal ends when paid or when it fails.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0063 | mill
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building with machinery for grinding grain or for manufacturing; also the machine itself; as a verb, to grind, or to move about aimlessly.
+
+**Example:** A flour mill; a paper mill; people milled around.
+
+**RRGM bridge:** A mill grinds or makes.
+
+**Invariant MI [INV]:** A grinding or manufacturing works.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Mill towns and industry.
+
+**Count condition:** A grinder, a factory, or wandering.
+
+**Specific transfer boundary:** "Run-of-the-mill" means ordinary.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

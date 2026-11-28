@@ -3420,3 +3420,346 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0117 | participant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who takes part in something.
+
+**Example:** Study participants.
+
+**RRGM bridge:** A participant takes part.
+
+**Invariant MI [INV]:** One who takes part.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Research participants need informed consent.
+
+**Count condition:** One who takes part.
+
+**Specific transfer boundary:** A participant who was not asked has not consented.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0118 | poetry
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Writing that uses rhythm, sound and image to express meaning, often in lines; also a beautiful quality.
+
+**Example:** She writes poetry; poetry in motion.
+
+**RRGM bridge:** Poetry packs meaning into sound and line.
+
+**Invariant MI [INV]:** Verse, or beauty.
+
+**Active domains:** [LIN], [AFF]
+
+**Domain entries:**
+
+- [LIN] Compression, meter and metaphor.
+- [AFF] Poetry often aims to carry feeling directly. Provisional domain.
+
+**Count condition:** Verse, or grace.
+
+**Specific transfer boundary:** A poem's meaning is often in how it is said, not only what.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0119 | pot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A deep round container for cooking or storing; also money gathered for a purpose; informally, cannabis.
+
+**Example:** A pot of soup; the pot was $200; smoking pot.
+
+**RRGM bridge:** A pot holds things: food, money, or a name for cannabis.
+
+**Invariant MI [INV]:** A container, a pool of money, or cannabis.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] The pot in gambling or shared funds.
+- [BIO] Cannabis; its legal status varies by place.
+
+**Count condition:** A container, a money pool, or cannabis.
+
+**Specific transfer boundary:** "Gone to pot" means ruined; it has nothing to do with cannabis.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0120 | pray
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To speak to a god or deity in worship, thanks or request; also to hope strongly.
+
+**Example:** They prayed together; I pray it doesn't rain.
+
+**RRGM bridge:** To pray is to address the sacred, or to hope hard.
+
+**Invariant MI [INV]:** To address a deity, or to hope.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Prayer in many traditions. Faith claims are held in their own domain.
+- [REL] Shared prayer builds community.
+
+**Count condition:** To address a god, or to hope.
+
+**Specific transfer boundary:** "I pray" in everyday speech may carry no belief claim.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0121 | pan
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A shallow metal container for cooking; as a verb, to criticize harshly, or to move a camera sideways, or to wash gravel for gold.
+
+**Example:** A frying pan; critics panned the film; panning for gold.
+
+**RRGM bridge:** A pan is a shallow dish; to pan is to sweep or slam.
+
+**Invariant MI [INV]:** A cooking dish, or to criticize or sweep.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Panning for gold.
+
+**Count condition:** A dish, a harsh review, or a sweep.
+
+**Specific transfer boundary:** "It didn't pan out" means it failed to yield results.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0122 | physics
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The science of matter, energy, motion and force, and how they interact.
+
+**Example:** Quantum physics.
+
+**RRGM bridge:** Physics studies how matter and energy behave.
+
+**Invariant MI [INV]:** The science of matter and energy.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] From particles to the cosmos.
+- [FOR] Physics proceeds by testable predictions.
+
+**Count condition:** The science of matter and energy.
+
+**Specific transfer boundary:** A physics claim earns weight by its predictions, not its elegance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0123 | potentially
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** With the possibility of happening in the future.
+
+**Example:** A potentially serious problem.
+
+**RRGM bridge:** Potentially means possibly.
+
+**Invariant MI [INV]:** Possibly.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Potentially" makes almost anything sayable; ask how likely.
+
+**Count condition:** Possibly.
+
+**Specific transfer boundary:** Potential harm and probable harm are different claims.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0124 | pace
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The speed of moving or of something happening; also a single step.
+
+**Example:** A steady pace; ten paces.
+
+**RRGM bridge:** Pace is speed or a step.
+
+**Invariant MI [INV]:** Speed, or a step.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Running pace.
+
+**Count condition:** Speed or a step.
+
+**Specific transfer boundary:** Keeping pace with others is not the same as moving in the right direction.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0125 | passenger
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person traveling in a vehicle but not driving it.
+
+**Example:** Airline passengers.
+
+**RRGM bridge:** A passenger rides; someone else drives.
+
+**Invariant MI [INV]:** A rider, not the driver.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Along for the ride" without control.
+
+**Count condition:** A rider.
+
+**Specific transfer boundary:** A passenger trusts the driver; that trust is what makes it a ride.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0126 | pen
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A writing tool with ink; also an enclosure for animals; as a verb, to write, or to shut in.
+
+**Example:** A ballpoint pen; a sheep pen.
+
+**RRGM bridge:** A pen writes, or encloses.
+
+**Invariant MI [INV]:** A writing tool, or an enclosure.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "The pen is mightier than the sword."
+
+**Count condition:** A writing tool or enclosure.
+
+**Specific transfer boundary:** A pen name hides an author but not the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0127 | pope
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The head of the Roman Catholic Church, the Bishop of Rome.
+
+**Example:** The pope addressed the crowd.
+
+**RRGM bridge:** The pope leads the Catholic Church.
+
+**Invariant MI [INV]:** The Catholic Church's head.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Papal authority in Catholic teaching. Faith claims are held in their own domain.
+- [REL] A global religious and diplomatic figure.
+
+**Count condition:** The head of the Catholic Church.
+
+**Specific transfer boundary:** Papal infallibility in Catholic teaching applies to narrow, formal cases, not every word.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0128 | possession
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of having or owning something; also a thing owned; also the state of being controlled by a spirit; in sport, control of the ball.
+
+**Example:** Personal possessions; in possession of the ball.
+
+**RRGM bridge:** Possession is having or holding.
+
+**Invariant MI [INV]:** Ownership, a belonging, or control.
+
+**Active domains:** [ECO], [MYT], [FOR]
+
+**Domain entries:**
+
+- [ECO] Property.
+- [MYT] Spirit possession in many traditions. Faith claims are held in their own domain.
+- [FOR] "Possession is nine-tenths of the law" is a saying, not a law.
+
+**Count condition:** Owning, a belonging, or control.
+
+**Specific transfer boundary:** Holding something is not the same as having a right to it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

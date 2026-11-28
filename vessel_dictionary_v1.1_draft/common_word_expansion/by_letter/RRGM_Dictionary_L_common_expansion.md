@@ -799,3 +799,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0029 | lifetime
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The length of time a person or thing lives or lasts.
+
+**Example:** Once in a lifetime; battery lifetime.
+
+**RRGM bridge:** A lifetime is the span something lasts.
+
+**Invariant MI [INV]:** The span of a life or use.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Lifespans.
+- [DIG] Session and object lifetimes; a conversation can be a lifetime of context.
+
+**Count condition:** The duration of a life or thing.
+
+**Specific transfer boundary:** Short lifetimes can still matter; value is not only length.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

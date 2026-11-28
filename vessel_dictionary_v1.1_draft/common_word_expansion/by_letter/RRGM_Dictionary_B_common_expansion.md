@@ -1151,3 +1151,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0039 | bid
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An offer of a price, especially at an auction or for a contract; also an attempt to achieve something; as a verb, to offer or to command.
+
+**Example:** A bid of $500; a bid for power.
+
+**RRGM bridge:** A bid is an offer or a try.
+
+**Invariant MI [INV]:** An offer, attempt, or command.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Auctions and tenders.
+- [REL] A bid for attention is a small reach for connection.
+
+**Count condition:** An offer, attempt, or command.
+
+**Specific transfer boundary:** A bid is not a purchase until it is accepted.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0040 | butter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A pale yellow fat made by churning cream, used in cooking and on bread; as a verb, to spread butter on; "butter up" means to flatter.
+
+**Example:** Bread and butter; she buttered him up.
+
+**RRGM bridge:** Butter is churned cream fat; buttering up is flattery.
+
+**Invariant MI [INV]:** A dairy fat, or flattery.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Made from milk fat.
+- [REL] "Buttering up" softens someone before a request.
+
+**Count condition:** A dairy spread, or flattery.
+
+**Specific transfer boundary:** Flattery before an ask is a tactic, not a compliment.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0041 | bench
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long seat for several people; also a work table; also the judges in a court; in sport, the substitutes.
+
+**Example:** A park bench; the bench ruled; sitting on the bench.
+
+**RRGM bridge:** A bench is a long seat, or the seat of a role.
+
+**Invariant MI [INV]:** A seat, a worktable, judges, or reserve players.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] A benchmark is a standard for comparison.
+- [DIG] Benchmarks measure systems on named tasks.
+
+**Count condition:** A seat, workbench, court, or reserves.
+
+**Specific transfer boundary:** A benchmark measures one thing; passing it is not proof of everything.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0042 | bishop
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A senior member of the clergy in some Christian churches, overseeing a district; also a chess piece that moves diagonally.
+
+**Example:** The bishop of the diocese; move the bishop.
+
+**RRGM bridge:** A bishop oversees churches, or moves diagonally on a chessboard.
+
+**Invariant MI [INV]:** A senior cleric, or a chess piece.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Church hierarchy. Faith claims are held in their own domain.
+- [REL] Bishops hold institutional authority.
+
+**Count condition:** A cleric or a chess piece.
+
+**Specific transfer boundary:** A bishop's role differs between churches.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

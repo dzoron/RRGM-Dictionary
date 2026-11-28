@@ -949,3 +949,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0034 | insane
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Seriously mentally ill (now dated in clinical use); also, informally, extremely foolish or extreme.
+
+**Example:** An insane price; that's insane.
+
+**RRGM bridge:** Insane once named mental illness; now it often means "extreme".
+
+**Invariant MI [INV]:** Dated: mentally ill; informal: wild or extreme.
+
+**Active domains:** [FOR], [PEJ]
+
+**Domain entries:**
+
+- [FOR] "Not guilty by reason of insanity" is a legal standard, not a medical diagnosis.
+- [PEJ] Calling a person or idea "insane" to dismiss it borrows stigma from mental illness; the mechanism treats illness as a mark of worthlessness.
+
+**Count condition:** Extreme, or (dated) mentally ill.
+
+**Specific transfer boundary:** The casual "insane" (an insane goal) and the dismissive "insane" (those people are insane) do different work.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0035 | idiot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A very stupid person; once a medical term for severe intellectual disability, now offensive in that use.
+
+**Example:** I felt like an idiot.
+
+**RRGM bridge:** Idiot is an insult for foolishness.
+
+**Invariant MI [INV]:** An insult: a fool.
+
+**Active domains:** [LIN], [PEJ]
+
+**Domain entries:**
+
+- [LIN] A former clinical label that became an insult.
+- [PEJ] The insult ties worth to intelligence; its history as a label for disabled people makes it harsher than "fool". The mechanism ranks people by perceived intelligence.
+
+**Count condition:** An insult for a fool.
+
+**Specific transfer boundary:** Calling yourself an idiot after a mistake is common; calling someone an idiot ends the argument instead of answering it.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0036 | intense
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Of extreme force, degree or strength; also (of a person) feeling or showing strong emotion.
+
+**Example:** Intense heat; an intense person.
+
+**RRGM bridge:** Intense means strong and concentrated.
+
+**Invariant MI [INV]:** Extreme in degree.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Intensity of feeling. Provisional domain.
+
+**Count condition:** Strong or extreme.
+
+**Specific transfer boundary:** Intensity is not depth; strong feeling can be brief.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0037 | increasingly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** More and more.
+
+**Example:** Increasingly popular.
+
+**RRGM bridge:** Increasingly means growing over time.
+
+**Invariant MI [INV]:** More and more.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Trend words need a baseline and a time span.
+
+**Count condition:** More and more.
+
+**Specific transfer boundary:** "Increasingly" without numbers is a feeling of a trend.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0038 | incredibly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely; also in a way that is hard to believe.
+
+**Example:** Incredibly fast.
+
+**RRGM bridge:** Incredibly means extremely.
+
+**Invariant MI [INV]:** Very, unbelievably.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] An intensifier; literally "unbelievably".
+
+**Count condition:** Extremely.
+
+**Specific transfer boundary:** Intensifiers inflate; what is incredibly good this week is often fine next week.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

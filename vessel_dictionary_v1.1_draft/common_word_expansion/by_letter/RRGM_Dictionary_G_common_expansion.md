@@ -462,3 +462,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0017 | grass
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Low green plants with narrow leaves that cover lawns and fields; informally, cannabis; as a verb (British slang), to inform on someone.
+
+**Example:** Cut the grass; the grass is greener.
+
+**RRGM bridge:** Grass is green ground cover.
+
+**Invariant MI [INV]:** Lawn plants.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Grasses feed grazing animals and give us grains.
+
+**Count condition:** Green ground plants.
+
+**Specific transfer boundary:** "The grass is greener" warns that what we lack often looks better than it is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1120,3 +1120,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0040 | hop
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To jump on one foot or with small springs; also to move quickly from one place to another; also a plant used to flavor beer.
+
+**Example:** The bird hopped; hop on a bus; hops in beer.
+
+**RRGM bridge:** A hop is a small jump or quick move.
+
+**Invariant MI [INV]:** A small jump, or a quick trip.
+
+**Active domains:** [DIG], [BIO]
+
+**Domain entries:**
+
+- [DIG] A network hop is one step between routers.
+- [BIO] The hop plant.
+
+**Count condition:** A small jump, a quick move, or a beer plant.
+
+**Specific transfer boundary:** Hip-hop is a culture and music genre, not just a hop.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0041 | hence
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** As a result; therefore; also from now.
+
+**Example:** It rained, hence the delay; two years hence.
+
+**RRGM bridge:** Hence marks a conclusion.
+
+**Invariant MI [INV]:** Therefore.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Hence" claims a logical link; check that one is there.
+
+**Count condition:** Therefore, or from now.
+
+**Specific transfer boundary:** Hence asserts the link; it does not prove it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

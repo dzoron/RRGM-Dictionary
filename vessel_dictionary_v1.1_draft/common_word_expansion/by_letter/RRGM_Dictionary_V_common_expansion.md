@@ -287,3 +287,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0011 | vacation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A period of time away from work or school for rest or travel.
+
+**Example:** Summer vacation.
+
+**RRGM bridge:** A vacation is time off.
+
+**Invariant MI [INV]:** Time away from work or school.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Paid vacation varies widely between countries.
+
+**Count condition:** Time off.
+
+**Specific transfer boundary:** A vacation spent answering work messages is not rest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

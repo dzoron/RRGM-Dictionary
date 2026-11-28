@@ -1913,3 +1913,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0068 | telephone
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device for transmitting voice over a distance; as a verb, to call someone by phone.
+
+**Example:** The telephone rang.
+
+**RRGM bridge:** A telephone carries a voice across distance.
+
+**Invariant MI [INV]:** A device for speaking at a distance.
+
+**Active domains:** [DIG], [LIN]
+
+**Domain entries:**
+
+- [DIG] From wires to radio to packet networks.
+- [LIN] The children's game "telephone" shows how messages distort when passed along.
+
+**Count condition:** A device for calling, or the act of calling.
+
+**Specific transfer boundary:** Each relay in a chain of retelling can change the message.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

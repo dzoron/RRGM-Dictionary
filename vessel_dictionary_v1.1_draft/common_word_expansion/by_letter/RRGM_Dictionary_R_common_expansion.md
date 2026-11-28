@@ -1685,3 +1685,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0060 | recall
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To remember; also to officially ask for something to be returned, such as a faulty product; also to remove an official by vote.
+
+**Example:** I recall her name; a car recall.
+
+**RRGM bridge:** Recall is bringing back, from memory or from use.
+
+**Invariant MI [INV]:** To remember, or to call back.
+
+**Active domains:** [COG], [ECO], [DIG]
+
+**Domain entries:**
+
+- [COG] Recall is reconstruction, not playback; confident memories can be wrong.
+- [ECO] Product recalls.
+- [DIG] Retrieval recall: how many relevant items a search found.
+
+**Count condition:** Remembering, or calling back.
+
+**Specific transfer boundary:** Vivid recall is not accurate recall.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0061 | reduction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of making something smaller or less; in chemistry, gaining electrons; in cooking, a thickened sauce.
+
+**Example:** A price reduction; a red wine reduction.
+
+**RRGM bridge:** Reduction is making less.
+
+**Invariant MI [INV]:** Lessening.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] Chemical reduction, the partner of oxidation.
+- [FOR] Reductionism explains wholes by parts; it can explain or explain away.
+
+**Count condition:** Lessening, a chemistry change, or a sauce.
+
+**Specific transfer boundary:** Reducing a thing to its parts may lose what the arrangement does.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0062 | researcher
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who carries out systematic study to find facts or reach new conclusions.
+
+**Example:** Medical researchers.
+
+**RRGM bridge:** A researcher seeks to find out.
+
+**Invariant MI [INV]:** One who does research.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Credentials help, but methods and evidence decide.
+
+**Count condition:** One who investigates.
+
+**Specific transfer boundary:** Independent researchers can do valid work; the work is checked, not the title.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
