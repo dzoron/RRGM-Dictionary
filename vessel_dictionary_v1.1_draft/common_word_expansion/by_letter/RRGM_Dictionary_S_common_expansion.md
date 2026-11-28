@@ -2232,3 +2232,316 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0078 | supply
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To provide something needed; as a noun, an amount available, or the provision of goods.
+
+**Example:** Supply and demand; they supplied food to the shelter.
+
+**RRGM bridge:** Supply is what is available to meet a need.
+
+**Invariant MI [INV]:** Provision, or the available amount.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Supply chains; supply and demand set prices.
+
+**Count condition:** Provision of goods or the stock available.
+
+**Specific transfer boundary:** Shortages can be caused by distribution, not only by low supply.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0079 | senate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The upper house of a legislature in some countries; also the governing body of some universities.
+
+**Example:** The Senate approved the bill.
+
+**RRGM bridge:** A senate is an assembly of elders or representatives, named after Rome's.
+
+**Invariant MI [INV]:** A legislative or governing assembly.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Upper houses often review and slow legislation.
+
+**Count condition:** An upper legislative chamber or governing council.
+
+**Specific transfer boundary:** How senators are chosen differs widely; so does their power.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0080 | somebody
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Some person; also a person of importance.
+
+**Example:** Somebody called; she wants to be somebody.
+
+**RRGM bridge:** Somebody names an unknown person, or a person who counts.
+
+**Invariant MI [INV]:** An unspecified person, or a person of note.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Indefinite pronoun.
+
+**Count condition:** An unidentified person, or a notable one.
+
+**Specific transfer boundary:** "Somebody should" leaves the task to no one in particular.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0081 | stone
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Hard solid mineral matter; also a piece of it; also the hard seed of some fruits; also a British unit of weight (14 pounds).
+
+**Example:** A stone wall; cherry stones.
+
+**RRGM bridge:** Stone is the earth's hard matter, worked into walls and tools for all of human history.
+
+**Invariant MI [INV]:** Rock, or a piece of rock, or a fruit pit.
+
+**Active domains:** [PHY], [MYT]
+
+**Domain entries:**
+
+- [PHY] Mineral aggregates.
+- [MYT] Standing stones and sacred stones.
+
+**Count condition:** Rock material, a piece of it, a fruit seed, or a weight unit.
+
+**Specific transfer boundary:** "Set in stone" means unchangeable; few decisions really are.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0082 | strength
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The quality of being physically strong; also power or influence; also a good quality.
+
+**Example:** Strength training; her strength is patience.
+
+**RRGM bridge:** Strength is capacity to bear or move load.
+
+**Invariant MI [INV]:** The capacity to exert force or withstand pressure, or a good quality.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Material strength: resistance to breaking.
+- [REL] Strength of character; strength in numbers.
+
+**Count condition:** Physical power, influence or a positive quality.
+
+**Specific transfer boundary:** Strength is not the same as being right; might makes outcomes, not justice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0083 | shooting
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of firing a gun; also an incident in which people are shot; also filming; also (of pain) sudden and sharp.
+
+**Example:** A shooting at the mall; the film shooting starts Monday.
+
+**RRGM bridge:** Shooting names a sudden release, most gravely of gunfire.
+
+**Invariant MI [INV]:** Firing a weapon, an act of violence with a gun, or filming.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] Gun violence and its laws are heavily debated.
+- [LIN] Also used for photography and film.
+
+**Count condition:** Gunfire, a shooting incident, or filming.
+
+**Specific transfer boundary:** The filming sense and the violent sense share a word; context decides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0084 | shut
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To close; also to stop operating.
+
+**Example:** Shut the door; the shop shut for good.
+
+**RRGM bridge:** To shut is to close an opening or end an operation.
+
+**Invariant MI [INV]:** To close, or to cease operating.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Closing a passage.
+
+**Count condition:** A closing of an opening or a stop in operation.
+
+**Specific transfer boundary:** "Shut down" a system stops it; it does not fix it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0085 | software
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The programs and data used by a computer.
+
+**Example:** The software needs an update.
+
+**RRGM bridge:** Software is procedure stored as instructions, which runs the same on any machine that can read it.
+
+**Invariant MI [INV]:** Programs and associated data for computers.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Operating systems, applications, firmware; bugs and updates.
+- [FOR] Code as formal instructions.
+
+**Count condition:** Programs and data that run on hardware.
+
+**Specific transfer boundary:** Software does what it was written to do, which may not be what was intended.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0086 | stick
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thin piece of wood; as a verb, to push something pointed into something, to fix with glue, or to remain.
+
+**Example:** A walking stick; stick a stamp on it; stick to the plan.
+
+**RRGM bridge:** A stick is a simple shaft; to stick is to hold fast.
+
+**Invariant MI [INV]:** A slender piece of wood, or to adhere or remain.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Adhesion and friction.
+
+**Count condition:** A shaft of wood, an act of piercing or adhering, or persistence.
+
+**Specific transfer boundary:** Sticking to a plan is good until the evidence changes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0087 | slightly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A little; to a small degree.
+
+**Example:** Slightly warmer today.
+
+**RRGM bridge:** Slightly marks a small change.
+
+**Invariant MI [INV]:** To a small degree.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A small amount of change.
+
+**Specific transfer boundary:** Small changes can add up.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0088 | suggest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To put forward an idea for consideration; also to indicate without stating directly.
+
+**Example:** I suggest we leave early; the evidence suggests a leak.
+
+**RRGM bridge:** To suggest is to offer a possibility, leaving the choice open.
+
+**Invariant MI [INV]:** To propose, or to indicate.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Evidence that "suggests" is weaker than evidence that shows.
+- [REL] A suggestion leaves the decision with the other person.
+
+**Count condition:** A proposal, or an indication.
+
+**Specific transfer boundary:** A leading question suggests its answer; that gathers nothing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

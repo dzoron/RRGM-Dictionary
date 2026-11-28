@@ -322,3 +322,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0012 | roll
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move by turning over and over; also a list of names; also a small loaf of bread; also a long rumbling sound.
+
+**Example:** The ball rolled away; the teacher called the roll.
+
+**RRGM bridge:** A roll is turning motion, and things wound up or listed.
+
+**Invariant MI [INV]:** Rotation along a surface, a list, or a bread roll.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Rolling motion with less friction than sliding.
+- [DIG] Rolling back a system restores a previous state.
+
+**Count condition:** Rotating motion, a list, bread, or a sound.
+
+**Specific transfer boundary:** A rollback restores a version; it does not undo effects already sent out.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -298,3 +298,205 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0009 | bet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An agreement to risk money or something valuable on the outcome of an uncertain event; also an opinion about what will happen.
+
+**Example:** I bet five dollars on the red horse; my bet is it'll rain.
+
+**RRGM bridge:** A bet puts something at stake on a guess about the future.
+
+**Invariant MI [INV]:** A wager on an uncertain outcome, or a confident guess.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Gambling markets; odds express probability and the house's margin.
+- [FOR] Expected value: probability times payoff.
+
+**Count condition:** A stake placed on an uncertain outcome, or a prediction.
+
+**Specific transfer boundary:** Winning a bet does not show the reasoning was good; luck plays a part.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0010 | birth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The emergence of a baby or young animal from its mother's body; also the beginning of something.
+
+**Example:** The birth of her son; the birth of the internet.
+
+**RRGM bridge:** Birth is the start of a separate life, or of anything new.
+
+**Invariant MI [INV]:** The process of being born, or an origin.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Labour and delivery; birth weight.
+- [REL] Birthright, and status assigned at birth, for better or worse.
+
+**Count condition:** The act of being born, or the beginning of something.
+
+**Specific transfer boundary:** Circumstances of birth are not chosen; judging people by them is judging what they did not do.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0011 | birthday
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The anniversary of the day a person was born, often celebrated.
+
+**Example:** Happy birthday!
+
+**RRGM bridge:** A birthday marks another turn of the year since someone began.
+
+**Invariant MI [INV]:** The yearly anniversary of a birth.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Celebrations vary by culture; some traditions mark name days instead.
+
+**Count condition:** The annual date of a person's birth.
+
+**Specific transfer boundary:** The day is counted from birth; age is a count, not a measure of maturity.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0012 | bitch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A female dog; also (offensive) a slur for a woman seen as unpleasant; also (vulgar) a complaint, or to complain.
+
+**Example:** The bitch had six puppies; stop bitching about the weather.
+
+**RRGM bridge:** Bitch starts as the name for a female dog and is turned into a weapon against women.
+
+**Invariant MI [INV]:** A female dog, or a vulgar insult or complaint.
+
+**Active domains:** [BIO], [PEJ], [LIN]
+
+**Domain entries:**
+
+- [BIO] A female dog, wolf, fox or otter.
+- [PEJ] Used to insult women, especially those seen as assertive; the mechanism likens a woman to an animal to degrade her. Reclaimed by some speakers among themselves.
+- [LIN] Also a verb meaning to complain, vulgar register.
+
+**Count condition:** A female dog, an insult, or a complaint.
+
+**Specific transfer boundary:** The animal sense is neutral; the insult is offensive and gendered. Reclaimed use within a group does not license use against its members.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0013 | boss
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person in charge of a worker or organisation; as a verb, to give orders in a domineering way.
+
+**Example:** My boss gave me the day off; stop bossing me around.
+
+**RRGM bridge:** The boss is the one whose say decides, at least at work.
+
+**Invariant MI [INV]:** A person with authority over others' work.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Authority in a workplace, with its own power imbalance.
+- [ECO] Employers and managers.
+
+**Count condition:** A person in charge, or the act of ordering others about.
+
+**Specific transfer boundary:** The boss's authority covers the work, not the whole person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0014 | billion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The number 1,000,000,000 (a thousand million).
+
+**Example:** The country has over a billion people.
+
+**RRGM bridge:** A billion is a count beyond intuition; only scale comparisons make it graspable.
+
+**Invariant MI [INV]:** Ten to the ninth power.
+
+**Active domains:** [FOR], [ECO]
+
+**Domain entries:**
+
+- [FOR] 10^9. Older British usage meant a million million.
+- [ECO] Budgets and fortunes in billions.
+
+**Count condition:** A quantity of a thousand million.
+
+**Specific transfer boundary:** A million seconds is about 11 days; a billion seconds is about 32 years.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0015 | busy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having a great deal to do; also full of activity; also (of a phone line) in use.
+
+**Example:** She's busy until five; a busy street.
+
+**RRGM bridge:** Busy names capacity taken up.
+
+**Invariant MI [INV]:** Fully occupied, or full of activity.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Busyness is often taken as a sign of value, which it isn't.
+
+**Count condition:** A person or place occupied with activity.
+
+**Specific transfer boundary:** Busy is not productive; much activity can achieve little.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

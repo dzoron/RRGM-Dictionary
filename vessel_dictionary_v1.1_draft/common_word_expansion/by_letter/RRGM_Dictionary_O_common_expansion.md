@@ -236,3 +236,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0009 | obviously
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that is easy to see or understand; clearly.
+
+**Example:** Obviously, we need more time.
+
+**RRGM bridge:** Obviously claims a point needs no argument.
+
+**Invariant MI [INV]:** Evidently.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Asserts obviousness.
+
+**Count condition:** A claim presented as self-evident.
+
+**Specific transfer boundary:** What is obvious to one person is not to another; "obviously" can skip a step that needs showing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

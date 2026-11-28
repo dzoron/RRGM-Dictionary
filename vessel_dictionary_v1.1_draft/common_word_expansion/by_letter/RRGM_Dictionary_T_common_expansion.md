@@ -720,3 +720,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0026 | television
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A system for broadcasting moving images and sound; also a device for watching them.
+
+**Example:** They watched the news on television.
+
+**RRGM bridge:** Television carries pictures to many screens at once.
+
+**Invariant MI [INV]:** Broadcast moving images, or the receiving set.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Broadcast and streaming.
+- [REL] Television shaped shared culture for decades.
+
+**Count condition:** Broadcast video, or a TV set.
+
+**Specific transfer boundary:** Seeing it on TV is seeing what was chosen to show.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0027 | till
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Until; also a cash register; as a verb, to prepare land for crops.
+
+**Example:** Wait till Friday; the shop till.
+
+**RRGM bridge:** Till marks a time limit, a drawer for cash, and the turning of soil.
+
+**Invariant MI [INV]:** Until, a cash drawer, or to cultivate land.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Cash tills.
+- [BIO] Tilling soil.
+
+**Count condition:** A time limit, a register, or cultivation.
+
+**Specific transfer boundary:** "Till" is not short for "until"; it is the older word.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0028 | thousand
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The number 1,000.
+
+**Example:** A thousand people came.
+
+**RRGM bridge:** A thousand is a round count, often used loosely for "many".
+
+**Invariant MI [INV]:** Ten to the third power.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] 10^3.
+
+**Count condition:** A quantity of a thousand, or many.
+
+**Specific transfer boundary:** "A thousand times" is exaggeration.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0029 | tough
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Strong and able to deal with hard conditions; also difficult; also hard to cut or chew; also strict.
+
+**Example:** A tough decision; tough meat.
+
+**RRGM bridge:** Tough names resistance: to wear, to pressure, to being cut.
+
+**Invariant MI [INV]:** Strong, resilient, or difficult.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Toughness: resistance to fracture.
+- [REL] "Tough love" can be care or cover for harshness.
+
+**Count condition:** Resilience, difficulty, or hardness.
+
+**Specific transfer boundary:** Being tough is not the same as not needing help.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

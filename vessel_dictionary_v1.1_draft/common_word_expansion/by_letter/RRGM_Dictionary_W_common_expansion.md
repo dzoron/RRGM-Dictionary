@@ -377,3 +377,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0014 | weird
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Strange or unusual; in old usage, relating to fate.
+
+**Example:** That's weird; the Weird Sisters.
+
+**RRGM bridge:** Weird marks what doesn't fit the expected.
+
+**Invariant MI [INV]:** Strange, or (old) of fate.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Old English wyrd: fate.
+- [REL] Calling people weird can exclude them.
+
+**Count condition:** Something unusual, or (archaic) fated.
+
+**Specific transfer boundary:** Unfamiliar is not wrong; "weird" often just means "new to me".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0015 | winner
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person, team or thing that wins.
+
+**Example:** The winner gets a trophy.
+
+**RRGM bridge:** The winner is the one the contest ranks first.
+
+**Invariant MI [INV]:** One who wins.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Winners write much of the record.
+
+**Count condition:** The victor of a contest.
+
+**Specific transfer boundary:** Winning shows who won, not who was right; and those who lost are often missing from the story.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0016 | wood
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The hard material of tree trunks and branches; also an area of trees.
+
+**Example:** A wooden table; a walk in the woods.
+
+**RRGM bridge:** Wood is tree matter, the oldest building material, and the forest it comes from.
+
+**Invariant MI [INV]:** The fibrous material of trees, or a small forest.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Lignin and cellulose.
+- [ECO] Timber and fuel.
+
+**Count condition:** Tree material, or a stretch of trees.
+
+**Specific transfer boundary:** "Out of the woods" means out of danger, which may be premature.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

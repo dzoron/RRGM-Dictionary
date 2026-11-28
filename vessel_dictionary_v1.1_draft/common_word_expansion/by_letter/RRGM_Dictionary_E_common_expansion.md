@@ -380,3 +380,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0014 | edition
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A particular version of a book, newspaper or product, printed or issued at one time.
+
+**Example:** The second edition corrected the errors.
+
+**RRGM bridge:** An edition is one issue of a work; a new edition is the record revised.
+
+**Invariant MI [INV]:** A version of a published work.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Editions record changes; earlier ones may hold errors later ones fixed.
+
+**Count condition:** A specific issue or version of a publication.
+
+**Specific transfer boundary:** Check which edition a quote comes from; later editions can change the text.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0015 | extremely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To a very great degree.
+
+**Example:** It was extremely cold.
+
+**RRGM bridge:** Extremely pushes a quality toward its limit.
+
+**Invariant MI [INV]:** To a very high degree.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** A quality at a very high degree.
+
+**Specific transfer boundary:** Intensifiers raise the volume, not the evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0016 | eastern
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Situated in, coming from, or relating to the east.
+
+**Example:** Eastern Europe.
+
+**RRGM bridge:** Eastern places something toward the east.
+
+**Invariant MI [INV]:** Of the east.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Eastern" as a cultural label was given from outside and lumps diverse places together.
+
+**Count condition:** A region or thing of the east.
+
+**Specific transfer boundary:** Directional labels depend on where the namer stands.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

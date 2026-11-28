@@ -296,3 +296,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0011 | institute
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An organisation for a particular purpose, such as research or education; as a verb, to set up or start.
+
+**Example:** A research institute; they instituted new rules.
+
+**RRGM bridge:** An institute is a structure set up to carry a purpose forward.
+
+**Invariant MI [INV]:** An organisation for study or a purpose, or to establish.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Institutes carry authority, and interests.
+
+**Count condition:** An organisation with a purpose, or the act of establishing.
+
+**Specific transfer boundary:** A name like "institute" can lend authority to a group with an agenda; check who funds it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0012 | impossible
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not able to occur, exist or be done; also very difficult to deal with.
+
+**Example:** It's impossible to be in two places at once.
+
+**RRGM bridge:** Impossible marks the edge of what can happen.
+
+**Invariant MI [INV]:** Unable to be or be done.
+
+**Active domains:** [FOR], [PHY]
+
+**Domain entries:**
+
+- [FOR] Logically impossible versus practically impossible.
+- [PHY] Physically impossible: forbidden by known laws.
+
+**Count condition:** Something that cannot happen, or that seems so.
+
+**Specific transfer boundary:** "Impossible" has a poor track record; many things called impossible were done.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0013 | investigation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A careful examination of the facts about something, especially a crime or problem.
+
+**Example:** The police launched an investigation.
+
+**RRGM bridge:** An investigation follows evidence to find out what happened.
+
+**Invariant MI [INV]:** A systematic inquiry into facts.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Gathering evidence before reaching a conclusion.
+- [REL] Who investigates matters; self-investigation lacks an outside check.
+
+**Count condition:** A formal inquiry into a matter.
+
+**Specific transfer boundary:** Being under investigation is not being found guilty.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

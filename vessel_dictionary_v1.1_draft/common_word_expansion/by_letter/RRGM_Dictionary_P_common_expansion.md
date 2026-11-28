@@ -1341,3 +1341,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0044 | prison
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building where people are held as punishment for crimes or while awaiting trial.
+
+**Example:** He spent five years in prison.
+
+**RRGM bridge:** A prison removes a person's freedom as a sentence of law.
+
+**Invariant MI [INV]:** A place of lawful confinement.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Prison aims vary: punishment, protection, rehabilitation.
+- [ECO] Prison systems are costly; some are privately run for profit.
+
+**Count condition:** A place where convicted or accused people are confined.
+
+**Specific transfer boundary:** Prison numbers reflect laws and policing as well as crime.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0045 | progress
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Forward movement toward a goal; also development or improvement over time.
+
+**Example:** The project is making progress.
+
+**RRGM bridge:** Progress is movement toward something judged better.
+
+**Invariant MI [INV]:** Advance toward a goal or improved state.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Progress" for some can be loss for others.
+
+**Count condition:** Movement toward a goal.
+
+**Specific transfer boundary:** Progress needs a stated goal; change alone is not progress.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0046 | proud
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling pleased about one's own or someone else's achievements; also having too high an opinion of oneself.
+
+**Example:** I'm proud of you.
+
+**RRGM bridge:** Proud is pleasure in worth, one's own or another's; too much of it becomes arrogance.
+
+**Invariant MI [INV]:** Feeling satisfaction in achievement, or arrogant.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Pride. Provisional domain.
+- [REL] Pride in identity can be a response to stigma.
+
+**Count condition:** Satisfaction in achievement, or excessive self-regard.
+
+**Specific transfer boundary:** Pride in a group's achievement is different from pride over others.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0047 | possibly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Perhaps; also (with can) in any way possible.
+
+**Example:** Possibly tomorrow; I can't possibly finish today.
+
+**RRGM bridge:** Possibly leaves a door open.
+
+**Invariant MI [INV]:** Perhaps, or by any possible means.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Hedge or intensifier.
+
+**Count condition:** A possibility, or emphasis on means.
+
+**Specific transfer boundary:** Possible is not probable.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0048 | prove
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To show something is true by evidence or argument; also to turn out to be.
+
+**Example:** Can you prove it? The plan proved useful.
+
+**RRGM bridge:** To prove is to bring evidence enough that a claim stands.
+
+**Invariant MI [INV]:** To establish as true, or to turn out.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Mathematical proof is deductive; empirical "proof" is strong evidence.
+
+**Count condition:** An act of establishing truth, or a result shown over time.
+
+**Specific transfer boundary:** In science claims survive tests; they are not proved once and for all.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

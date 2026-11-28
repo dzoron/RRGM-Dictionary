@@ -410,3 +410,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0015 | dinner
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The main meal of the day, eaten in the evening or (in some places) at midday.
+
+**Example:** We had pasta for dinner.
+
+**RRGM bridge:** Dinner is the meal around which a day often gathers.
+
+**Invariant MI [INV]:** The main daily meal.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared meals build connection; who eats with whom marks belonging.
+
+**Count condition:** The principal meal of the day.
+
+**Specific transfer boundary:** When dinner is eaten, and what it's called, varies by region and class.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0016 | dollar
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The basic unit of money in the US, Canada, Australia and other countries.
+
+**Example:** It costs ten dollars.
+
+**RRGM bridge:** The dollar is a unit of account, and the US dollar a world reference currency.
+
+**Invariant MI [INV]:** A currency unit, especially of the US.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] The US dollar is the main reserve currency in world trade.
+
+**Count condition:** A unit of currency named dollar.
+
+**Specific transfer boundary:** A dollar's worth changes with inflation; compare across years with adjusted figures.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0017 | dress
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A one-piece garment for a woman or girl, covering the body and part of the legs; also clothing generally; as a verb, to put on clothes, or to treat a wound.
+
+**Example:** She wore a blue dress; dress warmly; dress the wound.
+
+**RRGM bridge:** Dress names the garment, and the act of covering or preparing.
+
+**Invariant MI [INV]:** A one-piece garment, clothing, or to clothe or prepare.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] Dress codes signal role, belonging and status.
+- [BIO] Dressing a wound protects it from infection.
+
+**Count condition:** A garment, clothing, or the act of clothing or preparing.
+
+**Specific transfer boundary:** How someone dresses is not consent or character.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

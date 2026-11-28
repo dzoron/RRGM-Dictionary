@@ -206,3 +206,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0008 | labor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Work, especially physical work; also workers as a group; also the process of giving birth.
+
+**Example:** Manual labor; the labor movement; she went into labor.
+
+**RRGM bridge:** Labor is effort spent to make or bring forth.
+
+**Invariant MI [INV]:** Work, workers collectively, or childbirth.
+
+**Active domains:** [ECO], [BIO], [REL]
+
+**Domain entries:**
+
+- [ECO] Labor markets, wages, unions.
+- [BIO] Labour in childbirth.
+- [REL] Labour movements won the weekend and the eight-hour day.
+
+**Count condition:** Work done, workers, or childbirth.
+
+**Specific transfer boundary:** Labor is often valued less than it produces; whose work counts as labor is a choice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0009 | leadership
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of leading a group; also the people who lead it.
+
+**Example:** Her leadership got the team through.
+
+**RRGM bridge:** Leadership is the capacity to set direction others follow.
+
+**Invariant MI [INV]:** The action or body of leading.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Leadership can be by example, authority or force.
+
+**Count condition:** An act of leading, or the leaders.
+
+**Specific transfer boundary:** Leadership is shown in what followers are able to do, not only in what the leader says.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0010 | lucky
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having or bringing good luck.
+
+**Example:** A lucky escape.
+
+**RRGM bridge:** Lucky marks good outcomes not earned by skill.
+
+**Invariant MI [INV]:** Fortunate by chance.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Chance outcomes; luck is not a property one keeps.
+
+**Count condition:** A good outcome by chance.
+
+**Specific transfer boundary:** The lucky are often mistaken for the skilled; check the record over many tries.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

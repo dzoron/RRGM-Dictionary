@@ -1364,3 +1364,204 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0046 | chairman
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who leads a meeting, committee or board; "chair" or "chairperson" is often used now.
+
+**Example:** The chairman opened the meeting.
+
+**RRGM bridge:** The chair holds the meeting's order and gives others their turn.
+
+**Invariant MI [INV]:** The presiding officer of a meeting or board.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Chairing manages who speaks and when.
+- [ECO] Company board chairs oversee the executive.
+
+**Count condition:** A person presiding over a meeting or board.
+
+**Specific transfer boundary:** Presiding over a meeting is not the same as deciding for it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0047 | camp
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place where people stay in tents or temporary shelters; also a group with shared views; as an adjective, deliberately exaggerated in style.
+
+**Example:** They set up camp by the river; the two camps disagreed.
+
+**RRGM bridge:** A camp is a temporary settlement, or a group gathered on one side.
+
+**Invariant MI [INV]:** A temporary dwelling place, or a faction.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Refugee camps; political camps.
+
+**Count condition:** A temporary site of shelters, or a faction.
+
+**Specific transfer boundary:** Splitting people into two camps hides those who hold neither view.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0048 | cast
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To throw; also the actors in a play or film; also a mould or a rigid plaster for a broken bone; as a verb, to give a vote, or to shape metal.
+
+**Example:** Cast a vote; the cast took a bow; her arm was in a cast.
+
+**RRGM bridge:** To cast is to throw out and let it set: a line, a vote, a mould, a role.
+
+**Invariant MI [INV]:** To throw, to form in a mould, or the performers in a production.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Casting metal by pouring into a mould.
+- [REL] Casting a vote; casting people in roles.
+
+**Count condition:** A throw, a mould, a set of performers, or a vote.
+
+**Specific transfer boundary:** Being cast in a role is not being the role; typecasting limits people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0049 | cat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small furry domesticated animal kept as a pet or for catching mice; also any of the wild cat family, such as lions and tigers.
+
+**Example:** The cat curled up by the fire.
+
+**RRGM bridge:** The cat lives alongside people on its own terms.
+
+**Invariant MI [INV]:** A small domesticated feline, or any member of the cat family.
+
+**Active domains:** [BIO], [REL], [MYT]
+
+**Domain entries:**
+
+- [BIO] Felis catus; obligate carnivores; the family Felidae includes lions and tigers.
+- [REL] Companion animals hold real places in households.
+- [MYT] Cats as sacred in ancient Egypt, and as omens elsewhere.
+
+**Count condition:** A domestic cat, or a member of the cat family.
+
+**Specific transfer boundary:** Who is playing with whom? Montaigne's question applies: the cat has its own view of the game.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0050 | customer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who buys goods or services from a shop or business.
+
+**Example:** The customer asked for a refund.
+
+**RRGM bridge:** A customer is the one an exchange is meant to serve.
+
+**Invariant MI [INV]:** A buyer of goods or services.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Customer service, loyalty and rights.
+
+**Count condition:** A person buying from a business.
+
+**Specific transfer boundary:** "The customer is always right" is a sales policy, not a fact.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0051 | criminal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who has committed a crime; as an adjective, relating to crime or the law that punishes it.
+
+**Example:** A criminal record; criminal law.
+
+**RRGM bridge:** Criminal marks an act or a person as on the wrong side of the law.
+
+**Invariant MI [INV]:** Relating to crime, or a person who commits one.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Criminal records affect people long after sentences end.
+- [FOR] Criminal law requires proof beyond reasonable doubt.
+
+**Count condition:** A person convicted of crime, or something relating to crime.
+
+**Specific transfer boundary:** Charged is not convicted. A person who committed a crime is more than that one act.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0052 | cultural
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the culture of a society; also relating to the arts.
+
+**Example:** Cultural differences; a cultural centre.
+
+**RRGM bridge:** Cultural marks what is learned and shared within a group.
+
+**Invariant MI [INV]:** Of culture.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Cultural norms, identity and heritage.
+
+**Count condition:** Something relating to a group's way of life or the arts.
+
+**Specific transfer boundary:** "Cultural" differences are not fixed traits; cultures change.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

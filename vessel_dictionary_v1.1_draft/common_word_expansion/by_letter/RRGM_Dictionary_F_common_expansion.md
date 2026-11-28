@@ -612,3 +612,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0022 | firm
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A business or company; as an adjective, solid, steady or definite.
+
+**Example:** A law firm; a firm handshake; a firm decision.
+
+**RRGM bridge:** Firm names what holds: a solid surface, a definite stance, a business partnership.
+
+**Invariant MI [INV]:** Solid or decided, or a company.
+
+**Active domains:** [ECO], [PHY]
+
+**Domain entries:**
+
+- [ECO] A firm is a business entity.
+- [PHY] Resistant to pressure.
+
+**Count condition:** A company, or something solid or decided.
+
+**Specific transfer boundary:** Holding firm is good when right and stubborn when wrong; firmness does not settle which.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0023 | fifth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming after the fourth; also one of five equal parts.
+
+**Example:** She came fifth.
+
+**RRGM bridge:** Fifth is the step after the fourth.
+
+**Invariant MI [INV]:** Ordinal of five, or a fifth part.
+
+**Active domains:** [FOR], [LIN]
+
+**Domain entries:**
+
+- [FOR] Ordinal 5; 1/5.
+- [LIN] "Pleading the Fifth" refers to the US Fifth Amendment right not to testify against oneself.
+
+**Count condition:** Position five, or one of five parts.
+
+**Specific transfer boundary:** Refusing to testify is a legal right, not proof of guilt.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0024 | fellow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A man or boy; also a person in the same position as oneself; also a member of a learned society or a research post.
+
+**Example:** My fellow students; a research fellow.
+
+**RRGM bridge:** Fellow names one who shares a path or a standing.
+
+**Invariant MI [INV]:** A person sharing a position, or a member of a society.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Fellow" signals shared standing.
+
+**Count condition:** A peer, a man, or a member of a society.
+
+**Specific transfer boundary:** "Fellow citizens" includes everyone the phrase covers, not only those like the speaker.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0025 | farm
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An area of land and buildings used for growing crops or raising animals; as a verb, to work land.
+
+**Example:** They grew up on a farm.
+
+**RRGM bridge:** A farm is land worked to grow food.
+
+**Invariant MI [INV]:** Land used for agriculture.
+
+**Active domains:** [BIO], [ECO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Crops and livestock.
+- [ECO] Agriculture as an industry.
+- [DIG] Server farms and "farming" for clicks borrow the word.
+
+**Count condition:** Agricultural land and buildings, or the act of farming.
+
+**Specific transfer boundary:** Farm work is often invisible to those who eat its results.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0026 | fly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move through the air with wings or by aircraft; also a small flying insect; also to move quickly.
+
+**Example:** Birds fly south; a fly landed on the table; time flies.
+
+**RRGM bridge:** To fly is to move through air, or to move fast.
+
+**Invariant MI [INV]:** To travel through the air, or a two-winged insect.
+
+**Active domains:** [BIO], [PHY]
+
+**Domain entries:**
+
+- [BIO] Flight in birds, bats and insects; flies are Diptera.
+- [PHY] Lift and thrust.
+
+**Count condition:** Air travel, an insect, or quick movement.
+
+**Specific transfer boundary:** "Fly on the wall" means an unseen observer, who still sees only part.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -62,3 +62,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0003 | van
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A medium-sized road vehicle for carrying goods or people; also the front of an advancing group.
+
+**Example:** A delivery van; in the van of the movement.
+
+**RRGM bridge:** A van carries loads; the van leads the way.
+
+**Invariant MI [INV]:** A boxlike road vehicle, or the forefront.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Delivery logistics.
+
+**Count condition:** A goods vehicle or the leading position.
+
+**Specific transfer boundary:** The van of a movement is not the whole movement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

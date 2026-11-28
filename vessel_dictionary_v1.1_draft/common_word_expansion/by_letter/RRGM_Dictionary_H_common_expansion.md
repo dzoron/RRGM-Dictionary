@@ -439,3 +439,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0016 | healthy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In good health; also good for health; also of a satisfactory size or state.
+
+**Example:** A healthy diet; a healthy profit.
+
+**RRGM bridge:** Healthy names a body, or anything, working as it should.
+
+**Invariant MI [INV]:** In good condition, or promoting good condition.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Physical and mental wellbeing.
+- [ECO] A healthy economy or balance sheet.
+
+**Count condition:** A state of wellbeing, or something that supports it.
+
+**Specific transfer boundary:** Looking healthy is not being healthy; health is not a moral achievement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0017 | herself
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Reflexive and emphatic form of she.
+
+**Example:** She taught herself to swim.
+
+**RRGM bridge:** Herself bends an action back onto a woman or girl who did it.
+
+**Invariant MI [INV]:** Reflexive or emphatic pronoun for "she".
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Reflexive and intensifier.
+
+**Count condition:** A sentence where she acts on herself, or emphasis.
+
+**Specific transfer boundary:** See she: pronouns follow a person's own naming.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0018 | horse
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large four-legged animal with hooves, a mane and a tail, used for riding and work.
+
+**Example:** She rides her horse every morning.
+
+**RRGM bridge:** The horse carried human history on its back before engines.
+
+**Invariant MI [INV]:** Equus caballus, a large domesticated hoofed mammal.
+
+**Active domains:** [BIO], [ECO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Herd animals, prey species with wide vision.
+- [ECO] Horses powered farming and transport for millennia.
+- [MYT] Horses in myth: Pegasus, Sleipnir, the horse of Troy.
+
+**Count condition:** A horse, or a related equine.
+
+**Specific transfer boundary:** "Horsepower" was a sales measure for engines against horses.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
