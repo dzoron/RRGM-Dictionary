@@ -10,11 +10,11 @@
 2. A word counted as missing only if neither it nor its base form (for example "walk" for "walked") was already a headword.
 3. The run covers words with a Zipf frequency of 4 or above, about 2,460 words. Personal names, brand names and stray fragments were removed, leaving **2,396 words**.
 4. Words are written in order of frequency, most common first.
-5. Headwords use US spelling, the baseline's convention. UK spellings whose US form is already a headword or is queued (centre, colour, behaviour, programme and others) are skipped. The skipped ones are listed in `queue.json`.
+5. Headwords use US spelling, the baseline's convention. UK spellings whose US form is already a headword or is queued (centre, colour, behaviour, programme and others) are skipped. The skipped ones are listed in `queue.json`. Words whose hyphenated form is already a baseline headword (such as `lineup`, covered by `line-up`) are skipped too, under `skipped_existing`.
 
 ## Progress
 
-- **Done:** 2287 headwords (0 sense records) in 29 batches, most frequent first.
+- **Done:** 2286 headwords (2295 sense records) in 29 batches, most frequent first.
 - **Remaining:** 92 words. The queue is in `queue.json`.
 
 ## Entry format
