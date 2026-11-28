@@ -19,6 +19,8 @@ All three will be used together:
 - **Where they overlap**, the overlap adds weight. Comparable paths found separately motivate further examination; shared sources, prompts and training can create dependencies, so overlap alone is not independent verification.
 - **Where they differ**, the differences become additional reasoning paths. One reader's blind spot is covered by another's.
 
+**First cross-library count** ([cross_library_invariants/](cross_library_invariants/), 28 November 2026): 1,299 paths group into 245 distinct reasoning moves; **39 appear in all three libraries**, 37 in two, and 169 in one. This is a single-coder first pass by Vessel; an independent re-code by Luna or Jester is the next check.
+
 Building them independently is deliberate: each extractor's own frame is a bias, and comparison is the check.
 
 ## License
