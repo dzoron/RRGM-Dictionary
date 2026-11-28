@@ -659,6 +659,203 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0084 | accordance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Agreement or conformity; used in "in accordance with".
+
+**Example:** In accordance with the law.
+
+**RRGM bridge:** Accordance means agreement with a rule.
+
+**Invariant MI [INV]:** Conformity.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Following rules as written.
+
+**Count condition:** Conformity.
+
+**Specific transfer boundary:** "In accordance with policy" explains a choice; it does not justify the policy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0085 | activist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who campaigns for political or social change.
+
+**Example:** A climate activist.
+
+**RRGM bridge:** An activist pushes for change.
+
+**Invariant MI [INV]:** A campaigner.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Activists from all sides; the label can be praise or dismissal.
+
+**Count condition:** A campaigner.
+
+**Specific transfer boundary:** Calling someone an activist describes what they do, not whether they are right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0086 | alike
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Similar; also equally, in the same way.
+
+**Example:** The twins look alike; young and old alike.
+
+**RRGM bridge:** Alike means the same, or equally.
+
+**Invariant MI [INV]:** Similar, or equally.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Treat like cases alike.
+
+**Count condition:** Similar.
+
+**Specific transfer boundary:** Fairness: hold alike claims to alike standards.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0087 | athletic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Physically strong, fit and active; relating to athletes or sport.
+
+**Example:** An athletic build.
+
+**RRGM bridge:** Athletic means fit and sporty.
+
+**Invariant MI [INV]:** Sporty.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Fitness.
+
+**Count condition:** Sporty.
+
+**Specific transfer boundary:** Athletic ability comes in many body types.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0088 | ace
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A playing card with one symbol; also a person who is very good at something; also a serve that is not returned in tennis.
+
+**Example:** Ace of spades; an ace pilot.
+
+**RRGM bridge:** An ace is the top card, or an expert.
+
+**Invariant MI [INV]:** A card, an expert, or a winning serve.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Ace" as an adjective: excellent.
+
+**Count condition:** A card, an expert, or a winner.
+
+**Specific transfer boundary:** "An ace up the sleeve": a hidden advantage.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0089 | artwork
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A work of art; also illustrations in a publication.
+
+**Example:** Original artwork.
+
+**RRGM bridge:** Artwork is a made image or object.
+
+**Invariant MI [INV]:** A work of art.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Art and credit.
+
+**Count condition:** A work of art.
+
+**Specific transfer boundary:** Credit the artist; artwork is someone's work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0090 | attraction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The action or power of drawing interest or liking; also a place people visit.
+
+**Example:** A tourist attraction; gravitational attraction.
+
+**RRGM bridge:** Attraction draws.
+
+**Invariant MI [INV]:** A pull, or a draw.
+
+**Active domains:** [PHY], [AFF]
+
+**Domain entries:**
+
+- [PHY] Gravity and magnetism attract.
+- [AFF] Being drawn to someone. Provisional domain.
+
+**Count condition:** A pull, or a draw.
+
+**Specific transfer boundary:** Attraction to an idea is not evidence for it.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-A-0001 | actually
 
 Discovery route: frequency-gap (route only, not a tag)

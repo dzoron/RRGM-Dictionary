@@ -343,6 +343,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0055 | lesser
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not as great or important; smaller.
+
+**Example:** The lesser of two evils.
+
+**RRGM bridge:** Lesser means smaller in degree.
+
+**Invariant MI [INV]:** Smaller.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Lesser evil" choices: ask if there is a third option.
+
+**Count condition:** Smaller.
+
+**Specific transfer boundary:** A lesser harm is still a harm; name it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

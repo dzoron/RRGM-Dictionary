@@ -231,6 +231,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0057 | haven
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place of safety or refuge; also a harbor.
+
+**Example:** A safe haven; a tax haven.
+
+**RRGM bridge:** A haven is a refuge.
+
+**Invariant MI [INV]:** A refuge.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Tax havens hide money from taxation.
+- [REL] Safe havens for people in danger.
+
+**Count condition:** A refuge.
+
+**Specific transfer boundary:** A haven for one can be a hiding place for another.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0058 | helicopter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An aircraft with overhead rotating blades that can take off vertically and hover.
+
+**Example:** A rescue helicopter.
+
+**RRGM bridge:** A helicopter flies on rotors.
+
+**Invariant MI [INV]:** A rotorcraft.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Lift from rotating blades.
+
+**Count condition:** A rotorcraft.
+
+**Specific transfer boundary:** "Helicopter parent": one who hovers too closely.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0059 | homework
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Schoolwork done at home; also preparation done before an event.
+
+**Example:** Do your homework.
+
+**RRGM bridge:** Homework is work done at home, or preparation.
+
+**Invariant MI [INV]:** Assigned work, or preparation.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Practice.
+
+**Count condition:** Assigned work, or prep.
+
+**Specific transfer boundary:** "Do your homework" means research before you speak.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0060 | ham
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Meat from a pig's thigh, salted or smoked; informally, an actor who overacts; also an amateur radio operator.
+
+**Example:** Ham sandwich; a ham actor.
+
+**RRGM bridge:** Ham is cured pork, or an overactor.
+
+**Invariant MI [INV]:** Cured pork, an overactor, or a radio amateur.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Ham radio.
+
+**Count condition:** Cured pork, or an overactor.
+
+**Specific transfer boundary:** "Ham-fisted": clumsy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

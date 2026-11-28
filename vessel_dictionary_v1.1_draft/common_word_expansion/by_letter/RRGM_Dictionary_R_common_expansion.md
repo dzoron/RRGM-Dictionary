@@ -626,6 +626,202 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0123 | reportedly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** According to what people say or report.
+
+**Example:** He reportedly resigned.
+
+**RRGM bridge:** Reportedly means it is said.
+
+**Invariant MI [INV]:** As reported.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Reportedly flags unconfirmed claims.
+
+**Count condition:** As said.
+
+**Specific transfer boundary:** "Reportedly" means not yet confirmed; treat it that way.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0124 | retreat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move back or withdraw; as a noun, a withdrawal, or a quiet place to rest.
+
+**Example:** The army retreated; a writing retreat.
+
+**RRGM bridge:** To retreat is to pull back.
+
+**Invariant MI [INV]:** To withdraw, or a refuge.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Retreats for rest and reflection.
+
+**Count condition:** To withdraw, or a refuge.
+
+**Specific transfer boundary:** Retreating from a position when the evidence turns is a strength.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0125 | rookie
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A new member of a team or profession, especially in their first year.
+
+**Example:** Rookie of the year; a rookie mistake.
+
+**RRGM bridge:** A rookie is a beginner.
+
+**Invariant MI [INV]:** A newcomer.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Rookies bring fresh eyes.
+
+**Count condition:** A beginner.
+
+**Specific transfer boundary:** Rookie mistakes are part of learning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0126 | rap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A quick sharp knock; also a style of music with rhythmic spoken lyrics; informally, blame or a criminal charge.
+
+**Example:** A rap on the door; rap music; take the rap.
+
+**RRGM bridge:** Rap is a knock, a music, or blame.
+
+**Invariant MI [INV]:** A knock, a genre, or a charge.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Hip-hop culture from Black and Latino communities in New York.
+
+**Count condition:** A knock, a genre, or blame.
+
+**Specific transfer boundary:** "Bad rap": an unfair reputation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0127 | resume
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To begin again after a pause; as a noun (résumé), a summary of one's work history.
+
+**Example:** Resume work; send your resume.
+
+**RRGM bridge:** To resume is to continue; a resume lists experience.
+
+**Invariant MI [INV]:** To continue, or a CV.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Job applications.
+
+**Count condition:** To continue, or a CV.
+
+**Specific transfer boundary:** A resume lists roles; ask what was done in them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0128 | rev
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A revolution of an engine; as a verb, to increase engine speed; informally, short for Reverend.
+
+**Example:** Rev the engine.
+
+**RRGM bridge:** To rev is to speed up an engine.
+
+**Invariant MI [INV]:** Engine speed, or to speed up.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Revolutions per minute.
+
+**Count condition:** Engine speed, or to speed up.
+
+**Specific transfer boundary:** "Rev up": to get excited or ready.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0129 | ridge
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long narrow raised strip of land; also any raised line.
+
+**Example:** A mountain ridge.
+
+**RRGM bridge:** A ridge is a raised line.
+
+**Invariant MI [INV]:** A crest.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Ridges and folds.
+
+**Count condition:** A crest.
+
+**Specific transfer boundary:** From the ridge you see both valleys.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)

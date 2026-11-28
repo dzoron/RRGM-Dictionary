@@ -1616,6 +1616,232 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0296 | sweat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Moisture that comes out through the skin when hot, working hard or anxious; as a verb, to produce sweat, or to worry.
+
+**Example:** Dripping with sweat; don't sweat it.
+
+**RRGM bridge:** Sweat is moisture from the skin.
+
+**Invariant MI [INV]:** Perspiration, or to worry.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Sweating cools the body.
+- [ECO] Sweatshops: workplaces with very poor conditions and pay.
+
+**Count condition:** Perspiration, or worry.
+
+**Specific transfer boundary:** "No sweat": no trouble.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0297 | sandwich
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Food consisting of two pieces of bread with filling between them; as a verb, to put between two things.
+
+**Example:** A ham sandwich; sandwiched between.
+
+**RRGM bridge:** A sandwich has filling between bread.
+
+**Invariant MI [INV]:** Filled bread.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Feedback sandwich": criticism between praise.
+
+**Count condition:** Filled bread.
+
+**Specific transfer boundary:** A feedback sandwich can hide the real message; say it clearly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0298 | separation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of moving or being moved apart; also living apart.
+
+**Example:** Separation of powers; legal separation.
+
+**RRGM bridge:** Separation is coming apart.
+
+**Invariant MI [INV]:** Division.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Separation of powers limits authority.
+- [REL] Separation of church and state.
+
+**Count condition:** Division.
+
+**Specific transfer boundary:** Some things are kept separate on purpose: MI and ES, judging and lawmaking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0299 | sexually
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way relating to sex or sexuality.
+
+**Example:** Sexually transmitted infection.
+
+**RRGM bridge:** Sexually means relating to sex.
+
+**Invariant MI [INV]:** In a sexual way.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Sexual reproduction and health.
+
+**Count condition:** Relating to sex.
+
+**Specific transfer boundary:** Clinical and everyday uses differ in register.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0300 | ski
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** One of a pair of long narrow strips attached to boots for gliding over snow; as a verb, to travel on skis.
+
+**Example:** Ski season.
+
+**RRGM bridge:** A ski glides on snow.
+
+**Invariant MI [INV]:** A snow runner.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Winter sport.
+
+**Count condition:** A snow runner.
+
+**Specific transfer boundary:** Skiing began as transport, not sport.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0301 | sterling
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** British money; also of excellent quality; also (silver) of a set purity.
+
+**Example:** Pound sterling; a sterling record.
+
+**RRGM bridge:** Sterling is British money, or excellent.
+
+**Invariant MI [INV]:** British currency, or excellent.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] The pound sterling.
+
+**Count condition:** British money, or excellent.
+
+**Specific transfer boundary:** Sterling silver is 92.5% pure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0302 | surgeon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A doctor who performs operations.
+
+**Example:** A heart surgeon.
+
+**RRGM bridge:** A surgeon operates.
+
+**Invariant MI [INV]:** An operating doctor.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Surgery.
+
+**Count condition:** An operating doctor.
+
+**Specific transfer boundary:** Surgical checklists cut errors; even experts benefit from checklists.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0303 | scholar
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who studies a subject in depth.
+
+**Example:** A biblical scholar.
+
+**RRGM bridge:** A scholar studies deeply.
+
+**Invariant MI [INV]:** A learned person.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Scholarly method.
+
+**Count condition:** A learned person.
+
+**Specific transfer boundary:** A scholar is known by method, not just title.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

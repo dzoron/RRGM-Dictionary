@@ -230,6 +230,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0043 | wrestling
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sport in which two people grapple and try to pin each other; also struggling with a problem.
+
+**Example:** Pro wrestling; wrestling with a decision.
+
+**RRGM bridge:** Wrestling is grappling.
+
+**Invariant MI [INV]:** Grappling, or struggling.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sport and performance.
+
+**Count condition:** Grappling, or struggling.
+
+**Specific transfer boundary:** Wrestling with a problem is honest work, not failure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-W-0001 | woman
 
 Discovery route: frequency-gap (route only, not a tag)

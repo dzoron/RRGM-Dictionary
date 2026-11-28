@@ -6,6 +6,34 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-K-0002 | keen
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Eager or enthusiastic; also sharp; also highly developed (of senses).
+
+**Example:** Keen to help; a keen eye.
+
+**RRGM bridge:** Keen means eager, or sharp.
+
+**Invariant MI [INV]:** Eager, or sharp.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Keen perception.
+
+**Count condition:** Eager, or sharp.
+
+**Specific transfer boundary:** Keen interest is a good start; it still needs checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-K-0001 | knight
 
 Discovery route: frequency-gap (route only, not a tag)

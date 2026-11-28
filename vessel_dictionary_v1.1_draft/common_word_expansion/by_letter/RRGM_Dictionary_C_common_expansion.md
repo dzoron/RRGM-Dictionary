@@ -1169,6 +1169,458 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0212 | cabin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small wooden house; also a private room on a ship; also the passenger area of a plane.
+
+**Example:** A log cabin; cabin crew.
+
+**RRGM bridge:** A cabin is a small shelter, or a vehicle's inside.
+
+**Invariant MI [INV]:** A hut, or a compartment.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Cabin fever: restlessness from being shut in.
+
+**Count condition:** A hut, or a compartment.
+
+**Specific transfer boundary:** Cabin fever is real; confined people need space and change.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0213 | cage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A structure of bars or wire for confining animals; as a verb, to confine.
+
+**Example:** A bird cage.
+
+**RRGM bridge:** A cage confines.
+
+**Invariant MI [INV]:** An enclosure of bars.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Captivity changes behavior.
+
+**Count condition:** An enclosure.
+
+**Specific transfer boundary:** Behavior studied in a cage may not be natural behavior.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0214 | chancellor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A senior state or legal official; also the head of a university; also a head of government in some countries.
+
+**Example:** The German Chancellor; the university chancellor.
+
+**RRGM bridge:** A chancellor is a senior official.
+
+**Invariant MI [INV]:** A high official.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Varies by country and institution.
+
+**Count condition:** A senior official.
+
+**Specific transfer boundary:** The same title carries very different powers in different places.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0215 | cheer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A shout of encouragement or praise; also happiness; as a verb, to shout support, or to make happier.
+
+**Example:** Cheers from the crowd; cheer up.
+
+**RRGM bridge:** A cheer encourages.
+
+**Invariant MI [INV]:** A shout of support, or gladness.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Gladness. Provisional domain.
+- [REL] "Cheers!" as a toast.
+
+**Count condition:** A shout of support, or gladness.
+
+**Specific transfer boundary:** Forced cheer can hide real trouble.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0216 | closet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small room or cupboard for storing clothes; as an adjective, secret.
+
+**Example:** A walk-in closet; closet fan.
+
+**RRGM bridge:** A closet is a storage space; closeted means hidden.
+
+**Invariant MI [INV]:** A cupboard, or secret.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Coming out of the closet": openly sharing one's sexual orientation or gender identity; it is the person's choice when and to whom.
+
+**Count condition:** A cupboard, or hidden.
+
+**Specific transfer boundary:** Outing someone takes a choice that was theirs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0217 | consultant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who gives expert advice professionally; also a senior hospital doctor (UK).
+
+**Example:** A management consultant.
+
+**RRGM bridge:** A consultant advises.
+
+**Invariant MI [INV]:** An advisor.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Consulting.
+
+**Count condition:** An advisor.
+
+**Specific transfer boundary:** A consultant's advice serves whoever pays; ask who that is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0218 | controller
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or device that controls something; also a company's chief accounting officer.
+
+**Example:** A game controller; air traffic controller.
+
+**RRGM bridge:** A controller directs.
+
+**Invariant MI [INV]:** One that controls.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Hardware controllers.
+
+**Count condition:** One that controls.
+
+**Specific transfer boundary:** Who holds the controller decides the game.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0219 | correspond
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To match or be similar; also to communicate by letters or messages.
+
+**Example:** The data correspond; we corresponded for years.
+
+**RRGM bridge:** To correspond is to match, or to write back and forth.
+
+**Invariant MI [INV]:** To match, or to exchange letters.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Correspondence theory: a claim is true if it matches the world.
+
+**Count condition:** To match, or to write.
+
+**Specific transfer boundary:** Correspondence between two measures is not proof one causes the other.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0220 | courtesy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Polite behavior; also something given as a favor.
+
+**Example:** Common courtesy; courtesy of the hotel.
+
+**RRGM bridge:** Courtesy is politeness.
+
+**Invariant MI [INV]:** Politeness, or a favor.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Small courtesies maintain relationships.
+
+**Count condition:** Politeness, or a gift.
+
+**Specific transfer boundary:** Courtesy costs little and keeps disagreement workable.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0221 | charm
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The power of pleasing or attracting people; also a small ornament; also a magic spell.
+
+**Example:** Full of charm; a lucky charm.
+
+**RRGM bridge:** Charm attracts.
+
+**Invariant MI [INV]:** Appeal, an ornament, or a spell.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Charms and amulets. Faith claims are held in their own domain.
+- [REL] Charm can be warmth or manipulation.
+
+**Count condition:** Appeal, a trinket, or a spell.
+
+**Specific transfer boundary:** Charm makes a message pleasant; it does not make it true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0222 | colony
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A country or area under the control of another country; also a group of people or animals living together.
+
+**Example:** Former colonies; an ant colony.
+
+**RRGM bridge:** A colony is a controlled territory, or a group living together.
+
+**Invariant MI [INV]:** A dependent territory, or a community.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Colonies of ants, bees, bacteria.
+- [REL] Colonies were often taken from peoples already living there.
+
+**Count condition:** A territory, or a community.
+
+**Specific transfer boundary:** An ant colony works without a boss; the queen lays eggs, she does not rule.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0223 | cookie
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small sweet baked treat; also a small file a website stores on your device.
+
+**Example:** Chocolate chip cookies; accept cookies.
+
+**RRGM bridge:** A cookie is a sweet, or a tracking file.
+
+**Invariant MI [INV]:** A biscuit, or a browser file.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Cookies track and remember users.
+
+**Count condition:** A treat, or a data file.
+
+**Specific transfer boundary:** "Accept all cookies" accepts tracking; read the options.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0224 | curriculum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The subjects taught in a school or course.
+
+**Example:** The math curriculum.
+
+**RRGM bridge:** A curriculum is what is taught.
+
+**Invariant MI [INV]:** A course of study.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Learning design.
+
+**Count condition:** A course of study.
+
+**Specific transfer boundary:** What a curriculum leaves out teaches too.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0225 | canon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A general rule or principle; also a collection of works seen as authentic or important; also, in fiction, the official story.
+
+**Example:** The literary canon; that's not canon.
+
+**RRGM bridge:** Canon is the accepted set, or a rule.
+
+**Invariant MI [INV]:** A rule, an accepted body of works, or official story.
+
+**Active domains:** [MYT], [LIN]
+
+**Domain entries:**
+
+- [MYT] Scriptural canon. Faith claims are held in their own domain.
+- [LIN] Fan "canon" versus fan fiction.
+
+**Count condition:** A rule, or an accepted body.
+
+**Specific transfer boundary:** Who decides the canon decides what gets read; not "cannon" (the gun).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0226 | capability
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The ability to do something.
+
+**Example:** Nuclear capability.
+
+**RRGM bridge:** Capability is ability.
+
+**Invariant MI [INV]:** Ability.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] System capabilities.
+
+**Count condition:** Ability.
+
+**Specific transfer boundary:** A capability is not an intention; can is not will.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0227 | competitor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or organization competing against others.
+
+**Example:** Business competitors.
+
+**RRGM bridge:** A competitor competes.
+
+**Invariant MI [INV]:** A rival.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Market competition.
+
+**Count condition:** A rival.
+
+**Specific transfer boundary:** Competitors keep each other honest about price and quality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

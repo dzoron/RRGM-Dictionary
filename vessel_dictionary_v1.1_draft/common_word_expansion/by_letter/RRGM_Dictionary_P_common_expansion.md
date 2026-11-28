@@ -1189,6 +1189,232 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0213 | phenomenon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A fact or event that can be observed, especially one that is unusual; also a remarkable person.
+
+**Example:** A natural phenomenon.
+
+**RRGM bridge:** A phenomenon is something observed.
+
+**Invariant MI [INV]:** An observable event.
+
+**Active domains:** [PHY], [COG]
+
+**Domain entries:**
+
+- [PHY] Phenomena to be explained.
+- [COG] Phenomenology: study of experience as it appears.
+
+**Count condition:** An observed event.
+
+**Specific transfer boundary:** Describe the phenomenon before explaining it; the order matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0214 | precise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Exact and accurate; also careful about details.
+
+**Example:** Precise measurements.
+
+**RRGM bridge:** Precise means exact.
+
+**Invariant MI [INV]:** Exact.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Precision is consistency; accuracy is closeness to truth.
+
+**Count condition:** Exact.
+
+**Specific transfer boundary:** Precise and accurate differ; you can be precisely wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0215 | profession
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A paid job, especially one needing special training; also a statement of belief.
+
+**Example:** The legal profession; a profession of faith.
+
+**RRGM bridge:** A profession is a trained occupation, or a declaration.
+
+**Invariant MI [INV]:** A vocation, or a declaration.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Professional standards.
+
+**Count condition:** A vocation, or a declaration.
+
+**Specific transfer boundary:** A profession sets standards; outsiders can still meet them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0216 | prospect
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The possibility of something happening; also a potential customer or candidate; as a verb, to search for minerals.
+
+**Example:** Job prospects; prospecting for gold.
+
+**RRGM bridge:** A prospect is a possible future.
+
+**Invariant MI [INV]:** A possibility, or a candidate.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Prospecting.
+
+**Count condition:** A possibility, or a candidate.
+
+**Specific transfer boundary:** Prospects are guesses about futures; hold them lightly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0217 | provider
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or organization that supplies something.
+
+**Example:** Internet provider; health-care provider.
+
+**RRGM bridge:** A provider supplies.
+
+**Invariant MI [INV]:** A supplier.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Service providers.
+
+**Count condition:** A supplier.
+
+**Specific transfer boundary:** A provider can also restrict; check the terms.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0218 | publisher
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or company that prepares and issues books, journals, music or other works.
+
+**Example:** A book publisher.
+
+**RRGM bridge:** A publisher issues works.
+
+**Invariant MI [INV]:** A producer of published works.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Publishing rights.
+
+**Count condition:** A producer of publications.
+
+**Specific transfer boundary:** Publishers choose what gets printed; much good work goes unpublished.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0219 | predict
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To say that something will happen in the future.
+
+**Example:** Predict the weather.
+
+**RRGM bridge:** To predict is to foretell.
+
+**Invariant MI [INV]:** To forecast.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] A good theory predicts what would prove it wrong.
+- [DIG] Language models predict the next word; whether that amounts to understanding is contested.
+
+**Count condition:** To forecast.
+
+**Specific transfer boundary:** Prediction tests a theory; explaining after the fact is easier.
+
+**Epistemic status:** [DEF]; [DIG] contested
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0220 | pursuit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of following or chasing; also the effort to achieve something; also an activity.
+
+**Example:** In pursuit of happiness; leisure pursuits.
+
+**RRGM bridge:** Pursuit is chasing a goal.
+
+**Invariant MI [INV]:** Chase, or a striving.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Pursuit of happiness.
+
+**Count condition:** A chase, or a striving.
+
+**Specific transfer boundary:** The pursuit can shape the person more than the prize.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)

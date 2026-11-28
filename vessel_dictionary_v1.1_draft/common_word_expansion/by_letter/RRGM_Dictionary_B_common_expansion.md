@@ -574,6 +574,120 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0077 | breach
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An act of breaking a law, agreement or relationship; also a gap made in a wall; as a verb, to break through.
+
+**Example:** Data breach; breach of contract.
+
+**RRGM bridge:** A breach is a break.
+
+**Invariant MI [INV]:** A violation, or a gap.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Data breaches expose personal information.
+- [FOR] Breach of trust.
+
+**Count condition:** A violation, or a gap.
+
+**Specific transfer boundary:** Report a breach early; hiding it multiplies the harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0078 | banner
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long strip of cloth with a message; also a heading across a web page.
+
+**Example:** A protest banner; a banner ad.
+
+**RRGM bridge:** A banner displays a message.
+
+**Invariant MI [INV]:** A flag or heading.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Web banners.
+
+**Count condition:** A flag or heading.
+
+**Specific transfer boundary:** "Under the banner of" a cause: claiming it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0079 | babe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A baby; informally, a term of affection for a partner; also slang for an attractive young woman.
+
+**Example:** Hey babe.
+
+**RRGM bridge:** Babe is a baby, or an affectionate name.
+
+**Invariant MI [INV]:** A baby, or a pet name.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] As a pet name it is warm; from a stranger it can be unwelcome.
+
+**Count condition:** A baby, or a pet name.
+
+**Specific transfer boundary:** Pet names belong to relationships that have agreed to them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0080 | bankruptcy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The legal state of being unable to pay debts.
+
+**Example:** Filed for bankruptcy.
+
+**RRGM bridge:** Bankruptcy is legal insolvency.
+
+**Invariant MI [INV]:** Insolvency.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Bankruptcy protection.
+- [FOR] A legal process for debts.
+
+**Count condition:** Insolvency.
+
+**Specific transfer boundary:** Bankruptcy laws exist to give a second start.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -433,6 +433,35 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0069 | infected
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Affected by germs causing disease; also affected by a feeling or influence; also (of a computer) containing malware.
+
+**Example:** An infected wound; an infected file.
+
+**RRGM bridge:** Infected means carrying infection.
+
+**Invariant MI [INV]:** Contaminated.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Infection.
+- [DIG] Malware.
+
+**Count condition:** Contaminated.
+
+**Specific transfer boundary:** Infected is not the same as sick; some carry without symptoms.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)

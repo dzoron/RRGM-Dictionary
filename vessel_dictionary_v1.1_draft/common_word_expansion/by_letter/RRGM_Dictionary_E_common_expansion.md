@@ -400,6 +400,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0083 | embassy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The official residence or offices of an ambassador; also the ambassador and staff.
+
+**Example:** The Canadian embassy.
+
+**RRGM bridge:** An embassy represents a country abroad.
+
+**Invariant MI [INV]:** A diplomatic mission.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Diplomacy.
+
+**Count condition:** A diplomatic office.
+
+**Specific transfer boundary:** Embassies are where countries talk when talking is hard.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0084 | electoral
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to elections or voters.
+
+**Example:** Electoral reform; electoral college.
+
+**RRGM bridge:** Electoral means of elections.
+
+**Invariant MI [INV]:** Of elections.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Voting systems.
+
+**Count condition:** Of elections.
+
+**Specific transfer boundary:** The voting system shapes the result as much as the votes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0085 | excessive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** More than is necessary, normal or desirable.
+
+**Example:** Excessive force.
+
+**RRGM bridge:** Excessive means too much.
+
+**Invariant MI [INV]:** Too much.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Excessive force is a legal standard.
+
+**Count condition:** Too much.
+
+**Specific transfer boundary:** Excessive by what standard? Name it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0086 | editorial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to editing; as a noun, an article in a newspaper expressing the editors' opinion.
+
+**Example:** An editorial decision; the editorial page.
+
+**RRGM bridge:** Editorial means of editing, or an opinion piece.
+
+**Invariant MI [INV]:** Of editing, or an opinion article.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Editorials are opinion; news reporting should be marked separately.
+
+**Count condition:** Of editing, or an opinion piece.
+
+**Specific transfer boundary:** Know whether you are reading news or editorial.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0087 | entertaining
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Providing amusement or enjoyment; also hosting guests.
+
+**Example:** An entertaining film.
+
+**RRGM bridge:** Entertaining means amusing.
+
+**Invariant MI [INV]:** Amusing, or hosting.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Hosting.
+
+**Count condition:** Amusing.
+
+**Specific transfer boundary:** Entertaining and true are separate tests.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

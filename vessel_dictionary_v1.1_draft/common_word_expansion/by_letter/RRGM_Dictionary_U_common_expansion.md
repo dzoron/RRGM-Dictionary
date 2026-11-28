@@ -203,6 +203,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0022 | unfortunate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having bad luck; also regrettable.
+
+**Example:** An unfortunate accident.
+
+**RRGM bridge:** Unfortunate means unlucky or regrettable.
+
+**Invariant MI [INV]:** Unlucky.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Euphemism for harmful.
+
+**Count condition:** Unlucky.
+
+**Specific transfer boundary:** "Unfortunate" can soften what was a choice; check whether it was luck.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-U-0001 | university
 
 Discovery route: frequency-gap (route only, not a tag)

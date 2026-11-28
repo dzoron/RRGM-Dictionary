@@ -515,6 +515,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0096 | mandatory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Required by law or rules; compulsory.
+
+**Example:** Mandatory training.
+
+**RRGM bridge:** Mandatory means required.
+
+**Invariant MI [INV]:** Compulsory.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Mandatory rules remove choice; they need good reasons.
+
+**Count condition:** Required.
+
+**Specific transfer boundary:** Mandatory does not mean helpful; ask what it achieves.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0097 | mechanics
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The branch of physics dealing with motion and forces; also the working parts of something; also how something works.
+
+**Example:** Quantum mechanics; the mechanics of voting.
+
+**RRGM bridge:** Mechanics is how things move or work.
+
+**Invariant MI [INV]:** The study of motion, or workings.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Classical and quantum mechanics.
+
+**Count condition:** Motion physics, or workings.
+
+**Specific transfer boundary:** Understanding the mechanics separates explaining from describing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0098 | mere
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Only; nothing more than.
+
+**Example:** A mere child; mere seconds.
+
+**RRGM bridge:** Mere means only.
+
+**Invariant MI [INV]:** Only.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Mere" shrinks a thing; check that it deserves shrinking.
+
+**Count condition:** Only.
+
+**Specific transfer boundary:** "Merely a machine" and "merely a child" are both claims that need defending.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0099 | mud
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Soft, sticky wet earth.
+
+**Example:** Boots covered in mud.
+
+**RRGM bridge:** Mud is wet earth.
+
+**Invariant MI [INV]:** Wet soil.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Wetlands.
+
+**Count condition:** Wet earth.
+
+**Specific transfer boundary:** "Clear as mud": not clear at all.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

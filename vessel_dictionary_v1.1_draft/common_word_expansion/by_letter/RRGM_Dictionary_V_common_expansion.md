@@ -176,6 +176,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0024 | valve
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device that controls the flow of liquid or gas; also a structure in the heart or veins.
+
+**Example:** A safety valve; heart valve.
+
+**RRGM bridge:** A valve controls flow.
+
+**Invariant MI [INV]:** A flow control.
+
+**Active domains:** [BIO], [PHY]
+
+**Domain entries:**
+
+- [BIO] Heart valves.
+- [PHY] Pressure valves.
+
+**Count condition:** A flow control.
+
+**Specific transfer boundary:** A safety valve releases pressure before it breaks something.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0025 | visa
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An official mark or document allowing someone to enter, stay in, or leave a country.
+
+**Example:** A work visa.
+
+**RRGM bridge:** A visa permits entry.
+
+**Invariant MI [INV]:** An entry permit.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Immigration rules.
+
+**Count condition:** An entry permit.
+
+**Specific transfer boundary:** A visa is permission from a state; it says nothing about the person's worth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-V-0001 | various
 
 Discovery route: frequency-gap (route only, not a tag)

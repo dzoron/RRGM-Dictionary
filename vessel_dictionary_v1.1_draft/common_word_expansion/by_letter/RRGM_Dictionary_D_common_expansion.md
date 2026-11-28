@@ -603,6 +603,260 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0095 | disc
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A flat, thin, round object; also a disk for storing data or music; also a pad between the bones of the spine.
+
+**Example:** A compact disc; a slipped disc.
+
+**RRGM bridge:** A disc is a flat circle.
+
+**Invariant MI [INV]:** A flat round object.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Spinal discs.
+- [DIG] Optical discs.
+
+**Count condition:** A flat circle.
+
+**Specific transfer boundary:** "Disc" and "disk" are often interchangeable; computing tends to use "disk".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0096 | deadline
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The latest time by which something must be done.
+
+**Example:** Meet the deadline.
+
+**RRGM bridge:** A deadline is a time limit.
+
+**Invariant MI [INV]:** A due time.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Deadlines focus effort and add stress.
+
+**Count condition:** A due time.
+
+**Specific transfer boundary:** A missed deadline is a fact to report early, not hide.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0097 | deer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A grazing animal with hooves; males of most species have antlers.
+
+**Example:** A herd of deer.
+
+**RRGM bridge:** A deer is a hoofed grazer.
+
+**Invariant MI [INV]:** A grazing animal.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Antlers are shed and regrown yearly.
+
+**Count condition:** A hoofed grazer.
+
+**Specific transfer boundary:** "Deer in the headlights": frozen by surprise.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0098 | delta
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The fourth letter of the Greek alphabet; also a triangle of land at a river mouth; also a change in quantity.
+
+**Example:** The Nile delta; the delta between two values.
+
+**RRGM bridge:** Delta is change, or a river mouth.
+
+**Invariant MI [INV]:** A Greek letter, a river mouth, or a difference.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Δ marks change.
+- [BIO] Deltas are fertile.
+
+**Count condition:** A difference, or a river mouth.
+
+**Specific transfer boundary:** Report the delta and the baseline; change without a starting point means little.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0099 | dive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To plunge headfirst into water; also to go deep into a subject; also to drop quickly.
+
+**Example:** Dive into the pool; a deep dive into the data.
+
+**RRGM bridge:** To dive is to plunge.
+
+**Invariant MI [INV]:** To plunge.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Deep dives into topics.
+
+**Count condition:** To plunge.
+
+**Specific transfer boundary:** Check the depth before you dive, in water and in data.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0100 | defender
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who defends someone or something; also a player who tries to stop the other team scoring.
+
+**Example:** Public defender.
+
+**RRGM bridge:** A defender protects.
+
+**Invariant MI [INV]:** A protector.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Public defenders ensure legal representation.
+
+**Count condition:** A protector.
+
+**Specific transfer boundary:** Defending someone's rights is not endorsing their act.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0101 | dental
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to teeth or dentistry.
+
+**Example:** Dental care.
+
+**RRGM bridge:** Dental means of teeth.
+
+**Invariant MI [INV]:** Of teeth.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Oral health.
+
+**Count condition:** Of teeth.
+
+**Specific transfer boundary:** Dental health links to whole-body health.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0102 | diplomatic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to diplomacy; also tactful.
+
+**Example:** Diplomatic relations; a diplomatic answer.
+
+**RRGM bridge:** Diplomatic means of diplomacy, or tactful.
+
+**Invariant MI [INV]:** Of diplomacy, or tactful.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Statecraft.
+
+**Count condition:** Of diplomacy, or tactful.
+
+**Specific transfer boundary:** Diplomatic can mean kind, or can mean avoiding the question.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0103 | drum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A percussion instrument with a skin stretched over a frame; also a cylindrical container; as a verb, to tap rhythmically.
+
+**Example:** Play the drums; oil drum; drum up support.
+
+**RRGM bridge:** A drum is beaten for rhythm, or a barrel.
+
+**Invariant MI [INV]:** An instrument, or a barrel.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] The eardrum.
+
+**Count condition:** An instrument, or a container.
+
+**Specific transfer boundary:** "March to the beat of your own drum": independent.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)

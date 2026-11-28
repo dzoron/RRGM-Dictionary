@@ -34,6 +34,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-J-0004 | jewelry
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Personal ornaments such as rings, necklaces and bracelets.
+
+**Example:** Gold jewelry.
+
+**RRGM bridge:** Jewelry is worn ornament.
+
+**Invariant MI [INV]:** Ornaments.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Gem trade; "conflict diamonds".
+
+**Count condition:** Ornaments.
+
+**Specific transfer boundary:** A jewel's price can hide the conditions of its mining.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-J-0005 | journalism
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The activity or profession of writing for newspapers, magazines, broadcast or online news.
+
+**Example:** Investigative journalism.
+
+**RRGM bridge:** Journalism reports news.
+
+**Invariant MI [INV]:** News reporting.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Verification and sourcing.
+- [REL] A check on power.
+
+**Count condition:** News reporting.
+
+**Specific transfer boundary:** Good journalism separates what is known from what is claimed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-J-0001 | journalist
 
 Discovery route: frequency-gap (route only, not a tag)

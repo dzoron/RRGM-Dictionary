@@ -546,6 +546,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0111 | teenage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to people aged 13 to 19.
+
+**Example:** Teenage years.
+
+**RRGM bridge:** Teenage means of the teens.
+
+**Invariant MI [INV]:** Adolescent.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Adolescence.
+
+**Count condition:** Of the teen years.
+
+**Specific transfer boundary:** Teenage choices are made with a still-developing brain; support helps.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0112 | thunder
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The loud rumbling sound after lightning; as a verb, to make a loud deep noise.
+
+**Example:** Thunder and lightning.
+
+**RRGM bridge:** Thunder is the sound of lightning.
+
+**Invariant MI [INV]:** The sound after lightning.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Air expanding suddenly from lightning heat.
+
+**Count condition:** A storm's rumble.
+
+**Specific transfer boundary:** Count seconds after a flash; about three seconds per kilometer of distance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0113 | tragedy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An event causing great suffering or destruction; also a serious play with an unhappy ending.
+
+**Example:** A national tragedy; Greek tragedy.
+
+**RRGM bridge:** A tragedy is great suffering, or a sorrowful drama.
+
+**Invariant MI [INV]:** A disaster, or a sad drama.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Classical tragedy turns on a flaw or a choice.
+
+**Count condition:** A disaster, or a sad play.
+
+**Specific transfer boundary:** "Tragedy of the commons": shared resources ruined when each takes a little too much.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0114 | theft
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of stealing.
+
+**Example:** Identity theft.
+
+**RRGM bridge:** Theft is stealing.
+
+**Invariant MI [INV]:** Stealing.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] Theft laws.
+- [DIG] Identity theft.
+
+**Count condition:** Stealing.
+
+**Specific transfer boundary:** Theft of credit is still theft.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

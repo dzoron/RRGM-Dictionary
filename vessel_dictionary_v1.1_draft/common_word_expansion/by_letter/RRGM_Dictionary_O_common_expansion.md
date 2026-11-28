@@ -232,6 +232,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0036 | owe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To have an obligation to pay or repay; also to be grateful to.
+
+**Example:** I owe you ten dollars; I owe it all to my teacher.
+
+**RRGM bridge:** To owe is to be in debt.
+
+**Invariant MI [INV]:** To be indebted.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Debt.
+- [REL] Gratitude as a kind of debt.
+
+**Count condition:** To be indebted.
+
+**Specific transfer boundary:** Owing credit is a debt too; pay it by naming sources.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0037 | occasional
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Happening sometimes but not regularly.
+
+**Example:** An occasional visit.
+
+**RRGM bridge:** Occasional means now and then.
+
+**Invariant MI [INV]:** Infrequent.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Vague frequency.
+
+**Count condition:** Infrequent.
+
+**Specific transfer boundary:** Occasional errors are expected; a pattern is not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-O-0001 | official
 
 Discovery route: frequency-gap (route only, not a tag)

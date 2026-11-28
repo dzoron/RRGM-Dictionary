@@ -147,6 +147,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0081 | fascinating
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely interesting.
+
+**Example:** A fascinating book.
+
+**RRGM bridge:** Fascinating means captivating.
+
+**Invariant MI [INV]:** Very interesting.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Fascination. Provisional domain.
+
+**Count condition:** Captivating.
+
+**Specific transfer boundary:** Fascination is the start of study.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0082 | flexible
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Able to bend easily without breaking; also able to change to suit new conditions.
+
+**Example:** Flexible hours.
+
+**RRGM bridge:** Flexible means bendable or adaptable.
+
+**Invariant MI [INV]:** Pliable, or adaptable.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Flexibility and strength.
+
+**Count condition:** Bendable, or adaptable.
+
+**Specific transfer boundary:** Flexible plans survive surprises; rigid ones break.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0083 | feminist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who supports feminism, the belief in and pursuit of equal rights and opportunities for women.
+
+**Example:** Feminist movements.
+
+**RRGM bridge:** A feminist supports equality for women.
+
+**Invariant MI [INV]:** An advocate of women's equality.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Supporters stress equality and freedom from discrimination; critics of some strands argue they overstate harm or overlook men's issues. Feminism has many schools.
+
+**Count condition:** An advocate of women's equality.
+
+**Specific transfer boundary:** "Feminist" covers many views; ask which before agreeing or disagreeing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-F-0001 | fun
 
 Discovery route: frequency-gap (route only, not a tag)
