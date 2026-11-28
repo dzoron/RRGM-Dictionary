@@ -895,3 +895,199 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0032 | auto
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A car; as a prefix, self or automatic.
+
+**Example:** Auto insurance; autopilot.
+
+**RRGM bridge:** Auto names the car, and self-moving action.
+
+**Invariant MI [INV]:** An automobile, or self-.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Auto-complete, auto-correct.
+
+**Count condition:** A car, or automatic.
+
+**Specific transfer boundary:** Autocorrect changes what you meant; check the result.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0033 | adventure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An unusual and exciting experience or activity.
+
+**Example:** An adventure in the mountains.
+
+**RRGM bridge:** An adventure is the unknown entered on purpose.
+
+**Invariant MI [INV]:** An exciting undertaking.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] The hero's journey.
+
+**Count condition:** An exciting experience.
+
+**Specific transfer boundary:** Adventure for the traveller can be disruption for the place visited.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0034 | awful
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very bad or unpleasant; formerly, inspiring awe.
+
+**Example:** Awful weather.
+
+**RRGM bridge:** Awful once meant full of awe; now it means very bad.
+
+**Invariant MI [INV]:** Extremely bad.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Meaning has shifted.
+
+**Count condition:** Something very bad.
+
+**Specific transfer boundary:** Strong words report a reaction.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0035 | acid
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A chemical substance that releases hydrogen ions, typically sour and corrosive; as an adjective, sharp or biting.
+
+**Example:** Citric acid; an acid remark.
+
+**RRGM bridge:** Acid eats away, chemically or in speech.
+
+**Invariant MI [INV]:** A proton donor, or sharp.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] pH below 7.
+
+**Count condition:** The substance, or sharpness.
+
+**Specific transfer boundary:** "Acid test" means a decisive test.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0036 | actress
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A woman who acts in plays or films; "actor" is now often used for all genders.
+
+**Example:** An award-winning actress.
+
+**RRGM bridge:** Actress names a woman performer.
+
+**Invariant MI [INV]:** A female actor.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Many prefer "actor" for everyone.
+
+**Count condition:** A female performer.
+
+**Specific transfer boundary:** Gendered job titles are giving way to neutral ones.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0037 | alongside
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Close to the side of; also together with.
+
+**Example:** Work alongside colleagues.
+
+**RRGM bridge:** Alongside names side-by-side presence.
+
+**Invariant MI [INV]:** Beside, or together with.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Working alongside, not above.
+
+**Count condition:** A side-by-side position.
+
+**Specific transfer boundary:** Alongside is not on behalf of.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0038 | angel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A spiritual being believed to act as a messenger of God; also a very kind person; also an early investor in a business.
+
+**Example:** Guardian angel; an angel investor.
+
+**RRGM bridge:** An angel is a messenger, a helper, or a backer.
+
+**Invariant MI [INV]:** A divine messenger, a kind person, or an investor.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Angels in Abrahamic and other traditions. Faith claims are held in their own domain.
+
+**Count condition:** A spiritual being, a kind person, or an investor.
+
+**Specific transfer boundary:** Angel investors want returns; the name is not charity.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

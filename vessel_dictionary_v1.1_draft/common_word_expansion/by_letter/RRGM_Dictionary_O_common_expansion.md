@@ -405,3 +405,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0015 | obtain
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To get or acquire something, especially with effort.
+
+**Example:** Obtain a permit.
+
+**RRGM bridge:** To obtain is to come to have.
+
+**Invariant MI [INV]:** To acquire.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Acquisition.
+
+**Count condition:** An act of acquiring.
+
+**Specific transfer boundary:** How something was obtained matters as much as having it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0016 | offensive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing someone to feel upset or insulted; also relating to attack.
+
+**Example:** Offensive language; an offensive in the war.
+
+**RRGM bridge:** Offensive names what attacks, in word or in force.
+
+**Invariant MI [INV]:** Insulting, or attacking.
+
+**Active domains:** [REL], [PEJ]
+
+**Domain entries:**
+
+- [REL] Offence taken and offence given are not always the same.
+- [PEJ] Language meant to demean a group is offensive by design; the mechanism is degrading the target.
+
+**Count condition:** Something insulting, or an attack.
+
+**Specific transfer boundary:** That something offends is a fact to consider, not by itself proof it is wrong; and that it is "just words" does not mean it causes no harm.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

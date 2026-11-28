@@ -955,3 +955,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0032 | bonus
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An extra payment added to wages; also an extra benefit.
+
+**Example:** A year-end bonus.
+
+**RRGM bridge:** A bonus is extra on top.
+
+**Invariant MI [INV]:** An additional payment or benefit.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Bonuses shape behaviour, sometimes badly.
+
+**Count condition:** An extra.
+
+**Specific transfer boundary:** Bonuses tied to one number reward gaming that number.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

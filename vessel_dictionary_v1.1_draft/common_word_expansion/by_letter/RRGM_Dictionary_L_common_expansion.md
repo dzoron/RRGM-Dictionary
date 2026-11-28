@@ -687,3 +687,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0025 | loose
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not firmly fixed; also not tight; also not strict or exact; also free.
+
+**Example:** A loose tooth; a loose translation; the dog got loose.
+
+**RRGM bridge:** Loose names slack.
+
+**Invariant MI [INV]:** Not tight, firm, exact, or confined.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A loose argument has gaps.
+
+**Count condition:** Slackness, imprecision, or freedom.
+
+**Specific transfer boundary:** "Loose" is not "lose".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

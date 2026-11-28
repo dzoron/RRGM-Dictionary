@@ -4369,3 +4369,427 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0153 | settlement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An agreement ending a dispute; also a place where people have come to live; also payment of a debt.
+
+**Example:** An out-of-court settlement; an early settlement.
+
+**RRGM bridge:** A settlement is where something settles: a dispute, a people, a debt.
+
+**Invariant MI [INV]:** A resolution, a community, or a payment.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Settlements on others' land; legal settlements.
+
+**Count condition:** An agreement, a place of habitation, or a payment.
+
+**Specific transfer boundary:** A settlement ends a dispute without deciding who was right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0154 | smell
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The ability to perceive odours; also an odour; as a verb, to perceive or give off an odour.
+
+**Example:** The smell of bread; I smell smoke.
+
+**RRGM bridge:** Smell senses the air's chemistry.
+
+**Invariant MI [INV]:** Olfaction, or an odour.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Olfactory receptors; smell links strongly to memory.
+
+**Count condition:** The sense, or an odour.
+
+**Specific transfer boundary:** "Smells fishy" means suspicious; suspicion still needs checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0155 | speaker
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who speaks, especially in public; also a device that produces sound; also the presiding officer of a legislature.
+
+**Example:** The keynote speaker; Bluetooth speakers; the Speaker of the House.
+
+**RRGM bridge:** A speaker gives voice, in a room, a device, or a chamber.
+
+**Invariant MI [INV]:** One who speaks, a sound device, or a presiding officer.
+
+**Active domains:** [LIN], [PHY]
+
+**Domain entries:**
+
+- [LIN] Native speakers.
+- [PHY] Loudspeakers.
+
+**Count condition:** A person speaking, a device, or a chair.
+
+**Specific transfer boundary:** A good speaker can make a weak case sound strong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0156 | surround
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To be all around something or someone; also to encircle.
+
+**Example:** The house is surrounded by trees.
+
+**RRGM bridge:** To surround is to be on every side.
+
+**Invariant MI [INV]:** To encircle.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Spatial enclosure.
+
+**Count condition:** An encircling.
+
+**Specific transfer boundary:** Surrounded by agreement is not proof of being right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0157 | soccer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A team game in which players kick a round ball to score goals; called football in most of the world.
+
+**Example:** A soccer match.
+
+**RRGM bridge:** Soccer is the world's most played team sport.
+
+**Invariant MI [INV]:** Association football.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Global sport and identity.
+
+**Count condition:** The game.
+
+**Specific transfer boundary:** The name differs by country; the game is the same.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0158 | symptom
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A physical or mental feature that indicates a condition or disease; also a sign of an undesirable situation.
+
+**Example:** Flu symptoms; a symptom of deeper problems.
+
+**RRGM bridge:** A symptom is a sign pointing to a cause.
+
+**Invariant MI [INV]:** A sign of a condition.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Symptoms are reported; signs are observed.
+
+**Count condition:** An indicator of a condition.
+
+**Specific transfer boundary:** Treating the symptom is not treating the cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0159 | shortly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a short time; soon; also briefly or curtly.
+
+**Example:** I'll be there shortly.
+
+**RRGM bridge:** Shortly marks a brief time.
+
+**Invariant MI [INV]:** Soon, or briefly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Time adverb.
+
+**Count condition:** A near-future event.
+
+**Specific transfer boundary:** Like "soon", shortly is vague.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0160 | strongly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a strong or powerful way.
+
+**Example:** I strongly disagree.
+
+**RRGM bridge:** Strongly raises intensity.
+
+**Invariant MI [INV]:** Powerfully.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** An intense degree.
+
+**Specific transfer boundary:** Strongly held is not strongly supported.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0161 | sensitive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Quick to detect or respond to slight changes; also easily upset; also needing careful handling.
+
+**Example:** Sensitive skin; sensitive information.
+
+**RRGM bridge:** Sensitive names fine response.
+
+**Invariant MI [INV]:** Responsive to small stimuli, or requiring care.
+
+**Active domains:** [DIG], [PEJ]
+
+**Domain entries:**
+
+- [DIG] Sensitive data needs protection.
+- [PEJ] "Too sensitive" can be used to dismiss a valid complaint.
+
+**Count condition:** Responsiveness, vulnerability, or confidentiality.
+
+**Specific transfer boundary:** Calling someone "too sensitive" moves the question from the act to the person who noticed it.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0162 | server
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A computer or program that provides data or services to other computers; also a person who serves food or drink.
+
+**Example:** The server is down; our server brought the menu.
+
+**RRGM bridge:** A server answers requests.
+
+**Invariant MI [INV]:** A service-providing computer, or a person serving.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Client-server systems.
+
+**Count condition:** A computer that serves, or a waiter.
+
+**Specific transfer boundary:** "The cloud" is servers in someone else's building.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0163 | shock
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sudden upsetting or surprising event or experience; also a violent impact; also a medical condition of low blood flow; also an electric shock.
+
+**Example:** The news came as a shock; in shock.
+
+**RRGM bridge:** Shock is a sudden jolt, to mind or body.
+
+**Invariant MI [INV]:** A sudden disturbance.
+
+**Active domains:** [BIO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Circulatory shock is a medical emergency.
+- [AFF] Stunned surprise or distress. Provisional domain.
+
+**Count condition:** A jolt, an impact, or a medical state.
+
+**Specific transfer boundary:** Shock tactics grab attention; they do not prove a point.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0164 | superior
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Higher in rank, status or quality; as a noun, a person of higher rank.
+
+**Example:** Superior quality; her superior at work.
+
+**RRGM bridge:** Superior ranks above.
+
+**Invariant MI [INV]:** Higher in rank or quality.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Claims of superiority between groups have justified oppression.
+
+**Count condition:** Higher rank or quality.
+
+**Specific transfer boundary:** Superior on one measure is not superior overall; and group superiority claims have no basis.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0165 | supporter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who supports a team, policy or person.
+
+**Example:** Party supporters.
+
+**RRGM bridge:** A supporter backs something.
+
+**Invariant MI [INV]:** An advocate or fan.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Support and loyalty.
+
+**Count condition:** One who supports.
+
+**Specific transfer boundary:** A supporter's view of their side is not neutral.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0166 | silent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not making or accompanied by any sound; also not speaking.
+
+**Example:** A silent room; she remained silent.
+
+**RRGM bridge:** Silent names absence of sound or speech.
+
+**Invariant MI [INV]:** Without sound or speech.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] The right to remain silent.
+- [LIN] Silent letters.
+
+**Count condition:** Absence of sound or speech.
+
+**Specific transfer boundary:** Silence is not consent and not agreement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0167 | successfully
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that achieves a desired aim.
+
+**Example:** She successfully completed the course.
+
+**RRGM bridge:** Successfully marks an aim met.
+
+**Invariant MI [INV]:** With success.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner adverb.
+
+**Count condition:** An action meeting its aim.
+
+**Specific transfer boundary:** Success by its own measure; name the measure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

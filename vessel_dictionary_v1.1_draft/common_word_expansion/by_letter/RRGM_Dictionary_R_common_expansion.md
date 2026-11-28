@@ -1288,3 +1288,200 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0046 | rough
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having an uneven surface; also not gentle; also not exact; also difficult.
+
+**Example:** Rough ground; a rough estimate; a rough day.
+
+**RRGM bridge:** Rough names unevenness, of surface, manner, measure or time.
+
+**Invariant MI [INV]:** Uneven, harsh, approximate, or hard.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A rough estimate should say how rough.
+
+**Count condition:** Unevenness, harshness, approximation, or difficulty.
+
+**Specific transfer boundary:** A rough draft is meant to be revised.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0047 | rape
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The crime of forcing someone to have sex without their consent.
+
+**Example:** Rape is a serious crime in every legal system.
+
+**RRGM bridge:** Rape is sexual violence: sex imposed without consent.
+
+**Invariant MI [INV]:** Sexual intercourse or penetration without consent.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Consent is the defining line; it cannot be given under force, threat or incapacity, and can be withdrawn. Survivors are never to blame.
+- [FOR] Legal definitions vary by jurisdiction; many now centre on absence of consent.
+
+**Count condition:** A sexual act imposed without consent.
+
+**Specific transfer boundary:** Using the word casually ("the test raped me") trivialises survivors' harm. Clothing, past relationships and silence are not consent.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0048 | regardless
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without paying attention to the situation; despite.
+
+**Example:** Regardless of the weather.
+
+**RRGM bridge:** Regardless sets a condition aside.
+
+**Invariant MI [INV]:** Without regard to.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Irregardless" is nonstandard.
+
+**Count condition:** Proceeding despite a condition.
+
+**Specific transfer boundary:** Going ahead regardless can be resolve or recklessness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0049 | reputation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The beliefs or opinions generally held about someone or something.
+
+**Example:** A good reputation.
+
+**RRGM bridge:** Reputation is the record others carry about you.
+
+**Invariant MI [INV]:** General opinion of character or quality.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Reputation is built slowly and lost fast.
+
+**Count condition:** Others' opinion of someone.
+
+**Specific transfer boundary:** Theories are compared by records, not reputations; so are people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0050 | railway
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A track made of steel rails for trains; also a system of such tracks and trains.
+
+**Example:** The railway station.
+
+**RRGM bridge:** A railway is a fixed path for heavy travel.
+
+**Invariant MI [INV]:** A rail transport system.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Rail infrastructure.
+
+**Count condition:** A train track or system.
+
+**Specific transfer boundary:** Railways built empires and moved armies as well as passengers.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0051 | ridiculous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Deserving or inviting mockery; absurd.
+
+**Example:** A ridiculous idea.
+
+**RRGM bridge:** Ridiculous marks the absurd.
+
+**Invariant MI [INV]:** Absurd.
+
+**Active domains:** [PEJ]
+
+**Domain entries:**
+
+- [PEJ] Calling an idea ridiculous replaces an answer with mockery.
+
+**Count condition:** Something absurd.
+
+**Specific transfer boundary:** Ridicule is not refutation.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0052 | respectively
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Separately or individually, in the order mentioned.
+
+**Example:** Ann and Bo scored 4 and 6 respectively.
+
+**RRGM bridge:** Respectively pairs items in order.
+
+**Invariant MI [INV]:** In the order given.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Correlative adverb.
+
+**Count condition:** An ordered pairing.
+
+**Specific transfer boundary:** Order matters; a swap changes the meaning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

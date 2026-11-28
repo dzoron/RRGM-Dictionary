@@ -892,3 +892,89 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0032 | healthcare
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The organised provision of medical care to individuals or a community.
+
+**Example:** Access to healthcare.
+
+**RRGM bridge:** Healthcare is the system that keeps bodies cared for.
+
+**Invariant MI [INV]:** Medical services collectively.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Medical care.
+- [ECO] Public and private systems; cost and access.
+
+**Count condition:** Medical services.
+
+**Specific transfer boundary:** Healthcare systems differ greatly in who gets care and who pays.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0033 | hip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The projection of the pelvis and upper thigh bone on each side of the body; informally, fashionable.
+
+**Example:** A hip replacement; a hip café.
+
+**RRGM bridge:** The hip joins leg to body; "hip" also names being current.
+
+**Invariant MI [INV]:** A body part, or fashionable.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] The hip joint.
+
+**Count condition:** The joint, or trendiness.
+
+**Specific transfer boundary:** What is hip changes quickly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0034 | hungry
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling or showing the need for food; also strongly wanting something.
+
+**Example:** I'm hungry; hungry for success.
+
+**RRGM bridge:** Hungry names need, for food or for more.
+
+**Invariant MI [INV]:** Needing food, or eager.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Hunger signals.
+- [ECO] Food insecurity.
+
+**Count condition:** A need for food, or strong desire.
+
+**Specific transfer boundary:** Hunger in a rich society is a choice about distribution.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

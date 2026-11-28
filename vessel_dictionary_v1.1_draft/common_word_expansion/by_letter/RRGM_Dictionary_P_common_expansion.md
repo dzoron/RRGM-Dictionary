@@ -2710,3 +2710,429 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0092 | philosophy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The study of the fundamental nature of knowledge, reality, existence and value; also a person's guiding principles.
+
+**Example:** She studied philosophy; his philosophy is to keep it simple.
+
+**RRGM bridge:** Philosophy asks what things are and how we could know.
+
+**Invariant MI [INV]:** The study of fundamental questions, or a guiding outlook.
+
+**Active domains:** [COG], [FOR]
+
+**Domain entries:**
+
+- [COG] Epistemology, ethics, metaphysics, logic.
+- [FOR] Argument and analysis.
+
+**Count condition:** The discipline, or a personal outlook.
+
+**Specific transfer boundary:** A personal "philosophy" is a stance, not an argued position.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0093 | pride
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A feeling of satisfaction from one's achievements or those of people close to one; also excessive self-esteem; also a group of lions.
+
+**Example:** She took pride in her work; Pride month.
+
+**RRGM bridge:** Pride is worth felt, or overfelt.
+
+**Invariant MI [INV]:** Satisfaction in worth, arrogance, or a lion group.
+
+**Active domains:** [AFF], [REL], [MYT]
+
+**Domain entries:**
+
+- [AFF] Pride. Provisional domain.
+- [REL] Pride movements answer stigma with visibility.
+- [MYT] Pride as the first of sins in some traditions.
+
+**Count condition:** Self-respect, arrogance, or lions.
+
+**Specific transfer boundary:** Pride in identity answers shame imposed by others; it is not the same as arrogance.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0094 | pant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To breathe quickly in short gasps; as a noun (usually "pants"), trousers or (British) underpants.
+
+**Example:** The dog panted in the heat; a pair of pants.
+
+**RRGM bridge:** To pant is to breathe hard; pants are what one wears.
+
+**Invariant MI [INV]:** To breathe rapidly, or trousers.
+
+**Active domains:** [BIO], [LIN]
+
+**Domain entries:**
+
+- [BIO] Panting cools many animals.
+- [LIN] "Pants" means trousers in North America, underwear in the UK.
+
+**Count condition:** Rapid breathing, or a garment.
+
+**Specific transfer boundary:** The garment word differs between British and North American English.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0095 | percentage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A rate, number or amount in each hundred; also a share.
+
+**Example:** A small percentage of voters.
+
+**RRGM bridge:** A percentage scales a part to a hundred.
+
+**Invariant MI [INV]:** A proportion out of a hundred.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Percentages versus percentage points.
+
+**Count condition:** A proportion out of 100.
+
+**Specific transfer boundary:** A large percentage of a small number can still be small.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0096 | pocket
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small bag sewn into clothing; also a small area; as a verb, to take dishonestly.
+
+**Example:** Keys in my pocket; pockets of resistance.
+
+**RRGM bridge:** A pocket holds close, or names a small enclosed area.
+
+**Invariant MI [INV]:** A small pouch, an isolated area, or to take.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] "Out of pocket": personally paying.
+
+**Count condition:** A pouch, a small area, or taking.
+
+**Specific transfer boundary:** Who pockets the gains is a question to ask of any deal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0097 | primarily
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** For the most part; mainly.
+
+**Example:** Primarily used for storage.
+
+**RRGM bridge:** Primarily names the main use.
+
+**Invariant MI [INV]:** Chiefly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A main function.
+
+**Specific transfer boundary:** Primarily is not only.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0098 | province
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A principal administrative division of some countries; also an area of knowledge or responsibility.
+
+**Example:** The province of Quebec.
+
+**RRGM bridge:** A province is a part of a country with its own government.
+
+**Invariant MI [INV]:** A regional division, or a domain of activity.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Provincial powers in Canada.
+
+**Count condition:** A division of a country, or a domain.
+
+**Specific transfer boundary:** "Provincial" can also be used to sneer at people outside the capital.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0099 | package
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An object or group of objects wrapped for delivery; also a set of proposals or terms; also a set of software files.
+
+**Example:** A package arrived; a benefits package; install the package.
+
+**RRGM bridge:** A package bundles things to move together.
+
+**Invariant MI [INV]:** A wrapped parcel, or a bundled set.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Software packages and dependencies.
+
+**Count condition:** A parcel, a bundle of terms, or software.
+
+**Specific transfer boundary:** A package deal can hide the bad parts among the good.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0100 | poverty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being extremely poor.
+
+**Example:** Child poverty.
+
+**RRGM bridge:** Poverty is lack of the means to meet needs.
+
+**Invariant MI [INV]:** Insufficient resources for basic needs.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Poverty lines and measures.
+- [REL] Poverty limits choices; it is a condition, not a character.
+
+**Count condition:** A state of serious lack.
+
+**Specific transfer boundary:** Poverty is often blamed on the poor; its causes are largely structural.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0101 | palace
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The official residence of a monarch or head of state; also a large grand building.
+
+**Example:** Buckingham Palace.
+
+**RRGM bridge:** A palace houses power in splendour.
+
+**Invariant MI [INV]:** A royal or official residence.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Seats of power.
+
+**Count condition:** A grand official residence.
+
+**Specific transfer boundary:** "Palace" news is often what the palace chooses to release.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0102 | penalty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A punishment for breaking a law, rule or contract; also a disadvantage; in sport, a free shot.
+
+**Example:** A late penalty; a penalty kick.
+
+**RRGM bridge:** A penalty is the cost set for breaking a rule.
+
+**Invariant MI [INV]:** A punishment or disadvantage.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Proportionality of penalties.
+
+**Count condition:** A punishment, a cost, or a sport award.
+
+**Specific transfer boundary:** A penalty that changes with the offender's rank is a different law for different people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0103 | pet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An animal kept for companionship; also a favourite; as a verb, to stroke.
+
+**Example:** They have two pets; teacher's pet.
+
+**RRGM bridge:** A pet shares a household as a companion.
+
+**Invariant MI [INV]:** A companion animal, or a favourite.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Domesticated companions.
+- [REL] People form deep bonds with companion animals; those bonds are real.
+
+**Count condition:** A companion animal, or a favourite.
+
+**Specific transfer boundary:** "Pet project" means a personal favourite, given special care.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0104 | photography
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The art or practice of taking photographs.
+
+**Example:** Wildlife photography.
+
+**RRGM bridge:** Photography fixes light into images.
+
+**Invariant MI [INV]:** The making of photographs.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Digital photography and editing.
+
+**Count condition:** The practice.
+
+**Specific transfer boundary:** A photograph is a framed choice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0105 | protest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A statement or action expressing disapproval or objection; as a verb, to object.
+
+**Example:** A peaceful protest.
+
+**RRGM bridge:** A protest makes objection public.
+
+**Invariant MI [INV]:** An expression of objection.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] The right to protest; protest movements.
+
+**Count condition:** An objection, spoken or enacted.
+
+**Specific transfer boundary:** The size of a protest shows turnout, not correctness; and protest is a right, not a disturbance by default.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0106 | publication
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of making something public; also a book, magazine or article issued for sale or distribution.
+
+**Example:** A scientific publication.
+
+**RRGM bridge:** A publication puts work into the public record.
+
+**Invariant MI [INV]:** The act of publishing, or a published work.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Publication allows checking.
+
+**Count condition:** An issuing, or a published item.
+
+**Specific transfer boundary:** Publication is not verification.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

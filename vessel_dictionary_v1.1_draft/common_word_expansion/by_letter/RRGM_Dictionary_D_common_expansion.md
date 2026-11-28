@@ -1008,3 +1008,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0036 | discovery
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of finding something for the first time; also something found; in law, the sharing of evidence before a trial.
+
+**Example:** A scientific discovery.
+
+**RRGM bridge:** Discovery is uncovering what was there.
+
+**Invariant MI [INV]:** The finding of something, or the found thing.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Discoveries are often made by several people; credit tends to go to one.
+
+**Count condition:** A finding, or legal disclosure.
+
+**Specific transfer boundary:** "Discovered" places often had people who knew them already.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0037 | duke
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A nobleman of the highest rank below a prince.
+
+**Example:** The Duke of Edinburgh.
+
+**RRGM bridge:** A duke holds a high hereditary title.
+
+**Invariant MI [INV]:** A high-ranking noble.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Hereditary nobility.
+
+**Count condition:** A titled noble.
+
+**Specific transfer boundary:** Titles by birth grant rank, not merit.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

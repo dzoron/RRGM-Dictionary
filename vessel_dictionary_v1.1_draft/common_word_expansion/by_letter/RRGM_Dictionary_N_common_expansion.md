@@ -378,3 +378,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0014 | naturally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a natural way; also as expected; also by nature.
+
+**Example:** Naturally curly hair; naturally, she agreed.
+
+**RRGM bridge:** Naturally marks the expected, or the inborn.
+
+**Invariant MI [INV]:** By nature, or of course.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Stance adverb.
+
+**Count condition:** An expected outcome, or an inborn trait.
+
+**Specific transfer boundary:** "Naturally" can present a choice as inevitable.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0015 | necessarily
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** As a necessary result; inevitably.
+
+**Example:** Not necessarily true.
+
+**RRGM bridge:** Necessarily marks what must follow.
+
+**Invariant MI [INV]:** Of necessity.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Necessary versus contingent.
+
+**Count condition:** An inevitable consequence.
+
+**Specific transfer boundary:** "Not necessarily" opens a door; it doesn't close one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

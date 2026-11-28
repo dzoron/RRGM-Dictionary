@@ -3136,3 +3136,231 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0108 | clothing
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Clothes collectively.
+
+**Example:** Warm clothing.
+
+**RRGM bridge:** Clothing covers and presents the body.
+
+**Invariant MI [INV]:** Garments.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] The garment industry.
+
+**Count condition:** Clothes.
+
+**Specific transfer boundary:** Clothing is not consent.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0109 | complicated
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Consisting of many interconnected parts; difficult to understand.
+
+**Example:** A complicated process.
+
+**RRGM bridge:** Complicated names many parts tangled.
+
+**Invariant MI [INV]:** Intricate.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Complicated can be broken down; complex systems may not be.
+
+**Count condition:** Something intricate.
+
+**Specific transfer boundary:** "It's complicated" can be true, or a way to avoid explaining.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0110 | confused
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unable to think clearly; also mixed up.
+
+**Example:** I'm confused about the instructions.
+
+**RRGM bridge:** Confused names a mind without a clear thread.
+
+**Invariant MI [INV]:** Bewildered or disordered.
+
+**Active domains:** [COG], [AFF]
+
+**Domain entries:**
+
+- [COG] Confusion signals a gap between model and input.
+- [AFF] Bewilderment. Provisional domain.
+
+**Count condition:** A state of bewilderment or disorder.
+
+**Specific transfer boundary:** Being confused is often the start of understanding, not a failure.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0111 | carefully
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** With care and attention.
+
+**Example:** Drive carefully.
+
+**RRGM bridge:** Carefully marks attention to detail and risk.
+
+**Invariant MI [INV]:** With care.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner adverb.
+
+**Count condition:** A careful manner.
+
+**Specific transfer boundary:** Careful is not slow for its own sake.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0112 | contrast
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being strikingly different; also the difference in brightness in an image; as a verb, to compare to show differences.
+
+**Example:** In contrast; high contrast.
+
+**RRGM bridge:** Contrast shows difference by setting things side by side.
+
+**Invariant MI [INV]:** Marked difference, or to compare differences.
+
+**Active domains:** [FOR], [PHY]
+
+**Domain entries:**
+
+- [FOR] Contrast on a named dimension.
+- [PHY] Luminance difference.
+
+**Count condition:** A difference, or the act of showing one.
+
+**Specific transfer boundary:** Contrast makes difference visible; choose the comparison fairly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0113 | castle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large fortified building or group of buildings, especially of the medieval period.
+
+**Example:** A ruined castle.
+
+**RRGM bridge:** A castle is a fortified home of power.
+
+**Invariant MI [INV]:** A fortified residence.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Castles held land and people under lords.
+
+**Count condition:** A fortress-residence.
+
+**Specific transfer boundary:** Castles look romantic now; they were built to control.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0114 | charity
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An organisation set up to help those in need; also the giving of help; also kindness in judging others.
+
+**Example:** Donate to charity.
+
+**RRGM bridge:** Charity is help given freely, or a group that organises it.
+
+**Invariant MI [INV]:** Aid to those in need, or an aid organisation.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Nonprofits.
+- [REL] Charity versus justice: giving versus changing what causes need.
+
+**Count condition:** An aid organisation, or giving.
+
+**Specific transfer boundary:** Charity can relieve need without changing its cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0115 | curious
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Eager to know or learn; also strange.
+
+**Example:** A curious child; a curious coincidence.
+
+**RRGM bridge:** Curious names a mind reaching out, or a thing that invites it.
+
+**Invariant MI [INV]:** Inquisitive, or odd.
+
+**Active domains:** [COG], [AFF]
+
+**Domain entries:**
+
+- [COG] Curiosity drives learning.
+- [AFF] Interest. Provisional domain.
+
+**Count condition:** Inquisitiveness, or strangeness.
+
+**Specific transfer boundary:** Curiosity is how understanding starts.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

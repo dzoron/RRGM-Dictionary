@@ -350,3 +350,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0013 | guitar
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A stringed musical instrument, usually with six strings, played by plucking or strumming.
+
+**Example:** She plays guitar.
+
+**RRGM bridge:** A guitar turns plucked strings into song.
+
+**Invariant MI [INV]:** The stringed instrument.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] String vibration and resonance.
+
+**Count condition:** The instrument.
+
+**Specific transfer boundary:** Electric guitars need amplifiers; acoustic ones don't.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0014 | gray
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A colour between black and white; also dull; also (of hair) losing colour with age.
+
+**Example:** A gray sky; gray areas.
+
+**RRGM bridge:** Gray is between black and white, and names the in-between.
+
+**Invariant MI [INV]:** The colour between black and white.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A gray area: not clearly one thing or the other.
+
+**Count condition:** The colour, dullness, or the uncertain middle.
+
+**Specific transfer boundary:** Many hard questions sit in gray areas; forcing them into black or white loses information.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0015 | gross
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Disgusting; also total before deductions; also very obvious; also (as a noun) twelve dozen.
+
+**Example:** That's gross; gross income; gross negligence.
+
+**RRGM bridge:** Gross names the whole before subtraction, or something crude.
+
+**Invariant MI [INV]:** Total, flagrant, or repulsive.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Gross versus net.
+
+**Count condition:** A total, a flagrant degree, or disgust.
+
+**Specific transfer boundary:** Gross figures look bigger than net ones; check which is used.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

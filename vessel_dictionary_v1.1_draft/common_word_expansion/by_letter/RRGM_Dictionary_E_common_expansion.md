@@ -1061,3 +1061,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0038 | everyday
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Happening or used every day; ordinary.
+
+**Example:** Everyday life.
+
+**RRGM bridge:** Everyday names the ordinary.
+
+**Invariant MI [INV]:** Common or daily.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Daily routine.
+
+**Count condition:** Something ordinary.
+
+**Specific transfer boundary:** The everyday is where most of life happens; the ordinary is the best laboratory.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0039 | extent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The area covered by something; also the degree to which something is true.
+
+**Example:** The extent of the damage.
+
+**RRGM bridge:** Extent measures how far.
+
+**Invariant MI [INV]:** Size, scope, or degree.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "To some extent" should say which extent.
+
+**Count condition:** A measure of reach or degree.
+
+**Specific transfer boundary:** Name the extent rather than gesture at it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0040 | enforcement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of making sure laws or rules are obeyed.
+
+**Example:** Law enforcement.
+
+**RRGM bridge:** Enforcement makes rules bite.
+
+**Invariant MI [INV]:** The compelling of compliance.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Who is enforced against, and who isn't, matters.
+
+**Count condition:** Applying rules with authority.
+
+**Specific transfer boundary:** A rule enforced unevenly is a different rule for different people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

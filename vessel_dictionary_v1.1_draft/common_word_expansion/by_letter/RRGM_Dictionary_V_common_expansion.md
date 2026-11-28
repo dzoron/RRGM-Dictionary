@@ -203,3 +203,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0008 | visitor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person visiting a person or place.
+
+**Example:** Visitors to the museum.
+
+**RRGM bridge:** A visitor comes and goes.
+
+**Invariant MI [INV]:** One who visits.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Hospitality.
+
+**Count condition:** A person visiting.
+
+**Specific transfer boundary:** A visitor sees a place briefly; locals know it differently.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0009 | violent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Using or involving physical force intended to hurt or damage; also very strong.
+
+**Example:** A violent attack; a violent storm.
+
+**RRGM bridge:** Violent names force that harms.
+
+**Invariant MI [INV]:** Involving harmful force.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Violence and its causes; state violence and private violence.
+
+**Count condition:** Harmful force, or great intensity.
+
+**Specific transfer boundary:** Who is labelled violent, and who is not, is itself a choice to check.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0010 | voter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who votes or has the right to vote.
+
+**Example:** Voters went to the polls.
+
+**RRGM bridge:** A voter casts a choice in an election.
+
+**Invariant MI [INV]:** One who votes.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Who may vote decides whose choice counts.
+
+**Count condition:** A person voting.
+
+**Specific transfer boundary:** Turnout matters; non-voters are part of the picture.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

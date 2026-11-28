@@ -1299,3 +1299,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0046 | founder
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who establishes an institution or business; as a verb, to fail or sink.
+
+**Example:** The company's founder; the ship foundered.
+
+**RRGM bridge:** A founder starts something; to founder is to sink.
+
+**Invariant MI [INV]:** One who establishes, or to fail.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Founder stories.
+
+**Count condition:** A starter, or a collapse.
+
+**Specific transfer boundary:** Founder stories tend to leave out early collaborators.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0047 | formula
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A mathematical rule expressed in symbols; also a set method for doing something; also a powder made into milk for babies.
+
+**Example:** The formula for area; a winning formula; baby formula.
+
+**RRGM bridge:** A formula is a fixed recipe, in maths or in practice.
+
+**Invariant MI [INV]:** A symbolic rule, a standard method, or infant milk.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Equations.
+
+**Count condition:** A rule, a method, or infant food.
+
+**Specific transfer boundary:** A formula that worked before may not fit a new case.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0048 | fort
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A fortified building or position.
+
+**Example:** The old fort on the hill.
+
+**RRGM bridge:** A fort is a defended position.
+
+**Invariant MI [INV]:** A fortification.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Forts on frontiers.
+
+**Count condition:** A defensive structure.
+
+**Specific transfer boundary:** "Holding the fort" means keeping things going.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

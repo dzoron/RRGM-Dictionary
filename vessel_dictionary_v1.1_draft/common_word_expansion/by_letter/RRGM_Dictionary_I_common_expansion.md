@@ -778,3 +778,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0028 | immigration
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The action of coming to live permanently in a foreign country.
+
+**Example:** Immigration policy.
+
+**RRGM bridge:** Immigration is arrival to stay.
+
+**Invariant MI [INV]:** Movement of people into a country to live.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Immigration is debated across the political spectrum; positions differ on numbers, rights and integration.
+- [ECO] Labour, demographics and public services.
+
+**Count condition:** Settling in a new country.
+
+**Specific transfer boundary:** Immigration figures and immigration stories are different things; check both. People who move are people, not numbers.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0029 | impressive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Evoking admiration through size, quality or skill.
+
+**Example:** An impressive performance.
+
+**RRGM bridge:** Impressive marks what leaves a mark.
+
+**Invariant MI [INV]:** Admirable.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Evaluative adjective.
+
+**Count condition:** Something that commands admiration.
+
+**Specific transfer boundary:** Impressive is not correct.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0030 | infrastructure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The basic physical and organisational structures needed for a society or enterprise, such as roads, power and networks.
+
+**Example:** Investment in infrastructure.
+
+**RRGM bridge:** Infrastructure is the structure under everything else.
+
+**Invariant MI [INV]:** Basic systems a society runs on.
+
+**Active domains:** [ECO], [DIG]
+
+**Domain entries:**
+
+- [ECO] Public works.
+- [DIG] Digital infrastructure: servers, cables, protocols.
+
+**Count condition:** Foundational systems.
+
+**Specific transfer boundary:** Infrastructure is invisible until it fails.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0031 | innocent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not guilty of a crime or wrongdoing; also without experience of the world.
+
+**Example:** Innocent until proven guilty.
+
+**RRGM bridge:** Innocent names freedom from guilt, or from experience.
+
+**Invariant MI [INV]:** Not guilty, or naive.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Presumption of innocence.
+
+**Count condition:** Guiltlessness, or naivety.
+
+**Specific transfer boundary:** Not proven guilty is not proven innocent, but the presumption still holds.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

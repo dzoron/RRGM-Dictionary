@@ -1630,3 +1630,173 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0058 | temporary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Lasting for only a limited time.
+
+**Example:** A temporary job.
+
+**RRGM bridge:** Temporary marks a planned end.
+
+**Invariant MI [INV]:** Of limited duration.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Temporary contracts.
+
+**Count condition:** Something not permanent.
+
+**Specific transfer boundary:** Temporary measures often become permanent.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0059 | trick
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A clever act meant to deceive or outwit; also a skilful act; also a knack.
+
+**Example:** A magic trick; the trick is to stay calm.
+
+**RRGM bridge:** A trick turns attention so something unseen can happen.
+
+**Invariant MI [INV]:** A deception, a skilled feat, or a knack.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Misdirection works on attention.
+
+**Count condition:** A deception, a stunt, or a method.
+
+**Specific transfer boundary:** Admiring a trick does not mean being fooled by it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0060 | thin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having little thickness or width; also slim; also sparse; also weak.
+
+**Example:** A thin slice; a thin excuse.
+
+**RRGM bridge:** Thin names little substance.
+
+**Invariant MI [INV]:** Of small thickness, slender, or weak.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Thickness.
+- [BIO] Body size; thinness is not health on its own.
+
+**Count condition:** Narrowness, slimness, sparseness, or weakness.
+
+**Specific transfer boundary:** A thin argument has little support; a thin body is not a measure of worth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0061 | thick
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having great width or depth; also dense; informally, stupid.
+
+**Example:** A thick book; thick fog.
+
+**RRGM bridge:** Thick names much substance.
+
+**Invariant MI [INV]:** Of great depth or density.
+
+**Active domains:** [PEJ]
+
+**Domain entries:**
+
+- [PEJ] Calling a person "thick" means stupid.
+
+**Count condition:** Depth, density, or (informally) slowness.
+
+**Specific transfer boundary:** "Through thick and thin" means through everything.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0062 | ton
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A unit of weight (2,000 pounds in the US; 2,240 in the UK; a metric tonne is 1,000 kg); informally, a lot.
+
+**Example:** Ten tons of steel; tons of time.
+
+**RRGM bridge:** A ton is a heavy unit, and a word for "a lot".
+
+**Invariant MI [INV]:** A unit of weight, or a large amount.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Short, long and metric tons differ.
+
+**Count condition:** The unit, or abundance.
+
+**Specific transfer boundary:** Check which ton is meant.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0063 | temple
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building devoted to worship; also the flat part of the side of the head.
+
+**Example:** An ancient temple; a headache at the temples.
+
+**RRGM bridge:** A temple is a house of worship, or a place on the head.
+
+**Invariant MI [INV]:** A place of worship, or part of the skull.
+
+**Active domains:** [MYT], [BIO]
+
+**Domain entries:**
+
+- [MYT] Temples across traditions. Faith claims held in their own domain.
+- [BIO] The temporal region.
+
+**Count condition:** A worship building, or the side of the head.
+
+**Specific transfer boundary:** Temples carry history as well as faith.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

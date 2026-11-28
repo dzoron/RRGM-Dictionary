@@ -1445,3 +1445,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0049 | meal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An occasion when food is eaten, or the food eaten; also coarsely ground grain.
+
+**Example:** A hot meal; oat meal.
+
+**RRGM bridge:** A meal is food shared at a time.
+
+**Invariant MI [INV]:** An eating occasion or its food.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Meals gather people.
+
+**Count condition:** An eating occasion, or ground grain.
+
+**Specific transfer boundary:** Not everyone gets three meals a day.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0050 | meanwhile
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In the intervening time; at the same time.
+
+**Example:** Meanwhile, the rain continued.
+
+**RRGM bridge:** Meanwhile holds two events in the same span.
+
+**Invariant MI [INV]:** During the same time.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Time connective.
+
+**Count condition:** Simultaneous events.
+
+**Specific transfer boundary:** "Meanwhile" sets events side by side without saying they are connected.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0051 | meeting
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An occasion when people come together to discuss or decide something; also an encounter.
+
+**Example:** A team meeting; a chance meeting.
+
+**RRGM bridge:** A meeting brings people together, by plan or chance.
+
+**Invariant MI [INV]:** A gathering, or an encounter.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] In Buber's sense, real meeting is mutual.
+
+**Count condition:** A gathering or encounter.
+
+**Specific transfer boundary:** A meeting where decisions were already made elsewhere is a meeting in name.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0052 | math
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Mathematics.
+
+**Example:** She loves math.
+
+**RRGM bridge:** Math is the study of quantity, structure and pattern.
+
+**Invariant MI [INV]:** Mathematics.
+
+**Active domains:** [FOR], [LIN]
+
+**Domain entries:**
+
+- [FOR] Proof, number, structure.
+- [LIN] "Maths" in British English.
+
+**Count condition:** Mathematics.
+
+**Specific transfer boundary:** "Do the math" means check the numbers yourself.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0053 | mystery
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something difficult or impossible to understand or explain; also a story about a puzzling crime.
+
+**Example:** The cause remains a mystery; a murder mystery.
+
+**RRGM bridge:** A mystery is a question that has not yet been answered.
+
+**Invariant MI [INV]:** Something unexplained, or a detective story.
+
+**Active domains:** [MYT], [FOR]
+
+**Domain entries:**
+
+- [MYT] Sacred mysteries. Faith claims held in their own domain.
+- [FOR] An unexplained result marks the open edge of knowledge.
+
+**Count condition:** Something unexplained, or the genre.
+
+**Specific transfer boundary:** "Mysterious" can cover "not yet explained"; it is not evidence of the supernatural.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

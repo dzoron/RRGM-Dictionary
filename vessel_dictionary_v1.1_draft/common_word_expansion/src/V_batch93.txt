@@ -1,0 +1,32 @@
+@ C2-V-0008 | visitor
+cm: A person visiting a person or place.
+ex: Visitors to the museum.
+br: A visitor comes and goes.
+inv: One who visits.
+[REL] Hospitality.
+cc: A person visiting.
+tb: A visitor sees a place briefly; locals know it differently.
+st: [DEF]
+k: discovery
+
+@ C2-V-0009 | violent
+cm: Using or involving physical force intended to hurt or damage; also very strong.
+ex: A violent attack; a violent storm.
+br: Violent names force that harms.
+inv: Involving harmful force.
+[REL] Violence and its causes; state violence and private violence.
+cc: Harmful force, or great intensity.
+tb: Who is labelled violent, and who is not, is itself a choice to check.
+st: [DEF]
+k: discovery
+
+@ C2-V-0010 | voter
+cm: A person who votes or has the right to vote.
+ex: Voters went to the polls.
+br: A voter casts a choice in an election.
+inv: One who votes.
+[REL] Who may vote decides whose choice counts.
+cc: A person voting.
+tb: Turnout matters; non-voters are part of the picture.
+st: [DEF]
+k: discovery
