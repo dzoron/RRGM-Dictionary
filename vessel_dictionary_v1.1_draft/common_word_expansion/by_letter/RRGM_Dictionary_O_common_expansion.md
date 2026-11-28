@@ -90,6 +90,92 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0031 | operational
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In use or ready for use; also relating to how an organization runs.
+
+**Example:** The system is operational.
+
+**RRGM bridge:** Operational means working.
+
+**Invariant MI [INV]:** Functioning.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Operational status.
+- [FOR] An operational definition says how to measure a concept.
+
+**Count condition:** Working.
+
+**Specific transfer boundary:** Define a term operationally and others can test it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0032 | occupation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A job or profession; also the act of living in a place; also military control of a territory.
+
+**Example:** State your occupation; the occupation of the city.
+
+**RRGM bridge:** An occupation is a job, or a holding of a place.
+
+**Invariant MI [INV]:** A job, a residency, or military control.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Occupations and labor.
+- [REL] Military occupations and their legal status are often disputed.
+
+**Count condition:** A job, or holding territory.
+
+**Specific transfer boundary:** An occupation (job) does not define a person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0033 | overnight
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** For or during the night; also suddenly.
+
+**Example:** An overnight stay; an overnight success.
+
+**RRGM bridge:** Overnight means through the night, or suddenly.
+
+**Invariant MI [INV]:** Through the night, or sudden.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] "Overnight success" usually took years.
+
+**Count condition:** Through the night, or sudden.
+
+**Specific transfer boundary:** Overnight successes have long, unseen days behind them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-O-0001 | official
 
 Discovery route: frequency-gap (route only, not a tag)

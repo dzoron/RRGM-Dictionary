@@ -34,6 +34,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0036 | wealthy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having a lot of money or possessions.
+
+**Example:** A wealthy family.
+
+**RRGM bridge:** Wealthy means rich.
+
+**Invariant MI [INV]:** Rich.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Wealth concentration.
+
+**Count condition:** Rich.
+
+**Specific transfer boundary:** Wealth often says more about starting point than effort.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0037 | wireless
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without wires; using radio signals to communicate.
+
+**Example:** Wireless internet.
+
+**RRGM bridge:** Wireless means without cables.
+
+**Invariant MI [INV]:** Cable-free.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Wi-Fi, Bluetooth, mobile networks.
+
+**Count condition:** Cable-free.
+
+**Specific transfer boundary:** Wireless signals travel further than walls suggest; secure them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0038 | wright
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A maker or builder, used mainly in compounds.
+
+**Example:** Playwright; shipwright; wheelwright.
+
+**RRGM bridge:** A wright is a maker.
+
+**Invariant MI [INV]:** A maker.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Found in compounds and in surnames.
+
+**Count condition:** A maker.
+
+**Specific transfer boundary:** A playwright "wrights" a play; it is built, not just written.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0039 | weakness
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of lacking strength; also a fault; also a strong liking.
+
+**Example:** Muscle weakness; a weakness for chocolate.
+
+**RRGM bridge:** Weakness is lack of strength, or a soft spot.
+
+**Invariant MI [INV]:** Frailty, a flaw, or a fondness.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Name the weaknesses of your own argument first.
+
+**Count condition:** Frailty, a flaw, or a liking.
+
+**Specific transfer boundary:** Admitting a weakness is a strength of reasoning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0040 | widespread
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Found or happening over a large area or among many people.
+
+**Example:** Widespread belief.
+
+**RRGM bridge:** Widespread means common.
+
+**Invariant MI [INV]:** Extensive.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Widespread belief is not proof.
+
+**Count condition:** Extensive.
+
+**Specific transfer boundary:** A widespread error is still an error.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-W-0001 | woman
 
 Discovery route: frequency-gap (route only, not a tag)

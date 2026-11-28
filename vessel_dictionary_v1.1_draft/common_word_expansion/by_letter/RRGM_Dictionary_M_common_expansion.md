@@ -92,6 +92,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0081 | marijuana
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The dried leaves and flowers of the cannabis plant, smoked or eaten as a drug.
+
+**Example:** Medical marijuana.
+
+**RRGM bridge:** Marijuana is cannabis.
+
+**Invariant MI [INV]:** Cannabis.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] THC and CBD effects.
+- [FOR] Legal in Canada since 2018; laws vary by country and state.
+
+**Count condition:** Cannabis.
+
+**Specific transfer boundary:** Legal is not risk-free; effects depend on dose, age and person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0082 | mentally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that relates to the mind.
+
+**Example:** Mentally tired; mentally calculate.
+
+**RRGM bridge:** Mentally means in the mind.
+
+**Invariant MI [INV]:** In the mind.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Mental effort and health.
+
+**Count condition:** In the mind.
+
+**Specific transfer boundary:** Mental fatigue is real fatigue.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

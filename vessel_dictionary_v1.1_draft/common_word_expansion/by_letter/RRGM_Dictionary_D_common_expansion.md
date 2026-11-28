@@ -263,6 +263,177 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0083 | dish
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A shallow container for food; also a particular kind of prepared food; as a verb, to serve, or informally to gossip.
+
+**Example:** Wash the dishes; a vegetarian dish; dish the dirt.
+
+**RRGM bridge:** A dish holds or is food.
+
+**Invariant MI [INV]:** A plate, a meal, or to serve.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] A satellite dish collects signals.
+
+**Count condition:** A plate, a meal, or to serve.
+
+**Specific transfer boundary:** "Dish it out but can't take it": giving criticism but not accepting it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0084 | duck
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A water bird with a broad flat bill and webbed feet; as a verb, to lower the head or body quickly, or to avoid.
+
+**Example:** Ducks on the pond; duck under the branch; duck the question.
+
+**RRGM bridge:** A duck is a water bird; to duck is to dodge.
+
+**Invariant MI [INV]:** A water bird, or to dodge.
+
+**Active domains:** [BIO], [DIG], [FOR]
+
+**Domain entries:**
+
+- [BIO] Waterfowl.
+- [DIG] Duck typing: if it acts like a duck, treat it as one.
+- [FOR] The duck test judges by behavior; it can be right and can be fooled.
+
+**Count condition:** A bird, or to dodge.
+
+**Specific transfer boundary:** Ducking a question is an answer of its own kind.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0085 | dose
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A measured amount of medicine or other substance taken at one time.
+
+**Example:** A daily dose.
+
+**RRGM bridge:** A dose is a measured amount.
+
+**Invariant MI [INV]:** An amount taken.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] The dose makes the poison.
+
+**Count condition:** A measured amount.
+
+**Specific transfer boundary:** Follow the label or a pharmacist for doses; guessing is risky.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0086 | dealer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or business that buys and sells goods; also a person who deals cards; also a person who sells illegal drugs.
+
+**Example:** A car dealer.
+
+**RRGM bridge:** A dealer trades.
+
+**Invariant MI [INV]:** A trader, a card dealer, or a drug seller.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Dealerships.
+
+**Count condition:** A trader.
+
+**Specific transfer boundary:** "Wheeler-dealer": someone always making deals, not always fairly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0087 | deem
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To regard or consider in a specified way.
+
+**Example:** Deemed unsafe.
+
+**RRGM bridge:** To deem is to judge as.
+
+**Invariant MI [INV]:** To consider.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Deeming is a judgment with authority behind it.
+
+**Count condition:** To judge.
+
+**Specific transfer boundary:** Being deemed something is someone's decision; ask on what grounds.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0088 | distant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Far away in space or time; also not friendly or close.
+
+**Example:** A distant star; she seemed distant.
+
+**RRGM bridge:** Distant means far.
+
+**Invariant MI [INV]:** Far, or aloof.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Distant light is old light.
+- [REL] Emotional distance.
+
+**Count condition:** Far, or aloof.
+
+**Specific transfer boundary:** Seeming distant may be tiredness or worry, not coldness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)

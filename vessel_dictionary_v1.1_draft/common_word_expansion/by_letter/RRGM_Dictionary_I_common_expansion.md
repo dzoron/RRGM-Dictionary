@@ -63,6 +63,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0056 | identical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Exactly the same.
+
+**Example:** Identical twins.
+
+**RRGM bridge:** Identical means the same in every way.
+
+**Invariant MI [INV]:** Exactly alike.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Identical twins share nearly all genes and still differ.
+- [FOR] Identical in one respect is not identical in all.
+
+**Count condition:** Exactly alike.
+
+**Specific transfer boundary:** Even identical twins are two people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0057 | incorporated
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Formed into a legal corporation; also included as part of a whole.
+
+**Example:** Incorporated in Ontario; incorporated feedback.
+
+**RRGM bridge:** Incorporated means made a company, or included.
+
+**Invariant MI [INV]:** Formed as a company, or included.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Corporations as legal persons.
+
+**Count condition:** Formed as a company, or included.
+
+**Specific transfer boundary:** Feedback incorporated is feedback that changed something.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)

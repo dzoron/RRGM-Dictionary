@@ -90,6 +90,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0046 | legally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that relates to or follows the law.
+
+**Example:** Legally binding.
+
+**RRGM bridge:** Legally means by law.
+
+**Invariant MI [INV]:** Lawfully.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Legal and ethical are separate tests.
+
+**Count condition:** By law.
+
+**Specific transfer boundary:** Legally allowed is not the same as right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0047 | laser
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device that produces a narrow, intense beam of light.
+
+**Example:** Laser surgery; a laser pointer.
+
+**RRGM bridge:** A laser makes focused light.
+
+**Invariant MI [INV]:** A focused light beam.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Light Amplification by Stimulated Emission of Radiation.
+
+**Count condition:** A focused beam.
+
+**Specific transfer boundary:** "Laser focus": tight attention on one thing; it also narrows what you see.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

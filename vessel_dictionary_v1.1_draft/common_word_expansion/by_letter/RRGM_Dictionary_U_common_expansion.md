@@ -147,6 +147,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0020 | uncomfortable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing or feeling slight pain or unease.
+
+**Example:** An uncomfortable chair; an uncomfortable silence.
+
+**RRGM bridge:** Uncomfortable means uneasy.
+
+**Invariant MI [INV]:** Uneasy.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Discomfort. Provisional domain.
+
+**Count condition:** Uneasy.
+
+**Specific transfer boundary:** Discomfort is sometimes the feeling of learning.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-U-0001 | university
 
 Discovery route: frequency-gap (route only, not a tag)

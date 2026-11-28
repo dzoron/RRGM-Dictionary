@@ -34,6 +34,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0050 | holder
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who has or owns something; also a device for holding something.
+
+**Example:** A ticket holder; a cup holder.
+
+**RRGM bridge:** A holder holds.
+
+**Invariant MI [INV]:** An owner, or a container.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Shareholders and stakeholders.
+
+**Count condition:** An owner, or a holder.
+
+**Specific transfer boundary:** "Placeholder": something standing in until the real thing arrives.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0051 | hood
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A covering for the head attached to a coat; also the cover over a car's engine; informally, a neighborhood.
+
+**Example:** Pull up your hood; under the hood.
+
+**RRGM bridge:** A hood covers.
+
+**Invariant MI [INV]:** A head covering, an engine cover, or a neighborhood.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] "Under the hood": the inner workings.
+
+**Count condition:** A covering, or a neighborhood.
+
+**Specific transfer boundary:** Looking under the hood shows mechanism, which may differ from the surface.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0052 | humor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The quality of being funny; also the ability to see what is funny; also a mood.
+
+**Example:** A sense of humor; in good humor.
+
+**RRGM bridge:** Humor is what is funny, or seeing it.
+
+**Invariant MI [INV]:** Funniness, or mood.
+
+**Active domains:** [COG], [REL]
+
+**Domain entries:**
+
+- [COG] Humor often depends on surprise.
+- [REL] Shared humor builds connection; humor at someone's expense divides.
+
+**Count condition:** Funniness, or mood.
+
+**Specific transfer boundary:** A joke that needs a target needs a second look.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

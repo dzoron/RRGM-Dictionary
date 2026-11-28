@@ -431,6 +431,345 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0254 | sink
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A basin with a tap and drain; as a verb, to go down below a surface, or to decline.
+
+**Example:** The kitchen sink; the ship sank; my heart sank.
+
+**RRGM bridge:** A sink is a basin; to sink is to go down.
+
+**Invariant MI [INV]:** A basin, or to go under.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] A heat sink draws heat away; a carbon sink absorbs carbon.
+
+**Count condition:** A basin, or to descend.
+
+**Specific transfer boundary:** "Sink in": understanding takes time to arrive.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0255 | skip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move lightly with a hop on each step; also to leave out or miss; also a large waste container (UK).
+
+**Example:** Skip a step; skip class.
+
+**RRGM bridge:** To skip is to hop, or to leave out.
+
+**Invariant MI [INV]:** To hop, or to omit.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Skipped steps hide errors.
+
+**Count condition:** To hop, or to omit.
+
+**Specific transfer boundary:** Skipping a step saves time until the step was the one that mattered.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0256 | slavery
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The system in which people are owned as property and forced to work; also a state of complete control by something.
+
+**Example:** The abolition of slavery.
+
+**RRGM bridge:** Slavery is owning people.
+
+**Invariant MI [INV]:** The ownership of people.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Slavery's wealth shaped modern economies; forced labor continues in many forms today.
+- [FOR] Slavery is banned under international law.
+
+**Count condition:** Owning people.
+
+**Specific transfer boundary:** Slavery was legal for centuries; legal never meant right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0257 | snap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To break suddenly with a sharp sound; also to speak sharply; also to take a quick photo; as an adjective, sudden.
+
+**Example:** The branch snapped; she snapped at him; a snap decision.
+
+**RRGM bridge:** To snap is to break, bite, or act suddenly.
+
+**Invariant MI [INV]:** A sharp break, a sharp word, or sudden.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Snapping under strain. Provisional domain.
+
+**Count condition:** A break, a retort, or sudden.
+
+**Specific transfer boundary:** A snap decision may be quick intuition or a skipped check.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0258 | swim
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move through water using arms and legs.
+
+**Example:** Learn to swim.
+
+**RRGM bridge:** To swim is to move through water.
+
+**Invariant MI [INV]:** To move in water.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Swimming as exercise and survival skill.
+
+**Count condition:** To move through water.
+
+**Specific transfer boundary:** "Sink or swim": left to manage alone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0259 | solely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Only; not involving anyone or anything else.
+
+**Example:** Solely responsible.
+
+**RRGM bridge:** Solely means only.
+
+**Invariant MI [INV]:** Only.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Sole causes are rare.
+
+**Count condition:** Only.
+
+**Specific transfer boundary:** "Solely" claims no other factor; test it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0260 | sandy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Covered with or consisting of sand; also (of hair) light yellowish-brown.
+
+**Example:** A sandy beach.
+
+**RRGM bridge:** Sandy means of sand.
+
+**Invariant MI [INV]:** Sand-covered.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Sandy soils drain fast.
+
+**Count condition:** Of sand.
+
+**Specific transfer boundary:** A house on sand needs a deeper foundation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0261 | scenario
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A possible sequence of events; also an outline of a film or play.
+
+**Example:** Worst-case scenario.
+
+**RRGM bridge:** A scenario is a possible course of events.
+
+**Invariant MI [INV]:** A possible situation.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Scenario planning tests choices against several futures.
+
+**Count condition:** A possible situation.
+
+**Specific transfer boundary:** A scenario is a what-if; do not treat it as a forecast.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0262 | sheep
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A grazing farm animal kept for wool and meat; also people who follow without thinking.
+
+**Example:** A flock of sheep.
+
+**RRGM bridge:** Sheep are woolly grazers.
+
+**Invariant MI [INV]:** A farm animal, or followers.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Domesticated grazers.
+- [REL] Calling people "sheep" dismisses agreement as mindless; sometimes people agree because the evidence is good.
+
+**Count condition:** A farm animal, or followers.
+
+**Specific transfer boundary:** "Wolf in sheep's clothing": danger disguised as harmless.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0263 | situated
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Located in a particular place; also in a particular situation.
+
+**Example:** Situated near the river.
+
+**RRGM bridge:** Situated means placed.
+
+**Invariant MI [INV]:** Located.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Situated cognition: thinking shaped by setting.
+
+**Count condition:** Located.
+
+**Specific transfer boundary:** Knowledge is situated; where you stand shapes what you see.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0264 | sustainable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Able to continue over a long period; especially, using resources without damaging the environment.
+
+**Example:** Sustainable farming.
+
+**RRGM bridge:** Sustainable means able to last.
+
+**Invariant MI [INV]:** Long-lasting, eco-friendly.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Sustainable development.
+- [BIO] Ecological limits.
+
+**Count condition:** Able to last.
+
+**Specific transfer boundary:** Sustainable for how long, and for whom?
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0265 | sustained
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Continuing for a long time.
+
+**Example:** Sustained effort.
+
+**RRGM bridge:** Sustained means kept up.
+
+**Invariant MI [INV]:** Ongoing.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Sustained attention.
+
+**Count condition:** Ongoing.
+
+**Specific transfer boundary:** Sustained small effort outlasts bursts.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

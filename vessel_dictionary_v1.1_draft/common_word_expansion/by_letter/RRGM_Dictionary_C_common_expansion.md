@@ -400,6 +400,235 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0185 | cave
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large natural hollow in rock or under ground; as a verb, cave in: to collapse, or to give in.
+
+**Example:** Explore the cave; he caved under pressure.
+
+**RRGM bridge:** A cave is a hollow; to cave is to give way.
+
+**Invariant MI [INV]:** A hollow, or to yield.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Cave ecosystems.
+- [MYT] Plato's cave: mistaking shadows for reality.
+
+**Count condition:** A hollow, or to give in.
+
+**Specific transfer boundary:** Caving to pressure is not being persuaded by reasons.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0186 | cheat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To act dishonestly to gain an advantage; also to be unfaithful to a partner.
+
+**Example:** Cheat on a test.
+
+**RRGM bridge:** To cheat is to break rules for gain.
+
+**Invariant MI [INV]:** To deceive for advantage.
+
+**Active domains:** [REL], [DIG]
+
+**Domain entries:**
+
+- [REL] Infidelity breaks trust.
+- [DIG] Cheat codes in games.
+
+**Count condition:** To deceive, or to be unfaithful.
+
+**Specific transfer boundary:** A "cheat sheet" summarizes; it is only cheating if forbidden.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0187 | chronic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Of an illness or problem) lasting a long time or recurring.
+
+**Example:** Chronic pain.
+
+**RRGM bridge:** Chronic means long-lasting.
+
+**Invariant MI [INV]:** Persistent.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Chronic conditions need management over time.
+
+**Count condition:** Persistent.
+
+**Specific transfer boundary:** Chronic problems are often invisible to others; believe the person living with it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0188 | convict
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To declare someone guilty of a crime in court; as a noun (stress on first syllable), a person in prison.
+
+**Example:** He was convicted of fraud.
+
+**RRGM bridge:** To convict is to find guilty.
+
+**Invariant MI [INV]:** To find guilty, or a prisoner.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Conviction requires proof beyond reasonable doubt in criminal cases.
+- [REL] "Convict" as a label can follow a person long after their sentence.
+
+**Count condition:** To find guilty, or a prisoner.
+
+**Specific transfer boundary:** Convictions can be wrong; appeals and exonerations exist for that.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0189 | cargo
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Goods carried by a ship, aircraft or vehicle.
+
+**Example:** A cargo ship.
+
+**RRGM bridge:** Cargo is carried goods.
+
+**Invariant MI [INV]:** Freight.
+
+**Active domains:** [ECO], [COG]
+
+**Domain entries:**
+
+- [ECO] Shipping.
+- [COG] "Cargo cult": copying the form of something without its substance.
+
+**Count condition:** Freight.
+
+**Specific transfer boundary:** Cargo cult thinking copies the rituals of science without its tests.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0190 | census
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An official count of a population, often with details about each person.
+
+**Example:** The national census.
+
+**RRGM bridge:** A census counts people.
+
+**Invariant MI [INV]:** A population count.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Census data shapes funding and representation.
+
+**Count condition:** A population count.
+
+**Specific transfer boundary:** Who a census leaves out affects who gets counted in decisions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0191 | coastal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Of or near a coast.
+
+**Example:** Coastal towns.
+
+**RRGM bridge:** Coastal means by the coast.
+
+**Invariant MI [INV]:** Of the coast.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Coastal ecosystems.
+
+**Count condition:** Of the coast.
+
+**Specific transfer boundary:** Coastal areas face rising sea risk.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0192 | corn
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A tall cereal plant with large ears of yellow grain (maize); in British use, any cereal crop; also a hard patch of skin on the foot.
+
+**Example:** Corn on the cob.
+
+**RRGM bridge:** Corn is maize, or grain.
+
+**Invariant MI [INV]:** Maize, or cereal grain.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] First domesticated in Mexico thousands of years ago.
+- [ECO] A staple crop and biofuel source.
+
+**Count condition:** Maize, or grain.
+
+**Specific transfer boundary:** "Corny" means trite or overly sentimental.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

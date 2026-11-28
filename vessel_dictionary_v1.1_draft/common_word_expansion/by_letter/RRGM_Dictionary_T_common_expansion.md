@@ -150,6 +150,149 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0097 | transformation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A complete change in form, appearance or nature.
+
+**Example:** A remarkable transformation.
+
+**RRGM bridge:** Transformation is deep change.
+
+**Invariant MI [INV]:** A thorough change.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Phase transformations.
+- [DIG] The transformer architecture behind many language models.
+
+**Count condition:** A thorough change.
+
+**Specific transfer boundary:** Transformed is not replaced; something carries through the change.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0098 | tourist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who travels for pleasure.
+
+**Example:** Tourist season.
+
+**RRGM bridge:** A tourist travels to see.
+
+**Invariant MI [INV]:** A pleasure traveler.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Tourism.
+
+**Count condition:** A traveler.
+
+**Specific transfer boundary:** A tourist sees a place's surface; staying shows more.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0099 | transit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The carrying of people or goods; also public transportation.
+
+**Example:** Public transit; in transit.
+
+**RRGM bridge:** Transit is passage or public transport.
+
+**Invariant MI [INV]:** Movement, or public transport.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] A planet's transit across a star.
+- [ECO] Public transit systems.
+
+**Count condition:** Passage, or public transport.
+
+**Specific transfer boundary:** Data "in transit" needs protecting as much as stored data.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0100 | taxi
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A car that carries passengers for a fare; as a verb, (of an aircraft) to move slowly on the ground.
+
+**Example:** Call a taxi.
+
+**RRGM bridge:** A taxi carries paying passengers.
+
+**Invariant MI [INV]:** A hired car.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Ride-hailing changed the taxi trade.
+
+**Count condition:** A hired car.
+
+**Specific transfer boundary:** Taxi meters measure distance and time; both are visible.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0101 | tobacco
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A plant whose leaves are dried and smoked, chewed or sniffed.
+
+**Example:** Tobacco use.
+
+**RRGM bridge:** Tobacco is a smoked leaf.
+
+**Invariant MI [INV]:** A smoked plant.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Nicotine is addictive; smoking causes many diseases.
+- [MYT] Sacred tobacco in many Indigenous traditions. Faith claims are held in their own domain.
+
+**Count condition:** A smoked plant.
+
+**Specific transfer boundary:** Tobacco companies hid evidence of harm for decades; funding can shape science.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

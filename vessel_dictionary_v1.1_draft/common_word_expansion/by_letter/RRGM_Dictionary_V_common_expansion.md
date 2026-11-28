@@ -34,6 +34,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0019 | villa
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large country house, often in southern Europe; also a vacation home.
+
+**Example:** A villa in Tuscany.
+
+**RRGM bridge:** A villa is a large country house.
+
+**Invariant MI [INV]:** A country house.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Vacation rental.
+
+**Count condition:** A country house.
+
+**Specific transfer boundary:** The word comes from a Roman farm estate.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-V-0001 | various
 
 Discovery route: frequency-gap (route only, not a tag)

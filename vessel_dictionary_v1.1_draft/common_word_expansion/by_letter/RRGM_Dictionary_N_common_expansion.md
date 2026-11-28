@@ -34,6 +34,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0025 | nail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thin pointed metal pin hammered in to fasten things; also the hard layer on the tip of a finger or toe; as a verb, to fasten, or to succeed exactly.
+
+**Example:** Hammer a nail; paint your nails; nailed it.
+
+**RRGM bridge:** A nail fastens, or covers a fingertip.
+
+**Invariant MI [INV]:** A fastener, a fingernail, or to get exactly right.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Nails are made of keratin.
+
+**Count condition:** A fastener, a fingernail, or a success.
+
+**Specific transfer boundary:** "Hit the nail on the head": state it exactly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-N-0001 | national
 
 Discovery route: frequency-gap (route only, not a tag)

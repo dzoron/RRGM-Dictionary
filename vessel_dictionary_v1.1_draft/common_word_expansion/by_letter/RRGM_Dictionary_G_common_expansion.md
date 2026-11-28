@@ -34,6 +34,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0032 | gradually
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Slowly over time, in small steps.
+
+**Example:** Gradually improving.
+
+**RRGM bridge:** Gradually means bit by bit.
+
+**Invariant MI [INV]:** Slowly.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Gradual change is hard to notice.
+
+**Count condition:** Little by little.
+
+**Specific transfer boundary:** Gradual drift can go further than a sudden jump without anyone noticing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-G-0002 | generally
 
 Discovery route: frequency-gap (route only, not a tag)

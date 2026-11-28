@@ -147,6 +147,175 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0106 | repeatedly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Again and again.
+
+**Example:** She called repeatedly.
+
+**RRGM bridge:** Repeatedly means many times.
+
+**Invariant MI [INV]:** Again and again.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Repetition builds memory, and makes claims feel truer.
+
+**Count condition:** Over and over.
+
+**Specific transfer boundary:** Repeating a claim makes it feel familiar, not true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0107 | radar
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A system that uses radio waves to detect the position and speed of objects.
+
+**Example:** Weather radar; under the radar.
+
+**RRGM bridge:** Radar finds things by radio echoes.
+
+**Invariant MI [INV]:** Radio detection.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Radio echoes.
+
+**Count condition:** Radio detection.
+
+**Specific transfer boundary:** "Under the radar": unnoticed, which is not the same as unimportant.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0108 | raid
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sudden attack or search, often by military or police; also a sudden theft.
+
+**Example:** A police raid.
+
+**RRGM bridge:** A raid strikes suddenly.
+
+**Invariant MI [INV]:** A surprise attack or search.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] Raids need legal warrant.
+- [DIG] RAID: storage that combines disks for safety or speed.
+
+**Count condition:** A surprise attack.
+
+**Specific transfer boundary:** "Raiding the fridge" is the gentler sense.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0109 | ram
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An adult male sheep; as a verb, to strike or push with force; in computing (RAM), working memory.
+
+**Example:** The ram charged; more RAM.
+
+**RRGM bridge:** A ram is a male sheep, or a forceful push.
+
+**Invariant MI [INV]:** A male sheep, to strike, or working memory.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] RAM: Random Access Memory, cleared when power is off.
+
+**Count condition:** A male sheep, to push, or memory.
+
+**Specific transfer boundary:** Working memory holds; it does not keep. Write it down.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0110 | respective
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Belonging separately to each of the people or things mentioned.
+
+**Example:** They went to their respective homes.
+
+**RRGM bridge:** Respective means each its own.
+
+**Invariant MI [INV]:** Each one's own.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Pairs items in order.
+
+**Count condition:** Each's own.
+
+**Specific transfer boundary:** "Respectively" pairs lists in order; check the order.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0111 | restricted
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Limited in amount, size or range; also open only to certain people.
+
+**Example:** Restricted access.
+
+**RRGM bridge:** Restricted means limited.
+
+**Invariant MI [INV]:** Limited.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Restricted information.
+
+**Count condition:** Limited.
+
+**Specific transfer boundary:** Restricted is not forbidden; ask who may.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)

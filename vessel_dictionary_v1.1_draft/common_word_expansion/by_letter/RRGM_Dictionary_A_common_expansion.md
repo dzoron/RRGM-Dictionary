@@ -149,6 +149,175 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0066 | additionally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In addition; also.
+
+**Example:** Additionally, we found errors.
+
+**RRGM bridge:** Additionally adds.
+
+**Invariant MI [INV]:** Also.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Connective.
+
+**Count condition:** Also.
+
+**Specific transfer boundary:** Each added point should stand on its own.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0067 | airline
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A company that provides regular flights for passengers or goods.
+
+**Example:** A budget airline.
+
+**RRGM bridge:** An airline flies people and cargo.
+
+**Invariant MI [INV]:** A flight company.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Air travel.
+
+**Count condition:** A flight company.
+
+**Specific transfer boundary:** The cheapest fare hides fees; compare totals.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0068 | anytime
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At any time.
+
+**Example:** Call me anytime.
+
+**RRGM bridge:** Anytime means whenever.
+
+**Invariant MI [INV]:** Whenever.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] An open invitation.
+
+**Count condition:** Whenever.
+
+**Specific transfer boundary:** "Anytime" offered sincerely is a gift of availability.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0069 | advisory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having the power to advise but not decide; as a noun, an official warning.
+
+**Example:** A weather advisory; an advisory board.
+
+**RRGM bridge:** Advisory means advising.
+
+**Invariant MI [INV]:** Advising, or a warning.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Advisory bodies recommend; others decide.
+
+**Count condition:** Advising, or a warning.
+
+**Specific transfer boundary:** An advisory is advice; the decision stays with whoever holds it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0070 | animation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Making films by showing a series of drawings or models; also liveliness.
+
+**Example:** Computer animation; spoke with animation.
+
+**RRGM bridge:** Animation brings images to life, or liveliness.
+
+**Invariant MI [INV]:** Moving pictures, or liveliness.
+
+**Active domains:** [DIG], [LIN]
+
+**Domain entries:**
+
+- [DIG] Animated graphics.
+- [LIN] From Latin "anima": breath, soul.
+
+**Count condition:** Moving images, or liveliness.
+
+**Specific transfer boundary:** Animation makes motion from still frames; the motion is real to the eye.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0071 | assignment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A task given to someone; also the act of assigning.
+
+**Example:** Homework assignment.
+
+**RRGM bridge:** An assignment is a given task.
+
+**Invariant MI [INV]:** A task.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Variable assignment in code.
+
+**Count condition:** A task.
+
+**Specific transfer boundary:** An assignment states the task; the purpose behind it matters too.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-A-0001 | actually
 
 Discovery route: frequency-gap (route only, not a tag)

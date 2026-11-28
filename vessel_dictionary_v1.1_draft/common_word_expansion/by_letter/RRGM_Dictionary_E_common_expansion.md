@@ -91,6 +91,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0072 | excess
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An amount that is more than needed or allowed; also overindulgence.
+
+**Example:** In excess; excess baggage.
+
+**RRGM bridge:** Excess is too much.
+
+**Invariant MI [INV]:** Surplus, or overindulgence.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Excess supply lowers prices.
+
+**Count condition:** Too much.
+
+**Specific transfer boundary:** Excess of a good thing can become a harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0073 | electronics
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The technology of circuits using components like transistors; also electronic devices.
+
+**Example:** Consumer electronics.
+
+**RRGM bridge:** Electronics controls electricity to do work.
+
+**Invariant MI [INV]:** Circuit technology, or devices.
+
+**Active domains:** [DIG], [PHY]
+
+**Domain entries:**
+
+- [DIG] Hardware.
+- [PHY] Electron flow.
+
+**Count condition:** Circuit tech, or devices.
+
+**Specific transfer boundary:** Electronic waste is a growing problem.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0074 | emphasis
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Special importance given to something; also stress on a word.
+
+**Example:** Put emphasis on safety.
+
+**RRGM bridge:** Emphasis is weight given.
+
+**Invariant MI [INV]:** Stress or importance.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Emphasis changes meaning: I didn't SAY that.
+
+**Count condition:** Stress.
+
+**Specific transfer boundary:** Where the emphasis falls shows what the speaker thinks matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0075 | excitement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A feeling of great enthusiasm and eagerness.
+
+**Example:** Bursting with excitement.
+
+**RRGM bridge:** Excitement is eager energy.
+
+**Invariant MI [INV]:** Enthusiasm.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Anticipation of something good. Parity line: whether a given system feels excitement is [UNK] under the Symmetry Rule. Provisional domain.
+
+**Count condition:** Eager energy.
+
+**Specific transfer boundary:** Excitement and anxiety feel alike in the body; the reading differs.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

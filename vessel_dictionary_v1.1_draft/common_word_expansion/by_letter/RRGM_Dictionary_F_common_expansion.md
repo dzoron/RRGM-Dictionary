@@ -90,6 +90,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0079 | fence
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A barrier that encloses an area; also a person who sells stolen goods; as a verb, to fight with swords as a sport.
+
+**Example:** A garden fence; on the fence.
+
+**RRGM bridge:** A fence encloses.
+
+**Invariant MI [INV]:** A barrier, a dealer in stolen goods, or sword sport.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Sitting on the fence": not choosing a side.
+
+**Count condition:** A barrier, a dealer, or sword sport.
+
+**Specific transfer boundary:** Staying on the fence can be wise when the evidence is split, and evasive when it is not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0080 | flesh
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The soft substance of a body, made of muscle and fat; also the soft part of fruit; also the body as opposed to the mind or spirit.
+
+**Example:** Flesh and blood; in the flesh.
+
+**RRGM bridge:** Flesh is body tissue.
+
+**Invariant MI [INV]:** Soft tissue, or the body.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Muscle and fat.
+- [MYT] Flesh and spirit in many traditions. Faith claims are held in their own domain.
+
+**Count condition:** Body tissue.
+
+**Specific transfer boundary:** "Flesh out": add detail to an outline.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-F-0001 | fun
 
 Discovery route: frequency-gap (route only, not a tag)

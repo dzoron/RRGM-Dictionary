@@ -119,6 +119,263 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0061 | beta
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The second letter of the Greek alphabet; also a test version of software released before the final one.
+
+**Example:** A beta release; beta particles.
+
+**RRGM bridge:** Beta is second, or a test version.
+
+**Invariant MI [INV]:** A Greek letter, or a test version.
+
+**Active domains:** [DIG], [PHY], [PEJ]
+
+**Domain entries:**
+
+- [DIG] Beta software may have bugs.
+- [PHY] Beta decay.
+- [PEJ] "Beta male" as an insult ranks men by dominance; the "alpha/beta" idea came from flawed wolf studies.
+
+**Count condition:** A Greek letter, or a test version.
+
+**Specific transfer boundary:** A beta is meant to be corrected; that is its job.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0062 | bore
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make someone tired through being dull; also a dull person; also to drill a hole; also the width of a gun barrel.
+
+**Example:** The speech bored me; bore a well.
+
+**RRGM bridge:** To bore is to tire with dullness, or to drill.
+
+**Invariant MI [INV]:** To tire, or to drill.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Boredom. Provisional domain.
+
+**Count condition:** To tire, a dull person, or to drill.
+
+**Specific transfer boundary:** Boredom can signal a need for challenge, not a fault in the person.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0063 | bronze
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A yellowish-brown alloy of copper and tin; also a medal for third place.
+
+**Example:** A bronze statue; won bronze.
+
+**RRGM bridge:** Bronze is a copper alloy, or third place.
+
+**Invariant MI [INV]:** A metal alloy, or third prize.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Copper and tin.
+- [ECO] The Bronze Age.
+
+**Count condition:** An alloy, or third place.
+
+**Specific transfer boundary:** Bronze tools changed what people could build.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0064 | bug
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An insect; also an illness caused by germs; also an error in a computer program; also a hidden listening device.
+
+**Example:** A stomach bug; fix the bug.
+
+**RRGM bridge:** A bug is an insect, a germ, or an error.
+
+**Invariant MI [INV]:** An insect, an illness, an error, or a wiretap.
+
+**Active domains:** [DIG], [BIO]
+
+**Domain entries:**
+
+- [DIG] Software bugs.
+- [BIO] Insects and germs.
+
+**Count condition:** An insect, an illness, or an error.
+
+**Specific transfer boundary:** Calling an error a bug makes it something to fix, not someone to blame.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0065 | bacteria
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Microscopic single-celled organisms, some causing disease and many essential to life.
+
+**Example:** Gut bacteria.
+
+**RRGM bridge:** Bacteria are tiny single-celled life.
+
+**Invariant MI [INV]:** Microbes.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Most bacteria are harmless or helpful; antibiotics do not work on viruses.
+
+**Count condition:** Microbes.
+
+**Specific transfer boundary:** Your body holds about as many bacterial cells as human ones.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0066 | buck
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A male deer, rabbit or similar animal; informally, a dollar; as a verb, to jump and kick, or to resist.
+
+**Example:** A ten-dollar bill is ten bucks; buck the trend.
+
+**RRGM bridge:** A buck is a male animal, a dollar, or resistance.
+
+**Invariant MI [INV]:** A male animal, a dollar, or to resist.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Slang for dollars.
+- [REL] "The buck stops here": taking final responsibility.
+
+**Count condition:** A male animal, a dollar, or to resist.
+
+**Specific transfer boundary:** "Passing the buck": shifting responsibility.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0067 | bulk
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The large size or mass of something; also the greater part.
+
+**Example:** Buy in bulk; the bulk of the work.
+
+**RRGM bridge:** Bulk is size, or most of it.
+
+**Invariant MI [INV]:** Mass, or the majority.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Bulk discounts.
+
+**Count condition:** Mass, or majority.
+
+**Specific transfer boundary:** The bulk of something is not all of it; the rest may matter most.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0068 | bare
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not covered or clothed; also basic, with nothing extra; as a verb, to reveal.
+
+**Example:** Bare feet; the bare minimum; bare your soul.
+
+**RRGM bridge:** Bare means uncovered, or minimal.
+
+**Invariant MI [INV]:** Naked, or minimal.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Not "bear" (the animal or to carry).
+
+**Count condition:** Uncovered, or minimal.
+
+**Specific transfer boundary:** The bare facts still need interpretation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0069 | basement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A floor of a building partly or wholly below ground level.
+
+**Example:** The basement flooded.
+
+**RRGM bridge:** A basement is below ground.
+
+**Invariant MI [INV]:** An underground floor.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Basement apartments.
+
+**Count condition:** An underground floor.
+
+**Specific transfer boundary:** Foundations are in the basement; check there first.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

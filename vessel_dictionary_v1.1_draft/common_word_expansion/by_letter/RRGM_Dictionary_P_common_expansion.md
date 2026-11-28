@@ -175,6 +175,288 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0177 | playoff
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A game or series of games played to decide a winner or who advances.
+
+**Example:** The playoffs.
+
+**RRGM bridge:** A playoff decides who advances.
+
+**Invariant MI [INV]:** A deciding contest.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sport.
+
+**Count condition:** A deciding game.
+
+**Specific transfer boundary:** A short series rewards form on the day as much as season-long strength.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0178 | poet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who writes poems.
+
+**Example:** A national poet.
+
+**RRGM bridge:** A poet writes poems.
+
+**Invariant MI [INV]:** A writer of verse.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Poets shape language.
+
+**Count condition:** A verse writer.
+
+**Specific transfer boundary:** Poets often name what others feel but cannot say.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0179 | pollution
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The presence of harmful substances in the environment.
+
+**Example:** Air pollution.
+
+**RRGM bridge:** Pollution is harmful contamination.
+
+**Invariant MI [INV]:** Environmental contamination.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Health and ecosystem harm.
+- [ECO] Pollution costs often fall on people who did not cause it.
+
+**Count condition:** Contamination.
+
+**Specific transfer boundary:** "Information pollution": noise that drowns signal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0180 | precisely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Exactly; also used to agree emphatically.
+
+**Example:** At precisely noon; "Precisely!"
+
+**RRGM bridge:** Precisely means exactly.
+
+**Invariant MI [INV]:** Exactly.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Precision and accuracy differ: precise can still be wrong.
+
+**Count condition:** Exactly.
+
+**Specific transfer boundary:** A precise wrong answer is still wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0181 | privilege
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A special right or advantage available only to some people; also an honor.
+
+**Example:** It's a privilege to be here; legal privilege.
+
+**RRGM bridge:** A privilege is an advantage some have.
+
+**Invariant MI [INV]:** A special right or advantage.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] "Privilege" in social debate names unearned advantages; supporters see it as naming real gaps, critics see it as blaming people for birth.
+- [FOR] Legal privilege protects some communications.
+
+**Count condition:** A special advantage, or an honor.
+
+**Specific transfer boundary:** Naming an advantage is not an accusation; it is a map of who starts where.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0182 | punk
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A loud, fast style of rock music and its rebellious culture; also (dated slang) a young troublemaker.
+
+**Example:** Punk rock.
+
+**RRGM bridge:** Punk is rebellious music and attitude.
+
+**Invariant MI [INV]:** A music genre, or a rebel.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Do-it-yourself culture.
+
+**Count condition:** A genre, or a rebel.
+
+**Specific transfer boundary:** Punk's rule was that anyone could start a band; skill came after.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0183 | partially
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To some extent; not completely.
+
+**Example:** Partially correct.
+
+**RRGM bridge:** Partially means in part.
+
+**Invariant MI [INV]:** In part.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Partial truth needs its gaps named.
+
+**Count condition:** In part.
+
+**Specific transfer boundary:** Partially correct is also partially wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0184 | pie
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A baked dish of pastry filled with fruit, meat or vegetables.
+
+**Example:** Apple pie; pie chart.
+
+**RRGM bridge:** A pie is a filled pastry.
+
+**Invariant MI [INV]:** A filled pastry.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] "A bigger slice of the pie": a larger share.
+
+**Count condition:** A filled pastry.
+
+**Specific transfer boundary:** "Pie in the sky": an unrealistic hope.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0185 | poster
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large printed picture or notice put on a wall; also a person who posts online.
+
+**Example:** A concert poster.
+
+**RRGM bridge:** A poster displays.
+
+**Invariant MI [INV]:** A wall print, or one who posts.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Online posters.
+
+**Count condition:** A wall print, or a poster online.
+
+**Specific transfer boundary:** "Poster child": a symbol of a cause, sometimes against their will.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0186 | practically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Almost; also in a practical way.
+
+**Example:** Practically finished.
+
+**RRGM bridge:** Practically means nearly, or in practice.
+
+**Invariant MI [INV]:** Almost, or practically.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Two senses.
+
+**Count condition:** Almost, or in practice.
+
+**Specific transfer boundary:** Practically done is not done.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)
