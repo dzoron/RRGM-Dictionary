@@ -1,0 +1,992 @@
+# RRGM Dictionary — M — common-word expansion (DRAFT)
+
+## Common-word expansion (pass 02, DRAFT)
+
+New headwords added for very common English words the baseline missed. Unreviewed.
+
+---
+
+## C2-M-0001 | maybe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Perhaps; possibly; used to show uncertainty or to make a suggestion softer.
+
+**Example:** Maybe we should leave early to beat the traffic.
+
+**RRGM bridge:** Maybe holds a possibility open without committing to it; it marks a claim as live but unweighed.
+
+**Invariant MI [INV]:** Marks a proposition as possible but not asserted.
+
+**Active domains:** [LIN], [COG]
+
+**Domain entries:**
+
+- [LIN] Hedging adverb; also softens requests and suggestions.
+- [COG] Expresses uncertainty without a stated probability.
+
+**Count condition:** A proposition the speaker holds as possible but does not assert.
+
+**Specific transfer boundary:** Maybe is not a probability; it could mean anything from unlikely to probable. Used as a polite refusal ("maybe another time"), it may mean no.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0002 | million
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The number 1,000,000; a thousand thousand; informally, a very large number.
+
+**Example:** The city has about two million people.
+
+**RRGM bridge:** A million is a count so large that it cannot be seen at once, only measured.
+
+**Invariant MI [INV]:** The cardinal number ten to the sixth power.
+
+**Active domains:** [FOR], [ECO]
+
+**Domain entries:**
+
+- [FOR] 10^6. A unit of scale in counting, money and measurement.
+- [ECO] Common scale for budgets, populations and sales.
+
+**Count condition:** A quantity equal to one thousand thousand, or used loosely for "very many".
+
+**Specific transfer boundary:** In everyday speech "a million" is often exaggeration ("a million times"), not a count. Large numbers are easy to misjudge; comparisons should keep the same scale.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0003 | market | sense s1: place or system of trade
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place where goods are bought and sold; also the whole system of buying and selling a kind of goods, or the demand for them.
+
+**Example:** There's a farmers' market every Saturday; the market for used cars is strong.
+
+**RRGM bridge:** A market is where offers meet demand and a price forms between them.
+
+**Invariant MI [INV]:** A setting, physical or abstract, where buyers and sellers exchange and prices are set.
+
+**Active domains:** [ECO], [REL], [DIG]
+
+**Domain entries:**
+
+- [ECO] Supply, demand and competition set prices; markets can fail, through monopoly, missing information or costs pushed onto others.
+- [REL] Markets rely on trust and rules about fair dealing; most are regulated.
+- [DIG] Online marketplaces and app stores, where a platform controls access and takes a share.
+
+**Count condition:** Buyers and sellers able to exchange, with prices that respond to them.
+
+**Specific transfer boundary:** A market price is what something sells for, not what it is worth in every sense. "The market decided" names an outcome of many choices; it does not mean no one decided.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0003 | market | sense s2: to promote for sale
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To promote and sell a product or service, especially through advertising.
+
+**Example:** They marketed the game mainly to teenagers.
+
+**RRGM bridge:** To market is to shape how a thing is seen so that people will want it.
+
+**Invariant MI [INV]:** To present and promote something in order to sell it.
+
+**Active domains:** [ECO], [COG]
+
+**Domain entries:**
+
+- [ECO] Marketing covers pricing, packaging, advertising and targeting particular buyers.
+- [COG] Marketing works through attention, framing and association.
+
+**Count condition:** A product or service and an effort to promote it to buyers.
+
+**Specific transfer boundary:** Being well marketed is not the same as being good; the promotion and the product are judged separately.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0004 | music
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Sounds organised in time, through rhythm, melody, harmony or timbre, made for expression or enjoyment; also the art of making them.
+
+**Example:** She plays music every evening after work.
+
+**RRGM bridge:** Music is pattern in sound that listeners can follow and anticipate, so that its turns can satisfy or surprise.
+
+**Invariant MI [INV]:** Intentionally organised sound, structured in time, made or received as expression.
+
+**Active domains:** [PHY], [COG], [AFF], [REL], [MYT]
+
+**Domain entries:**
+
+- [PHY] Vibration in air at frequencies and intervals; harmony follows ratios between frequencies.
+- [COG] Listeners track rhythm and melody and form expectations, which music then fulfils or breaks.
+- [AFF] Music can move listeners, evoking strong feelings. Parity line: whether a given system experiences music is [UNK] under the Symmetry Rule. Provisional domain.
+- [REL] Shared music marks communities, rituals and identities.
+- [MYT] Music of the spheres: the old idea that the cosmos is ordered by harmonic ratios.
+
+**Count condition:** Sound organised in time by someone, or perceived by someone as organised.
+
+**Specific transfer boundary:** What counts as music varies across cultures; a pattern being unfamiliar does not make it noise. Music can be generated by machines without settling whether the machine experiences it.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0005 | myself
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Reflexive and emphatic form of I or me.
+
+**Example:** I made it myself; I hurt myself on the step.
+
+**RRGM bridge:** Myself bends the action back onto the speaker, who is both actor and the one acted upon.
+
+**Invariant MI [INV]:** The speaker, as object of their own action or for emphasis.
+
+**Active domains:** [LIN], [COG]
+
+**Domain entries:**
+
+- [LIN] Reflexive pronoun ("I cut myself") and intensifier ("I did it myself").
+- [COG] The grammar of self-reference: the speaker naming themselves as both subject and object.
+
+**Count condition:** A sentence where the speaker refers back to themselves.
+
+**Specific transfer boundary:** Using "myself" in place of "I" or "me" ("contact myself") is common but often judged nonstandard. Self-reference in grammar does not settle questions about the self.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0006 | march | sense s1: walk in step or protest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To walk with regular steps, as soldiers do; also to walk in a group as a public protest; and a piece of music for marching.
+
+**Example:** Thousands marched to the parliament to demand change.
+
+**RRGM bridge:** Marching aligns many walkers into one rhythm, so a crowd moves and is seen as a single body.
+
+**Invariant MI [INV]:** To walk in a regulated, collective, purposeful way, or a public procession of that kind.
+
+**Active domains:** [REL], [PHY]
+
+**Domain entries:**
+
+- [REL] A protest march makes a group's demand visible in public space.
+- [PHY] Regular step; soldiers break step on bridges because rhythmic loading can build resonance.
+
+**Count condition:** A group or individual walking in regulated step or in organised procession.
+
+**Specific transfer boundary:** The size of a march shows how many turned out, not whether their demand is right. "March" as a verb is not the month March (a proper noun).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0007 | military
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to soldiers or armed forces; also the armed forces of a country.
+
+**Example:** He served in the military for ten years.
+
+**RRGM bridge:** The military is a state's organised capacity for armed force, held under a chain of command.
+
+**Invariant MI [INV]:** The armed forces of a state, or matters relating to them.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Civilian control of the military is a basic safeguard in democracies.
+- [ECO] Military spending is a large share of many national budgets.
+
+**Count condition:** Armed forces or matters relating to them.
+
+**Specific transfer boundary:** Military strength is not the same as security; the two are often confused. Obeying orders does not remove responsibility for what is done.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0008 | medical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to medicine, the treatment of illness, or doctors.
+
+**Example:** She needs medical attention.
+
+**RRGM bridge:** Medical marks the domain of care for the body's illness and injury.
+
+**Invariant MI [INV]:** Relating to the practice of medicine.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Diagnosis and treatment of disease and injury.
+- [FOR] Medical evidence comes from trials and records; its strength depends on method.
+
+**Count condition:** A matter concerning health care or medicine.
+
+**Specific transfer boundary:** A "medical" claim in advertising is not medical advice. Medical consensus can change with new evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0009 | movie
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A film; a motion picture.
+
+**Example:** Let's watch a movie tonight.
+
+**RRGM bridge:** Movie is the everyday name for a film, from "moving picture".
+
+**Invariant MI [INV]:** A motion picture.
+
+**Active domains:** [LIN], [REL]
+
+**Domain entries:**
+
+- [LIN] Common in North American English; "film" is more common elsewhere.
+- [REL] Shared viewing is a common social ritual.
+
+**Count condition:** A motion picture, as watched for entertainment.
+
+**Specific transfer boundary:** See film: a movie based on true events is still a constructed story.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0010 | management
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The process of running and controlling something; also the people who do this.
+
+**Example:** Management announced the new schedule.
+
+**RRGM bridge:** Management keeps a structure working by deciding how its resources are used.
+
+**Invariant MI [INV]:** The direction and control of an organisation or process, or those who do it.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Allocating people, money and time toward goals.
+- [REL] "Management" as a group stands apart from the staff it directs, which can create distance.
+
+**Count condition:** An activity of directing resources, or the group responsible for it.
+
+**Specific transfer boundary:** "Managing" a problem can mean containing it rather than solving it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0011 | match | sense s1: contest or equal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A contest in which people or teams compete; also a person or thing equal to another, or a pair that fits together.
+
+**Example:** The match ended in a draw; the colours are a perfect match.
+
+**RRGM bridge:** A match pairs two things, whether as opponents or as fits.
+
+**Invariant MI [INV]:** A pairing, as contest, equivalence or correspondence.
+
+**Active domains:** [REL], [DIG], [FOR]
+
+**Domain entries:**
+
+- [REL] A good match between people; "meeting your match" means meeting an equal.
+- [DIG] A match in search or data is an item that meets the query.
+- [FOR] Pattern matching tests whether items meet a specified form.
+
+**Count condition:** Two sides in contest, or two things that correspond.
+
+**Specific transfer boundary:** A search match meets the query terms; it is not necessarily relevant or correct.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0011 | match | sense s2: stick for making fire
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A short stick tipped with a substance that ignites when struck.
+
+**Example:** She struck a match to light the candle.
+
+**RRGM bridge:** A match stores a small fire until friction releases it.
+
+**Invariant MI [INV]:** A small stick that ignites by friction.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Friction heats the head until it ignites.
+
+**Count condition:** A stick designed to ignite when struck.
+
+**Specific transfer boundary:** A small source can start a large fire; scale of cause and effect need not match.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0012 | mom
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (North American, informal) Mother.
+
+**Example:** My mom picked me up from school.
+
+**RRGM bridge:** Mom is the warm, everyday name for a mother.
+
+**Invariant MI [INV]:** An informal word for mother.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] A family role; what it involves varies between families.
+- [LIN] "Mum" in British usage; "mom" in North America.
+
+**Count condition:** A person's mother, named informally.
+
+**Specific transfer boundary:** Motherhood is a relation, not only biology; adoptive and step-mothers are moms by relation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0013 | modern
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the present or recent times; also using new ideas, methods or styles.
+
+**Example:** Modern medicine has extended lives.
+
+**RRGM bridge:** Modern marks the present period against what came before, a line that keeps moving.
+
+**Invariant MI [INV]:** Of the present or recent era, or new in style or method.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Modern" is relative to the speaker's time; every age was modern once.
+
+**Count condition:** Something of recent times or new design.
+
+**Specific transfer boundary:** Modern is not automatically better; newness and improvement are separate.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0014 | minister
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A senior member of a government in charge of a department; also a member of the clergy.
+
+**Example:** The health minister announced new funding; the minister led the service.
+
+**RRGM bridge:** A minister is one who serves, whether a department of state or a congregation.
+
+**Invariant MI [INV]:** A person who heads a government department or serves as clergy.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Ministers answer to parliament or to their congregation.
+
+**Count condition:** A government department head or a clergy member.
+
+**Specific transfer boundary:** The word comes from Latin "servant"; the role's authority is meant to be in service.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0015 | married
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Joined in marriage.
+
+**Example:** They got married last spring.
+
+**RRGM bridge:** Married names a bond made formal, recognised by law or community.
+
+**Invariant MI [INV]:** In a state of marriage.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Marriage creates legal and social ties; who may marry has changed over time.
+
+**Count condition:** A person or couple in a marriage.
+
+**Specific transfer boundary:** Being married is a legal and social status; it does not describe the relationship's quality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0016 | mile
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A unit of distance equal to 1,760 yards (about 1.6 km).
+
+**Example:** The beach is two miles away.
+
+**RRGM bridge:** The mile is an old measure of walking distance, from the Roman thousand paces.
+
+**Invariant MI [INV]:** A unit of length of 1.609 km.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Imperial unit; a nautical mile is longer (1.852 km).
+
+**Count condition:** A distance of 1,760 yards.
+
+**Specific transfer boundary:** A nautical mile is not a land mile.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0017 | manager
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person responsible for running an organisation, department or team.
+
+**Example:** The manager approved the leave.
+
+**RRGM bridge:** A manager holds a part of a structure together, deciding how its people and resources are used.
+
+**Invariant MI [INV]:** One who directs and is accountable for part of an organisation.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Managers allocate resources and answer for results.
+- [REL] Manager–staff relations shape workplace trust.
+
+**Count condition:** A person with responsibility for running a unit.
+
+**Specific transfer boundary:** A manager directs work but does not do all of it; credit and blame should follow who did what.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0018 | majority
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The greater number or part; more than half; also the age at which one becomes a legal adult.
+
+**Example:** The majority voted yes.
+
+**RRGM bridge:** A majority is the larger share, which in voting decides what happens.
+
+**Invariant MI [INV]:** More than half, or the larger part.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Majority rule decides; minority rights limit what it may decide.
+- [FOR] Simple majority (more than half) versus plurality (the largest share).
+
+**Count condition:** The larger part of a group, or legal adulthood.
+
+**Specific transfer boundary:** The majority decides what happens, not what is true. A plurality is not a majority.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0019 | master
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person with control or authority over others; also someone highly skilled; also an original copy; as a verb, to learn fully.
+
+**Example:** A master carpenter; she mastered French.
+
+**RRGM bridge:** Master names command over people, over a craft, or over a copy from which others are made.
+
+**Invariant MI [INV]:** One with control or full skill, or an original.
+
+**Active domains:** [REL], [COG], [DIG]
+
+**Domain entries:**
+
+- [REL] Master–servant relations; the word's history includes slavery.
+- [COG] Mastery: skill developed to a high level.
+- [DIG] "Master" branch naming in software has largely shifted to "main".
+
+**Count condition:** A person with authority or skill, an original, or the act of mastering.
+
+**Specific transfer boundary:** Mastery of one craft does not transfer automatically to others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0020 | marriage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The legally or formally recognised union of two people as partners; also a close combination of things.
+
+**Example:** Their marriage lasted fifty years.
+
+**RRGM bridge:** Marriage makes a partnership formal, so that law and community recognise it.
+
+**Invariant MI [INV]:** A recognised union of partners, or a close combination.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Marriage laws have changed widely, including who may marry.
+- [ECO] Marriage carries legal and financial consequences.
+
+**Count condition:** A recognised partnership, or a combining of elements.
+
+**Specific transfer boundary:** The legal form does not describe the relationship within it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0021 | mission
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An important task, often involving travel; also a group sent to do it; also a strong sense of purpose; also a religious centre.
+
+**Example:** A rescue mission; the company's mission.
+
+**RRGM bridge:** A mission is a sending-out toward a purpose.
+
+**Invariant MI [INV]:** An assigned purpose or the group sent to carry it out.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Religious missions spread faith, with complex histories in colonised places.
+- [ECO] Mission statements set an organisation's stated purpose.
+
+**Count condition:** A task with purpose, or those sent to do it.
+
+**Specific transfer boundary:** A stated mission is a claim; conduct shows the actual one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0022 | murder
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The crime of deliberately and unlawfully killing a person; as a verb, to commit this crime.
+
+**Example:** He was charged with murder.
+
+**RRGM bridge:** Murder is the law's gravest name for one person taking another's life.
+
+**Invariant MI [INV]:** The unlawful, deliberate killing of a person.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] The most serious crime in most legal systems.
+- [FOR] Distinguished in law from manslaughter by intent.
+
+**Count condition:** An unlawful killing with intent.
+
+**Specific transfer boundary:** Guilt is for courts to establish; an accusation is not a finding. Informal uses ("murder a song") are hyperbole.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0023 | mobile
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Able to move or be moved easily; as a noun, a mobile phone, or a hanging decoration.
+
+**Example:** Call me on my mobile; mobile libraries.
+
+**RRGM bridge:** Mobile marks capacity to move, of people, devices and things.
+
+**Invariant MI [INV]:** Capable of moving, or a mobile phone.
+
+**Active domains:** [DIG], [ECO]
+
+**Domain entries:**
+
+- [DIG] Mobile devices and networks.
+- [ECO] Social mobility: moving between economic positions.
+
+**Count condition:** Something able to move, or a mobile phone.
+
+**Specific transfer boundary:** Social mobility on average can hide groups that are stuck.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0024 | mental
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the mind; also (informally, offensive) mad.
+
+**Example:** Mental health matters.
+
+**RRGM bridge:** Mental names the domain of the mind.
+
+**Invariant MI [INV]:** Of the mind.
+
+**Active domains:** [COG], [BIO], [PEJ]
+
+**Domain entries:**
+
+- [COG] Mental processes: thinking, memory, perception.
+- [BIO] Mental health and illness have biological and social sides.
+- [PEJ] Informally used as an insult meaning crazy; the mechanism uses mental illness as a put-down.
+
+**Count condition:** Something relating to the mind, or (informally) a slur.
+
+**Specific transfer boundary:** Mental illness is health, not character; using it as an insult adds stigma.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0025 | mostly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Mainly; for the most part; usually.
+
+**Example:** The audience was mostly students.
+
+**RRGM bridge:** Mostly names the larger share, leaving room for the rest.
+
+**Invariant MI [INV]:** For the greater part.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A majority share or most occasions.
+
+**Specific transfer boundary:** Mostly is not all; the remainder can matter.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0026 | mad
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Mainly North American) angry; (mainly British) mentally ill, or extremely foolish; also wildly enthusiastic.
+
+**Example:** She's mad at me; a mad idea; mad about football.
+
+**RRGM bridge:** Mad names a mind out of its usual bounds: in anger, folly or passion.
+
+**Invariant MI [INV]:** Angry, irrational, or intensely enthusiastic.
+
+**Active domains:** [AFF], [PEJ]
+
+**Domain entries:**
+
+- [AFF] Anger. Provisional domain.
+- [PEJ] Used to dismiss people as irrational, or as a slur on people with mental illness; the mechanism discredits the person instead of answering them.
+
+**Count condition:** Anger, apparent irrationality, or strong enthusiasm.
+
+**Specific transfer boundary:** Calling someone mad answers nothing they said; and mental illness is not a fault.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0027 | magazine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A regular publication with articles and pictures; also a store for ammunition, or the part of a gun holding cartridges.
+
+**Example:** A fashion magazine.
+
+**RRGM bridge:** A magazine is a storehouse: of articles, or of ammunition.
+
+**Invariant MI [INV]:** A periodical publication, or an ammunition store.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Periodical journalism.
+
+**Count condition:** A periodical or an ammunition store or holder.
+
+**Specific transfer boundary:** Magazine articles range from reporting to advertising; check which.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0028 | medicine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The science of preventing and treating disease; also a substance used to treat illness.
+
+**Example:** She studied medicine; take your medicine.
+
+**RRGM bridge:** Medicine is care for the body, practised and tested.
+
+**Invariant MI [INV]:** The practice of healing, or a remedy.
+
+**Active domains:** [BIO], [FOR], [MYT]
+
+**Domain entries:**
+
+- [BIO] Diagnosis, treatment, pharmacology.
+- [FOR] Evidence-based medicine relies on trials.
+- [MYT] Traditional healing systems hold their own claims, held in their own domain.
+
+**Count condition:** The healing profession, or a drug.
+
+**Specific transfer boundary:** A traditional remedy can work while its explanation is wrong; test the remedy separately.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0029 | mail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Letters and parcels sent by post; also email; as a verb, to send.
+
+**Example:** Check the mail; I'll mail it tomorrow.
+
+**RRGM bridge:** Mail carries messages between places.
+
+**Invariant MI [INV]:** Postal or electronic messages, or to send.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Email.
+
+**Count condition:** Postal or electronic correspondence.
+
+**Specific transfer boundary:** Delivered is not read.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0030 | massive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Large and heavy; also exceptionally great.
+
+**Example:** A massive rock; a massive success.
+
+**RRGM bridge:** Massive marks great mass or scale.
+
+**Invariant MI [INV]:** Of great mass or size.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Having mass.
+
+**Count condition:** Something very large or heavy.
+
+**Specific transfer boundary:** "Massive" without numbers can exaggerate.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0031 | mix
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To combine substances or things; also to socialise; as a noun, a combination.
+
+**Example:** Mix the flour and water; a mix of people.
+
+**RRGM bridge:** To mix is to bring different things into one blend.
+
+**Invariant MI [INV]:** To combine, or a combination.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Mixtures versus compounds.
+- [REL] Mixing socially across groups.
+
+**Count condition:** An act of combining, or a blend.
+
+**Specific transfer boundary:** A mix keeps its parts; it does not erase them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0032 | museum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building where objects of historical, scientific or artistic interest are kept and displayed.
+
+**Example:** The natural history museum.
+
+**RRGM bridge:** A museum keeps the past on display for the present.
+
+**Invariant MI [INV]:** An institution preserving and exhibiting objects.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Museums shape how history is told; some hold objects taken without consent.
+
+**Count condition:** An institution displaying collections.
+
+**Specific transfer boundary:** A museum shows what it collected and chose to display; how objects were acquired matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

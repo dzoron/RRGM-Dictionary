@@ -1,0 +1,1009 @@
+# RRGM Dictionary — T — common-word expansion (DRAFT)
+
+## Common-word expansion (pass 02, DRAFT)
+
+New headwords added for very common English words the baseline missed. Unreviewed.
+
+---
+
+## C2-T-0001 | those
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Plural of that: referring to people or things at a distance, or already mentioned.
+
+**Example:** Those shoes by the door are mine.
+
+**RRGM bridge:** Those points outward to a group set apart from the speaker, in space, time or discussion.
+
+**Invariant MI [INV]:** A plural demonstrative pointing to referents distant from the speaker or previously identified.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Demonstrative determiner and pronoun, plural of "that"; contrasts with "these".
+
+**Count condition:** A plural referent that is distant or already introduced.
+
+**Specific transfer boundary:** "Those people" can be used to distance or other a group; the pointing word can carry a judgement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0002 | today
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** On or during this present day; also in the present period.
+
+**Example:** I have to finish the report today; young people today use phones for everything.
+
+**RRGM bridge:** Today is the present day, the one unit of time in which action can still be taken.
+
+**Invariant MI [INV]:** The current day, or the present era.
+
+**Active domains:** [LIN], [DIG]
+
+**Domain entries:**
+
+- [LIN] Deictic: what "today" refers to depends on when it is said.
+- [DIG] For a system without a clock, "today" has to be supplied from outside; it cannot be inferred from training alone.
+
+**Count condition:** The day on which the speaker speaks, or the present age.
+
+**Specific transfer boundary:** "Today" in a written record means the day it was written, not the day it is read. Statements about "people today" are generalisations.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0003 | though
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Despite the fact that; however; nevertheless.
+
+**Example:** Though it was raining, we went for a walk.
+
+**RRGM bridge:** Though holds two facts together, one of which might have prevented the other, and lets both stand.
+
+**Invariant MI [INV]:** Introduces a concession: a fact that runs against the main claim without cancelling it.
+
+**Active domains:** [LIN], [FOR]
+
+**Domain entries:**
+
+- [LIN] Conjunction ("though it rained") and adverb ("it was good, though").
+- [FOR] Concession: both clauses are asserted; the contrast is between expectation and outcome.
+
+**Count condition:** Two statements in tension, both held true.
+
+**Specific transfer boundary:** A concession does not weaken the main claim; it admits a fact that might have been expected to.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0004 | try
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make an effort to do something; to test something to see if it works or is good; also to put someone on trial.
+
+**Example:** Try the new recipe; I tried to call but there was no answer.
+
+**RRGM bridge:** To try is to act without a guaranteed outcome: the effort is real whether or not it lands.
+
+**Invariant MI [INV]:** To make an attempt, or to test.
+
+**Active domains:** [COG], [FOR], [REL]
+
+**Domain entries:**
+
+- [COG] Trial and error: trying, observing, adjusting.
+- [FOR] A trial run tests a method before committing to it.
+- [REL] Being tried in court; and "trying" someone's patience.
+
+**Count condition:** An effort or test whose outcome is uncertain.
+
+**Specific transfer boundary:** Trying is not succeeding, and failing after trying is not the same as not trying. Being tried in court is not being found guilty.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0005 | third
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming after the second in order; also one of three equal parts.
+
+**Example:** She finished third; a third of the class was absent.
+
+**RRGM bridge:** Third is the first position past a pair, where a new perspective can stand outside the two.
+
+**Invariant MI [INV]:** The ordinal number corresponding to three, or one of three equal parts.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Ordinal 3; the fraction 1/3.
+- [REL] A third party stands outside a two-sided relation and may mediate, judge or be affected.
+
+**Count condition:** The position after second, or one part in three.
+
+**Specific transfer boundary:** A third party is outside the relation, not neutral by default.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0006 | town
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A settlement larger than a village and smaller than a city.
+
+**Example:** She grew up in a small town by the coast.
+
+**RRGM bridge:** A town is a settlement big enough to have its own centre, small enough for people to recognise each other.
+
+**Invariant MI [INV]:** A populated settlement intermediate between village and city.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Town life often means denser personal networks than in a city.
+- [ECO] Towns serve as markets and service centres for surrounding areas.
+
+**Count condition:** A settlement recognised locally or legally as a town.
+
+**Specific transfer boundary:** The line between town, village and city differs by country and is sometimes legal rather than about size.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0007 | themselves
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Reflexive and emphatic form of they; also used for a single person.
+
+**Example:** They taught themselves to code.
+
+**RRGM bridge:** Themselves turns the action back onto those who did it.
+
+**Invariant MI [INV]:** Reflexive pronoun for a third-person plural or singular-they referent.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Reflexive and intensifier; "themself" is sometimes used for one person.
+
+**Count condition:** A sentence in which they act on themselves, or for emphasis.
+
+**Specific transfer boundary:** See they: pronoun choice can follow a person's own naming.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0008 | tax
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Money that people and businesses must pay to the government to fund public services.
+
+**Example:** Income tax is taken from her pay.
+
+**RRGM bridge:** Tax is the share of private income a public structure takes to keep shared services running.
+
+**Invariant MI [INV]:** A compulsory payment to government, set by law.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Income, sales, property and other taxes; who bears a tax can differ from who pays it.
+- [REL] Taxation and representation: who is taxed and who decides are long-standing political questions.
+
+**Count condition:** A legally required payment to a governing authority.
+
+**Specific transfer boundary:** Tax avoidance (legal) and tax evasion (illegal) are different. The person who hands over a tax is not always the person who bears its cost.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0009 | trade
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The buying and selling of goods and services; also a skilled job, especially one done with the hands; as a verb, to exchange.
+
+**Example:** Trade between the two countries has grown; he learned the plumbing trade.
+
+**RRGM bridge:** Trade is exchange that runs both ways, so that each side gives up something to get something else.
+
+**Invariant MI [INV]:** Exchange of goods, services or skills, or a skilled occupation.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Trade between nations is governed by tariffs and agreements.
+- [REL] Trades pass skills through apprenticeship.
+
+**Count condition:** An exchange between parties, or a skilled craft.
+
+**Specific transfer boundary:** Trade benefits both sides on average but not every person in each country; some lose even when totals rise.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0010 | technology
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The application of scientific knowledge to practical purposes; also machines and devices built that way.
+
+**Example:** New technology made the factory safer.
+
+**RRGM bridge:** Technology is knowledge turned into tools, which then reshape the people who use them.
+
+**Invariant MI [INV]:** Practical methods and devices derived from knowledge.
+
+**Active domains:** [DIG], [ECO], [REL]
+
+**Domain entries:**
+
+- [DIG] Computing and digital systems, often meant by "tech" today.
+- [ECO] Technology changes productivity, jobs and markets.
+- [REL] Who controls a technology shapes who benefits from it.
+
+**Count condition:** Applied knowledge in methods or devices.
+
+**Specific transfer boundary:** Technology is neither good nor bad by itself; its effects depend on use and access. New is not automatically better.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0011 | tonight
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** On the present or coming evening or night.
+
+**Example:** We're eating out tonight.
+
+**RRGM bridge:** Tonight names the coming evening, close enough to plan.
+
+**Invariant MI [INV]:** The evening or night of the present day.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Deictic: depends on when it is said.
+
+**Count condition:** The night of the day on which it is spoken.
+
+**Specific transfer boundary:** In a written message, "tonight" means the night it was written.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0012 | tomorrow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The day after today; also the near future.
+
+**Example:** I'll call you tomorrow.
+
+**RRGM bridge:** Tomorrow is the next day, where plans and promises are placed.
+
+**Invariant MI [INV]:** The day following the present day.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Deictic: depends on when it is said.
+
+**Count condition:** The day after the speaker's present day.
+
+**Specific transfer boundary:** "Tomorrow" in an old note means the day after it was written; "tomorrow never comes" names endless delay.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0013 | travel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To go from one place to another, especially over a long distance; also the activity of doing so.
+
+**Example:** They travel to Japan every year.
+
+**RRGM bridge:** Travel moves a person through places, and changes what they have seen.
+
+**Invariant MI [INV]:** Movement between places.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Motion through space.
+- [ECO] Tourism and transport industries.
+
+**Count condition:** A journey between places.
+
+**Specific transfer boundary:** Seeing a place briefly is not knowing it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0014 | throughout
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In every part of; during the whole of.
+
+**Example:** It rained throughout the day.
+
+**RRGM bridge:** Throughout spreads a state over the whole of a span.
+
+**Invariant MI [INV]:** In every part, or for the whole duration.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Preposition and adverb of extent.
+
+**Count condition:** A state covering a whole space or period.
+
+**Specific transfer boundary:** "Throughout" claims full coverage; one gap breaks it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0015 | tour
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A journey visiting several places; also a guided visit; also a series of performances in different places.
+
+**Example:** The band is on tour; a tour of the castle.
+
+**RRGM bridge:** A tour is a loop through several places that comes back where it started.
+
+**Invariant MI [INV]:** A journey through a series of places, or a guided visit.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Tourism and touring performances.
+
+**Count condition:** A circuit of visits or performances.
+
+**Specific transfer boundary:** A guided tour shows what the guide chooses to show.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0016 | thus
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** As a result; therefore; also in this way.
+
+**Example:** The road was closed; thus we were late.
+
+**RRGM bridge:** Thus links a conclusion to what produced it.
+
+**Invariant MI [INV]:** Therefore, or in this manner.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Marks an inference.
+
+**Count condition:** A conclusion drawn from what came before.
+
+**Specific transfer boundary:** "Thus" asserts the inference; the inference still has to follow.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0017 | trip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A journey, especially a short one; as a verb, to stumble, or to make a switch operate.
+
+**Example:** A day trip; she tripped on the step; the breaker tripped.
+
+**RRGM bridge:** A trip is a short journey, or a stumble that interrupts one.
+
+**Invariant MI [INV]:** A short journey, or a stumble, or a triggering.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] A circuit breaker trips when current exceeds a limit.
+
+**Count condition:** A journey, a stumble or a triggered switch.
+
+**Specific transfer boundary:** A tripped breaker is the safety working, not the fault.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0018 | teacher
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who teaches, especially in a school.
+
+**Example:** Her teacher encouraged her to write.
+
+**RRGM bridge:** A teacher passes knowledge on and helps it take root in others.
+
+**Invariant MI [INV]:** One who teaches.
+
+**Active domains:** [COG], [REL]
+
+**Domain entries:**
+
+- [COG] Instruction and guidance in learning.
+- [REL] The teacher–student bond carries trust and influence.
+
+**Count condition:** A person who instructs.
+
+**Specific transfer boundary:** Learning happens in the learner; a teacher guides it but cannot do it for them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0019 | therefore
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** For that reason; as a result.
+
+**Example:** It rained; therefore the match was cancelled.
+
+**RRGM bridge:** Therefore draws a conclusion from what came before.
+
+**Invariant MI [INV]:** As a logical consequence.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Marks an inference; the inference must actually follow.
+
+**Count condition:** A conclusion stated as following from premises.
+
+**Specific transfer boundary:** Writing "therefore" does not make the step valid.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0020 | truly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Genuinely; really; also sincerely.
+
+**Example:** I'm truly sorry.
+
+**RRGM bridge:** Truly vouches for sincerity.
+
+**Invariant MI [INV]:** In truth, or sincerely.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** A statement marked as sincere.
+
+**Specific transfer boundary:** Saying "truly" vouches; it does not verify.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0021 | traffic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Vehicles moving along roads; also the movement of people or goods; also illegal trade; also data moving through a network.
+
+**Example:** Heavy traffic; drug trafficking; website traffic.
+
+**RRGM bridge:** Traffic is flow along routes: of cars, goods or data.
+
+**Invariant MI [INV]:** Movement along routes, or illicit trade.
+
+**Active domains:** [DIG], [ECO]
+
+**Domain entries:**
+
+- [DIG] Network traffic.
+- [ECO] Trafficking in goods or people is criminal.
+
+**Count condition:** Flow of vehicles, goods or data, or illicit trade.
+
+**Specific transfer boundary:** High traffic to a website shows visits, not trust.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0022 | traditional
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Following long-established customs or beliefs.
+
+**Example:** Traditional music.
+
+**RRGM bridge:** Traditional marks what has been passed down.
+
+**Invariant MI [INV]:** Of long-standing custom.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Traditions carry identity; they are also revised over time.
+
+**Count condition:** A practice handed down over generations.
+
+**Specific transfer boundary:** Old is not the same as right, nor new as better; traditions are judged on their record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0023 | twice
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Two times; also double in amount.
+
+**Example:** I've been there twice.
+
+**RRGM bridge:** Twice counts two occurrences.
+
+**Invariant MI [INV]:** Two times.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Multiplying by two.
+
+**Count condition:** Two occurrences or double amount.
+
+**Specific transfer boundary:** "Think twice" means reconsider.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0024 | throw
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To send something through the air with force from the hand; also to put suddenly; also to confuse.
+
+**Example:** Throw the ball; the question threw me.
+
+**RRGM bridge:** To throw is to send something off with force, or to knock a mind off course.
+
+**Invariant MI [INV]:** To propel through the air, or to disconcert.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Projectile motion.
+- [DIG] In programming, to throw an exception signals an error.
+
+**Count condition:** An act of hurling, or a sudden placing or confusion.
+
+**Specific transfer boundary:** "Throwing" a game means losing it on purpose.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0025 | totally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Completely; also (informally) yes, definitely.
+
+**Example:** I totally forgot; "Totally!"
+
+**RRGM bridge:** Totally fills to the edge, or agrees fully.
+
+**Invariant MI [INV]:** Completely.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier and informal yes.
+
+**Count condition:** A complete degree, or emphatic agreement.
+
+**Specific transfer boundary:** Emphatic agreement is not checked agreement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0026 | television
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A system for broadcasting moving images and sound; also a device for watching them.
+
+**Example:** They watched the news on television.
+
+**RRGM bridge:** Television carries pictures to many screens at once.
+
+**Invariant MI [INV]:** Broadcast moving images, or the receiving set.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Broadcast and streaming.
+- [REL] Television shaped shared culture for decades.
+
+**Count condition:** Broadcast video, or a TV set.
+
+**Specific transfer boundary:** Seeing it on TV is seeing what was chosen to show.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0027 | till
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Until; also a cash register; as a verb, to prepare land for crops.
+
+**Example:** Wait till Friday; the shop till.
+
+**RRGM bridge:** Till marks a time limit, a drawer for cash, and the turning of soil.
+
+**Invariant MI [INV]:** Until, a cash drawer, or to cultivate land.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Cash tills.
+- [BIO] Tilling soil.
+
+**Count condition:** A time limit, a register, or cultivation.
+
+**Specific transfer boundary:** "Till" is not short for "until"; it is the older word.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0028 | thousand
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The number 1,000.
+
+**Example:** A thousand people came.
+
+**RRGM bridge:** A thousand is a round count, often used loosely for "many".
+
+**Invariant MI [INV]:** Ten to the third power.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] 10^3.
+
+**Count condition:** A quantity of a thousand, or many.
+
+**Specific transfer boundary:** "A thousand times" is exaggeration.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0029 | tough
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Strong and able to deal with hard conditions; also difficult; also hard to cut or chew; also strict.
+
+**Example:** A tough decision; tough meat.
+
+**RRGM bridge:** Tough names resistance: to wear, to pressure, to being cut.
+
+**Invariant MI [INV]:** Strong, resilient, or difficult.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Toughness: resistance to fracture.
+- [REL] "Tough love" can be care or cover for harshness.
+
+**Count condition:** Resilience, difficulty, or hardness.
+
+**Specific transfer boundary:** Being tough is not the same as not needing help.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0030 | technical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a particular subject, craft or technique; also involving specialised knowledge.
+
+**Example:** Technical skills; a technical error.
+
+**RRGM bridge:** Technical names the detailed workings of a field.
+
+**Invariant MI [INV]:** Of technique or specialised knowledge.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Technical support and specifications.
+
+**Count condition:** Something involving specialist knowledge or technique.
+
+**Specific transfer boundary:** "Technically true" can be misleading.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0031 | treat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To behave toward someone in a certain way; to give medical care; as a noun, something pleasant given as a reward.
+
+**Example:** Treat others kindly; the doctor treated her; a birthday treat.
+
+**RRGM bridge:** To treat is to act toward someone, well or badly, and to care for an ailment.
+
+**Invariant MI [INV]:** To deal with in a certain way, to give care, or a special pleasure.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] How one treats others: with respect or not.
+- [BIO] Medical treatment.
+
+**Count condition:** Conduct toward someone, medical care, or a gift.
+
+**Specific transfer boundary:** Treating people the same is not always treating them fairly; needs differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0032 | taste
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The sense that perceives flavour; also the flavour; also a preference; also good judgement in style.
+
+**Example:** A bitter taste; she has good taste.
+
+**RRGM bridge:** Taste is sensing flavour, and judging what is fine.
+
+**Invariant MI [INV]:** The sense of flavour, or aesthetic judgement.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Taste receptors: sweet, salty, sour, bitter, umami.
+- [REL] Taste as social marker.
+
+**Count condition:** Flavour perception, a flavour, a preference, or judgement.
+
+**Specific transfer boundary:** Good taste is often the taste of a particular group.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0033 | tea
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A drink made by soaking dried leaves of the tea plant in hot water; also a light afternoon meal.
+
+**Example:** A cup of tea.
+
+**RRGM bridge:** Tea is a leaf steeped into a daily ritual.
+
+**Invariant MI [INV]:** An infusion of tea leaves, or a light meal.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] A major global crop with a colonial history.
+- [REL] Tea ceremonies and rituals.
+
+**Count condition:** The drink, the leaves, or a meal.
+
+**Specific transfer boundary:** "Spill the tea" means share gossip, which still needs checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0034 | terrible
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very bad or serious; also causing fear.
+
+**Example:** A terrible accident.
+
+**RRGM bridge:** Terrible marks something very bad, once something that caused terror.
+
+**Invariant MI [INV]:** Extremely bad, or dreadful.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Dread or great distress. Provisional domain.
+
+**Count condition:** Something very bad.
+
+**Specific transfer boundary:** Strong words describe a reaction; the facts still need stating.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0035 | tired
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In need of rest or sleep; also bored with something; also overused.
+
+**Example:** I'm tired after work; a tired joke.
+
+**RRGM bridge:** Tired is energy run down.
+
+**Invariant MI [INV]:** Fatigued, or weary of, or stale.
+
+**Active domains:** [BIO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Fatigue and sleep need.
+- [AFF] Weariness. Provisional domain.
+
+**Count condition:** A state of fatigue, boredom or staleness.
+
+**Specific transfer boundary:** Tiredness is a signal, not a weakness.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

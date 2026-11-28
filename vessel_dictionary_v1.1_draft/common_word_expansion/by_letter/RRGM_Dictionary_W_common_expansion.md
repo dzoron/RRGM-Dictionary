@@ -1,0 +1,494 @@
+# RRGM Dictionary — W — common-word expansion (DRAFT)
+
+## Common-word expansion (pass 02, DRAFT)
+
+New headwords added for very common English words the baseline missed. Unreviewed.
+
+---
+
+## C2-W-0001 | woman
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An adult female human being.
+
+**Example:** The woman at the front desk gave us directions.
+
+**RRGM bridge:** Woman names an adult female person, the counterpart to man.
+
+**Invariant MI [INV]:** An adult female human.
+
+**Active domains:** [BIO], [REL], [LIN]
+
+**Domain entries:**
+
+- [BIO] Adult human female.
+- [REL] Social roles and expectations attached to women vary across cultures and have changed greatly over time; many have been challenged and revised.
+- [LIN] Plural "women"; once also used in compounds where neutral terms are now common.
+
+**Count condition:** An adult person who is female, or who identifies as a woman.
+
+**Specific transfer boundary:** The roles expected of women come from culture, not from the word. Generalisations about "women" describe tendencies at most, not any individual.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0002 | week
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A period of seven days; also the working days of that period.
+
+**Example:** I'll see you next week; she works a four-day week.
+
+**RRGM bridge:** A week is a human-made cycle of seven days, a rhythm laid over time by convention.
+
+**Invariant MI [INV]:** A unit of seven consecutive days.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] The working week sets the pattern of labour and rest.
+- [REL] Weekly rhythms (market days, rest days, worship) organise community life.
+
+**Count condition:** A period of seven days, or the working portion of it.
+
+**Specific transfer boundary:** Unlike the day or year, the week matches no astronomical cycle; it is a social convention.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0003 | west
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The direction toward the setting sun, opposite east; also the western part of a place, or (as "the West") Europe and North America.
+
+**Example:** The sun sets in the west.
+
+**RRGM bridge:** West is the direction of sunset, and also a name a group of countries gives itself.
+
+**Invariant MI [INV]:** The direction opposite east, or a region lying that way.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Cardinal direction, where the sun sets.
+- [REL] "The West" is a cultural and political grouping, not a fixed place; its boundaries are disputed.
+
+**Count condition:** A direction or a region oriented westward, or the grouping called the West.
+
+**Specific transfer boundary:** "The West" is defined by politics and history more than geography. Directions are relative: every place is west of somewhere.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0004 | wife
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A married woman considered in relation to her spouse.
+
+**Example:** His wife is a doctor.
+
+**RRGM bridge:** Wife names a role within a marriage, one end of a partnered bond.
+
+**Invariant MI [INV]:** A woman in relation to the person she is married to.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Marriage roles and expectations vary across cultures and have changed over time; legal rights of wives have expanded greatly.
+
+**Count condition:** A married woman, named in relation to her spouse.
+
+**Specific transfer boundary:** The role does not define the whole person; the expectations attached to it come from culture and law.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0005 | whatever
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Anything or everything that; no matter what; also (informally) an expression of indifference.
+
+**Example:** Take whatever you need; whatever happens, call me.
+
+**RRGM bridge:** Whatever leaves the content open: any value will do.
+
+**Invariant MI [INV]:** Any or every thing, with the choice left open.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Free relative and concessive; as a reply, can signal dismissal.
+
+**Count condition:** An open choice, or indifference to the options.
+
+**Specific transfer boundary:** As a reply, "whatever" can close a conversation without agreeing to anything.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0006 | whose
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Belonging to or associated with which person; also of whom or of which.
+
+**Example:** Whose coat is this? The man whose car was towed.
+
+**RRGM bridge:** Whose asks, or tells, who something belongs with.
+
+**Invariant MI [INV]:** Possessive form of who and which.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Interrogative and relative possessive.
+
+**Count condition:** A question or clause about possession or association.
+
+**Specific transfer boundary:** "Whose" is often confused with "who's" (who is).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0007 | western
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Situated in or relating to the west; also relating to Europe and North America; also a film genre about the American frontier.
+
+**Example:** Western Canada; a classic western.
+
+**RRGM bridge:** Western marks direction, a cultural grouping, and a genre of frontier stories.
+
+**Invariant MI [INV]:** Of the west, or of the cultural West.
+
+**Active domains:** [REL], [MYT]
+
+**Domain entries:**
+
+- [REL] "Western" as a cultural label lumps diverse places together.
+- [MYT] The western genre built a myth of the frontier.
+
+**Count condition:** A western location, the cultural West, or the film genre.
+
+**Specific transfer boundary:** Western films told frontier history from one side; they are free fiction, not record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0008 | wow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An expression of surprise or admiration.
+
+**Example:** Wow, look at that view!
+
+**RRGM bridge:** Wow is surprise released as one syllable.
+
+**Invariant MI [INV]:** An exclamation of surprise or admiration.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Surprise or amazement. Provisional domain.
+
+**Count condition:** A reaction of surprise or wonder.
+
+**Specific transfer boundary:** Wow can be sarcastic; tone decides.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0009 | weekend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Saturday and Sunday, or the time off at the end of a working week.
+
+**Example:** We're going camping this weekend.
+
+**RRGM bridge:** The weekend is the rest set aside after the working week.
+
+**Invariant MI [INV]:** The days at the end of the week, usually free from work.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] The two-day weekend was won by labour movements.
+
+**Count condition:** The end-of-week days off.
+
+**Specific transfer boundary:** Not everyone has a weekend off; many work through it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0010 | winter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The coldest season, between autumn and spring.
+
+**Example:** The lake freezes in winter.
+
+**RRGM bridge:** Winter is the turn of the year when the sun is lowest and growth rests.
+
+**Invariant MI [INV]:** The coldest season.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Caused by axial tilt.
+- [BIO] Dormancy and hibernation.
+
+**Count condition:** The cold season.
+
+**Specific transfer boundary:** Winter in one hemisphere is summer in the other.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0011 | whom
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Object form of who.
+
+**Example:** To whom it may concern.
+
+**RRGM bridge:** Whom names the one acted upon in a question or clause.
+
+**Invariant MI [INV]:** Object form of the pronoun who.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Formal; often replaced by "who" in speech.
+
+**Count condition:** An object referent in a who-clause.
+
+**Specific transfer boundary:** Using "who" for "whom" is common and rarely misleading.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0012 | wonderful
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely good, pleasant or remarkable.
+
+**Example:** We had a wonderful time.
+
+**RRGM bridge:** Wonderful marks what inspires delight or wonder.
+
+**Invariant MI [INV]:** Causing delight or admiration.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Delight. Provisional domain.
+
+**Count condition:** Something greatly pleasing.
+
+**Specific transfer boundary:** Wonderful reports a reaction, not a measure.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0013 | wedding
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A marriage ceremony and the celebration after it.
+
+**Example:** Their wedding is in June.
+
+**RRGM bridge:** A wedding marks the start of a marriage in front of others.
+
+**Invariant MI [INV]:** A marriage ceremony.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Rituals and customs vary widely.
+- [ECO] Weddings can be very costly.
+
+**Count condition:** A ceremony of marriage.
+
+**Specific transfer boundary:** The cost of a wedding says nothing about the marriage.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0014 | weird
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Strange or unusual; in old usage, relating to fate.
+
+**Example:** That's weird; the Weird Sisters.
+
+**RRGM bridge:** Weird marks what doesn't fit the expected.
+
+**Invariant MI [INV]:** Strange, or (old) of fate.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Old English wyrd: fate.
+- [REL] Calling people weird can exclude them.
+
+**Count condition:** Something unusual, or (archaic) fated.
+
+**Specific transfer boundary:** Unfamiliar is not wrong; "weird" often just means "new to me".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0015 | winner
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person, team or thing that wins.
+
+**Example:** The winner gets a trophy.
+
+**RRGM bridge:** The winner is the one the contest ranks first.
+
+**Invariant MI [INV]:** One who wins.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Winners write much of the record.
+
+**Count condition:** The victor of a contest.
+
+**Specific transfer boundary:** Winning shows who won, not who was right; and those who lost are often missing from the story.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0016 | wood
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The hard material of tree trunks and branches; also an area of trees.
+
+**Example:** A wooden table; a walk in the woods.
+
+**RRGM bridge:** Wood is tree matter, the oldest building material, and the forest it comes from.
+
+**Invariant MI [INV]:** The fibrous material of trees, or a small forest.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Lignin and cellulose.
+- [ECO] Timber and fuel.
+
+**Count condition:** Tree material, or a stretch of trees.
+
+**Specific transfer boundary:** "Out of the woods" means out of danger, which may be premature.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0017 | wine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An alcoholic drink made from fermented grape juice or other fruit.
+
+**Example:** A glass of red wine.
+
+**RRGM bridge:** Wine is fruit turned by yeast into a drink with long ritual history.
+
+**Invariant MI [INV]:** A fermented fruit beverage.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Fermentation; alcohol's effects.
+- [MYT] Wine in ritual and myth (Dionysus, communion). Faith claims held in their own domain.
+
+**Count condition:** A fermented fruit drink.
+
+**Specific transfer boundary:** Price and taste in wine are less linked than labels suggest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

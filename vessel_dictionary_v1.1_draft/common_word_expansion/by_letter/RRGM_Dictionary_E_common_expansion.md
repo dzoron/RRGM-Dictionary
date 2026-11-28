@@ -1,0 +1,638 @@
+# RRGM Dictionary — E — common-word expansion (DRAFT)
+
+## Common-word expansion (pass 02, DRAFT)
+
+New headwords added for very common English words the baseline missed. Unreviewed.
+
+---
+
+## C2-E-0001 | east
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The direction toward the rising sun, opposite west; also the eastern part of a place, or (as "the East") Asia.
+
+**Example:** The sun rises in the east.
+
+**RRGM bridge:** East is the direction of sunrise, and also a name others have given to a large and varied part of the world.
+
+**Invariant MI [INV]:** The direction opposite west, or a region lying that way.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Cardinal direction, where the sun rises.
+- [REL] "The East" was named from a European point of view; it lumps together very different cultures.
+
+**Count condition:** A direction or region oriented eastward.
+
+**Specific transfer boundary:** "The East" is not one culture; the term reflects where the namer stood.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0002 | exactly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Precisely; without error; also used to agree strongly.
+
+**Example:** The train left at exactly nine; "Exactly!"
+
+**RRGM bridge:** Exactly closes the gap between a description and what it describes.
+
+**Invariant MI [INV]:** With no deviation from the stated value or description.
+
+**Active domains:** [FOR], [LIN]
+
+**Domain entries:**
+
+- [FOR] Precision without approximation.
+- [LIN] As a reply, signals full agreement.
+
+**Count condition:** A description, measure or claim meant to match precisely.
+
+**Specific transfer boundary:** Saying "exactly" does not make a figure exact; precision has to be shown. Agreement with "exactly" may be enthusiasm rather than checked agreement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0003 | economic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the economy, or to the production and use of money and resources; also profitable.
+
+**Example:** The country faced economic problems.
+
+**RRGM bridge:** Economic names the domain of how resources are made, moved and shared.
+
+**Invariant MI [INV]:** Concerning the production, distribution and use of resources.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Growth, employment, prices and trade.
+- [REL] Economic decisions distribute gains and losses among people.
+
+**Count condition:** A matter of economy or resources.
+
+**Specific transfer boundary:** "Economic" (about the economy) differs from "economical" (thrifty). An economic gain overall can be a loss for many people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0004 | election
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The formal process of choosing a person or group for a position, especially by voting.
+
+**Example:** The election is in October.
+
+**RRGM bridge:** An election converts many individual choices into one recorded decision about who holds power.
+
+**Invariant MI [INV]:** A formal choice of office-holders by vote.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Elections grant authority and allow peaceful transfer of power.
+- [FOR] Electoral systems differ: first-past-the-post, proportional, ranked choice; each turns the same votes into different results.
+
+**Count condition:** A procedure in which eligible voters choose among candidates or options.
+
+**Specific transfer boundary:** Winning an election grants authority, not correctness. Who is allowed to vote decides whose choice counts.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0005 | episode
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An event or period in a series; one part of a series on television or radio.
+
+**Example:** I watched the first episode; a brief episode of illness.
+
+**RRGM bridge:** An episode is one bounded part of a longer sequence.
+
+**Invariant MI [INV]:** A distinct part of a series or sequence.
+
+**Active domains:** [LIN], [BIO]
+
+**Domain entries:**
+
+- [LIN] Unit of a broadcast or podcast series.
+- [BIO] An episode of an illness is a bounded period of symptoms.
+
+**Count condition:** One part within a sequence of events or a series.
+
+**Specific transfer boundary:** One episode does not define the whole series, or the whole person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0006 | easily
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without difficulty; also by far; also very possibly.
+
+**Example:** She easily passed; it's easily the best café in town.
+
+**RRGM bridge:** Easily marks low resistance, or a wide margin.
+
+**Invariant MI [INV]:** With little effort, or by a large margin.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner and degree adverb.
+
+**Count condition:** An action done with little effort, or a clear margin.
+
+**Specific transfer boundary:** What is easy for one person is not easy for another.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0007 | equipment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The tools, machines or other things needed for a particular activity.
+
+**Example:** Camping equipment.
+
+**RRGM bridge:** Equipment is what a task needs in hand.
+
+**Invariant MI [INV]:** The set of tools and devices for an activity.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Capital equipment for production.
+
+**Count condition:** Items needed for an activity.
+
+**Specific transfer boundary:** Good equipment does not replace skill.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0008 | eventually
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In the end, after a long time or a series of events.
+
+**Example:** Eventually they found the keys.
+
+**RRGM bridge:** Eventually places an outcome at the end of a delay.
+
+**Invariant MI [INV]:** At some later time, after delay.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Time adverb.
+
+**Count condition:** An outcome after delay.
+
+**Specific transfer boundary:** "Eventually" gives no date; a promise of eventually can mean never.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0009 | economy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The system of production, trade and money in a country or region; also careful use of resources.
+
+**Example:** The economy grew last year; economy class.
+
+**RRGM bridge:** An economy is the whole web of making, trading and spending in a place.
+
+**Invariant MI [INV]:** A system of production and exchange, or thrift.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Measured by output, jobs, prices and trade.
+- [REL] Economic policy distributes gains and losses.
+
+**Count condition:** A system of production and exchange, or careful use.
+
+**Specific transfer boundary:** A growing economy can leave many people worse off; averages hide distribution.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0010 | executive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A senior manager in a business; also the branch of government that carries out laws; as an adjective, having power to act.
+
+**Example:** The executive team; the executive branch.
+
+**RRGM bridge:** The executive is the part of a structure that acts, as against the parts that decide rules or judge.
+
+**Invariant MI [INV]:** One with authority to carry out decisions, or the branch that enforces law.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Separation of powers divides executive, legislative and judicial roles.
+- [ECO] Corporate executives run companies.
+
+**Count condition:** A senior manager, or the governing branch that executes law.
+
+**Specific transfer boundary:** Executive power checked by courts and legislatures is the basic design; unchecked, it concentrates.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0011 | everybody
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Every person; everyone.
+
+**Example:** Everybody was invited.
+
+**RRGM bridge:** Everybody gathers all persons into one claim.
+
+**Invariant MI [INV]:** All people within the scope intended.
+
+**Active domains:** [LIN], [FOR]
+
+**Domain entries:**
+
+- [LIN] Universal pronoun.
+- [FOR] Universal claim: one counterexample breaks it.
+
+**Count condition:** All people in a context.
+
+**Specific transfer boundary:** "Everybody knows" often means "many people say"; it is a claim to check, not a source.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0012 | estate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large area of land with a house, owned by one person or family; also all the property a person leaves at death; also a housing development.
+
+**Example:** The family estate; her estate went to her children.
+
+**RRGM bridge:** An estate is property held together as one whole.
+
+**Invariant MI [INV]:** Property taken as a whole, especially land or a person's total assets.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Real estate, estate taxes.
+- [REL] Inheritance passes estates between generations.
+
+**Count condition:** A landed property, a total of assets, or a housing area.
+
+**Specific transfer boundary:** "Real estate" means land and buildings, not real as opposed to fake.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0013 | employee
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who works for another person or organisation for pay.
+
+**Example:** The company has fifty employees.
+
+**RRGM bridge:** An employee exchanges work for pay inside an employer's structure.
+
+**Invariant MI [INV]:** A person employed for wages or salary.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Employment contracts, wages and benefits.
+- [REL] Employee rights and the balance of power with employers.
+
+**Count condition:** A person working for an employer under agreement.
+
+**Specific transfer boundary:** Calling workers "contractors" can remove employee protections without changing the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0014 | edition
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A particular version of a book, newspaper or product, printed or issued at one time.
+
+**Example:** The second edition corrected the errors.
+
+**RRGM bridge:** An edition is one issue of a work; a new edition is the record revised.
+
+**Invariant MI [INV]:** A version of a published work.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Editions record changes; earlier ones may hold errors later ones fixed.
+
+**Count condition:** A specific issue or version of a publication.
+
+**Specific transfer boundary:** Check which edition a quote comes from; later editions can change the text.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0015 | extremely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To a very great degree.
+
+**Example:** It was extremely cold.
+
+**RRGM bridge:** Extremely pushes a quality toward its limit.
+
+**Invariant MI [INV]:** To a very high degree.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** A quality at a very high degree.
+
+**Specific transfer boundary:** Intensifiers raise the volume, not the evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0016 | eastern
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Situated in, coming from, or relating to the east.
+
+**Example:** Eastern Europe.
+
+**RRGM bridge:** Eastern places something toward the east.
+
+**Invariant MI [INV]:** Of the east.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Eastern" as a cultural label was given from outside and lumps diverse places together.
+
+**Count condition:** A region or thing of the east.
+
+**Specific transfer boundary:** Directional labels depend on where the namer stands.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0017 | evil
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Profoundly wicked or immoral; as a noun, wickedness or great harm.
+
+**Example:** An evil plan; the problem of evil.
+
+**RRGM bridge:** Evil names harm at its gravest, often harm done without hatred, by people carrying out roles.
+
+**Invariant MI [INV]:** Profound moral wrong or harm.
+
+**Active domains:** [MYT], [REL], [PEJ]
+
+**Domain entries:**
+
+- [MYT] Evil as a force or being in many traditions. Faith claims are held in their own domain.
+- [REL] Arendt's "banality of evil": great harm by ordinary people following orders.
+- [PEJ] Calling people or groups evil can end inquiry and justify anything against them.
+
+**Count condition:** Grave moral wrong, or one who does it.
+
+**Specific transfer boundary:** Labelling an enemy evil explains nothing about how the harm happened; it can make it easier to repeat.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0018 | excited
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling eager enthusiasm or anticipation; also (physics) at a higher energy state.
+
+**Example:** The kids were excited about the trip.
+
+**RRGM bridge:** Excited is anticipation charged with energy.
+
+**Invariant MI [INV]:** Aroused to eagerness or a higher energy state.
+
+**Active domains:** [AFF], [PHY]
+
+**Domain entries:**
+
+- [AFF] Eager anticipation. Parity line: whether a given system feels excitement is [UNK] under the Symmetry Rule. Provisional domain.
+- [PHY] An excited atom has absorbed energy and can release it as light.
+
+**Count condition:** A state of eager anticipation, or a higher energy level.
+
+**Specific transfer boundary:** Excitement and anxiety share many bodily signs; the felt state differs.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0019 | excellent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely good.
+
+**Example:** An excellent meal.
+
+**RRGM bridge:** Excellent marks the top of a quality scale.
+
+**Invariant MI [INV]:** Of very high quality.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Strong praise.
+
+**Count condition:** Something of top quality.
+
+**Specific transfer boundary:** Praise reports a judgement; the standard used should be stated.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0020 | electric
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Powered by electricity; also thrilling or tense.
+
+**Example:** An electric car; the atmosphere was electric.
+
+**RRGM bridge:** Electric names the flow of charge, and by extension a charged mood.
+
+**Invariant MI [INV]:** Of or powered by electricity.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Moving electric charge; current and voltage.
+
+**Count condition:** Something electrically powered, or a charged atmosphere.
+
+**Specific transfer boundary:** An electric car's emissions depend on how its electricity was made.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0021 | emergency
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A serious, unexpected and often dangerous situation needing immediate action.
+
+**Example:** Call 911 in an emergency.
+
+**RRGM bridge:** An emergency is a sudden break that needs action now.
+
+**Invariant MI [INV]:** A sudden urgent situation requiring action.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Medical emergencies.
+- [REL] Emergency powers let governments act fast, and can outlast the emergency.
+
+**Count condition:** An urgent unexpected danger.
+
+**Specific transfer boundary:** Declaring an emergency grants powers; the question is when they end.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0022 | entirely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Completely; wholly.
+
+**Example:** I agree entirely.
+
+**RRGM bridge:** Entirely covers the whole without exception.
+
+**Invariant MI [INV]:** Fully.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A whole degree.
+
+**Specific transfer boundary:** "Entirely" claims no exceptions; one counter-case breaks it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

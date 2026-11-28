@@ -1,0 +1,904 @@
+# RRGM Dictionary — F — common-word expansion (DRAFT)
+
+## Common-word expansion (pass 02, DRAFT)
+
+New headwords added for very common English words the baseline missed. Unreviewed.
+
+---
+
+## C2-F-0001 | fun
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Enjoyment, amusement or light-hearted pleasure; also (informally) enjoyable.
+
+**Example:** The game was a lot of fun, even though we lost.
+
+**RRGM bridge:** Fun is pleasure taken in the doing itself, not in what the doing achieves.
+
+**Invariant MI [INV]:** Enjoyment arising from an activity valued for itself.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] A light positive state of amusement and engagement. Parity line: whether a given system has this felt state is [UNK] under the Symmetry Rule; the behavioural markers can be described either way. Provisional domain.
+- [REL] Shared fun builds bonds; play between people tests and strengthens trust.
+
+**Count condition:** An activity or experience that is enjoyed for its own sake.
+
+**Specific transfer boundary:** "Making fun of" someone means mocking them, which is not fun for its target. Fun for one party can be harm for another; the word does not settle whose experience counts.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0002 | former
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having previously been something, but no longer; or, as "the former", the first of two things mentioned.
+
+**Example:** She met her former teacher at the station.
+
+**RRGM bridge:** Former keeps the record of a past state while marking that it no longer holds; the history stays, the role ends.
+
+**Invariant MI [INV]:** Previously holding a role or state that has since ended.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] A former partner, colleague or office-holder keeps a history with others while the role itself has ended.
+- [LIN] "The former ... the latter" refers back to the first and second of two items.
+
+**Count condition:** A person or thing that once had a role or state and no longer has it.
+
+**Specific transfer boundary:** Former does not erase what was: the history remains true. A former role is not an ongoing claim.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0003 | film
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A story or event recorded as moving images to be shown in a cinema or on a screen; also a thin layer, or the material once used in cameras.
+
+**Example:** We watched a film about the moon landing; a film of dust covered the shelf.
+
+**RRGM bridge:** A film fixes moving images in sequence so a story can be replayed for others.
+
+**Invariant MI [INV]:** A recorded motion picture, or a thin covering layer.
+
+**Active domains:** [DIG], [REL], [PHY]
+
+**Domain entries:**
+
+- [DIG] Digital filmmaking and streaming have replaced most physical film.
+- [REL] Films shape shared stories and how groups see each other.
+- [PHY] A thin layer of a substance on a surface.
+
+**Count condition:** A motion picture, or a thin coating.
+
+**Specific transfer boundary:** A film based on true events is still a constructed story; it is free fiction aimed at the real, not a record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0004 | finally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** After a long time or delay; also as the last in a series.
+
+**Example:** The bus finally arrived; finally, add the salt.
+
+**RRGM bridge:** Finally marks the end of a wait or the last step of a sequence.
+
+**Invariant MI [INV]:** At the end, after delay or after other steps.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Signals relief after delay, or orders the last point in a list.
+
+**Count condition:** An event at the end of a wait, or the last item in a sequence.
+
+**Specific transfer boundary:** "Finally" can hint at impatience; it carries feeling as well as order.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0005 | federal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a system of government in which power is divided between a central government and states or provinces.
+
+**Example:** Federal and provincial governments share responsibility for health.
+
+**RRGM bridge:** Federal names a structure of layered authority: a centre and member parts, each with its own powers.
+
+**Invariant MI [INV]:** Of a union of self-governing units with a central government.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Federalism divides power so that no single level holds all of it.
+- [ECO] Federal budgets and taxes sit alongside state or provincial ones.
+
+**Count condition:** A government or system made of member units under a shared central authority.
+
+**Specific transfer boundary:** Which powers are federal and which are local varies by country and is often disputed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0006 | football
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A team game played with a ball; in most of the world, the game also called soccer; in North America, American or Canadian football.
+
+**Example:** They play football in the park on Sundays.
+
+**RRGM bridge:** Football names different games in different places; the word follows local custom.
+
+**Invariant MI [INV]:** A team ball game, or the ball used in it.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Football clubs carry strong local and national identities.
+- [ECO] Professional football is a large industry.
+
+**Count condition:** A ball game of the type called football locally, or its ball.
+
+**Specific transfer boundary:** Which game "football" means depends on where the speaker lives.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0007 | financial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to money, especially how it is managed.
+
+**Example:** She sought financial advice.
+
+**RRGM bridge:** Financial names the domain of money held, owed and moved.
+
+**Invariant MI [INV]:** Concerning money and its management.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Banking, investment, credit and markets.
+
+**Count condition:** A matter concerning money.
+
+**Specific transfer boundary:** Financial advice comes from someone with interests of their own; who pays the adviser matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0008 | foreign
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Belonging to or coming from another country; also strange, or not belonging.
+
+**Example:** She speaks two foreign languages; a foreign object in the eye.
+
+**RRGM bridge:** Foreign marks something as from outside the speaker's own boundary.
+
+**Invariant MI [INV]:** Of another country, or not belonging to the place where it is.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] Foreign is relative: everyone is foreign somewhere.
+- [BIO] A foreign body is one the organism did not produce, which the immune system may attack.
+
+**Count condition:** Something from outside a country or system.
+
+**Specific transfer boundary:** Foreign is a position, not a property; it depends on where the speaker stands.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0009 | fan
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An enthusiastic supporter of a sport, team, person or activity; also a device that moves air.
+
+**Example:** She's a big fan of jazz; turn on the fan.
+
+**RRGM bridge:** A fan moves air; a fan keeps a following going.
+
+**Invariant MI [INV]:** A devoted supporter, or a device that creates airflow.
+
+**Active domains:** [REL], [PHY]
+
+**Domain entries:**
+
+- [REL] Fan communities share identity and enthusiasm; "fan" comes from "fanatic".
+- [PHY] Rotating blades move air and cool by convection and evaporation.
+
+**Count condition:** A supporter of something, or an air-moving device.
+
+**Specific transfer boundary:** Being a fan of something does not make one a fair judge of it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0010 | funny
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing laughter; also strange or odd.
+
+**Example:** The film was really funny; there's a funny smell.
+
+**RRGM bridge:** Funny marks a surprise that lands well, or one that unsettles.
+
+**Invariant MI [INV]:** Amusing, or unexpectedly odd.
+
+**Active domains:** [AFF], [COG]
+
+**Domain entries:**
+
+- [AFF] Amusement at incongruity. Provisional domain.
+- [COG] Humour often turns on a sudden shift in expectation.
+
+**Count condition:** Something amusing or strange.
+
+**Specific transfer boundary:** Funny to the teller is not funny to the target; humour can wound.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0011 | foot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The lower end of the leg, on which a person stands; also a unit of length (about 30 cm); also the bottom of something.
+
+**Example:** She hurt her foot; the tree is ten feet tall; at the foot of the hill.
+
+**RRGM bridge:** The foot is where a body meets the ground, and the base measure of length in older systems.
+
+**Invariant MI [INV]:** The terminal part of the leg, a unit of length, or the base of something.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Bones, joints and muscles bearing body weight.
+- [FOR] Imperial unit: 12 inches, 0.3048 m.
+
+**Count condition:** A body part, a length of twelve inches, or a base.
+
+**Specific transfer boundary:** Imperial and metric units are easy to mix up; conversions should be explicit.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0012 | favorite
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Preferred above all others; as a noun, a person or thing most liked, or the competitor expected to win.
+
+**Example:** Blue is my favorite colour; the favorite won the race.
+
+**RRGM bridge:** Favorite ranks one thing first among many by preference.
+
+**Invariant MI [INV]:** Most preferred, or most expected to win.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] Favoritism: treating one person better than others without fair reason.
+- [LIN] UK spelling "favourite".
+
+**Count condition:** A thing or person ranked first in preference or expectation.
+
+**Specific transfer boundary:** The favorite to win is not certain to win.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0013 | fish
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A cold-blooded animal that lives in water, breathes with gills and has fins; as a verb, to try to catch fish, or to search.
+
+**Example:** We caught three fish; she fished in her bag for keys.
+
+**RRGM bridge:** A fish is life shaped for water.
+
+**Invariant MI [INV]:** An aquatic vertebrate with gills and fins, or to try to catch one.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Vast diversity; not a single evolutionary group.
+- [ECO] Fisheries and overfishing.
+
+**Count condition:** An aquatic gilled vertebrate, or the act of catching or searching.
+
+**Specific transfer boundary:** "Fishing for compliments" means trying to get praise indirectly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0014 | fully
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Completely; entirely.
+
+**Example:** The room is fully booked.
+
+**RRGM bridge:** Fully fills a measure to its limit.
+
+**Invariant MI [INV]:** To the full extent.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A state complete in extent.
+
+**Specific transfer boundary:** Claims of "fully" checked or "fully" safe should be shown, not just stated.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0015 | flight
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of flying; also a journey by aircraft; also escape; also a set of stairs.
+
+**Example:** Our flight was delayed; the flight of refugees.
+
+**RRGM bridge:** Flight names movement through air, and escape from danger.
+
+**Invariant MI [INV]:** Flying, an air journey, or escape.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Lift, thrust, drag and weight.
+- [BIO] Fight or flight: the body's rapid response to threat.
+
+**Count condition:** Flying, a journey by air, an escape, or stairs.
+
+**Specific transfer boundary:** Fleeing a threat is not cowardice; flight is a survival response.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0016 | fat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The oily substance in animal bodies and some foods; as an adjective, having a lot of body fat, or thick.
+
+**Example:** Cut the fat off the meat; a fat book.
+
+**RRGM bridge:** Fat is the body's stored energy, and a word for thickness.
+
+**Invariant MI [INV]:** Lipid tissue or substance, or thick in size.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Adipose tissue stores energy and insulates; dietary fats.
+- [PEJ] Used as an insult to shame people for their bodies; the mechanism turns a body description into a moral judgement.
+
+**Count condition:** Lipid substance, or something thick or large.
+
+**Specific transfer boundary:** Body size is not a measure of health or worth on its own.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0017 | famous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Known about by many people.
+
+**Example:** A famous painter.
+
+**RRGM bridge:** Famous measures how widely someone is known.
+
+**Invariant MI [INV]:** Widely known.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Fame brings attention, influence and loss of privacy.
+
+**Count condition:** Someone or something widely known.
+
+**Specific transfer boundary:** Famous is not the same as important or good.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0018 | fourth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming after the third; also one of four equal parts (a quarter).
+
+**Example:** She finished fourth.
+
+**RRGM bridge:** Fourth is the next step after the third.
+
+**Invariant MI [INV]:** Ordinal of four, or a quarter.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Ordinal 4; 1/4.
+
+**Count condition:** Position four, or one of four parts.
+
+**Specific transfer boundary:** "The fourth estate" means the press.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0019 | faith
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Complete trust or confidence in someone or something; also strong belief in a religion.
+
+**Example:** I have faith in her; people of different faiths.
+
+**RRGM bridge:** Faith is trust held ahead of proof, which can be well or badly placed.
+
+**Invariant MI [INV]:** Trust or belief not resting on proof.
+
+**Active domains:** [MYT], [REL], [COG]
+
+**Domain entries:**
+
+- [MYT] Religious faith. Faith claims are held in their own domain.
+- [REL] Good faith: honest intent in dealings.
+- [COG] Faith differs from evidence-based belief in what it rests on.
+
+**Count condition:** Trust in someone or something, or religious belief.
+
+**Specific transfer boundary:** Good faith is about honesty, not certainty. Faith in a person can be tested by their conduct.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0020 | fashion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A popular style of clothes, hair or behaviour at a particular time; also a manner of doing something.
+
+**Example:** Short skirts were in fashion; in a strange fashion.
+
+**RRGM bridge:** Fashion is style that moves through a group for a time, then changes.
+
+**Invariant MI [INV]:** A prevailing style, or a manner.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] The fashion industry.
+- [REL] Fashion signals belonging and status.
+
+**Count condition:** A current style, or a way of doing.
+
+**Specific transfer boundary:** What is in fashion is not better, only current; ideas have fashions too.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0021 | fund
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sum of money saved or collected for a purpose; as a verb, to provide money for.
+
+**Example:** A pension fund; the study was funded by a charity.
+
+**RRGM bridge:** A fund is money set aside for a purpose, and funding chooses what goes forward.
+
+**Invariant MI [INV]:** A reserve of money for a purpose, or to finance.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Investment funds, public funding.
+- [FOR] Who funds research is part of evaluating it.
+
+**Count condition:** A pool of money, or the act of financing.
+
+**Specific transfer boundary:** Funding a study does not make its result false, but it is a reason to check it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0022 | firm
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A business or company; as an adjective, solid, steady or definite.
+
+**Example:** A law firm; a firm handshake; a firm decision.
+
+**RRGM bridge:** Firm names what holds: a solid surface, a definite stance, a business partnership.
+
+**Invariant MI [INV]:** Solid or decided, or a company.
+
+**Active domains:** [ECO], [PHY]
+
+**Domain entries:**
+
+- [ECO] A firm is a business entity.
+- [PHY] Resistant to pressure.
+
+**Count condition:** A company, or something solid or decided.
+
+**Specific transfer boundary:** Holding firm is good when right and stubborn when wrong; firmness does not settle which.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0023 | fifth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming after the fourth; also one of five equal parts.
+
+**Example:** She came fifth.
+
+**RRGM bridge:** Fifth is the step after the fourth.
+
+**Invariant MI [INV]:** Ordinal of five, or a fifth part.
+
+**Active domains:** [FOR], [LIN]
+
+**Domain entries:**
+
+- [FOR] Ordinal 5; 1/5.
+- [LIN] "Pleading the Fifth" refers to the US Fifth Amendment right not to testify against oneself.
+
+**Count condition:** Position five, or one of five parts.
+
+**Specific transfer boundary:** Refusing to testify is a legal right, not proof of guilt.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0024 | fellow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A man or boy; also a person in the same position as oneself; also a member of a learned society or a research post.
+
+**Example:** My fellow students; a research fellow.
+
+**RRGM bridge:** Fellow names one who shares a path or a standing.
+
+**Invariant MI [INV]:** A person sharing a position, or a member of a society.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Fellow" signals shared standing.
+
+**Count condition:** A peer, a man, or a member of a society.
+
+**Specific transfer boundary:** "Fellow citizens" includes everyone the phrase covers, not only those like the speaker.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0025 | farm
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An area of land and buildings used for growing crops or raising animals; as a verb, to work land.
+
+**Example:** They grew up on a farm.
+
+**RRGM bridge:** A farm is land worked to grow food.
+
+**Invariant MI [INV]:** Land used for agriculture.
+
+**Active domains:** [BIO], [ECO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Crops and livestock.
+- [ECO] Agriculture as an industry.
+- [DIG] Server farms and "farming" for clicks borrow the word.
+
+**Count condition:** Agricultural land and buildings, or the act of farming.
+
+**Specific transfer boundary:** Farm work is often invisible to those who eat its results.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0026 | fly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move through the air with wings or by aircraft; also a small flying insect; also to move quickly.
+
+**Example:** Birds fly south; a fly landed on the table; time flies.
+
+**RRGM bridge:** To fly is to move through air, or to move fast.
+
+**Invariant MI [INV]:** To travel through the air, or a two-winged insect.
+
+**Active domains:** [BIO], [PHY]
+
+**Domain entries:**
+
+- [BIO] Flight in birds, bats and insects; flies are Diptera.
+- [PHY] Lift and thrust.
+
+**Count condition:** Air travel, an insect, or quick movement.
+
+**Specific transfer boundary:** "Fly on the wall" means an unseen observer, who still sees only part.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0027 | forever
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** For all future time; also for a very long time.
+
+**Example:** I'll remember this forever; the queue took forever.
+
+**RRGM bridge:** Forever stretches a state without end, often as a promise or a complaint.
+
+**Invariant MI [INV]:** For all time, or a very long time.
+
+**Active domains:** [LIN], [DIG]
+
+**Domain entries:**
+
+- [LIN] Hyperbole in everyday use.
+- [DIG] Online, posts can last far longer than intended: the internet's "forever".
+
+**Count condition:** An unlimited or very long duration.
+
+**Specific transfer boundary:** Promises of forever are intentions, not guarantees.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0028 | festival
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A day or period of celebration, often religious; also an organised series of performances or events.
+
+**Example:** A music festival; the harvest festival.
+
+**RRGM bridge:** A festival marks time with shared celebration.
+
+**Invariant MI [INV]:** A period of celebration or organised events.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Festivals mark seasons, faiths and communities.
+
+**Count condition:** A celebration or event series.
+
+**Specific transfer boundary:** Festivals of one group may be invisible to others in the same place.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0029 | flat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Level and smooth, without bumps; also (British) an apartment; also (of a tyre) without air; also (of a drink) without fizz; also dull.
+
+**Example:** A flat road; a flat in London; a flat tyre.
+
+**RRGM bridge:** Flat names the absence of rise: in land, in tone, in fizz.
+
+**Invariant MI [INV]:** Level, deflated, or an apartment.
+
+**Active domains:** [PHY], [LIN], [AFF]
+
+**Domain entries:**
+
+- [PHY] A plane surface.
+- [LIN] "Flat" refusal: plain and final.
+- [AFF] Flat mood or affect: reduced emotional expression. Provisional domain.
+
+**Count condition:** A level surface, an apartment, or something deflated or dull.
+
+**Specific transfer boundary:** Flat affect in expression is not proof of no feeling inside.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0030 | fantastic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely good; also imaginative or fanciful, far from reality.
+
+**Example:** A fantastic meal; fantastic creatures.
+
+**RRGM bridge:** Fantastic began as "from fantasy" and became strong praise.
+
+**Invariant MI [INV]:** Excellent, or imaginary.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] The fantastic in stories: the invented and the impossible.
+
+**Count condition:** Something excellent or imagined.
+
+**Specific transfer boundary:** A "fantastic" claim may be too good to be true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0031 | forest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large area covered chiefly with trees and undergrowth.
+
+**Example:** The forest stretched to the hills.
+
+**RRGM bridge:** A forest is a living system of trees and everything they shelter.
+
+**Invariant MI [INV]:** A large area dominated by trees.
+
+**Active domains:** [BIO], [ECO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Forest ecosystems; carbon storage.
+- [ECO] Logging, conservation and land use.
+- [MYT] The forest as a place of danger and transformation in folk tales.
+
+**Count condition:** A large tree-covered area.
+
+**Specific transfer boundary:** A tree plantation is not a forest ecosystem; counting trees is not counting a forest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
