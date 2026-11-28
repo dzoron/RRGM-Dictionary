@@ -1627,3 +1627,116 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0058 | eligible
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Meeting the conditions to do or receive something; also suitable for marriage.
+
+**Example:** Eligible to vote.
+
+**RRGM bridge:** Eligible means qualified.
+
+**Invariant MI [INV]:** Qualified.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Eligibility rules decide who is included.
+
+**Count condition:** Qualified.
+
+**Specific transfer boundary:** Who writes the eligibility rules decides who is left out.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0059 | execution
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The carrying out of a plan or order; also the killing of someone as legal punishment; in computing, running a program.
+
+**Example:** Flawless execution; code execution.
+
+**RRGM bridge:** Execution is carrying out, or putting to death.
+
+**Invariant MI [INV]:** Performance, a death penalty, or running code.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] Capital punishment is debated: supporters cite justice and deterrence; opponents cite wrongful convictions, unequal application and the right to life.
+- [DIG] Program execution.
+
+**Count condition:** Carrying out, or a death penalty.
+
+**Specific transfer boundary:** Good ideas fail on poor execution; judge both.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0060 | equip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To supply with what is needed for a purpose.
+
+**Example:** Well equipped.
+
+**RRGM bridge:** To equip is to supply with tools.
+
+**Invariant MI [INV]:** To furnish with gear.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Equipment.
+
+**Count condition:** To outfit.
+
+**Specific transfer boundary:** Being equipped is not being trained.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0061 | experimental
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Based on tests or trials; also new and not yet proven.
+
+**Example:** Experimental results; an experimental drug.
+
+**RRGM bridge:** Experimental means tested, or untested-new.
+
+**Invariant MI [INV]:** Trial-based, or untried.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Experimental evidence beats untested claims.
+
+**Count condition:** Test-based, or novel.
+
+**Specific transfer boundary:** "Experimental" can mean proven by experiment or not yet proven; check which.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -858,3 +858,61 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0031 | warrior
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A brave or experienced fighter, especially in the past.
+
+**Example:** Ancient warriors.
+
+**RRGM bridge:** A warrior fights.
+
+**Invariant MI [INV]:** A fighter.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Warrior ideals in many cultures.
+- [REL] "Keyboard warrior": someone combative only online.
+
+**Count condition:** A fighter.
+
+**Specific transfer boundary:** Warrior ideals honor courage; they can also glorify violence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0032 | worship
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To show devotion and respect to a god, especially through prayer and ritual; also to admire greatly.
+
+**Example:** A place of worship; she worships her brother.
+
+**RRGM bridge:** Worship is devotion.
+
+**Invariant MI [INV]:** Religious devotion, or intense admiration.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Worship in many traditions. Faith claims are held in their own domain.
+- [REL] Hero worship can blind people to faults.
+
+**Count condition:** Devotion, or adoration.
+
+**Specific transfer boundary:** Worshipping a person makes correction impossible.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

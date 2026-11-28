@@ -6110,3 +6110,400 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0214 | sauce
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thick liquid served with food to add flavor or moisture; informally, cheek or alcohol.
+
+**Example:** Tomato sauce.
+
+**RRGM bridge:** Sauce adds flavor to food.
+
+**Invariant MI [INV]:** A flavoring liquid.
+
+**Active domains:** [BIO], [LIN]
+
+**Domain entries:**
+
+- [BIO] Cooking.
+- [LIN] "What's the sauce?": slang for "what's the source?".
+
+**Count condition:** A flavoring liquid.
+
+**Specific transfer boundary:** Asking for the sauce is asking for the source; a fair request.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0215 | seal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sea mammal with flippers; also something that closes tightly; also an official stamp; as a verb, to close or to confirm.
+
+**Example:** A harbor seal; break the seal; seal the deal.
+
+**RRGM bridge:** A seal is a marine mammal, a closure, or a stamp.
+
+**Invariant MI [INV]:** A mammal, a closure, or a mark.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Seals live in coastal waters.
+- [FOR] A seal marks authenticity.
+
+**Count condition:** A mammal, a closure, or a stamp.
+
+**Specific transfer boundary:** A seal shows something has not been opened, not that its contents are good.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0216 | shield
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A broad piece of armor carried to block attacks; also anything that protects; as a verb, to protect.
+
+**Example:** A heat shield; shield your eyes.
+
+**RRGM bridge:** A shield protects.
+
+**Invariant MI [INV]:** A protective guard.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shielding someone from harm, or from consequences.
+
+**Count condition:** Protection.
+
+**Specific transfer boundary:** Shielding from harm protects; shielding from accountability does not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0217 | similarly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a similar way.
+
+**Example:** Similarly, the second test failed.
+
+**RRGM bridge:** Similarly means likewise.
+
+**Invariant MI [INV]:** Likewise.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Similar cases should be treated alike; name the dimension of similarity.
+
+**Count condition:** Likewise.
+
+**Specific transfer boundary:** Similar in one respect is not similar in all.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0218 | slide
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move smoothly over a surface; as a noun, a structure for sliding down, or a page in a presentation, or a decline.
+
+**Example:** Kids on the slide; a slide deck; a slide in prices.
+
+**RRGM bridge:** To slide is to glide.
+
+**Invariant MI [INV]:** To glide, or a slope, or a page.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Presentation slides.
+- [FOR] "Slippery slope" arguments claim one step leads to many; they need evidence for each step.
+
+**Count condition:** A glide, a slope, or a slide page.
+
+**Specific transfer boundary:** Letting things slide means small neglects add up.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0219 | stem
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The main stalk of a plant; as a verb, to come from, or to stop the flow of.
+
+**Example:** A flower stem; the problem stems from neglect; stem the bleeding.
+
+**RRGM bridge:** A stem supports, or is a source.
+
+**Invariant MI [INV]:** A stalk, or to arise from, or to stop.
+
+**Active domains:** [BIO], [LIN]
+
+**Domain entries:**
+
+- [BIO] Stem cells can become many cell types.
+- [LIN] A word's stem is its base form.
+
+**Count condition:** A stalk, an origin, or to stop.
+
+**Specific transfer boundary:** STEM: science, technology, engineering and math.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0220 | summit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The highest point of a mountain; also a meeting between leaders.
+
+**Example:** Reach the summit; a climate summit.
+
+**RRGM bridge:** A summit is the top, or a top-level meeting.
+
+**Invariant MI [INV]:** A peak, or a leaders' meeting.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Diplomatic summits.
+
+**Count condition:** A peak, or a high-level meeting.
+
+**Specific transfer boundary:** Reaching the summit is halfway; the climb down still matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0221 | sacrifice
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Giving up something valued for something more important; also an offering to a god, especially of an animal.
+
+**Example:** Parents' sacrifices; an animal sacrifice.
+
+**RRGM bridge:** Sacrifice is giving up for a greater end.
+
+**Invariant MI [INV]:** Giving up, or a ritual offering.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Sacrifice in many religions. Faith claims are held in their own domain.
+- [REL] Sacrifices for others; demanding them of others can be exploitation.
+
+**Count condition:** Giving up, or an offering.
+
+**Specific transfer boundary:** A sacrifice chosen is different from one imposed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0222 | sole
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Only one; also the bottom of a foot or shoe; also a flat fish.
+
+**Example:** The sole survivor; the sole of a shoe.
+
+**RRGM bridge:** Sole means only, or the foot's underside.
+
+**Invariant MI [INV]:** Only, or a foot's bottom.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Sole fish.
+
+**Count condition:** Only, a foot's bottom, or a fish.
+
+**Specific transfer boundary:** "Sole cause" claims are rare; most effects have several causes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0223 | succeed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To achieve what one intended; also to come after and take the place of.
+
+**Example:** She succeeded; he succeeded his father as king.
+
+**RRGM bridge:** To succeed is to achieve, or to follow after.
+
+**Invariant MI [INV]:** To achieve, or to follow.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Succession of leaders.
+
+**Count condition:** To achieve, or to follow.
+
+**Specific transfer boundary:** Success measured one way may be failure measured another; name the measure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0224 | satisfy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To meet someone's needs or wishes; also to convince; also to meet a condition.
+
+**Example:** Satisfy demand; satisfy the requirements.
+
+**RRGM bridge:** To satisfy is to meet a need or condition.
+
+**Invariant MI [INV]:** To fulfil, or to convince.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Satisfying a condition is a yes-or-no test.
+
+**Count condition:** To fulfil, or to meet.
+
+**Specific transfer boundary:** Satisfying the rule's wording is not always satisfying its purpose.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0225 | slip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To slide by accident and lose balance; also to move quietly; also a small mistake; also a small piece of paper.
+
+**Example:** Slip on ice; a slip of the tongue; a pay slip.
+
+**RRGM bridge:** A slip is a slide, a mistake, or a scrap.
+
+**Invariant MI [INV]:** To slide, a lapse, or a paper strip.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Slips reveal what attention missed.
+
+**Count condition:** A slide, a lapse, or a strip of paper.
+
+**Specific transfer boundary:** A slip is a small error; treat it as small.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0226 | spare
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extra and kept in reserve; also free (time); as a verb, to give, or to save from harm.
+
+**Example:** A spare tire; spare time; spare me the details.
+
+**RRGM bridge:** Spare means extra, or to hold back.
+
+**Invariant MI [INV]:** Extra, or to spare from.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Spare capacity.
+
+**Count condition:** Extra, or to withhold harm.
+
+**Specific transfer boundary:** Spare capacity is what lets a system absorb a shock.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0227 | specialist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who is an expert in a particular field.
+
+**Example:** A heart specialist.
+
+**RRGM bridge:** A specialist knows one field deeply.
+
+**Invariant MI [INV]:** An expert.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Specialists see deep, and can miss what lies across fields.
+
+**Count condition:** An expert.
+
+**Specific transfer boundary:** Any mastery can open others; a specialist still checks outside the field.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

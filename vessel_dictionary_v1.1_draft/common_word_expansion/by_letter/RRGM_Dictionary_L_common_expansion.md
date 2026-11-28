@@ -1056,3 +1056,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0038 | lifestyle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The way a person or group lives.
+
+**Example:** A healthy lifestyle.
+
+**RRGM bridge:** A lifestyle is a way of living.
+
+**Invariant MI [INV]:** A way of life.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Lifestyle marketing.
+
+**Count condition:** A way of living.
+
+**Specific transfer boundary:** Calling something a "lifestyle choice" can wrongly imply it is chosen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0039 | logo
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A symbol or design used by an organization to identify itself.
+
+**Example:** The company logo.
+
+**RRGM bridge:** A logo marks a brand.
+
+**Invariant MI [INV]:** A brand symbol.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Branding.
+
+**Count condition:** A brand symbol.
+
+**Specific transfer boundary:** A logo signals origin; it does not guarantee quality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

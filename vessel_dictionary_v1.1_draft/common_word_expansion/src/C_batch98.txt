@@ -1,0 +1,123 @@
+@ C2-C-0151 | candy
+cm: Sweet food made with sugar or syrup, such as chocolate or sweets.
+ex: A bag of candy.
+br: Candy is sweets.
+inv: Sweets.
+[BIO] Sugar and teeth.
+cc: Sweets.
+tb: "Eye candy": attractive but empty.
+st: [DEF]
+k: discovery
+
+@ C2-C-0152 | celebration
+cm: A party or special event to mark a happy occasion; also praise.
+ex: A birthday celebration.
+br: A celebration marks joy.
+inv: A festive event.
+[REL] Shared joy.
+[AFF] Joy shared. Provisional domain.
+cc: A festive event.
+tb: Celebrating small wins keeps long work going.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-C-0153 | celebrity
+cm: A famous person, especially in entertainment; also the state of being famous.
+ex: A celebrity chef.
+br: A celebrity is famous.
+inv: A famous person.
+[REL] Fame and attention.
+cc: A famous person.
+tb: A celebrity's view on a topic outside their field is one more view.
+st: [DEF]
+k: discovery
+
+@ C2-C-0154 | certificate
+cm: An official document stating a fact, such as a birth, a qualification or ownership.
+ex: A birth certificate; a gift certificate.
+br: A certificate certifies.
+inv: An official record of a fact.
+[DIG] Security certificates verify websites.
+cc: An official record.
+tb: A certificate shows someone vouched for something; who vouched matters.
+st: [DEF]
+k: discovery
+
+@ C2-C-0155 | colleague
+cm: A person you work with, especially in a profession.
+ex: A colleague from work.
+br: A colleague is a fellow worker.
+inv: A coworker.
+[REL] Professional relationships.
+cc: A coworker.
+tb: A colleague's disagreement is help, if taken as about the work.
+st: [DEF]
+k: discovery
+
+@ C2-C-0156 | characteristic
+cm: A feature or quality typical of a person, place or thing; as an adjective, typical.
+ex: A characteristic smile.
+br: A characteristic marks what something is like.
+inv: A typical trait.
+[FOR] Defining characteristics separate one kind from another.
+cc: A trait, or typical.
+tb: A characteristic of most is not a characteristic of all.
+st: [DEF]
+k: discovery
+
+@ C2-C-0157 | con
+cm: Informally, a trick to cheat someone; also a disadvantage (as in "pros and cons"); also a convention.
+ex: A con artist; the pros and cons.
+br: A con is a scam, or a downside.
+inv: A scam, or a drawback.
+[FOR] Cons work by earning confidence first; "con" is short for confidence.
+cc: A scam, or a drawback.
+tb: A con artist's first gift is trust; that is what they spend.
+st: [DEF]
+k: discovery
+
+@ C2-C-0158 | crucial
+cm: Extremely important; deciding the outcome.
+ex: A crucial step.
+br: Crucial means decisive.
+inv: Critical.
+[FOR] The crucial test is the one whose result would change the conclusion.
+cc: Decisive.
+tb: If everything is crucial, nothing is; rank.
+st: [DEF]
+k: discovery
+
+@ C2-C-0159 | composed
+cm: Calm and in control; also made up of parts; also (of music) written.
+ex: She stayed composed; composed of three parts.
+br: Composed means calm, or made of parts.
+inv: Calm, or consisting of.
+[AFF] Composure under stress. Provisional domain.
+cc: Calm, or made of.
+tb: Looking composed is not the same as feeling calm.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-C-0160 | copper
+cm: A reddish-brown metal that conducts electricity well; informally, a police officer.
+ex: Copper wire.
+br: Copper is a red metal.
+inv: A metal, or slang for police.
+[PHY] Excellent conductor of heat and electricity.
+[ECO] Copper prices track industry.
+cc: A metal.
+tb: Copper turns green as it weathers; the change protects it.
+st: [DEF]
+k: discovery
+
+@ C2-C-0161 | corps
+cm: A main part of an army; also an organized group of people doing the same work.
+ex: The Marine Corps; the press corps.
+br: A corps is an organized body.
+inv: A unit or group.
+[REL] Military and civic groups.
+[LIN] Pronounced "core"; "corpse" is a different word.
+cc: A unit or group.
+tb: Spelling one letter off changes life to death.
+st: [DEF]
+k: discovery

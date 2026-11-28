@@ -689,3 +689,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0025 | galaxy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A huge system of stars, gas and dust held together by gravity.
+
+**Example:** The Milky Way galaxy.
+
+**RRGM bridge:** A galaxy is a vast star system.
+
+**Invariant MI [INV]:** A system of billions of stars.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Galaxies and dark matter.
+
+**Count condition:** A star system.
+
+**Specific transfer boundary:** There are more galaxies than once thought; estimates are in the hundreds of billions or more.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0026 | globe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The Earth; also a sphere showing a map of the Earth.
+
+**Example:** Around the globe.
+
+**RRGM bridge:** The globe is the Earth.
+
+**Invariant MI [INV]:** The Earth, or a sphere.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Earth is roughly a sphere, slightly flattened at the poles.
+
+**Count condition:** The Earth, or a sphere.
+
+**Specific transfer boundary:** Flat maps distort size; globes show it truly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0027 | gulf
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large area of sea partly enclosed by land; also a big gap or difference.
+
+**Example:** The Gulf of Mexico; a gulf between them.
+
+**RRGM bridge:** A gulf is a sea bay, or a wide gap.
+
+**Invariant MI [INV]:** A bay, or a divide.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] The Gulf Stream.
+
+**Count condition:** A bay, or a gap.
+
+**Specific transfer boundary:** Gulfs between people are crossed by small bridges, built from both sides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1837,3 +1837,116 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0065 | devil
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In many religions, the chief evil spirit, opponent of God; also an evil spirit; also a mischievous person.
+
+**Example:** Speak of the devil; a little devil.
+
+**RRGM bridge:** The devil is the figure of evil, or a rascal.
+
+**Invariant MI [INV]:** An evil spirit, or a mischief-maker.
+
+**Active domains:** [MYT], [FOR]
+
+**Domain entries:**
+
+- [MYT] Satan and demons across traditions. Faith claims are held in their own domain.
+- [FOR] "Devil's advocate": arguing a side you may not hold, to test an idea.
+
+**Count condition:** An evil spirit, or a scamp.
+
+**Specific transfer boundary:** Playing devil's advocate tests a claim; it does not commit the speaker to it.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0066 | distinct
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Clearly different or separate; also clearly seen or heard.
+
+**Example:** Two distinct groups; a distinct smell.
+
+**RRGM bridge:** Distinct means separate and clear.
+
+**Invariant MI [INV]:** Separate, or clear.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Keeping distinct things distinct prevents confusion: MI and ES stay separate.
+
+**Count condition:** Different, or clear.
+
+**Specific transfer boundary:** Name what makes two things distinct; "different" alone says little.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0067 | dawn
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The first light of day; also the beginning of something; as a verb, to become clear.
+
+**Example:** At dawn; the dawn of a new era; it dawned on me.
+
+**RRGM bridge:** Dawn is first light, or a beginning.
+
+**Invariant MI [INV]:** Daybreak, or an onset.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Earth turning toward the sun.
+
+**Count condition:** Daybreak, or a start.
+
+**Specific transfer boundary:** When something "dawns on" you, it was there before you noticed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0068 | dispute
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A disagreement or argument; as a verb, to argue about or question whether something is true.
+
+**Example:** A labor dispute; I dispute that claim.
+
+**RRGM bridge:** A dispute is a disagreement.
+
+**Invariant MI [INV]:** An argument, or to challenge.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Disputes are settled by evidence, process, or agreement.
+
+**Count condition:** An argument, or a challenge.
+
+**Specific transfer boundary:** Disputing a claim is not attacking the person who made it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -2038,3 +2038,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0070 | mall
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large building or area with many shops; also a public walkway.
+
+**Example:** A shopping mall.
+
+**RRGM bridge:** A mall gathers shops.
+
+**Invariant MI [INV]:** A shopping center.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Retail.
+
+**Count condition:** A shopping center.
+
+**Specific transfer boundary:** Malls are private property; public behavior rules there are the owner's.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0071 | mature
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fully grown or developed; also behaving sensibly like an adult; also (of content) for adults.
+
+**Example:** Mature trees; a mature response.
+
+**RRGM bridge:** Mature means fully developed.
+
+**Invariant MI [INV]:** Grown, or sensible.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Maturity varies by species and person.
+
+**Count condition:** Grown, or sensible.
+
+**Specific transfer boundary:** Maturity is a pattern of behavior, not an age.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

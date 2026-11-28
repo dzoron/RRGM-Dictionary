@@ -1347,3 +1347,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0048 | intellectual
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the mind and reasoning; as a noun, a person who thinks deeply and engages with ideas.
+
+**Example:** Intellectual property; a public intellectual.
+
+**RRGM bridge:** Intellectual means of the mind.
+
+**Invariant MI [INV]:** Of reasoning, or a thinker.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Intellectual property: rights over creations of the mind.
+- [REL] "Intellectual" can be praise, or a sneer at people seen as out of touch.
+
+**Count condition:** Of the mind, or a thinker.
+
+**Specific transfer boundary:** Intellect is not limited to people with degrees; reasoning is checked by its quality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0049 | involvement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The fact of taking part in something; also an emotional or romantic connection.
+
+**Example:** His involvement in the project.
+
+**RRGM bridge:** Involvement is being part of something.
+
+**Invariant MI [INV]:** Participation.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Involvement can mean help or responsibility.
+
+**Count condition:** Taking part.
+
+**Specific transfer boundary:** Involvement is not the same as responsibility; ask what role.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0050 | intelligent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Able to learn, understand and reason well.
+
+**Example:** An intelligent student; intelligent design.
+
+**RRGM bridge:** Intelligent means able to reason and learn.
+
+**Invariant MI [INV]:** Clever, reasoning.
+
+**Active domains:** [COG], [DIG]
+
+**Domain entries:**
+
+- [COG] Intelligence has many forms; tests measure some of them.
+- [DIG] Whether machines are intelligent depends on the definition used; it is contested.
+
+**Count condition:** Reasoning, clever.
+
+**Specific transfer boundary:** Apply the same definition of intelligence to every kind of system.
+
+**Epistemic status:** [DEF]; [DIG] contested
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0051 | intent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Purpose; also determined to do something.
+
+**Example:** With intent to harm; intent on winning.
+
+**RRGM bridge:** Intent is purpose.
+
+**Invariant MI [INV]:** Purpose, or determined.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Intent separates crimes from accidents.
+
+**Count condition:** Purpose, or resolved.
+
+**Specific transfer boundary:** No claim about someone's intent that they did not supply; infer carefully and say it is inference.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

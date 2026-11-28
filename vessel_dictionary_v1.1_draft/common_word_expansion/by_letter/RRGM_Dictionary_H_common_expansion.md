@@ -1291,3 +1291,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0046 | hardware
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The physical parts of a computer or other electronic system; also tools and household items made of metal.
+
+**Example:** Computer hardware; a hardware store.
+
+**RRGM bridge:** Hardware is the physical machine, or metal goods.
+
+**Invariant MI [INV]:** Physical equipment.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Hardware runs software; neither alone does the work.
+
+**Count condition:** Physical equipment.
+
+**Specific transfer boundary:** Whether minds depend on their hardware or their pattern is a debated question.
+
+**Epistemic status:** [DEF]; [DIG] contested in part
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -660,3 +660,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0024 | overseas
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In or to foreign countries, especially across the sea.
+
+**Example:** Working overseas.
+
+**RRGM bridge:** Overseas is abroad.
+
+**Invariant MI [INV]:** Abroad.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Overseas trade.
+
+**Count condition:** Abroad.
+
+**Specific transfer boundary:** What is overseas depends on where you stand.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0025 | odds
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The chance that something will happen; also the ratio used in betting.
+
+**Example:** The odds are against us; at odds with.
+
+**RRGM bridge:** Odds are chances.
+
+**Invariant MI [INV]:** Probability, or disagreement.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Odds and probability are related but not the same: 1 to 3 odds is a 25% chance.
+
+**Count condition:** Chances, or disagreement.
+
+**Specific transfer boundary:** Beating the odds once is not a strategy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

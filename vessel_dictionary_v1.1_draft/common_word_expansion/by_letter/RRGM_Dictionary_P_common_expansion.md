@@ -4336,3 +4336,286 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0149 | partly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To some extent but not completely.
+
+**Example:** Partly cloudy.
+
+**RRGM bridge:** Partly means in part.
+
+**Invariant MI [INV]:** In part.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Partly true" is a real category; most claims are.
+
+**Count condition:** In part.
+
+**Specific transfer boundary:** A partly true claim may need its false part named.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0150 | petition
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A formal written request, usually signed by many people, asking someone in authority to act; also a formal application to a court.
+
+**Example:** Sign the petition.
+
+**RRGM bridge:** A petition asks authority to act.
+
+**Invariant MI [INV]:** A formal request.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Petitions as civic voice.
+- [FOR] A court petition.
+
+**Count condition:** A formal request.
+
+**Specific transfer boundary:** Signatures show support, not that the request is right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0151 | physically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that relates to the body; also in a way that relates to physical things.
+
+**Example:** Physically fit; physically impossible.
+
+**RRGM bridge:** Physically means of the body or matter.
+
+**Invariant MI [INV]:** Bodily, or materially.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Physically possible: allowed by physical law.
+
+**Count condition:** Bodily, or materially.
+
+**Specific transfer boundary:** "Physically impossible" is a strong claim; check whether it is a law or a limit of current tools.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0152 | polish
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make smooth and shiny by rubbing; also a substance used for this; also refinement. (Capitalized "Polish" means of Poland.)
+
+**Example:** Shoe polish; polish the draft.
+
+**RRGM bridge:** To polish is to shine, or to refine.
+
+**Invariant MI [INV]:** To shine, a shine product, or refinement.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "Polish" (shine) and "Polish" (from Poland) are spelled alike and said differently.
+
+**Count condition:** To shine, or to refine.
+
+**Specific transfer boundary:** Polish makes a draft better to read; it does not fix a wrong argument.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0153 | peaceful
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Free from conflict or violence; also calm.
+
+**Example:** A peaceful protest; a peaceful morning.
+
+**RRGM bridge:** Peaceful means calm or nonviolent.
+
+**Invariant MI [INV]:** Calm, or nonviolent.
+
+**Active domains:** [REL], [AFF]
+
+**Domain entries:**
+
+- [REL] Peaceful protest.
+- [AFF] Calm. Provisional domain.
+
+**Count condition:** Calm, or nonviolent.
+
+**Specific transfer boundary:** Quiet is not always peace; conflict can be silent.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0154 | photographer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who takes photographs, especially as a job.
+
+**Example:** A wedding photographer.
+
+**RRGM bridge:** A photographer takes pictures.
+
+**Invariant MI [INV]:** One who photographs.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Photographers choose the frame.
+
+**Count condition:** A picture-taker.
+
+**Specific transfer boundary:** Every photo includes the photographer's choices.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0155 | pin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thin pointed piece of metal for fastening; also a personal number for identification (PIN); as a verb, to fasten, or to hold someone down.
+
+**Example:** A safety pin; enter your PIN; pin the blame on.
+
+**RRGM bridge:** A pin fastens or fixes.
+
+**Invariant MI [INV]:** A fastener, a code, or to fix in place.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Pinning a message or a version.
+
+**Count condition:** A fastener, a code, or to fix.
+
+**Specific transfer boundary:** Pinning the blame on one person can hide a system's fault.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0156 | prevention
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The action of stopping something from happening.
+
+**Example:** Crime prevention; prevention is better than cure.
+
+**RRGM bridge:** Prevention stops harm before it starts.
+
+**Invariant MI [INV]:** Stopping in advance.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Preventive medicine.
+
+**Count condition:** Stopping before.
+
+**Specific transfer boundary:** Successful prevention is invisible, which makes it easy to cut.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0157 | publicly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that is seen or known by the public.
+
+**Example:** Publicly available.
+
+**RRGM bridge:** Publicly means openly.
+
+**Invariant MI [INV]:** In public.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Publicly available data is not always free to use.
+
+**Count condition:** Openly.
+
+**Specific transfer boundary:** Public is not the same as permitted.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0158 | pump
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device that moves liquid or gas by pressure; as a verb, to move with a pump.
+
+**Example:** A water pump; the heart pumps blood.
+
+**RRGM bridge:** A pump pushes fluid.
+
+**Invariant MI [INV]:** A fluid mover.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] The heart as a pump.
+- [ECO] "Pump and dump": hyping a stock to sell it high.
+
+**Count condition:** A fluid mover.
+
+**Specific transfer boundary:** Hype pumps price; it does not add value.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

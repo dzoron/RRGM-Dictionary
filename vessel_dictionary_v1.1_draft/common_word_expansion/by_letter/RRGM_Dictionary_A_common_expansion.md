@@ -1515,3 +1515,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0054 | alien
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A creature from another world; also a foreigner (dated legal term); as an adjective, strange or unfamiliar.
+
+**Example:** Alien life; an alien concept.
+
+**RRGM bridge:** Alien means from elsewhere.
+
+**Invariant MI [INV]:** Foreign, strange, or extraterrestrial.
+
+**Active domains:** [PHY], [FOR], [PEJ]
+
+**Domain entries:**
+
+- [PHY] No confirmed alien life yet; the search continues.
+- [FOR] Some laws still use "alien" for a non-citizen.
+- [PEJ] "Illegal alien" for a person casts them as an outsider and a threat; the mechanism makes a status sound like an identity.
+
+**Count condition:** Foreign, strange, or extraterrestrial.
+
+**Specific transfer boundary:** Whether an unfamiliar mind is "alien" says more about our familiarity than about it.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0055 | awkward
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing embarrassment or difficulty; also clumsy; also hard to handle.
+
+**Example:** An awkward silence; an awkward shape.
+
+**RRGM bridge:** Awkward is uneasy or clumsy.
+
+**Invariant MI [INV]:** Embarrassing, clumsy, or difficult.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Social discomfort. Provisional domain.
+
+**Count condition:** Uncomfortable or clumsy.
+
+**Specific transfer boundary:** An awkward moment often means someone is being honest.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0056 | acceptable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Good enough to be agreed to or allowed.
+
+**Example:** Acceptable behavior.
+
+**RRGM bridge:** Acceptable means allowable.
+
+**Invariant MI [INV]:** Allowable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Acceptable to whom, by what standard?
+
+**Count condition:** Allowable.
+
+**Specific transfer boundary:** Acceptable risk is a judgment; say whose.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0057 | auction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A public sale where goods are sold to the highest bidder.
+
+**Example:** An art auction.
+
+**RRGM bridge:** An auction sells to the highest bid.
+
+**Invariant MI [INV]:** A bidding sale.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Auction prices.
+
+**Count condition:** A bidding sale.
+
+**Specific transfer boundary:** The "winner's curse": the top bidder often overpaid.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1466,3 +1466,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0050 | beast
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large or dangerous animal; also a cruel person; informally, someone very impressive.
+
+**Example:** A wild beast; she's a beast on the court.
+
+**RRGM bridge:** A beast is a wild animal, a brute, or a powerhouse.
+
+**Invariant MI [INV]:** An animal, a brute, or impressive.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Animals.
+- [PEJ] Calling people "beasts" or "animals" denies them humanity; the mechanism makes harm to them seem acceptable.
+
+**Count condition:** An animal, a brute, or a powerhouse.
+
+**Specific transfer boundary:** Dehumanizing language often comes before dehumanizing acts.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0051 | beef
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Meat from a cow; informally, a complaint or a grudge.
+
+**Example:** Ground beef; what's your beef?
+
+**RRGM bridge:** Beef is cow meat, or a quarrel.
+
+**Invariant MI [INV]:** Cow meat, or a grievance.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Beef farming uses much land and water.
+- [REL] A beef between people.
+
+**Count condition:** Cow meat, or a grudge.
+
+**Specific transfer boundary:** A beef aired directly can be settled; one nursed in silence grows.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0052 | bass
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The lowest range of musical sound; also an instrument playing it; (rhymes with "mass") a type of fish.
+
+**Example:** Bass guitar; caught a bass.
+
+**RRGM bridge:** Bass is low sound, or a fish.
+
+**Invariant MI [INV]:** Low pitch, or a fish.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Low frequencies travel further and through walls.
+- [BIO] Freshwater and sea bass.
+
+**Count condition:** Low tone, or a fish.
+
+**Specific transfer boundary:** Same spelling, two pronunciations, two meanings.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0053 | bloody
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Covered with blood; also involving much killing; in British and Commonwealth informal speech, a mild swear word for emphasis.
+
+**Example:** A bloody nose; a bloody battle; bloody brilliant.
+
+**RRGM bridge:** Bloody means with blood, or is a mild swear.
+
+**Invariant MI [INV]:** Blood-covered, violent, or an intensifier.
+
+**Active domains:** [BIO], [LIN]
+
+**Domain entries:**
+
+- [BIO] Bleeding.
+- [LIN] A mild swear in UK and Commonwealth English, almost neutral in US English.
+
+**Count condition:** Bleeding, violent, or an intensifier.
+
+**Specific transfer boundary:** How strong a swear word is depends on the place.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0054 | butt
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The thicker end of a tool or weapon; also the end of a cigarette; informally, the buttocks; also the target of a joke; as a verb, to hit with the head.
+
+**Example:** The butt of the rifle; the butt of the joke; butt in.
+
+**RRGM bridge:** A butt is an end, a target, or the backside.
+
+**Invariant MI [INV]:** An end, a target, or the buttocks.
+
+**Active domains:** [LIN], [REL]
+
+**Domain entries:**
+
+- [LIN] Informal register.
+- [REL] Being "the butt of the joke" means being laughed at, not with.
+
+**Count condition:** An end, a target, or the backside.
+
+**Specific transfer boundary:** "Butt in" means interrupt.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -2316,3 +2316,201 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0082 | talented
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having a natural ability to do something well.
+
+**Example:** A talented singer.
+
+**RRGM bridge:** Talented means gifted.
+
+**Invariant MI [INV]:** Gifted.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Talent and practice both shape skill.
+
+**Count condition:** Gifted.
+
+**Specific transfer boundary:** Praising talent alone can make effort seem unimportant.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0083 | throat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The passage from the back of the mouth down the neck; also the front of the neck.
+
+**Example:** A sore throat.
+
+**RRGM bridge:** The throat carries air and food.
+
+**Invariant MI [INV]:** The front passage of the neck.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Throat and voice.
+
+**Count condition:** The front neck passage.
+
+**Specific transfer boundary:** "Cutthroat" competition: ruthless.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0084 | tiger
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large wild cat with orange fur and black stripes, native to Asia.
+
+**Example:** A Bengal tiger.
+
+**RRGM bridge:** A tiger is a striped big cat.
+
+**Invariant MI [INV]:** A striped wild cat.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Tigers are endangered.
+- [MYT] Strength and danger in many cultures.
+
+**Count condition:** A striped big cat.
+
+**Specific transfer boundary:** "Paper tiger": something that looks fierce but is weak.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0085 | toy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An object for a child to play with; as a verb, to play with or to consider casually.
+
+**Example:** A toy car; toying with an idea.
+
+**RRGM bridge:** A toy is a plaything.
+
+**Invariant MI [INV]:** A plaything, or to play with.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Play builds skills.
+
+**Count condition:** A plaything, or to trifle with.
+
+**Specific transfer boundary:** Toying with someone's feelings is play only for one side.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0086 | tale
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A story, especially an imaginative one; also a lie.
+
+**Example:** A fairy tale; telling tales.
+
+**RRGM bridge:** A tale is a story.
+
+**Invariant MI [INV]:** A story, or a falsehood.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Folk tales carry values.
+
+**Count condition:** A story, or a fib.
+
+**Specific transfer boundary:** "Telltale signs": evidence that gives something away.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0087 | tap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device for controlling the flow of water; also a light knock; as a verb, to strike lightly, or to secretly listen to a phone line, or to draw on a resource.
+
+**Example:** Turn off the tap; a tap on the shoulder; tap into talent.
+
+**RRGM bridge:** A tap controls flow, or is a light touch.
+
+**Invariant MI [INV]:** A faucet, a light knock, or to draw on.
+
+**Active domains:** [DIG], [LIN]
+
+**Domain entries:**
+
+- [DIG] Wiretaps; tapping a screen.
+- [LIN] Four Taps: a light knock as a signal.
+
+**Count condition:** A faucet, a light knock, or to draw on.
+
+**Specific transfer boundary:** A light tap can carry a whole message between those who know the code.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0088 | tourism
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The business of providing services to people traveling for pleasure.
+
+**Example:** Tourism boosts the economy.
+
+**RRGM bridge:** Tourism serves travelers.
+
+**Invariant MI [INV]:** The travel trade.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Tourism revenue and its costs to locals.
+
+**Count condition:** The travel trade.
+
+**Specific transfer boundary:** Tourism can sustain a place or wear it out.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

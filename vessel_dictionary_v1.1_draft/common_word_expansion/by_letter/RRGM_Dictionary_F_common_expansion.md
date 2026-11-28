@@ -1865,3 +1865,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0066 | fortune
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Luck, good or bad; also a large amount of money; also what will happen to someone.
+
+**Example:** Good fortune; she made a fortune; a fortune teller.
+
+**RRGM bridge:** Fortune is chance, wealth, or fate.
+
+**Invariant MI [INV]:** Luck, wealth, or destiny.
+
+**Active domains:** [ECO], [MYT]
+
+**Domain entries:**
+
+- [ECO] Wealth.
+- [MYT] Fortune telling. Faith claims are held in their own domain.
+
+**Count condition:** Luck, riches, or fate.
+
+**Specific transfer boundary:** Success often owes more to fortune than the successful admit.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0067 | follower
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who supports or follows a leader, belief or account.
+
+**Example:** Religious followers; social media followers.
+
+**RRGM bridge:** A follower follows.
+
+**Invariant MI [INV]:** A supporter.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Follower counts on social media.
+
+**Count condition:** A supporter.
+
+**Specific transfer boundary:** Follower counts measure attention, not trust or truth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0068 | fool
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who acts unwisely; also a jester; as a verb, to trick.
+
+**Example:** Don't be a fool; April Fool; you fooled me.
+
+**RRGM bridge:** A fool lacks sense, or plays the jester.
+
+**Invariant MI [INV]:** A silly person, or to trick.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] The wise fool: the jester who tells truth to power.
+- [REL] Fooling someone breaks trust unless it is agreed play.
+
+**Count condition:** A silly person, a jester, or to trick.
+
+**Specific transfer boundary:** The court fool could say what others could not; foolishness can carry truth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0069 | franchise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A license to sell a company's goods or services in an area; also a series of films or games; also the right to vote.
+
+**Example:** A fast-food franchise; a film franchise.
+
+**RRGM bridge:** A franchise is a license, a series, or a vote.
+
+**Invariant MI [INV]:** A license, a series, or suffrage.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Franchising.
+- [REL] Women's franchise: the right to vote.
+
+**Count condition:** A license, a series, or a vote.
+
+**Specific transfer boundary:** "Enfranchise" gives the vote; "disenfranchise" takes it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0070 | furniture
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Movable items such as tables, chairs and beds used in a room.
+
+**Example:** New furniture.
+
+**RRGM bridge:** Furniture furnishes a room.
+
+**Invariant MI [INV]:** Room furnishings.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Furniture trade.
+
+**Count condition:** Furnishings.
+
+**Specific transfer boundary:** "Part of the furniture": so familiar it goes unnoticed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

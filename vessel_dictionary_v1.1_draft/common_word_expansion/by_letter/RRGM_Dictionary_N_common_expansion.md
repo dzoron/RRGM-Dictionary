@@ -547,3 +547,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0020 | nuts
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Plural of nut: hard-shelled seeds; informally, crazy or very enthusiastic.
+
+**Example:** Mixed nuts; you're nuts; nuts about football.
+
+**RRGM bridge:** Nuts are seeds, or slang for crazy.
+
+**Invariant MI [INV]:** Seeds, or informal: crazy.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Nuts as food; nut allergies can be severe.
+- [PEJ] "Nuts" for a person dismisses them with a slang for mental illness; the mechanism makes illness a reason not to listen.
+
+**Count condition:** Seeds, or crazy.
+
+**Specific transfer boundary:** "Nuts about" (keen) and "nuts" (dismissed) do very different work.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

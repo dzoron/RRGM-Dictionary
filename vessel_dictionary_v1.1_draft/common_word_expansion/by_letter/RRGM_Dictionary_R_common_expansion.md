@@ -2428,3 +2428,229 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0086 | racial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to race or races.
+
+**Example:** Racial equality; racial profiling.
+
+**RRGM bridge:** Racial means about race.
+
+**Invariant MI [INV]:** Of race.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Human genetic variation does not divide into distinct races; race is a social category with real effects.
+- [REL] Racial justice and racial discrimination.
+
+**Count condition:** Of race.
+
+**Specific transfer boundary:** Race is socially made and still has measurable effects; both statements are true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0087 | regime
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A government, especially one seen as authoritarian; also a system or way of doing things.
+
+**Example:** A military regime; a fitness regime.
+
+**RRGM bridge:** A regime is a ruling system, or a routine.
+
+**Invariant MI [INV]:** A government, or a set system.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Regime" often signals disapproval of a government; neutral words are "government" or "administration".
+
+**Count condition:** A government, or a system.
+
+**Specific transfer boundary:** Which governments get called regimes says something about the speaker; apply the word by the same test to all.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0088 | recommendation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A suggestion about what should be done; also a statement praising someone as suitable.
+
+**Example:** My recommendation is to wait; a letter of recommendation.
+
+**RRGM bridge:** A recommendation advises or endorses.
+
+**Invariant MI [INV]:** Advice, or an endorsement.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Recommendation algorithms shape what people see.
+
+**Count condition:** Advice, or a reference.
+
+**Specific transfer boundary:** A recommendation is a suggestion; the decision stays with the person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0089 | relax
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To become less tense or anxious; also to make a rule less strict.
+
+**Example:** Relax, it's fine; relax the rules.
+
+**RRGM bridge:** To relax is to ease.
+
+**Invariant MI [INV]:** To unwind, or to loosen.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Relaxation lowers stress responses.
+
+**Count condition:** To ease.
+
+**Specific transfer boundary:** Telling someone to relax rarely helps; removing the stress does.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0090 | reliable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Able to be trusted or depended on.
+
+**Example:** A reliable source; a reliable car.
+
+**RRGM bridge:** Reliable means dependable.
+
+**Invariant MI [INV]:** Trustworthy.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Reliability is earned by track record and checking.
+
+**Count condition:** Dependable.
+
+**Specific transfer boundary:** Reliable once is not reliable always; keep checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0091 | rely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To depend on someone or something with confidence.
+
+**Example:** You can rely on me.
+
+**RRGM bridge:** To rely is to depend on.
+
+**Invariant MI [INV]:** To depend.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Reliance builds on trust.
+
+**Count condition:** To depend on.
+
+**Specific transfer boundary:** Relying on one source makes it a single point of failure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0092 | remarkable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Worth noticing, especially because unusual or impressive.
+
+**Example:** A remarkable recovery.
+
+**RRGM bridge:** Remarkable means worth remarking on.
+
+**Invariant MI [INV]:** Notable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Remarkable results invite a check.
+
+**Count condition:** Notable.
+
+**Specific transfer boundary:** Remarkable claims earn attention, then scrutiny.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0093 | revenge
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Harm done to someone in return for a wrong they did.
+
+**Example:** Seeking revenge.
+
+**RRGM bridge:** Revenge pays back harm with harm.
+
+**Invariant MI [INV]:** Retaliation.
+
+**Active domains:** [REL], [AFF]
+
+**Domain entries:**
+
+- [REL] Revenge cycles escalate.
+- [AFF] The urge for revenge. Provisional domain.
+
+**Count condition:** Payback.
+
+**Specific transfer boundary:** Revenge restores a feeling, not the loss; repair is the other road.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

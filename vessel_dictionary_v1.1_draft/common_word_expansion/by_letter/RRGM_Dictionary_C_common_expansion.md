@@ -4362,3 +4362,314 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0151 | candy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Sweet food made with sugar or syrup, such as chocolate or sweets.
+
+**Example:** A bag of candy.
+
+**RRGM bridge:** Candy is sweets.
+
+**Invariant MI [INV]:** Sweets.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Sugar and teeth.
+
+**Count condition:** Sweets.
+
+**Specific transfer boundary:** "Eye candy": attractive but empty.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0152 | celebration
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A party or special event to mark a happy occasion; also praise.
+
+**Example:** A birthday celebration.
+
+**RRGM bridge:** A celebration marks joy.
+
+**Invariant MI [INV]:** A festive event.
+
+**Active domains:** [REL], [AFF]
+
+**Domain entries:**
+
+- [REL] Shared joy.
+- [AFF] Joy shared. Provisional domain.
+
+**Count condition:** A festive event.
+
+**Specific transfer boundary:** Celebrating small wins keeps long work going.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0153 | celebrity
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A famous person, especially in entertainment; also the state of being famous.
+
+**Example:** A celebrity chef.
+
+**RRGM bridge:** A celebrity is famous.
+
+**Invariant MI [INV]:** A famous person.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Fame and attention.
+
+**Count condition:** A famous person.
+
+**Specific transfer boundary:** A celebrity's view on a topic outside their field is one more view.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0154 | certificate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An official document stating a fact, such as a birth, a qualification or ownership.
+
+**Example:** A birth certificate; a gift certificate.
+
+**RRGM bridge:** A certificate certifies.
+
+**Invariant MI [INV]:** An official record of a fact.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Security certificates verify websites.
+
+**Count condition:** An official record.
+
+**Specific transfer boundary:** A certificate shows someone vouched for something; who vouched matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0155 | colleague
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person you work with, especially in a profession.
+
+**Example:** A colleague from work.
+
+**RRGM bridge:** A colleague is a fellow worker.
+
+**Invariant MI [INV]:** A coworker.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Professional relationships.
+
+**Count condition:** A coworker.
+
+**Specific transfer boundary:** A colleague's disagreement is help, if taken as about the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0156 | characteristic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A feature or quality typical of a person, place or thing; as an adjective, typical.
+
+**Example:** A characteristic smile.
+
+**RRGM bridge:** A characteristic marks what something is like.
+
+**Invariant MI [INV]:** A typical trait.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Defining characteristics separate one kind from another.
+
+**Count condition:** A trait, or typical.
+
+**Specific transfer boundary:** A characteristic of most is not a characteristic of all.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0157 | con
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Informally, a trick to cheat someone; also a disadvantage (as in "pros and cons"); also a convention.
+
+**Example:** A con artist; the pros and cons.
+
+**RRGM bridge:** A con is a scam, or a downside.
+
+**Invariant MI [INV]:** A scam, or a drawback.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Cons work by earning confidence first; "con" is short for confidence.
+
+**Count condition:** A scam, or a drawback.
+
+**Specific transfer boundary:** A con artist's first gift is trust; that is what they spend.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0158 | crucial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extremely important; deciding the outcome.
+
+**Example:** A crucial step.
+
+**RRGM bridge:** Crucial means decisive.
+
+**Invariant MI [INV]:** Critical.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] The crucial test is the one whose result would change the conclusion.
+
+**Count condition:** Decisive.
+
+**Specific transfer boundary:** If everything is crucial, nothing is; rank.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0159 | composed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Calm and in control; also made up of parts; also (of music) written.
+
+**Example:** She stayed composed; composed of three parts.
+
+**RRGM bridge:** Composed means calm, or made of parts.
+
+**Invariant MI [INV]:** Calm, or consisting of.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Composure under stress. Provisional domain.
+
+**Count condition:** Calm, or made of.
+
+**Specific transfer boundary:** Looking composed is not the same as feeling calm.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0160 | copper
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A reddish-brown metal that conducts electricity well; informally, a police officer.
+
+**Example:** Copper wire.
+
+**RRGM bridge:** Copper is a red metal.
+
+**Invariant MI [INV]:** A metal, or slang for police.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Excellent conductor of heat and electricity.
+- [ECO] Copper prices track industry.
+
+**Count condition:** A metal.
+
+**Specific transfer boundary:** Copper turns green as it weathers; the change protects it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0161 | corps
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A main part of an army; also an organized group of people doing the same work.
+
+**Example:** The Marine Corps; the press corps.
+
+**RRGM bridge:** A corps is an organized body.
+
+**Invariant MI [INV]:** A unit or group.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] Military and civic groups.
+- [LIN] Pronounced "core"; "corpse" is a different word.
+
+**Count condition:** A unit or group.
+
+**Specific transfer boundary:** Spelling one letter off changes life to death.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
