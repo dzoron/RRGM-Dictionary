@@ -258,6 +258,36 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0044 | witch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person, especially a woman, believed to have magic powers; also a follower of modern witchcraft or Wicca.
+
+**Example:** Witch trials; a Halloween witch.
+
+**RRGM bridge:** A witch practices or is said to practice magic.
+
+**Invariant MI [INV]:** A practitioner of magic.
+
+**Active domains:** [MYT], [FOR], [PEJ]
+
+**Domain entries:**
+
+- [MYT] Folklore, and modern Wicca as a living religion. Faith claims are held in their own domain.
+- [FOR] Witch hunts killed many people accused on no evidence.
+- [PEJ] "Witch" as an insult targets women; the mechanism treats female power as evil.
+
+**Count condition:** A practitioner of magic.
+
+**Specific transfer boundary:** "Witch hunt": accusation that cannot be disproven; the term is also used to deflect real accountability.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-W-0001 | woman
 
 Discovery route: frequency-gap (route only, not a tag)

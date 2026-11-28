@@ -1,0 +1,32 @@
+@ C2-N-0029 | noon
+cm: Twelve o'clock in the middle of the day.
+ex: Meet at noon.
+br: Noon is midday.
+inv: Midday.
+[PHY] Solar noon: when the sun is highest.
+cc: Midday.
+tb: Clock noon and solar noon differ by place.
+st: [DEF]
+k: discovery
+
+@ C2-N-0030 | nowadays
+cm: At the present time, in contrast with the past.
+ex: Nowadays, most people have phones.
+br: Nowadays means these days.
+inv: Currently.
+[LIN] Present compared to past.
+cc: These days.
+tb: "Nowadays" claims change; check the past was really different.
+st: [DEF]
+k: discovery
+
+@ C2-N-0031 | nutrition
+cm: The process of getting the food needed for health and growth; also the study of it.
+ex: Good nutrition.
+br: Nutrition is nourishment.
+inv: Nourishment.
+[BIO] Nutrients.
+cc: Nourishment.
+tb: Nutrition advice changes as evidence grows; individual needs vary.
+st: [DEF]
+k: discovery

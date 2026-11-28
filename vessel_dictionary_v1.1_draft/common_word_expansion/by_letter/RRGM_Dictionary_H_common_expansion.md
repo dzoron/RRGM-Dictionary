@@ -344,6 +344,147 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0061 | handful
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An amount that fills a hand; also a small number; also a person hard to control.
+
+**Example:** A handful of rice; a handful of people; that child is a handful.
+
+**RRGM bridge:** A handful is a small amount, or a challenge.
+
+**Invariant MI [INV]:** A small amount, or a hard-to-manage person.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Vague quantity.
+
+**Count condition:** A small amount.
+
+**Specific transfer boundary:** A handful of examples is not a pattern.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0062 | happily
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a happy way; also fortunately.
+
+**Example:** They lived happily ever after.
+
+**RRGM bridge:** Happily means with happiness, or luckily.
+
+**Invariant MI [INV]:** Joyfully, or fortunately.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Happiness. Provisional domain.
+
+**Count condition:** Joyfully.
+
+**Specific transfer boundary:** "Happily ever after" is where stories stop, not where lives do.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0063 | hybrid
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The offspring of two different species or varieties; also something made by combining two different elements.
+
+**Example:** A hybrid car; hybrid work.
+
+**RRGM bridge:** A hybrid combines two kinds.
+
+**Invariant MI [INV]:** A cross or blend.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Hybrids such as mules are often sterile.
+- [DIG] Hybrid systems.
+
+**Count condition:** A cross, a blend.
+
+**Specific transfer boundary:** Hybrids can take strengths from both sides, or weaknesses.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0064 | hurricane
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A severe tropical storm with very strong winds.
+
+**Example:** Hurricane season.
+
+**RRGM bridge:** A hurricane is a strong tropical storm.
+
+**Invariant MI [INV]:** A tropical cyclone.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Warm oceans power them.
+
+**Count condition:** A tropical storm.
+
+**Specific transfer boundary:** The same storm type is a typhoon or cyclone elsewhere.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0065 | hug
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To hold someone tightly in one's arms, usually with affection.
+
+**Example:** A big hug.
+
+**RRGM bridge:** A hug is a close embrace.
+
+**Invariant MI [INV]:** An embrace.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Touch as comfort, with consent.
+
+**Count condition:** An embrace.
+
+**Specific transfer boundary:** Ask before you hug; not everyone wants touch.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

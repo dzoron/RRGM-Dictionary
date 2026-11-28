@@ -1415,6 +1415,345 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0221 | parish
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A local church community and its area; also (in some places) a local government area.
+
+**Example:** The parish church.
+
+**RRGM bridge:** A parish is a local church area.
+
+**Invariant MI [INV]:** A local church district.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Church communities. Faith claims are held in their own domain.
+
+**Count condition:** A church district.
+
+**Specific transfer boundary:** Parish records hold much family history.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0222 | pathetic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing pity; also, informally, very poor or weak, as an insult.
+
+**Example:** A pathetic excuse.
+
+**RRGM bridge:** Pathetic means pitiful, or contemptibly weak.
+
+**Invariant MI [INV]:** Pitiful, or feeble.
+
+**Active domains:** [LIN], [PEJ]
+
+**Domain entries:**
+
+- [LIN] From "pathos": once meaning moving the feelings.
+- [PEJ] As an insult, it ranks someone as beneath respect; the mechanism turns need into contempt.
+
+**Count condition:** Pitiful, or feeble.
+
+**Specific transfer boundary:** Calling an effort pathetic offers no route to a better one.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0223 | potato
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A starchy vegetable that grows underground as a tuber.
+
+**Example:** Mashed potatoes.
+
+**RRGM bridge:** A potato is a starchy tuber.
+
+**Invariant MI [INV]:** A tuber.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] First domesticated in the Andes.
+- [ECO] The Irish famine: blight plus policy.
+
+**Count condition:** A tuber.
+
+**Specific transfer boundary:** A famine needs more than a crop failure; policy decides who eats.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0224 | potter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who makes pottery; as a verb, to do small tasks in a relaxed way.
+
+**Example:** The potter's wheel; pottering in the garden.
+
+**RRGM bridge:** A potter shapes clay.
+
+**Invariant MI [INV]:** A clay maker, or to putter.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Craft.
+
+**Count condition:** A clay maker.
+
+**Specific transfer boundary:** Clay remembers the hand that shaped it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0225 | preference
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A greater liking for one thing over another.
+
+**Example:** A preference for tea.
+
+**RRGM bridge:** A preference is a liking for one over others.
+
+**Invariant MI [INV]:** A favoring.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Preferences shape choices.
+
+**Count condition:** A favoring.
+
+**Specific transfer boundary:** Preferences are data about a person; follow stated ones, don't invent them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0226 | proportion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A part or share of a whole; also the relation of size between things; also balance.
+
+**Example:** A large proportion; out of proportion.
+
+**RRGM bridge:** Proportion is relative size or share.
+
+**Invariant MI [INV]:** A share, or a ratio.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Proportionate responses fit the harm.
+
+**Count condition:** A share, or a ratio.
+
+**Specific transfer boundary:** "Out of proportion": the reaction exceeds the cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0227 | pine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An evergreen tree with needle-shaped leaves; as a verb, to long for something lost.
+
+**Example:** Pine forests; pining for home.
+
+**RRGM bridge:** A pine is an evergreen; to pine is to long.
+
+**Invariant MI [INV]:** An evergreen, or to yearn.
+
+**Active domains:** [BIO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Conifers.
+- [AFF] Longing. Provisional domain.
+
+**Count condition:** An evergreen, or to yearn.
+
+**Specific transfer boundary:** Pining keeps attention on what is gone.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0228 | poorly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In an unsatisfactory way; also (informal, British) unwell.
+
+**Example:** Poorly designed.
+
+**RRGM bridge:** Poorly means badly.
+
+**Invariant MI [INV]:** Badly.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Poorly supported claims.
+
+**Count condition:** Badly.
+
+**Specific transfer boundary:** Poorly designed systems blame users for their failures.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0229 | pose
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To present a problem or question; also to hold a position for a photo; also to pretend to be.
+
+**Example:** Pose a threat; pose for the camera.
+
+**RRGM bridge:** To pose is to present, or to hold a stance.
+
+**Invariant MI [INV]:** To present, to model, or to pretend.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Posing as someone.
+
+**Count condition:** To present, to model, or to pretend.
+
+**Specific transfer boundary:** A poser pretends; the question is what they gain.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0230 | pour
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make liquid flow from a container; also to flow quickly; also to rain heavily.
+
+**Example:** Pour the tea; it's pouring.
+
+**RRGM bridge:** To pour is to flow out.
+
+**Invariant MI [INV]:** To flow.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Flow.
+
+**Count condition:** To flow.
+
+**Specific transfer boundary:** "Pour your heart out": say everything you feel.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0231 | purely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Entirely; only.
+
+**Example:** Purely by chance.
+
+**RRGM bridge:** Purely means only.
+
+**Invariant MI [INV]:** Entirely.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Purely" rules out other causes; test it.
+
+**Count condition:** Entirely.
+
+**Specific transfer boundary:** Few things are purely one cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0232 | passionate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Showing strong feelings or enthusiasm.
+
+**Example:** Passionate about music.
+
+**RRGM bridge:** Passionate means intensely caring.
+
+**Invariant MI [INV]:** Intense, enthusiastic.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Strong feeling. Provisional domain.
+
+**Count condition:** Intense.
+
+**Specific transfer boundary:** Passion fuels work; it still needs checking.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -462,6 +462,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0070 | innovative
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Introducing new ideas; original and creative.
+
+**Example:** An innovative design.
+
+**RRGM bridge:** Innovative means new and creative.
+
+**Invariant MI [INV]:** Inventive.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Innovation.
+
+**Count condition:** Inventive.
+
+**Specific transfer boundary:** Innovative is judged by results, not novelty alone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0071 | importantly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Used to emphasize a significant point.
+
+**Example:** More importantly, it works.
+
+**RRGM bridge:** Importantly marks the key point.
+
+**Invariant MI [INV]:** Significantly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Emphasis.
+
+**Count condition:** Significantly.
+
+**Specific transfer boundary:** If it's important, put it first.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0072 | indoor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Situated, done or used inside a building.
+
+**Example:** Indoor plants.
+
+**RRGM bridge:** Indoor means inside.
+
+**Invariant MI [INV]:** Inside.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Indoor air quality.
+
+**Count condition:** Inside.
+
+**Specific transfer boundary:** Indoor air can be more polluted than outdoor.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0073 | influential
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having great influence.
+
+**Example:** An influential book.
+
+**RRGM bridge:** Influential means having sway.
+
+**Invariant MI [INV]:** Powerful in effect.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Influence spreads ideas.
+
+**Count condition:** Having sway.
+
+**Specific transfer boundary:** Influential is not the same as correct.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0074 | intend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To have as a plan or purpose.
+
+**Example:** I intend to finish.
+
+**RRGM bridge:** To intend is to plan.
+
+**Invariant MI [INV]:** To mean to.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Intent can be stated; it should not be assumed.
+
+**Count condition:** To plan.
+
+**Specific transfer boundary:** Intention and effect can differ; both count.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)

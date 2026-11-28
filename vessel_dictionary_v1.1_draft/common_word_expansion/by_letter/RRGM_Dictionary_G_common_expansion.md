@@ -176,6 +176,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0037 | grandma
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An informal word for grandmother.
+
+**Example:** Grandma's house.
+
+**RRGM bridge:** Grandma is a grandmother, informally.
+
+**Invariant MI [INV]:** Grandmother.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Family elders.
+
+**Count condition:** Grandmother.
+
+**Specific transfer boundary:** Informal kin words carry warmth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0038 | genuinely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Truly; sincerely.
+
+**Example:** Genuinely sorry.
+
+**RRGM bridge:** Genuinely means really.
+
+**Invariant MI [INV]:** Sincerely.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sincerity.
+
+**Count condition:** Truly.
+
+**Specific transfer boundary:** Saying "genuinely" does not make it so; conduct shows it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-G-0002 | generally
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -146,6 +146,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0029 | noon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Twelve o'clock in the middle of the day.
+
+**Example:** Meet at noon.
+
+**RRGM bridge:** Noon is midday.
+
+**Invariant MI [INV]:** Midday.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Solar noon: when the sun is highest.
+
+**Count condition:** Midday.
+
+**Specific transfer boundary:** Clock noon and solar noon differ by place.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0030 | nowadays
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At the present time, in contrast with the past.
+
+**Example:** Nowadays, most people have phones.
+
+**RRGM bridge:** Nowadays means these days.
+
+**Invariant MI [INV]:** Currently.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Present compared to past.
+
+**Count condition:** These days.
+
+**Specific transfer boundary:** "Nowadays" claims change; check the past was really different.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0031 | nutrition
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The process of getting the food needed for health and growth; also the study of it.
+
+**Example:** Good nutrition.
+
+**RRGM bridge:** Nutrition is nourishment.
+
+**Invariant MI [INV]:** Nourishment.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Nutrients.
+
+**Count condition:** Nourishment.
+
+**Specific transfer boundary:** Nutrition advice changes as evidence grows; individual needs vary.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-N-0001 | national
 
 Discovery route: frequency-gap (route only, not a tag)

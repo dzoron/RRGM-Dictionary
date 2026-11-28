@@ -231,6 +231,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0023 | unlimited
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not limited or restricted.
+
+**Example:** Unlimited data.
+
+**RRGM bridge:** Unlimited means without limit.
+
+**Invariant MI [INV]:** Limitless.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] "Unlimited" plans often have fair-use limits.
+
+**Count condition:** Limitless.
+
+**Specific transfer boundary:** Read what "unlimited" excludes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-U-0001 | university
 
 Discovery route: frequency-gap (route only, not a tag)

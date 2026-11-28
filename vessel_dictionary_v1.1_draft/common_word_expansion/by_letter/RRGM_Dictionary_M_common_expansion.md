@@ -627,6 +627,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0100 | mild
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Gentle and not severe; also (of weather) not cold; also not strongly flavored.
+
+**Example:** A mild winter; mild cheese.
+
+**RRGM bridge:** Mild means gentle.
+
+**Invariant MI [INV]:** Gentle.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Mild symptoms.
+
+**Count condition:** Gentle.
+
+**Specific transfer boundary:** "Mild" for one person may be severe for another.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0101 | minimal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Of the smallest amount or degree.
+
+**Example:** Minimal risk.
+
+**RRGM bridge:** Minimal means least.
+
+**Invariant MI [INV]:** Smallest.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Minimal is not zero.
+
+**Count condition:** Least.
+
+**Specific transfer boundary:** Minimal risk still needs a number.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0102 | mighty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Possessing great power or strength.
+
+**Example:** A mighty river.
+
+**RRGM bridge:** Mighty means powerful.
+
+**Invariant MI [INV]:** Powerful.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Power.
+
+**Count condition:** Powerful.
+
+**Specific transfer boundary:** "The mighty fall": power is not permanence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0103 | monetary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to money or currency.
+
+**Example:** Monetary policy.
+
+**RRGM bridge:** Monetary means of money.
+
+**Invariant MI [INV]:** Of money.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Central banks set monetary policy.
+
+**Count condition:** Of money.
+
+**Specific transfer boundary:** Monetary value is one measure; not everything worthwhile has a price.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0104 | musician
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who plays a musical instrument or sings, especially as a profession.
+
+**Example:** A jazz musician.
+
+**RRGM bridge:** A musician makes music.
+
+**Invariant MI [INV]:** A music maker.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Music and community.
+
+**Count condition:** A music maker.
+
+**Specific transfer boundary:** Many musicians are unseen session players.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

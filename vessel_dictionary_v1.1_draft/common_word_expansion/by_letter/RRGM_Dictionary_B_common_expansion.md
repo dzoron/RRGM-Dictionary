@@ -688,6 +688,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0081 | belly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The stomach area of the body.
+
+**Example:** A full belly.
+
+**RRGM bridge:** The belly is the stomach area.
+
+**Invariant MI [INV]:** The abdomen.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Digestion.
+
+**Count condition:** The abdomen.
+
+**Specific transfer boundary:** "Go belly up": fail.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0082 | booth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small enclosed space for a single purpose, such as voting, selling or making phone calls.
+
+**Example:** A voting booth; a ticket booth.
+
+**RRGM bridge:** A booth is a small enclosure.
+
+**Invariant MI [INV]:** A small stall.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Private voting.
+
+**Count condition:** A small stall.
+
+**Specific transfer boundary:** The voting booth is private for a reason.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0083 | bee
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A flying insect that collects nectar and pollen, many species making honey; also a gathering for a shared activity.
+
+**Example:** Honey bees; a spelling bee.
+
+**RRGM bridge:** A bee is a pollinating insect.
+
+**Invariant MI [INV]:** A pollinator, or a gathering.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Bees pollinate many crops; their decline is a concern.
+
+**Count condition:** A pollinator.
+
+**Specific transfer boundary:** "Busy as a bee": the hive works by cooperation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

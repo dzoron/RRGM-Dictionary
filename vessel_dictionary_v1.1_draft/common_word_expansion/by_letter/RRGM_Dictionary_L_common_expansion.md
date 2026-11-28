@@ -371,6 +371,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0056 | locally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a particular area, especially nearby.
+
+**Example:** Locally grown.
+
+**RRGM bridge:** Locally means nearby.
+
+**Invariant MI [INV]:** In the local area.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Running locally: on your own device.
+
+**Count condition:** Nearby.
+
+**Specific transfer boundary:** Local data stays under your control.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0057 | laughter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The action or sound of laughing.
+
+**Example:** Filled with laughter.
+
+**RRGM bridge:** Laughter is the sound of laughing.
+
+**Invariant MI [INV]:** Laughing.
+
+**Active domains:** [BIO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Laughter is social; we laugh more with others.
+- [AFF] Joy. Provisional domain.
+
+**Count condition:** Laughing.
+
+**Specific transfer boundary:** Laughter with someone connects; laughter at someone divides.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0058 | lemon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sour yellow citrus fruit; informally, a faulty product.
+
+**Example:** Lemon juice; the car was a lemon.
+
+**RRGM bridge:** A lemon is a sour fruit, or a dud.
+
+**Invariant MI [INV]:** A citrus fruit, or a dud.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Vitamin C.
+- [ECO] "Market for lemons": when buyers can't tell good from bad, quality drops.
+
+**Count condition:** A fruit, or a dud.
+
+**Specific transfer boundary:** "When life gives you lemons": make use of misfortune.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0059 | lung
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Either of the two organs in the chest used for breathing.
+
+**Example:** Lung capacity.
+
+**RRGM bridge:** The lungs breathe.
+
+**Invariant MI [INV]:** A breathing organ.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Gas exchange.
+
+**Count condition:** A breathing organ.
+
+**Specific transfer boundary:** Forests are called the Earth's lungs; oceans make much of the oxygen too.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0060 | lawsuit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A claim or dispute brought to a court for a decision.
+
+**Example:** File a lawsuit.
+
+**RRGM bridge:** A lawsuit is a court case.
+
+**Invariant MI [INV]:** A legal action.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Civil cases.
+
+**Count condition:** A legal action.
+
+**Specific transfer boundary:** Filing a lawsuit is a claim, not a finding.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

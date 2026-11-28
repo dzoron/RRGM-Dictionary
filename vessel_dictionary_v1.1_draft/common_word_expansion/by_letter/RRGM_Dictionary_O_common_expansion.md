@@ -289,6 +289,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0038 | openly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without hiding; publicly.
+
+**Example:** Speak openly.
+
+**RRGM bridge:** Openly means without concealment.
+
+**Invariant MI [INV]:** Publicly.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Openness builds trust.
+
+**Count condition:** Without hiding.
+
+**Specific transfer boundary:** Openly stating uncertainty is a form of honesty.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0039 | ore
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Rock or mineral from which metal can be extracted.
+
+**Example:** Iron ore.
+
+**RRGM bridge:** Ore is metal-bearing rock.
+
+**Invariant MI [INV]:** Metal-bearing rock.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Mining.
+- [ECO] Raw materials.
+
+**Count condition:** Mineral rock.
+
+**Specific transfer boundary:** Ore is only worth mining if the metal is worth the effort.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0040 | olive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small oval fruit with a stone, eaten or pressed for oil; also a gray-green color.
+
+**Example:** Olive oil; an olive branch.
+
+**RRGM bridge:** An olive is a small oily fruit.
+
+**Invariant MI [INV]:** A fruit, or a color.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Olive trees can live for centuries.
+
+**Count condition:** A fruit, or a color.
+
+**Specific transfer boundary:** "Olive branch": an offer of peace.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-O-0001 | official
 
 Discovery route: frequency-gap (route only, not a tag)

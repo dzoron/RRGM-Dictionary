@@ -91,6 +91,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-J-0006 | jeans
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Hard-wearing trousers made of denim.
+
+**Example:** Blue jeans.
+
+**RRGM bridge:** Jeans are denim trousers.
+
+**Invariant MI [INV]:** Denim pants.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Workwear turned fashion.
+
+**Count condition:** Denim pants.
+
+**Specific transfer boundary:** Jeans began as miners' workwear.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-J-0001 | journalist
 
 Discovery route: frequency-gap (route only, not a tag)

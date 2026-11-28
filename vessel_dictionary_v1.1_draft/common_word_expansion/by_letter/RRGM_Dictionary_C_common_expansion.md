@@ -1621,6 +1621,177 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0228 | cam
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Short for camera; also a rotating part in machinery that turns motion into a different motion.
+
+**Example:** A webcam; a dashcam.
+
+**RRGM bridge:** A cam is a camera, or a machine part.
+
+**Invariant MI [INV]:** A camera, or a mechanical part.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Webcams and bodycams.
+
+**Count condition:** A camera, or a part.
+
+**Specific transfer boundary:** Who controls the cam controls the story.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0229 | citizenship
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The legal status of being a citizen of a country, with its rights and duties.
+
+**Example:** Canadian citizenship.
+
+**RRGM bridge:** Citizenship is membership in a country.
+
+**Invariant MI [INV]:** Legal membership of a nation.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Rights and duties.
+- [REL] Active citizenship: taking part in public life.
+
+**Count condition:** National membership.
+
+**Specific transfer boundary:** Citizenship grants rights; human rights do not depend on it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0230 | cliff
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A steep rock face, especially at the edge of the sea.
+
+**Example:** White cliffs.
+
+**RRGM bridge:** A cliff is a steep drop.
+
+**Invariant MI [INV]:** A steep face.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Erosion.
+
+**Count condition:** A steep drop.
+
+**Specific transfer boundary:** "Cliff edge": a point after which change is sudden.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0231 | consensus
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** General agreement among a group.
+
+**Example:** Scientific consensus.
+
+**RRGM bridge:** Consensus is shared agreement.
+
+**Invariant MI [INV]:** General agreement.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Scientific consensus rests on evidence; it can change when evidence changes.
+
+**Count condition:** General agreement.
+
+**Specific transfer boundary:** Consensus is strong evidence, not proof; it can be checked like any claim.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0232 | cigarette
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thin roll of tobacco in paper, for smoking.
+
+**Example:** Quit cigarettes.
+
+**RRGM bridge:** A cigarette is rolled tobacco.
+
+**Invariant MI [INV]:** A tobacco roll.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Smoking harms nearly every organ.
+
+**Count condition:** A tobacco roll.
+
+**Specific transfer boundary:** Quitting at any age helps health.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0233 | cult
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A group with unusual religious or other beliefs and strong control over members; also great admiration for a person or thing; also a small devoted following.
+
+**Example:** A religious cult; cult following.
+
+**RRGM bridge:** A cult is a controlling group, or a devoted following.
+
+**Invariant MI [INV]:** A controlling sect, or a fan base.
+
+**Active domains:** [MYT], [REL], [PEJ]
+
+**Domain entries:**
+
+- [MYT] Religious movements. Faith claims are held in their own domain.
+- [REL] Signs of harmful control: isolation, no dissent, punishing doubt, cutting ties.
+- [PEJ] "Cult" is also used to dismiss new or minority religions; judge by control, not by beliefs.
+
+**Count condition:** A controlling group, or a devoted fan base.
+
+**Specific transfer boundary:** The test is whether members can leave and question freely.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

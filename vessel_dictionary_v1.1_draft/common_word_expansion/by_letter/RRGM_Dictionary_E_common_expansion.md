@@ -540,6 +540,35 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0088 | eternal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Lasting or existing forever; also seeming to go on forever.
+
+**Example:** Eternal life; eternal patience.
+
+**RRGM bridge:** Eternal means without end.
+
+**Invariant MI [INV]:** Everlasting.
+
+**Active domains:** [MYT], [PHY]
+
+**Domain entries:**
+
+- [MYT] Eternity in many faiths. Faith claims are held in their own domain.
+- [PHY] Whether time has a beginning or end is an open question.
+
+**Count condition:** Everlasting.
+
+**Specific transfer boundary:** Few things are eternal; "eternal" in speech usually means "very long".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -822,6 +822,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0130 | rage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Violent, uncontrollable anger; also a fashion; as a verb, to be violently angry, or to continue with great force.
+
+**Example:** In a rage; the storm raged; all the rage.
+
+**RRGM bridge:** Rage is fury.
+
+**Invariant MI [INV]:** Fury, or a craze.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Rage. Provisional domain.
+
+**Count condition:** Fury.
+
+**Specific transfer boundary:** Rage tells you something matters; it does not tell you what to do.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0131 | restoration
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of returning something to a former condition; also the return of a monarch or system.
+
+**Example:** Art restoration; data restoration.
+
+**RRGM bridge:** Restoration brings back.
+
+**Invariant MI [INV]:** Renewal.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Restoring from backup.
+
+**Count condition:** Renewal.
+
+**Specific transfer boundary:** A restoration is never quite the original; note what changed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0132 | rental
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An amount paid to rent something; also something rented.
+
+**Example:** A car rental.
+
+**RRGM bridge:** A rental is something rented.
+
+**Invariant MI [INV]:** A hire.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Rent markets.
+
+**Count condition:** A hire.
+
+**Specific transfer boundary:** Renting is paying for use, not ownership.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0133 | riot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A violent disturbance by a crowd; informally, a very funny person or thing.
+
+**Example:** Riot police; she's a riot.
+
+**RRGM bridge:** A riot is crowd violence, or great fun.
+
+**Invariant MI [INV]:** A violent uproar, or a hoot.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] The label "riot" versus "protest" is often contested.
+
+**Count condition:** An uproar, or a hoot.
+
+**Specific transfer boundary:** Who calls it a riot and who calls it a protest is worth noting.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0134 | roster
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A list of people's names and duties; also a list of team members.
+
+**Example:** The team roster.
+
+**RRGM bridge:** A roster lists members.
+
+**Invariant MI [INV]:** A list of members.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Teams.
+
+**Count condition:** A list.
+
+**Specific transfer boundary:** A roster names who is on the team; it does not show who does the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)

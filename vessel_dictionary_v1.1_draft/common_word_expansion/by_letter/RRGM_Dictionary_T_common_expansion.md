@@ -659,6 +659,120 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0115 | throne
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A ceremonial chair for a monarch; also the power of a monarch.
+
+**Example:** Heir to the throne.
+
+**RRGM bridge:** A throne is a royal seat.
+
+**Invariant MI [INV]:** A royal chair, or royal power.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Monarchy.
+
+**Count condition:** A royal seat.
+
+**Specific transfer boundary:** The power behind the throne may not sit on it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0116 | thy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Old or poetic word for "your" (singular).
+
+**Example:** Thy will be done.
+
+**RRGM bridge:** Thy is archaic "your".
+
+**Invariant MI [INV]:** Your (archaic).
+
+**Active domains:** [LIN], [MYT]
+
+**Domain entries:**
+
+- [LIN] Archaic possessive.
+- [MYT] Older scripture translations. Faith claims are held in their own domain.
+
+**Count condition:** Archaic "your".
+
+**Specific transfer boundary:** Archaic words can make a text feel more ancient than its content.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0117 | technically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** According to the exact meaning of facts or rules; also relating to technique.
+
+**Example:** Technically correct; technically skilled.
+
+**RRGM bridge:** Technically means strictly speaking.
+
+**Invariant MI [INV]:** Strictly, or by technique.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Technically true" can mislead.
+
+**Count condition:** Strictly.
+
+**Specific transfer boundary:** Technically correct can still be the wrong answer.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0118 | teenager
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person aged between 13 and 19.
+
+**Example:** A typical teenager.
+
+**RRGM bridge:** A teenager is in the teen years.
+
+**Invariant MI [INV]:** An adolescent.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Adolescent development.
+- [REL] Teens need trust and guidance together.
+
+**Count condition:** An adolescent.
+
+**Specific transfer boundary:** Stereotypes of teenagers hide how varied they are.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

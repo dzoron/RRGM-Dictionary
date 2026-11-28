@@ -1842,6 +1842,484 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0304 | selfish
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Caring mainly about oneself and not about others.
+
+**Example:** A selfish decision.
+
+**RRGM bridge:** Selfish means putting self first at others' cost.
+
+**Invariant MI [INV]:** Self-centered.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Selfishness erodes trust.
+
+**Count condition:** Self-centered.
+
+**Specific transfer boundary:** Self-care is not selfish; neglecting others to please yourself is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0305 | sergeant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A noncommissioned officer in the army or police.
+
+**Example:** Sergeant Smith.
+
+**RRGM bridge:** A sergeant is a mid-rank officer.
+
+**Invariant MI [INV]:** A military or police rank.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Ranks.
+
+**Count condition:** A rank.
+
+**Specific transfer boundary:** Sergeants often hold practical knowledge officers lack.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0306 | silk
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A fine, smooth fiber made by silkworms; also cloth made from it.
+
+**Example:** A silk scarf.
+
+**RRGM bridge:** Silk is a fine fiber.
+
+**Invariant MI [INV]:** A fine fiber.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Silkworms.
+- [ECO] The Silk Road carried trade and ideas.
+
+**Count condition:** A fine fiber.
+
+**Specific transfer boundary:** The Silk Road carried more ideas than silk.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0307 | stamp
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small piece of paper stuck on mail to show postage is paid; also a device or mark pressed onto a surface; as a verb, to bring the foot down hard.
+
+**Example:** A postage stamp; a rubber stamp; stamp your feet.
+
+**RRGM bridge:** A stamp marks.
+
+**Invariant MI [INV]:** Postage, a mark, or to stomp.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Official stamps certify.
+
+**Count condition:** Postage, a mark, or a stomp.
+
+**Specific transfer boundary:** A stamp of approval shows someone approved, not why.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0308 | seemingly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** So as to give the impression of being, though not necessarily so.
+
+**Example:** Seemingly endless.
+
+**RRGM bridge:** Seemingly means apparently.
+
+**Invariant MI [INV]:** Apparently.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Seeming is not being.
+
+**Count condition:** Apparently.
+
+**Specific transfer boundary:** "Seemingly" flags a gap between appearance and reality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0309 | severely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To a great or serious degree; also strictly.
+
+**Example:** Severely injured.
+
+**RRGM bridge:** Severely means seriously.
+
+**Invariant MI [INV]:** Seriously.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** Seriously.
+
+**Specific transfer boundary:** Severity should be measured, not only stated.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0310 | shark
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large predatory fish with sharp teeth; informally, a person who exploits others.
+
+**Example:** A great white shark; a loan shark.
+
+**RRGM bridge:** A shark is a predatory fish, or a predator person.
+
+**Invariant MI [INV]:** A predatory fish, or an exploiter.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Sharks are older than trees and key to ocean health.
+
+**Count condition:** A predatory fish, or an exploiter.
+
+**Specific transfer boundary:** Sharks kill far fewer people than people kill sharks.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0311 | southwest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The direction or region between south and west.
+
+**Example:** The American Southwest.
+
+**RRGM bridge:** Southwest lies between south and west.
+
+**Invariant MI [INV]:** Between south and west.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Compass direction.
+
+**Count condition:** Between south and west.
+
+**Specific transfer boundary:** Direction depends on where you stand.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0312 | servant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person employed to do domestic duties; also a person devoted to serving.
+
+**Example:** A public servant.
+
+**RRGM bridge:** A servant serves.
+
+**Invariant MI [INV]:** One who serves.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Service, and the power gap in servitude.
+
+**Count condition:** One who serves.
+
+**Specific transfer boundary:** "Public servant": power held on behalf of others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0313 | setup
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The way something is arranged; also a trick to make someone seem guilty.
+
+**Example:** A home office setup; it was a setup.
+
+**RRGM bridge:** A setup is an arrangement, or a frame.
+
+**Invariant MI [INV]:** An arrangement, or a trap.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] System setup.
+
+**Count condition:** An arrangement, or a frame.
+
+**Specific transfer boundary:** In a joke, the setup builds anticipation for the surprise.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0314 | skull
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The bony frame of the head that encloses the brain.
+
+**Example:** A fractured skull.
+
+**RRGM bridge:** The skull protects the brain.
+
+**Invariant MI [INV]:** The head's bone case.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Bone structure.
+
+**Count condition:** The head's bones.
+
+**Specific transfer boundary:** Skull shape says nothing about intelligence or character; phrenology was wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0315 | slot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long narrow opening; also a time or position allocated in a schedule.
+
+**Example:** A coin slot; a time slot.
+
+**RRGM bridge:** A slot is an opening, or a place in a plan.
+
+**Invariant MI [INV]:** An opening, or an allocated space.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Slots in data structures.
+
+**Count condition:** An opening, or a time slot.
+
+**Specific transfer boundary:** Filling a slot is not the same as fitting it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0316 | smash
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To break violently into pieces; also to hit hard; informally, a great success.
+
+**Example:** Smash the glass; a smash hit.
+
+**RRGM bridge:** To smash is to break hard.
+
+**Invariant MI [INV]:** To shatter, or a hit.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Smash hits.
+
+**Count condition:** To shatter, or a hit.
+
+**Specific transfer boundary:** Smashing an idea is not refuting it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0317 | statue
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A carved or cast figure of a person or animal.
+
+**Example:** A bronze statue.
+
+**RRGM bridge:** A statue is a sculpted figure.
+
+**Invariant MI [INV]:** A sculpture.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Who gets a statue is a public choice; removals are debated.
+
+**Count condition:** A sculpture.
+
+**Specific transfer boundary:** A statue honors; it is also an argument about who deserves honor.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0318 | surprisingly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To an unexpected degree.
+
+**Example:** Surprisingly good.
+
+**RRGM bridge:** Surprisingly means unexpectedly.
+
+**Invariant MI [INV]:** Unexpectedly.
+
+**Active domains:** [AFF], [COG]
+
+**Domain entries:**
+
+- [AFF] Surprise. Provisional domain.
+- [COG] Surprise marks a broken expectation.
+
+**Count condition:** Unexpectedly.
+
+**Specific transfer boundary:** Surprise shows where your model of the world was off; use it.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0319 | surrender
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To stop fighting and give in to an opponent; also to give up something; as a noun, the act of giving in.
+
+**Example:** Unconditional surrender; surrender your passport.
+
+**RRGM bridge:** To surrender is to give in.
+
+**Invariant MI [INV]:** To yield.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Surrender in war, or letting go.
+
+**Count condition:** To yield.
+
+**Specific transfer boundary:** Surrendering a wrong position is a win, not a loss.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0320 | suspicious
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having a feeling that something is wrong; also causing such a feeling.
+
+**Example:** Suspicious activity.
+
+**RRGM bridge:** Suspicious means distrustful, or causing distrust.
+
+**Invariant MI [INV]:** Wary, or questionable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Suspicion is a reason to check, not a conclusion.
+
+**Count condition:** Wary, or questionable.
+
+**Specific transfer boundary:** Doubt the claim, not the claimant; suspicion runs both ways.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

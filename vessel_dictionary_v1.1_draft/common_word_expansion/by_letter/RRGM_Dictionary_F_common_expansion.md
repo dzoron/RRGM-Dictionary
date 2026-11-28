@@ -231,6 +231,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0084 | facial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the face; as a noun, a beauty treatment for the face.
+
+**Example:** Facial expression; facial recognition.
+
+**RRGM bridge:** Facial means of the face.
+
+**Invariant MI [INV]:** Of the face.
+
+**Active domains:** [DIG], [COG]
+
+**Domain entries:**
+
+- [DIG] Facial recognition raises privacy and accuracy concerns, especially across skin tones.
+- [COG] Reading facial expressions is less universal than once thought.
+
+**Count condition:** Of the face.
+
+**Specific transfer boundary:** A face shows something; reading it reliably is harder than it seems.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0085 | fatal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing death; also leading to failure.
+
+**Example:** A fatal accident; a fatal error.
+
+**RRGM bridge:** Fatal means deadly, or ruinous.
+
+**Invariant MI [INV]:** Deadly, or ruinous.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Fatal errors stop a program.
+
+**Count condition:** Deadly.
+
+**Specific transfer boundary:** A fatal flaw in an argument is one that cannot be repaired.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0086 | fig
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A soft sweet fruit with many small seeds; also the tree it grows on.
+
+**Example:** Fresh figs.
+
+**RRGM bridge:** A fig is a sweet fruit.
+
+**Invariant MI [INV]:** A fruit.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Figs and their wasps depend on each other.
+
+**Count condition:** A fruit.
+
+**Specific transfer boundary:** "Fig leaf": a thin cover for something embarrassing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-F-0001 | fun
 
 Discovery route: frequency-gap (route only, not a tag)

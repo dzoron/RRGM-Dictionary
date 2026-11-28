@@ -857,6 +857,203 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0104 | derby
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A horse race; also a sports match between local rivals; also a hat with a round top.
+
+**Example:** The Kentucky Derby; a local derby.
+
+**RRGM bridge:** A derby is a race, a rivalry match, or a hat.
+
+**Invariant MI [INV]:** A race, a match, or a hat.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sport.
+
+**Count condition:** A race, a match, or a hat.
+
+**Specific transfer boundary:** Named after an earl who founded a race.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0105 | donation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something given to a charity or cause.
+
+**Example:** Blood donation.
+
+**RRGM bridge:** A donation is a gift.
+
+**Invariant MI [INV]:** A gift.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Charitable giving.
+
+**Count condition:** A gift.
+
+**Specific transfer boundary:** Donations can carry influence; ask who gave.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0106 | dairy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to milk and milk products; also a farm or business producing them.
+
+**Example:** Dairy products.
+
+**RRGM bridge:** Dairy is milk products.
+
+**Invariant MI [INV]:** Milk products.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Many adults cannot digest lactose well.
+- [ECO] Dairy farming.
+
+**Count condition:** Milk products.
+
+**Specific transfer boundary:** Lactose tolerance is the global exception, not the rule.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0107 | darling
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A much-loved person; used as an affectionate name; also a favorite.
+
+**Example:** Darling, come here; the darling of the critics.
+
+**RRGM bridge:** Darling is a term of love.
+
+**Invariant MI [INV]:** A beloved, or a favorite.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Endearment.
+
+**Count condition:** A beloved.
+
+**Specific transfer boundary:** "Kill your darlings": cut the parts you love if they don't serve the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0108 | delight
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Great pleasure; as a verb, to please greatly.
+
+**Example:** To my delight.
+
+**RRGM bridge:** Delight is great pleasure.
+
+**Invariant MI [INV]:** Joy.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Joy, often from surprise. Provisional domain.
+
+**Count condition:** Joy.
+
+**Specific transfer boundary:** Delight often comes from what we did not expect.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0109 | diary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A book in which one keeps a daily record of events and thoughts; also a planner.
+
+**Example:** She kept a diary.
+
+**RRGM bridge:** A diary records days.
+
+**Invariant MI [INV]:** A daily record.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Writing helps memory and processing.
+
+**Count condition:** A daily record.
+
+**Specific transfer boundary:** A diary is a record from one view; it is honest about that view.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0110 | drill
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A tool for making holes; also repeated practice; as a verb, to bore, or to train by repetition.
+
+**Example:** A power drill; a fire drill.
+
+**RRGM bridge:** A drill bores, or trains.
+
+**Invariant MI [INV]:** A boring tool, or practice.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Drills build automatic responses.
+
+**Count condition:** A tool, or practice.
+
+**Specific transfer boundary:** Drills prepare for the case you expect; think for the case you don't.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)
