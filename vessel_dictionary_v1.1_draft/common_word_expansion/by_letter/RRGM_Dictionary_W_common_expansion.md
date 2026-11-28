@@ -548,3 +548,115 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0020 | weekly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Done, produced or happening once a week.
+
+**Example:** A weekly meeting.
+
+**RRGM bridge:** Weekly marks a seven-day rhythm.
+
+**Invariant MI [INV]:** Once each week.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Frequency adverb and adjective.
+
+**Count condition:** A weekly recurrence.
+
+**Specific transfer boundary:** Weekly averages can hide daily swings.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0021 | wet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Covered or soaked with water or another liquid; also rainy.
+
+**Example:** Wet clothes; a wet day.
+
+**RRGM bridge:** Wet names water clinging.
+
+**Invariant MI [INV]:** Moistened with liquid.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Wetting and surface tension.
+
+**Count condition:** A state of being moist.
+
+**Specific transfer boundary:** "Wet behind the ears" means inexperienced.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0022 | widely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Over a wide area or range; also by many people; also to a large degree.
+
+**Example:** Widely known.
+
+**RRGM bridge:** Widely marks spread.
+
+**Invariant MI [INV]:** Broadly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A broad spread.
+
+**Specific transfer boundary:** Widely believed is not widely true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0023 | worldwide
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Extending or reaching throughout the world.
+
+**Example:** Worldwide shipping.
+
+**RRGM bridge:** Worldwide names global reach.
+
+**Invariant MI [INV]:** Global.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Global markets.
+
+**Count condition:** Across the world.
+
+**Specific transfer boundary:** "Worldwide" often means available in some countries.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

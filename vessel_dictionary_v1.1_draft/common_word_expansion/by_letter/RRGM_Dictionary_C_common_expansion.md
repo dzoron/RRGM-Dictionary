@@ -2282,3 +2282,431 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0078 | combat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fighting, especially between armed forces; as a verb, to take action against something.
+
+**Example:** Soldiers in combat; to combat disease.
+
+**RRGM bridge:** Combat is fighting, or action taken against a problem.
+
+**Invariant MI [INV]:** Armed fighting, or to oppose.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Rules of war govern combat.
+
+**Count condition:** Fighting, or efforts against something.
+
+**Specific transfer boundary:** Calling an effort "combat" frames those on the other side as enemies.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0079 | constitution
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The basic principles and laws of a nation or organisation; also a person's physical or mental health.
+
+**Example:** The constitution protects free speech; a strong constitution.
+
+**RRGM bridge:** A constitution is what a body is made of: its founding rules, or a person's health.
+
+**Invariant MI [INV]:** A foundational legal framework, or bodily makeup.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] Constitutions define powers and rights, and are interpreted and amended over time.
+- [BIO] Physical constitution.
+
+**Count condition:** A founding framework, or physical makeup.
+
+**Specific transfer boundary:** Written rights are only as strong as the courts and people who uphold them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0080 | consumer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who buys goods or services for personal use.
+
+**Example:** Consumer rights.
+
+**RRGM bridge:** A consumer is the end of the supply chain, the one who uses up.
+
+**Invariant MI [INV]:** A purchaser and user of goods or services.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Consumer demand and protection.
+- [BIO] In ecology, a consumer eats other organisms.
+
+**Count condition:** A buyer for personal use, or an organism that eats others.
+
+**Specific transfer boundary:** Treating people only as consumers leaves out their roles as workers and citizens.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0081 | creation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of bringing something into existence; also the thing created; in religion, the universe as made by God.
+
+**Example:** The creation of a new park; a creation story.
+
+**RRGM bridge:** Creation names making, the thing made, and stories of the first making.
+
+**Invariant MI [INV]:** The making of something new, or what was made.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Creation myths across cultures. Faith claims are held in their own domain.
+- [REL] The maker of a creation has responsibilities toward it.
+
+**Count condition:** An act of making, or its result.
+
+**Specific transfer boundary:** Being made by someone does not make the made thing the maker's property in every sense.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0082 | crown
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A circular ornament worn on the head by a monarch; also the power of a monarchy; also the top of something.
+
+**Example:** The queen's crown; the crown of the hill.
+
+**RRGM bridge:** A crown marks the top: of a ruler, a hill, a tooth.
+
+**Invariant MI [INV]:** A royal headdress, royal authority, or the top part.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "The Crown" as the state in monarchies.
+
+**Count condition:** A royal symbol, sovereign power, or a top.
+
+**Specific transfer boundary:** The symbol of authority is not the authority's justification.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0083 | circle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A round shape where every point is the same distance from the centre; also a group of people with shared interests; as a verb, to move around.
+
+**Example:** Draw a circle; her circle of friends.
+
+**RRGM bridge:** A circle closes on itself; a social circle draws a boundary.
+
+**Invariant MI [INV]:** A round closed figure, or a group.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Geometry: radius, circumference, π.
+- [REL] Inner circles include some and exclude others.
+
+**Count condition:** The shape, a group, or circling motion.
+
+**Specific transfer boundary:** Circular reasoning comes back to its starting assumption without support.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0084 | concert
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A musical performance given in public; "in concert" means together.
+
+**Example:** A rock concert; they acted in concert.
+
+**RRGM bridge:** A concert gathers players and listeners into one event.
+
+**Invariant MI [INV]:** A musical performance, or agreement in action.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared music events.
+
+**Count condition:** A performance, or joint action.
+
+**Specific transfer boundary:** Acting "in concert" can be cooperation or collusion.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0085 | crash
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A violent collision; also a sudden loud noise; also a sudden fall in value; also (of a computer) a failure.
+
+**Example:** A car crash; the market crash; the app crashed.
+
+**RRGM bridge:** A crash is a sudden collapse: of vehicles, markets or programs.
+
+**Invariant MI [INV]:** A collision, a collapse, or a failure.
+
+**Active domains:** [PHY], [ECO], [DIG]
+
+**Domain entries:**
+
+- [PHY] Collision and impact.
+- [ECO] Market crashes.
+- [DIG] Software crashes.
+
+**Count condition:** A collision, a sudden drop, or a system failure.
+
+**Specific transfer boundary:** A crash is the visible moment; its causes usually built up before.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0086 | cable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thick rope of wire or fibre; also an insulated wire for electricity or data; also cable television.
+
+**Example:** An HDMI cable; undersea cables.
+
+**RRGM bridge:** A cable carries strength or signal along its length.
+
+**Invariant MI [INV]:** A strong rope, or a conductor, or a TV service.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Fibre-optic cables carry most internet traffic.
+
+**Count condition:** A rope, a wire, or the service.
+
+**Specific transfer boundary:** The internet's "cloud" runs on physical cables under the sea.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0087 | championship
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A contest for the position of champion; also the title itself; also strong support for a cause.
+
+**Example:** The world championship.
+
+**RRGM bridge:** A championship is the contest that names a champion.
+
+**Invariant MI [INV]:** A title contest, or advocacy.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sport titles.
+
+**Count condition:** A competition, a title, or advocacy.
+
+**Specific transfer boundary:** Titles can be decided by narrow margins.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0088 | client
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or organisation using the services of a professional or company; also a computer or program that requests services from a server.
+
+**Example:** A lawyer's client; an email client.
+
+**RRGM bridge:** A client is the one a service is for.
+
+**Invariant MI [INV]:** A recipient of services, or a requesting program.
+
+**Active domains:** [REL], [DIG]
+
+**Domain entries:**
+
+- [REL] Duties owed to clients.
+- [DIG] Client-server architecture.
+
+**Count condition:** A service user, or a requesting system.
+
+**Specific transfer boundary:** The client's interest and the provider's can diverge.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0089 | constant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Happening all the time; also unchanging; as a noun, a value that does not change.
+
+**Example:** Constant noise; the speed of light is a constant.
+
+**RRGM bridge:** Constant names what does not vary.
+
+**Invariant MI [INV]:** Continuous, or invariant.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] Physical constants.
+- [FOR] Constants in equations.
+
+**Count condition:** Something unchanging or continuous.
+
+**Specific transfer boundary:** Some "constants" turn out to vary under other conditions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0090 | cake
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sweet baked food made from flour, eggs and sugar.
+
+**Example:** Birthday cake.
+
+**RRGM bridge:** Cake is celebration baked.
+
+**Invariant MI [INV]:** A sweet baked dessert.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Cakes mark occasions.
+
+**Count condition:** The baked food.
+
+**Specific transfer boundary:** "Have your cake and eat it" means wanting two incompatible things.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0091 | closely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** With little space between; also carefully; also in a way that is very similar.
+
+**Example:** Watch closely; closely related.
+
+**RRGM bridge:** Closely marks nearness, of distance, attention or likeness.
+
+**Invariant MI [INV]:** Near, carefully, or similarly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner adverb.
+
+**Count condition:** Near distance, close attention, or resemblance.
+
+**Specific transfer boundary:** Closely related is not identical.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0092 | constantly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** All the time; repeatedly.
+
+**Example:** The phone rang constantly.
+
+**RRGM bridge:** Constantly marks unbroken recurrence.
+
+**Invariant MI [INV]:** Continuously or very often.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Frequency adverb.
+
+**Count condition:** Continuous or frequent recurrence.
+
+**Specific transfer boundary:** "Constantly" is often exaggeration.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

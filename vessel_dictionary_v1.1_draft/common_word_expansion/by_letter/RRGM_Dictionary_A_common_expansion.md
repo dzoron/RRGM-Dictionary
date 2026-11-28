@@ -696,3 +696,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0025 | anybody
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Any person.
+
+**Example:** Is anybody there?
+
+**RRGM bridge:** Anybody opens a question or rule to every person.
+
+**Invariant MI [INV]:** Any person whatever.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Indefinite pronoun.
+
+**Count condition:** Any person within scope.
+
+**Specific transfer boundary:** "Anybody could have done it" spreads responsibility until it lands on no one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0026 | asset
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A useful or valuable thing or person; also property owned that has value.
+
+**Example:** She's an asset to the team; company assets.
+
+**RRGM bridge:** An asset is something held that adds value.
+
+**Invariant MI [INV]:** A valued resource or property.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Assets and liabilities on a balance sheet.
+- [REL] Calling people "assets" treats them as resources.
+
+**Count condition:** A valuable item, property, or person.
+
+**Specific transfer boundary:** Describing people as assets is a framing; people are not property.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0027 | advertising
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The activity of producing and presenting messages to promote products, services or ideas.
+
+**Example:** Advertising on billboards.
+
+**RRGM bridge:** Advertising buys attention to shape wants.
+
+**Invariant MI [INV]:** Paid promotion.
+
+**Active domains:** [ECO], [COG]
+
+**Domain entries:**
+
+- [ECO] The advertising industry funds much media.
+- [COG] Persuasion through framing and repetition.
+
+**Count condition:** Promotional communication.
+
+**Specific transfer boundary:** An ad's claims are made by the seller; free media is often paid for by attention.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0028 | anniversary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The date on which an event took place in a previous year.
+
+**Example:** Their wedding anniversary.
+
+**RRGM bridge:** An anniversary marks a return of the date.
+
+**Invariant MI [INV]:** The yearly recurrence of a date.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Marking shared history.
+
+**Count condition:** A date recurring yearly.
+
+**Specific transfer boundary:** Some anniversaries are hard to mark; not all are celebrations.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0029 | attractive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Pleasing to look at; also appealing.
+
+**Example:** An attractive offer.
+
+**RRGM bridge:** Attractive names a pull toward something.
+
+**Invariant MI [INV]:** Appealing.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Beauty standards vary and shift.
+
+**Count condition:** Something appealing.
+
+**Specific transfer boundary:** Attractive offers need checking; appeal is not value.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

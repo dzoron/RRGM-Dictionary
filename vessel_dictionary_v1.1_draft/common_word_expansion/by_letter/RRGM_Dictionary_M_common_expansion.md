@@ -1190,3 +1190,145 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0040 | mess
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A dirty or untidy state; also a confused or difficult situation; also a place where soldiers eat.
+
+**Example:** The kitchen is a mess; the officers' mess.
+
+**RRGM bridge:** A mess is order broken down.
+
+**Invariant MI [INV]:** Disorder, or a military dining room.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Messing with" someone means interfering or bothering them.
+
+**Count condition:** Untidiness, confusion, or a dining hall.
+
+**Specific transfer boundary:** A mess can be cleared; calling a person a mess judges them, not the situation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0041 | manufacture
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make goods on a large scale using machinery; also to invent something false.
+
+**Example:** They manufacture cars; to manufacture an excuse.
+
+**RRGM bridge:** To manufacture is to produce in quantity, or to fabricate.
+
+**Invariant MI [INV]:** To produce goods, or to concoct.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Manufacturing industry.
+- [REL] "Manufacturing consent": shaping public opinion.
+
+**Count condition:** Industrial production, or invention of something false.
+
+**Specific transfer boundary:** Manufactured outrage or evidence is made, not found.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0042 | maintenance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The process of keeping something in good condition; also financial support paid to a former partner.
+
+**Example:** Car maintenance.
+
+**RRGM bridge:** Maintenance is the work that keeps things working.
+
+**Invariant MI [INV]:** Upkeep, or financial support.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Deferred maintenance costs more later.
+
+**Count condition:** Upkeep, or support payments.
+
+**Specific transfer boundary:** Maintenance work is often invisible until it stops.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0043 | manner
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The way something is done; also a person's outward bearing; (plural) polite social behaviour.
+
+**Example:** In a calm manner; good manners.
+
+**RRGM bridge:** Manner is how something is done, and how a person carries themselves.
+
+**Invariant MI [INV]:** A way of doing, or bearing, or politeness.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Manners vary across cultures.
+
+**Count condition:** A way, a bearing, or etiquette.
+
+**Specific transfer boundary:** Good manners are not good character, and different manners are not bad ones.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0044 | mate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A friend (British, Australian); also a partner of an animal; also an assistant; in chess, checkmate.
+
+**Example:** He's my mate; the bird's mate.
+
+**RRGM bridge:** A mate is a partner: in friendship, in breeding, in work.
+
+**Invariant MI [INV]:** A companion or partner.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Mating in animals.
+- [REL] Friendship.
+
+**Count condition:** A friend, a breeding partner, or an assistant.
+
+**Specific transfer boundary:** Usage differs widely by region.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -2025,3 +2025,344 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0068 | permanent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Lasting or intended to last for a long time or forever.
+
+**Example:** A permanent job.
+
+**RRGM bridge:** Permanent marks what is meant to stay.
+
+**Invariant MI [INV]:** Lasting indefinitely.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Permanent contracts and residency carry security.
+
+**Count condition:** A lasting state.
+
+**Specific transfer boundary:** Few things are truly permanent; "permanent" usually means "until changed".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0069 | personally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In person; also from one's own point of view; also as an attack on oneself.
+
+**Example:** Personally, I prefer tea; don't take it personally.
+
+**RRGM bridge:** Personally marks something as one's own view or one's own concern.
+
+**Invariant MI [INV]:** In person, or in one's own view.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Taking criticism personally treats a point about work as a point about the self.
+
+**Count condition:** One's own view, presence, or self.
+
+**Specific transfer boundary:** "Don't take it personally" is fair only when the criticism really isn't about the person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0070 | pleasure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A feeling of happy satisfaction and enjoyment; also something that gives it.
+
+**Example:** It's a pleasure to meet you.
+
+**RRGM bridge:** Pleasure is the felt good of something welcome.
+
+**Invariant MI [INV]:** Enjoyment, or a source of it.
+
+**Active domains:** [AFF], [BIO]
+
+**Domain entries:**
+
+- [AFF] Enjoyment. Parity line: whether a given system feels pleasure is [UNK] under the Symmetry Rule. Provisional domain.
+- [BIO] Reward systems in the brain.
+
+**Count condition:** A state of enjoyment, or its source.
+
+**Specific transfer boundary:** Pleasure and good are not the same; some pleasures harm.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0071 | prefer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To like one thing or person better than another.
+
+**Example:** I prefer the window seat.
+
+**RRGM bridge:** To prefer is to rank options by liking.
+
+**Invariant MI [INV]:** To favour one option over another.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Preferences can be stable or shaped by framing.
+
+**Count condition:** A choice between options by liking.
+
+**Specific transfer boundary:** Stated preferences and revealed ones (what people actually choose) can differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0072 | personnel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The people employed in an organisation.
+
+**Example:** Military personnel.
+
+**RRGM bridge:** Personnel is the people a structure runs on.
+
+**Invariant MI [INV]:** Staff.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Human resources.
+
+**Count condition:** Employees collectively.
+
+**Specific transfer boundary:** Counting personnel is not counting their workload.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0073 | pregnant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having a baby developing in the womb; also full of meaning ("a pregnant pause").
+
+**Example:** She's six months pregnant.
+
+**RRGM bridge:** Pregnant names a life carried, and a moment full of the unsaid.
+
+**Invariant MI [INV]:** Carrying developing offspring, or full of significance.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Gestation.
+- [REL] Pregnancy rights at work.
+
+**Count condition:** Gestation, or charged meaning.
+
+**Specific transfer boundary:** A pregnancy is the pregnant person's own news to share.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0074 | premier
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** First in importance; as a noun, a prime minister or the head of a provincial government.
+
+**Example:** The premier of Ontario; a premier league.
+
+**RRGM bridge:** Premier marks first place in rank.
+
+**Invariant MI [INV]:** Foremost, or a head of government.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Canadian provincial premiers.
+
+**Count condition:** First rank, or a head of government.
+
+**Specific transfer boundary:** "Premier" as branding claims rank it may not hold.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0075 | promote
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To support or encourage; also to advertise; also to raise someone to a higher rank.
+
+**Example:** She was promoted to manager; promote healthy eating.
+
+**RRGM bridge:** To promote is to move something forward.
+
+**Invariant MI [INV]:** To advance, publicise, or raise in rank.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Marketing and promotion.
+
+**Count condition:** Advancement, advertising, or support.
+
+**Specific transfer boundary:** Promotion of a product is not evidence for it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0076 | panel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A flat piece forming part of a surface; also a group of people brought together to discuss or judge; also a board of controls.
+
+**Example:** Solar panels; a panel of experts.
+
+**RRGM bridge:** A panel is a section of surface, or a set of people on show.
+
+**Invariant MI [INV]:** A flat section, or a group of advisors or judges.
+
+**Active domains:** [REL], [PHY]
+
+**Domain entries:**
+
+- [REL] Who sits on a panel shapes its conclusions.
+- [PHY] Solar panels convert light.
+
+**Count condition:** A flat piece, a group, or a control board.
+
+**Specific transfer boundary:** A panel's verdict reflects its members; check who was chosen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0077 | personality
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The combination of qualities that form a person's character; also a famous person.
+
+**Example:** A warm personality; a TV personality.
+
+**RRGM bridge:** Personality names a person's characteristic patterns.
+
+**Invariant MI [INV]:** Characteristic patterns of thought, feeling and behaviour.
+
+**Active domains:** [COG], [REL]
+
+**Domain entries:**
+
+- [COG] Personality theories and tests, some more reliable than others.
+- [REL] Celebrity.
+
+**Count condition:** A person's distinctive character, or a celebrity.
+
+**Specific transfer boundary:** Personality labels describe tendencies, not destiny; many popular tests have weak evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0078 | politician
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who is professionally involved in politics, especially as an elected official.
+
+**Example:** Local politicians.
+
+**RRGM bridge:** A politician seeks and holds public office.
+
+**Invariant MI [INV]:** One active in politics, especially in office.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Representatives accountable to voters.
+
+**Count condition:** A person in political life.
+
+**Specific transfer boundary:** Distrust of politicians in general can excuse not checking a particular one's record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0079 | print
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To produce text or images on paper by machine; also to write in separate letters; as a noun, printed text or a mark left by pressure.
+
+**Example:** Print the document; the fine print; footprints.
+
+**RRGM bridge:** To print is to fix a pattern on a surface.
+
+**Invariant MI [INV]:** To reproduce on a surface, or the result.
+
+**Active domains:** [DIG], [LIN]
+
+**Domain entries:**
+
+- [DIG] Printing from computers.
+- [LIN] "The fine print": terms in small type.
+
+**Count condition:** Reproduction on a surface, or a mark.
+
+**Specific transfer boundary:** The fine print often holds what matters most.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

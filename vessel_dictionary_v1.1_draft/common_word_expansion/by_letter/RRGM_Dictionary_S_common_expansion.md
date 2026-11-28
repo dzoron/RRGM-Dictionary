@@ -3803,3 +3803,199 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0133 | scheme
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A systematic plan or arrangement; also a secret or dishonest plan.
+
+**Example:** A pension scheme; a scheme to cheat investors.
+
+**RRGM bridge:** A scheme is a planned arrangement, honest or not.
+
+**Invariant MI [INV]:** An organised plan, or a plot.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Schemes in finance, from pensions to fraud.
+
+**Count condition:** A plan, or a deceitful plot.
+
+**Specific transfer boundary:** In British English "scheme" is often neutral; in American English it often implies dishonesty.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0134 | severe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very great or intense; also strict or harsh; also plain in style.
+
+**Example:** Severe weather; a severe punishment.
+
+**RRGM bridge:** Severe names high intensity or harshness.
+
+**Invariant MI [INV]:** Intense, harsh, or austere.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Severity of illness.
+
+**Count condition:** A high degree of intensity or harshness.
+
+**Specific transfer boundary:** A severe penalty should match the act and the actor's means.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0135 | suppose
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To think something is probably true; also to assume for argument; "be supposed to" means be expected to.
+
+**Example:** I suppose you're right; suppose it rains.
+
+**RRGM bridge:** To suppose is to hold something as likely, or for the sake of argument.
+
+**Invariant MI [INV]:** To assume or presume.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Supposition in reasoning: "suppose X; then Y".
+
+**Count condition:** An assumption or a likely belief.
+
+**Specific transfer boundary:** A supposition is not a finding.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0136 | somewhat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To a moderate extent; rather.
+
+**Example:** Somewhat tired.
+
+**RRGM bridge:** Somewhat marks a mild degree.
+
+**Invariant MI [INV]:** To some degree.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Hedge.
+
+**Count condition:** A moderate degree.
+
+**Specific transfer boundary:** Somewhat is vague; give a measure if it matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0137 | surely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Certainly; also used to show surprise or ask for agreement.
+
+**Example:** Surely you know her?
+
+**RRGM bridge:** Surely presses for agreement.
+
+**Invariant MI [INV]:** Certainly, or with expectation of agreement.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Can assert or appeal.
+
+**Count condition:** An assertion or appeal to agreement.
+
+**Specific transfer boundary:** "Surely" often marks the spot where an argument is missing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0138 | sight
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The ability to see; also a thing seen; also a notable place; also a device for aiming.
+
+**Example:** Lose your sight; a beautiful sight.
+
+**RRGM bridge:** Sight is seeing, and what is seen.
+
+**Invariant MI [INV]:** Vision, a view, or an aiming device.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Vision.
+
+**Count condition:** The faculty, a spectacle, or an aim device.
+
+**Specific transfer boundary:** Out of sight is not out of existence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0139 | significantly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a sufficiently great or important way; also in a statistically significant way.
+
+**Example:** Prices rose significantly.
+
+**RRGM bridge:** Significantly marks a change that matters, or that passed a statistical test.
+
+**Invariant MI [INV]:** To an important degree, or with statistical significance.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Statistically significant is not necessarily large.
+
+**Count condition:** A notable degree.
+
+**Specific transfer boundary:** Ask which sense: important, or statistically detectable.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1,0 +1,22 @@
+@ C2-I-0022 | importance
+cm: The state of being significant or valuable.
+ex: The importance of sleep.
+br: Importance is how much something weighs in a decision.
+inv: Significance.
+[FOR] Importance relative to a goal.
+cc: The weight of something.
+tb: Important to whom, and for what?
+st: [DEF]
+k: discovery
+
+@ C2-I-0023 | incident
+cm: An event or occurrence, especially an unpleasant or unusual one.
+ex: A security incident.
+br: An incident is a bounded event worth recording.
+inv: A distinct occurrence.
+[DIG] Incident reports in systems.
+[REL] Calling something "an incident" can shrink it.
+cc: A specific event.
+tb: "An isolated incident" is a claim; check whether it's part of a pattern.
+st: [DEF]
+k: discovery

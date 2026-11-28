@@ -1130,3 +1130,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0040 | frequently
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Often.
+
+**Example:** She frequently travels for work.
+
+**RRGM bridge:** Frequently marks high recurrence.
+
+**Invariant MI [INV]:** Often.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Frequency adverb.
+
+**Count condition:** A recurring event.
+
+**Specific transfer boundary:** "Frequently" without numbers is hard to check.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0041 | factory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building where goods are made, usually with machines.
+
+**Example:** A car factory.
+
+**RRGM bridge:** A factory gathers machines and workers to make goods at scale.
+
+**Invariant MI [INV]:** A manufacturing plant.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Industrial production and labour conditions.
+
+**Count condition:** A manufacturing facility.
+
+**Specific transfer boundary:** "Factory settings" restore a device's original state, erasing what was added.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

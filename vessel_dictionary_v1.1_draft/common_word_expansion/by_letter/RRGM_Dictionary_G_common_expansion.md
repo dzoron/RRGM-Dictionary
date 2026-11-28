@@ -293,3 +293,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0011 | golf
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A game in which players hit a small ball into a series of holes with clubs, using as few strokes as possible.
+
+**Example:** He plays golf on weekends.
+
+**RRGM bridge:** Golf is a game of fewest strokes over a course.
+
+**Invariant MI [INV]:** The club-and-ball game.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Golf as business networking.
+
+**Count condition:** The game.
+
+**Specific transfer boundary:** Lowest score wins in golf; the measure points the other way from most games.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

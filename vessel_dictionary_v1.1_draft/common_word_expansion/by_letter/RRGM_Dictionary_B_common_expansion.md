@@ -756,3 +756,115 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0025 | basketball
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A team game in which players score by throwing a ball through a high hoop.
+
+**Example:** They play basketball after school.
+
+**RRGM bridge:** Basketball is a game of passing and shooting at a raised hoop.
+
+**Invariant MI [INV]:** The ball game, or its ball.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] A widely played sport.
+
+**Count condition:** The game or ball.
+
+**Specific transfer boundary:** Height helps in basketball; it does not decide everything.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0026 | brilliant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very bright or shining; also exceptionally clever; also (British) very good.
+
+**Example:** A brilliant light; a brilliant idea.
+
+**RRGM bridge:** Brilliant names strong light, and minds likened to it.
+
+**Invariant MI [INV]:** Intensely bright, or outstandingly able.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Intelligence or insight.
+
+**Count condition:** Bright light, cleverness, or excellence.
+
+**Specific transfer boundary:** A brilliant person can still be wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0027 | baseball
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A ball game played by two teams of nine, who hit a ball with a bat and run around four bases.
+
+**Example:** A baseball game.
+
+**RRGM bridge:** Baseball is a game of pitching, hitting and running bases.
+
+**Invariant MI [INV]:** The bat-and-ball game, or its ball.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Heavily analysed with statistics ("sabermetrics").
+
+**Count condition:** The game or ball.
+
+**Specific transfer boundary:** Its statistics show how measures change what teams value.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0028 | bike
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A bicycle or motorcycle.
+
+**Example:** She rides her bike to work.
+
+**RRGM bridge:** A bike turns leg power into travel.
+
+**Invariant MI [INV]:** A bicycle or motorbike.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Balance and gearing.
+
+**Count condition:** A two-wheeled vehicle.
+
+**Specific transfer boundary:** Bike lanes shape who feels safe riding.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

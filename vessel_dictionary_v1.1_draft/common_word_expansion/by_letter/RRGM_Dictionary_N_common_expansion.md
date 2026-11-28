@@ -237,3 +237,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0009 | navy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The part of a country's armed forces that fights at sea; also a dark blue colour.
+
+**Example:** She joined the navy; a navy jacket.
+
+**RRGM bridge:** A navy carries a state's force at sea.
+
+**Invariant MI [INV]:** Naval armed forces, or dark blue.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Naval power and sea lanes.
+
+**Count condition:** Sea forces or the colour.
+
+**Specific transfer boundary:** Naval strength projects power far from home; who it protects is a political question.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0010 | normally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In the usual way; usually.
+
+**Example:** Normally I walk to work.
+
+**RRGM bridge:** Normally marks the usual case.
+
+**Invariant MI [INV]:** Under usual conditions.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] The normal case is a baseline, not a rule.
+
+**Count condition:** A usual pattern.
+
+**Specific transfer boundary:** "Normal" describes what is common, not what is right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0011 | nearby
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Close by; not far away.
+
+**Example:** A nearby café.
+
+**RRGM bridge:** Nearby marks short distance.
+
+**Invariant MI [INV]:** Close in location.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Adverb and adjective.
+
+**Count condition:** A place at short distance.
+
+**Specific transfer boundary:** Near is relative to how one travels.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -834,3 +834,174 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0030 | employment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of having paid work; also the use of something.
+
+**Example:** Full employment.
+
+**RRGM bridge:** Employment is being engaged in paid work.
+
+**Invariant MI [INV]:** Paid work, or use.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Employment rates and conditions.
+
+**Count condition:** Having a job, or a use.
+
+**Specific transfer boundary:** Employment figures count jobs, not whether they pay enough to live on.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0031 | exclusive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Restricted to a particular person or group; also excluding others; also high-class; also not shared.
+
+**Example:** An exclusive club; an exclusive interview.
+
+**RRGM bridge:** Exclusive marks a boundary that keeps others out.
+
+**Invariant MI [INV]:** Limited to some, or shutting others out.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Exclusivity creates belonging for some and exclusion for others.
+- [FOR] Mutually exclusive: both cannot be true.
+
+**Count condition:** A restricted access, or incompatibility.
+
+**Specific transfer boundary:** Options presented as mutually exclusive often aren't.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0032 | excuse
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A reason given to explain a fault; as a verb, to forgive, or to release from a duty.
+
+**Example:** No excuses; excuse me.
+
+**RRGM bridge:** An excuse offers a reason so blame can be lifted.
+
+**Invariant MI [INV]:** A justification, or to pardon or release.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Explaining is not excusing.
+
+**Count condition:** A reason offered, or a pardon.
+
+**Specific transfer boundary:** A reason that explains an act does not by itself excuse it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0033 | expert
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person with great knowledge or skill in a particular area.
+
+**Example:** A tax expert.
+
+**RRGM bridge:** An expert holds tested knowledge in a field.
+
+**Invariant MI [INV]:** One with specialised knowledge or skill.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Trust in experts and its limits.
+- [FOR] Expertise in one field does not transfer to another.
+
+**Count condition:** A specialist.
+
+**Specific transfer boundary:** An expert speaking outside their field speaks as anyone does.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0034 | electronic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to or using devices that control electric current, such as computers; also carried out by computer.
+
+**Example:** Electronic devices; electronic payments.
+
+**RRGM bridge:** Electronic names systems that work by controlling electrons.
+
+**Invariant MI [INV]:** Of or using electronics.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Semiconductors and circuits.
+- [DIG] Electronic records and payments.
+
+**Count condition:** Something using electronics.
+
+**Specific transfer boundary:** Electronic records can be copied, altered or lost without trace.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0035 | exciting
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing great enthusiasm and eagerness.
+
+**Example:** An exciting game.
+
+**RRGM bridge:** Exciting raises anticipation.
+
+**Invariant MI [INV]:** Arousing eagerness.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Anticipatory arousal. Provisional domain.
+
+**Count condition:** Something that excites.
+
+**Specific transfer boundary:** Exciting is not important; novelty draws attention either way.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -695,3 +695,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0025 | hopefully
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** It is hoped that; also in a hopeful way.
+
+**Example:** Hopefully it won't rain.
+
+**RRGM bridge:** Hopefully marks a wish about the outcome.
+
+**Invariant MI [INV]:** With hope, or it is to be hoped.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Sentence adverb, once criticised, now standard.
+
+**Count condition:** A wished-for outcome.
+
+**Specific transfer boundary:** Hoping is not planning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0026 | heavily
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To a great degree; also with great weight or force.
+
+**Example:** It rained heavily; heavily armed.
+
+**RRGM bridge:** Heavily marks weight or intensity.
+
+**Invariant MI [INV]:** To a great degree, or weightily.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A high degree or weight.
+
+**Specific transfer boundary:** "Heavily criticised" by whom?
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

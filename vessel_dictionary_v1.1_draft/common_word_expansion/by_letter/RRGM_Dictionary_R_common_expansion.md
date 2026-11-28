@@ -945,3 +945,176 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0034 | representative
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person chosen to act or speak for others; as an adjective, typical of a group.
+
+**Example:** Union representatives; a representative sample.
+
+**RRGM bridge:** A representative stands for others, or is a fair sample of them.
+
+**Invariant MI [INV]:** One who acts for others, or typical of a whole.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Elected representatives.
+- [FOR] A representative sample mirrors its population.
+
+**Count condition:** An agent for a group, or a typical example.
+
+**Specific transfer boundary:** A sample is representative only if it was drawn fairly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0035 | revolution
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A forcible overthrow of a government by its people; also a great change; also one complete turn.
+
+**Example:** The French Revolution; a technological revolution.
+
+**RRGM bridge:** A revolution turns things over, in politics or in a wheel.
+
+**Invariant MI [INV]:** An overthrow, a radical change, or a rotation.
+
+**Active domains:** [REL], [PHY], [FOR]
+
+**Domain entries:**
+
+- [REL] Revolutions change who holds power; new rulers can keep the old rule.
+- [PHY] One rotation.
+- [FOR] Scientific revolutions (Kuhn).
+
+**Count condition:** An overthrow, a transformation, or a turn.
+
+**Specific transfer boundary:** A claimed revolution should solve the old problems and keep what was right before.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0036 | relief
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A feeling of reassurance after anxiety or pain ends; also help given to people in need; also a raised design on a surface.
+
+**Example:** What a relief; disaster relief.
+
+**RRGM bridge:** Relief is a load lifted, or help that lifts it.
+
+**Invariant MI [INV]:** Easing of distress, aid, or raised relief.
+
+**Active domains:** [AFF], [ECO]
+
+**Domain entries:**
+
+- [AFF] Release after strain. Provisional domain.
+- [ECO] Humanitarian and tax relief.
+
+**Count condition:** Easing, aid, or a raised design.
+
+**Specific transfer boundary:** Relief that the danger has passed is not proof it won't return.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0037 | retail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The sale of goods to the public in small quantities for use, rather than for resale.
+
+**Example:** Retail prices.
+
+**RRGM bridge:** Retail is selling to the end user.
+
+**Invariant MI [INV]:** Sale to consumers.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Shops and online retail.
+
+**Count condition:** Consumer sales.
+
+**Specific transfer boundary:** Retail price includes margins along the chain.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0038 | rice
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A cereal grass grown in wet fields; also its grain, a staple food for much of the world.
+
+**Example:** A bowl of rice.
+
+**RRGM bridge:** Rice feeds more people than any other grain.
+
+**Invariant MI [INV]:** Oryza sativa, or its grain.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Paddy cultivation.
+- [ECO] A staple commodity.
+
+**Count condition:** The plant or its grain.
+
+**Specific transfer boundary:** Rice varieties differ widely in taste and growing needs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0039 | roof
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The structure forming the top covering of a building or vehicle.
+
+**Example:** The roof leaks.
+
+**RRGM bridge:** A roof keeps weather out from above.
+
+**Invariant MI [INV]:** The top covering of a structure.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "A roof over your head": basic shelter.
+
+**Count condition:** An overhead covering.
+
+**Specific transfer boundary:** "Through the roof" means very high.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1289,3 +1289,173 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0046 | tank
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large container for liquid or gas; also a heavy armoured military vehicle.
+
+**Example:** A fuel tank; tanks rolled into the city.
+
+**RRGM bridge:** A tank holds, or an armoured vehicle advances.
+
+**Invariant MI [INV]:** A storage container, or an armoured fighting vehicle.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Containers under pressure.
+
+**Count condition:** A container or an armoured vehicle.
+
+**Specific transfer boundary:** "Tanked" informally means failed badly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0047 | tend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To be likely to behave in a particular way; also to look after.
+
+**Example:** Prices tend to rise; she tends the garden.
+
+**RRGM bridge:** To tend is to lean toward, or to care for.
+
+**Invariant MI [INV]:** To incline, or to look after.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] A tendency is a pattern, not a rule.
+- [REL] Tending as care work.
+
+**Count condition:** An inclination, or an act of care.
+
+**Specific transfer boundary:** "Tend to" describes many cases, not each one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0048 | tight
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fixed or fastened firmly; also close-fitting; also strict; also with little money or time to spare.
+
+**Example:** A tight knot; a tight budget; a tight schedule.
+
+**RRGM bridge:** Tight names little slack.
+
+**Invariant MI [INV]:** Firmly held, close-fitting, or with little margin.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Tight budgets and labour markets.
+
+**Count condition:** Firmness, closeness, or scarcity of margin.
+
+**Specific transfer boundary:** A tight schedule leaves no room for the unexpected.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0049 | transportation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The movement of people or goods from place to place; also the means of doing so.
+
+**Example:** Public transportation.
+
+**RRGM bridge:** Transportation moves people and goods between places.
+
+**Invariant MI [INV]:** Conveyance, or its systems.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Transport infrastructure.
+- [REL] Access to transport shapes access to work and services.
+
+**Count condition:** Moving people or goods, or the means.
+
+**Specific transfer boundary:** Those without transport are cut off from what transport reaches.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0050 | tournament
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A series of contests between competitors, leading to an overall winner.
+
+**Example:** A tennis tournament.
+
+**RRGM bridge:** A tournament ranks many through repeated contests.
+
+**Invariant MI [INV]:** A competition series.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Sport and games.
+
+**Count condition:** A multi-round competition.
+
+**Specific transfer boundary:** Knockout formats reward the day, not consistency.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0051 | turkey
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large bird native to North America, kept for its meat; informally, a failure.
+
+**Example:** Roast turkey; the film was a turkey.
+
+**RRGM bridge:** The turkey is a bird of celebration meals.
+
+**Invariant MI [INV]:** The bird or its meat, or (informally) a flop.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Meleagris gallopavo.
+
+**Count condition:** The bird, its meat, or a failure.
+
+**Specific transfer boundary:** The country Turkey (Türkiye) is a proper noun, unrelated to the bird's use here.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

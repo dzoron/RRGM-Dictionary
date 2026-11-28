@@ -150,3 +150,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0006 | ultimately
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In the end; finally; also at the most basic level.
+
+**Example:** Ultimately, it's your decision.
+
+**RRGM bridge:** Ultimately points to the final or deepest point.
+
+**Invariant MI [INV]:** In the end, or fundamentally.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Stance adverb.
+
+**Count condition:** A final outcome or basic level.
+
+**Specific transfer boundary:** "Ultimately" can skip the steps that lead there.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0007 | unlike
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Different from; also not typical of.
+
+**Example:** Unlike her brother, she loves maths.
+
+**RRGM bridge:** Unlike marks contrast.
+
+**Invariant MI [INV]:** Different from.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Contrast on a stated dimension.
+
+**Count condition:** A contrast between two.
+
+**Specific transfer boundary:** Name the dimension on which they are unlike.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

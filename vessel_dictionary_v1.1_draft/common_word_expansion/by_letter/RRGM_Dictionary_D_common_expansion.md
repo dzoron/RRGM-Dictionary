@@ -781,3 +781,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0028 | depression
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A mental health condition of persistent low mood and loss of interest; also a long economic downturn; also a hollow in a surface.
+
+**Example:** She was treated for depression; the Great Depression.
+
+**RRGM bridge:** Depression names a sinking: of mood, of economy, of ground.
+
+**Invariant MI [INV]:** A mood disorder, an economic slump, or a hollow.
+
+**Active domains:** [BIO], [ECO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Clinical depression is a treatable health condition with biological and social factors.
+- [ECO] Economic depressions: deep, long downturns.
+- [AFF] Persistent low mood, distinct from ordinary sadness. Provisional domain.
+
+**Count condition:** A mood condition, an economic slump, or a hollow.
+
+**Specific transfer boundary:** Clinical depression is not weakness or a choice; help and treatment exist.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0029 | deputy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person appointed to act for another or to be second in command.
+
+**Example:** The deputy head; a sheriff's deputy.
+
+**RRGM bridge:** A deputy stands in for, and below, someone else.
+
+**Invariant MI [INV]:** A second-in-command or substitute.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Delegated authority.
+
+**Count condition:** An appointed substitute or second.
+
+**Specific transfer boundary:** A deputy's authority is delegated and limited.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0030 | dirty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Covered with dirt; also dishonest or unfair; also obscene.
+
+**Example:** Dirty hands; a dirty trick.
+
+**RRGM bridge:** Dirty names soiling, of things or of conduct.
+
+**Invariant MI [INV]:** Unclean, unfair, or obscene.
+
+**Active domains:** [PEJ]
+
+**Domain entries:**
+
+- [PEJ] "Dirty" applied to groups of people dehumanises them; the mechanism likens people to filth.
+
+**Count condition:** Uncleanliness, foul play, or obscenity.
+
+**Specific transfer boundary:** Dirty work is often necessary work done by those with least power.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0031 | democrat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A supporter of democracy; also (capitalised) a member or supporter of a political party named Democratic, especially in the US.
+
+**Example:** A committed democrat; Democrats in Congress.
+
+**RRGM bridge:** A democrat supports rule by the people; the capitalised form names a party.
+
+**Invariant MI [INV]:** A supporter of democracy, or a party member.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Party labels do not describe all members' views.
+
+**Count condition:** A democracy supporter or party member.
+
+**Specific transfer boundary:** The general sense and the party name are separate; the label is not an argument for or against anyone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0032 | dumb
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Offensive, dated) unable to speak; informally, stupid.
+
+**Example:** A dumb mistake.
+
+**RRGM bridge:** Dumb once named being unable to speak, and was turned into an insult.
+
+**Invariant MI [INV]:** Informally, foolish; originally, mute.
+
+**Active domains:** [PEJ], [LIN]
+
+**Domain entries:**
+
+- [PEJ] The insult links lack of speech to lack of intelligence; that link harmed deaf and mute people.
+- [LIN] "Mute" or "non-speaking" is preferred for the original sense.
+
+**Count condition:** Informal foolishness, or (dated) muteness.
+
+**Specific transfer boundary:** Not speaking is not lacking thought; the insult rests on that confusion.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

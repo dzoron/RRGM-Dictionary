@@ -545,3 +545,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0020 | lay
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To put down gently or carefully; also (of a bird) to produce eggs; as an adjective, not ordained or not expert.
+
+**Example:** Lay the baby down; a lay reader.
+
+**RRGM bridge:** To lay is to set down; a lay person stands outside a profession.
+
+**Invariant MI [INV]:** To place, to produce eggs, or non-professional.
+
+**Active domains:** [LIN], [REL]
+
+**Domain entries:**
+
+- [LIN] "Lay" (to put) and "lie" (to recline) are often confused.
+- [REL] Lay people versus clergy or experts.
+
+**Count condition:** An act of placing, egg-laying, or non-specialist standing.
+
+**Specific transfer boundary:** A lay view can still be right; standing is not evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0021 | latter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The second of two things mentioned; also nearer the end.
+
+**Example:** Of tea and coffee, I prefer the latter.
+
+**RRGM bridge:** Latter points to the second of two.
+
+**Invariant MI [INV]:** The second-mentioned, or later.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Paired with "former".
+
+**Count condition:** The second of two items.
+
+**Specific transfer boundary:** Use only with two items; with more, say "the last".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0022 | legislation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Laws, considered collectively; also the process of making laws.
+
+**Example:** New legislation on privacy.
+
+**RRGM bridge:** Legislation is law being written.
+
+**Invariant MI [INV]:** Enacted laws, or the making of them.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Legislatures pass legislation.
+
+**Count condition:** Laws or law-making.
+
+**Specific transfer boundary:** Passing a law is not enforcing it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

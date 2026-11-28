@@ -609,3 +609,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0022 | importance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being significant or valuable.
+
+**Example:** The importance of sleep.
+
+**RRGM bridge:** Importance is how much something weighs in a decision.
+
+**Invariant MI [INV]:** Significance.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Importance relative to a goal.
+
+**Count condition:** The weight of something.
+
+**Specific transfer boundary:** Important to whom, and for what?
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0023 | incident
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An event or occurrence, especially an unpleasant or unusual one.
+
+**Example:** A security incident.
+
+**RRGM bridge:** An incident is a bounded event worth recording.
+
+**Invariant MI [INV]:** A distinct occurrence.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Incident reports in systems.
+- [REL] Calling something "an incident" can shrink it.
+
+**Count condition:** A specific event.
+
+**Specific transfer boundary:** "An isolated incident" is a claim; check whether it's part of a pattern.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
