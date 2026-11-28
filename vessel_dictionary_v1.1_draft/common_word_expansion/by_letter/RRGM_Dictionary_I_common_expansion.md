@@ -666,3 +666,115 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0024 | introduction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The action of introducing something; also a first meeting between people; also the opening part of a book or talk.
+
+**Example:** The introduction of new rules; let me make an introduction.
+
+**RRGM bridge:** An introduction is a first bringing-in.
+
+**Invariant MI [INV]:** A presentation, a first meeting, or an opening section.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Introductions open relationships.
+
+**Count condition:** A bringing-in, a meeting, or a preface.
+
+**Specific transfer boundary:** An introduction frames what follows; frames shape reading.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0025 | improvement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of making something better, or a change that does this.
+
+**Example:** Home improvements.
+
+**RRGM bridge:** Improvement is change toward better.
+
+**Invariant MI [INV]:** A betterment.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Improvement needs a stated measure.
+
+**Count condition:** A change for the better.
+
+**Specific transfer boundary:** Better on one measure can be worse on another.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0026 | inch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A unit of length equal to one twelfth of a foot (2.54 cm); as a verb, to move slowly.
+
+**Example:** Two inches long; inch forward.
+
+**RRGM bridge:** An inch is a small step of length.
+
+**Invariant MI [INV]:** A unit of length, or slow movement.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Imperial unit.
+
+**Count condition:** The unit, or slow movement.
+
+**Specific transfer boundary:** "Give an inch and they take a mile" warns of escalation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0027 | initially
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At the beginning.
+
+**Example:** Initially, I disagreed.
+
+**RRGM bridge:** Initially marks the first stage.
+
+**Invariant MI [INV]:** At first.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Time adverb.
+
+**Count condition:** A starting stage.
+
+**Specific transfer boundary:** An initial view can change with evidence; that is not inconsistency.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

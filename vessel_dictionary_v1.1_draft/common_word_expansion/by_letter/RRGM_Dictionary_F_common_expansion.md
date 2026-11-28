@@ -1186,3 +1186,116 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0042 | fee
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A payment made for professional advice or services, or for entry or membership.
+
+**Example:** Tuition fees; a late fee.
+
+**RRGM bridge:** A fee is a set price for a service or access.
+
+**Invariant MI [INV]:** A charge for service or access.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Hidden fees raise real costs.
+
+**Count condition:** A payment for a service or right.
+
+**Specific transfer boundary:** Check total fees, not the headline price.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0043 | fantasy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Imagination, especially of things impossible or improbable; also a genre of fiction with magical elements; also a daydream.
+
+**Example:** A fantasy novel.
+
+**RRGM bridge:** Fantasy is imagination freed from what is.
+
+**Invariant MI [INV]:** Imagined content, or the genre.
+
+**Active domains:** [MYT], [COG]
+
+**Domain entries:**
+
+- [MYT] Fantasy draws on myth and folklore.
+- [COG] Daydreaming.
+
+**Count condition:** Imagination, or fiction of that kind.
+
+**Specific transfer boundary:** Fantasy is free fiction; it can still hold truths about people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0044 | fairly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** With justice; also to a moderate degree.
+
+**Example:** Treat people fairly; fairly good.
+
+**RRGM bridge:** Fairly names justice, or moderate degree.
+
+**Invariant MI [INV]:** Justly, or moderately.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Fair treatment.
+
+**Count condition:** Justice, or moderate degree.
+
+**Specific transfer boundary:** The two senses differ; "fairly treated" is not "moderately treated".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0045 | finger
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Each of the four slender parts attached to the hand (or five, including the thumb).
+
+**Example:** She pointed a finger.
+
+**RRGM bridge:** Fingers grasp and point.
+
+**Invariant MI [INV]:** A digit of the hand.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Dexterity.
+
+**Count condition:** A digit.
+
+**Specific transfer boundary:** "Pointing the finger" assigns blame, which needs evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

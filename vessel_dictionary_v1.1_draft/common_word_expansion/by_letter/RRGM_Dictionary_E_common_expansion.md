@@ -1005,3 +1005,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0036 | effectively
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that produces the intended result; also in effect, though not officially.
+
+**Example:** Communicate effectively; it was effectively a ban.
+
+**RRGM bridge:** Effectively marks real result, or real effect behind a name.
+
+**Invariant MI [INV]:** Successfully, or in actual effect.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Two senses.
+
+**Count condition:** Successful action, or actual effect.
+
+**Specific transfer boundary:** "Effectively a ban" names the effect despite the label; look at the effect.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0037 | extensive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Covering a large area; also large in amount or scope.
+
+**Example:** Extensive research.
+
+**RRGM bridge:** Extensive marks wide reach.
+
+**Invariant MI [INV]:** Large in extent.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adjective.
+
+**Count condition:** Something broad in scope.
+
+**Specific transfer boundary:** Extensive research can still miss key cases.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

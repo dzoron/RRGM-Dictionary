@@ -1459,3 +1459,174 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0052 | therapy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Treatment intended to heal or relieve a disorder; especially psychological counselling.
+
+**Example:** Physical therapy; she's in therapy.
+
+**RRGM bridge:** Therapy is structured help toward healing.
+
+**Invariant MI [INV]:** Treatment for illness or distress.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Physical and medical therapies.
+- [REL] Talking therapies work through the therapeutic relationship.
+
+**Count condition:** A course of treatment.
+
+**Specific transfer boundary:** Going to therapy is health care, not a sign of weakness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0053 | technique
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A way of carrying out a task, especially one needing skill.
+
+**Example:** Painting technique.
+
+**RRGM bridge:** Technique is skill made into method.
+
+**Invariant MI [INV]:** A method of performance.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Skilled practice.
+
+**Count condition:** A method.
+
+**Specific transfer boundary:** A technique can work while the theory behind it is wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0054 | tie
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To fasten with string or rope; also to draw in a game; as a noun, a strip of cloth worn around the neck, a connection, or an equal result.
+
+**Example:** Tie your shoes; the match ended in a tie; family ties.
+
+**RRGM bridge:** A tie binds, or balances.
+
+**Invariant MI [INV]:** To fasten, or a bond, or a draw.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Social ties.
+
+**Count condition:** Fastening, a connection, a draw, or a necktie.
+
+**Specific transfer boundary:** Ties bind both ways.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0055 | trend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A general direction in which something is changing; also a fashion.
+
+**Example:** A rising trend; the latest trend.
+
+**RRGM bridge:** A trend is a direction seen across many points.
+
+**Invariant MI [INV]:** A general tendency, or a fashion.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] Trends can reverse; extrapolation has limits.
+- [DIG] Trending topics.
+
+**Count condition:** A direction of change, or a fashion.
+
+**Specific transfer boundary:** A trend is not a law; it can stop.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0056 | tower
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A tall narrow building or structure; as a verb, to rise high above.
+
+**Example:** A clock tower.
+
+**RRGM bridge:** A tower rises to be seen and to see.
+
+**Invariant MI [INV]:** A tall structure.
+
+**Active domains:** [PHY], [MYT]
+
+**Domain entries:**
+
+- [PHY] Structural height.
+- [MYT] Babel: a tower of overreach.
+
+**Count condition:** A tall structure, or rising above.
+
+**Specific transfer boundary:** An "ivory tower" means detachment from practical life.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0057 | tradition
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Customs or beliefs passed down from generation to generation.
+
+**Example:** A family tradition.
+
+**RRGM bridge:** A tradition is practice carried across time.
+
+**Invariant MI [INV]:** Inherited custom.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Traditions carry identity and are revised.
+
+**Count condition:** A passed-down practice.
+
+**Specific transfer boundary:** Tradition is judged by its record, not its age.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

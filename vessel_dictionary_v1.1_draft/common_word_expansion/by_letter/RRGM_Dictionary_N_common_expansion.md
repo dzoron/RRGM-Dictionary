@@ -321,3 +321,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0012 | nose
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The part of the face above the mouth, used for breathing and smelling; also a sense of smell or instinct.
+
+**Example:** A runny nose; a nose for news.
+
+**RRGM bridge:** The nose senses the air.
+
+**Invariant MI [INV]:** The organ of smell, or instinct.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Olfaction.
+
+**Count condition:** The organ, or a knack.
+
+**Specific transfer boundary:** "Following your nose" is instinct, which still needs checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0013 | neighborhood
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A district or community within a town or city; also the area around a place.
+
+**Example:** A quiet neighborhood.
+
+**RRGM bridge:** A neighborhood is where people live near each other.
+
+**Invariant MI [INV]:** A local area or community.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Neighbourly ties.
+- [ECO] Gentrification changes neighbourhoods.
+
+**Count condition:** A local residential area.
+
+**Specific transfer boundary:** A neighbourhood's reputation often lags its reality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -868,3 +868,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0029 | blind
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unable to see; also unwilling to notice; as a noun, a window covering.
+
+**Example:** She is blind; blind to the risk; close the blinds.
+
+**RRGM bridge:** Blind names not seeing, by body or by choice.
+
+**Invariant MI [INV]:** Lacking sight, or unaware.
+
+**Active domains:** [BIO], [FOR], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Blindness and low vision.
+- [FOR] Blind trials hide who gets which treatment, to reduce bias.
+- [PEJ] Using blindness as a metaphor for ignorance can stigmatise blind people.
+
+**Count condition:** Lack of sight, unawareness, or a covering.
+
+**Specific transfer boundary:** Blind people are not ignorant; "turning a blind eye" is a choice, which blindness is not.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0030 | breath
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The air taken into or sent out of the lungs.
+
+**Example:** Take a deep breath.
+
+**RRGM bridge:** Breath is life's rhythm in and out.
+
+**Invariant MI [INV]:** Air inhaled or exhaled.
+
+**Active domains:** [BIO], [MYT]
+
+**Domain entries:**
+
+- [BIO] Respiration.
+- [MYT] Breath as spirit in many traditions.
+
+**Count condition:** A single inhalation or exhalation.
+
+**Specific transfer boundary:** "Under your breath" means quietly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0031 | barely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Only just; almost not.
+
+**Example:** She barely made it.
+
+**RRGM bridge:** Barely marks a minimal margin.
+
+**Invariant MI [INV]:** By a very small margin.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A minimal amount.
+
+**Specific transfer boundary:** Barely passing is still passing; barely failing is still failing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

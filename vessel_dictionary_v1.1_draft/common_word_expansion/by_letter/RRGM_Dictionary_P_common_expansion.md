@@ -2366,3 +2366,347 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0080 | peak
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The pointed top of a mountain; also the highest level; as a verb, to reach the highest point.
+
+**Example:** The peak of the mountain; peak hours.
+
+**RRGM bridge:** A peak is the highest point before decline.
+
+**Invariant MI [INV]:** The summit or maximum.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Peaks in data.
+
+**Count condition:** A summit or maximum.
+
+**Specific transfer boundary:** A peak is only known as a peak after the fall begins.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0081 | portion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A part of a whole; also an amount of food for one person.
+
+**Example:** A large portion of the budget.
+
+**RRGM bridge:** A portion is a share cut from a whole.
+
+**Invariant MI [INV]:** A part or share.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Allocations.
+
+**Count condition:** A share.
+
+**Specific transfer boundary:** Who decides portion sizes decides who gets more.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0082 | pound
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A unit of weight (about 454 g); also the basic unit of money in the UK; also an enclosure for stray animals; as a verb, to hit repeatedly.
+
+**Example:** A pound of apples; ten pounds; pound the table.
+
+**RRGM bridge:** A pound weighs, pays, holds, or strikes.
+
+**Invariant MI [INV]:** A unit of weight or currency, an enclosure, or to beat.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Pound sterling.
+- [FOR] Imperial unit.
+
+**Count condition:** A weight, a currency, an enclosure, or repeated striking.
+
+**Specific transfer boundary:** "A pound of flesh" means a harsh demand for what is owed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0083 | princess
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The daughter of a monarch, or a female member of a royal family; also the wife of a prince.
+
+**Example:** The princess waved.
+
+**RRGM bridge:** A princess holds rank by royal birth or marriage.
+
+**Invariant MI [INV]:** A female royal.
+
+**Active domains:** [REL], [MYT]
+
+**Domain entries:**
+
+- [REL] Hereditary rank.
+- [MYT] Princesses in fairy tales, often waiting to be rescued.
+
+**Count condition:** A female royal.
+
+**Specific transfer boundary:** Fairy-tale princesses are free fiction; their passivity is a story choice, not a nature.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0084 | protein
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Any of a large class of organic compounds made of amino acids, essential to all living things; also food rich in them.
+
+**Example:** Eggs are high in protein.
+
+**RRGM bridge:** Proteins are the working machinery of cells.
+
+**Invariant MI [INV]:** Molecules built from amino acids.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Enzymes, structure, signalling; protein folding.
+
+**Count condition:** The molecule class, or protein foods.
+
+**Specific transfer boundary:** More protein is not always better.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0085 | paint
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A coloured liquid spread on a surface to colour or protect it; as a verb, to apply paint, or to make a picture.
+
+**Example:** Wet paint; she paints landscapes.
+
+**RRGM bridge:** Paint lays colour on a surface.
+
+**Invariant MI [INV]:** A pigment liquid, or to apply it.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Pigments and binders.
+
+**Count condition:** The substance, or the act.
+
+**Specific transfer boundary:** "Painting someone as" a villain is framing, not fact.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0086 | pilot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who flies an aircraft; also a test run of a project or programme; as a verb, to guide.
+
+**Example:** The pilot landed safely; a pilot study.
+
+**RRGM bridge:** A pilot steers, or a pilot tests the way.
+
+**Invariant MI [INV]:** An aircraft operator, or a trial run.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Pilot studies test methods before full research.
+
+**Count condition:** A flier, a test, or guiding.
+
+**Specific transfer boundary:** A pilot's results may not scale to the full programme.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0087 | pink
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A pale red colour.
+
+**Example:** Pink roses.
+
+**RRGM bridge:** Pink is red softened toward white.
+
+**Invariant MI [INV]:** A pale red.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Mixed light, not a single wavelength.
+- [REL] Colour coding by gender is recent and cultural.
+
+**Count condition:** The colour.
+
+**Specific transfer boundary:** Pink for girls was once blue; colour codes are conventions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0088 | presidential
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a president or presidency.
+
+**Example:** A presidential election.
+
+**RRGM bridge:** Presidential names what belongs to the office of president.
+
+**Invariant MI [INV]:** Of a president.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Presidential systems separate executive and legislature.
+
+**Count condition:** Something connected with a president.
+
+**Specific transfer boundary:** "Presidential" manner is style, not policy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0089 | principal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Most important; as a noun, the head of a school, a main party in a deal, or the original sum of a loan.
+
+**Example:** The principal reason; the school principal.
+
+**RRGM bridge:** Principal names the first or main.
+
+**Invariant MI [INV]:** Main, or a head, or capital sum.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Principal versus interest.
+- [FOR] Principal–agent problem: an agent's interests can differ from the principal's.
+
+**Count condition:** Something main, a head person, or capital sum.
+
+**Specific transfer boundary:** "Principal" (main) is not "principle" (rule).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0090 | plastic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A synthetic material that can be moulded; as an adjective, easily shaped, or artificial.
+
+**Example:** Plastic bottles; brain plasticity.
+
+**RRGM bridge:** Plastic is the shapeable material, and shapeability itself.
+
+**Invariant MI [INV]:** A synthetic polymer, or mouldable.
+
+**Active domains:** [PHY], [BIO], [ECO]
+
+**Domain entries:**
+
+- [PHY] Polymers.
+- [BIO] Neuroplasticity.
+- [ECO] Plastic pollution.
+
+**Count condition:** The material, or malleability.
+
+**Specific transfer boundary:** Plastic pollution lasts far longer than the use.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0091 | porn
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Informal for pornography: material showing sexual activity, intended to arouse.
+
+**Example:** Laws on porn vary by country.
+
+**RRGM bridge:** Porn depicts sex for viewing.
+
+**Invariant MI [INV]:** Sexually explicit material meant to arouse.
+
+**Active domains:** [REL], [DIG], [LIN]
+
+**Domain entries:**
+
+- [REL] Consent and age of those depicted are the core ethical and legal lines; non-consensual material is abuse.
+- [DIG] Online distribution; age verification debates.
+- [LIN] "-porn" as a suffix ("food porn") means indulgent display.
+
+**Count condition:** Sexually explicit material, or (as suffix) indulgent imagery.
+
+**Specific transfer boundary:** Material made or shared without consent is abuse, not pornography in the ordinary sense.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

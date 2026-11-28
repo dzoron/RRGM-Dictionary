@@ -349,3 +349,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0013 | officially
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a formal and public way; also according to what is stated, which may differ from the truth.
+
+**Example:** Officially opened; officially he was ill.
+
+**RRGM bridge:** Officially marks the stated, authorised version.
+
+**Invariant MI [INV]:** Formally, or according to official claim.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Official versions versus actual events.
+
+**Count condition:** A formal status or statement.
+
+**Specific transfer boundary:** "Officially" can signal that the real reason is different.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0014 | outstanding
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Exceptionally good; also not yet paid or done.
+
+**Example:** An outstanding student; outstanding debts.
+
+**RRGM bridge:** Outstanding stands out, or stands unpaid.
+
+**Invariant MI [INV]:** Excellent, or unresolved.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Outstanding balances.
+
+**Count condition:** Excellence, or pending status.
+
+**Specific transfer boundary:** The two senses can collide: "outstanding work" may mean excellent or unfinished.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

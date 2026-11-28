@@ -751,3 +751,144 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0027 | hardly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Scarcely; almost not; also only just.
+
+**Example:** I hardly know her.
+
+**RRGM bridge:** Hardly marks very little.
+
+**Invariant MI [INV]:** Barely or almost not.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Negative-leaning adverb.
+
+**Count condition:** A minimal degree.
+
+**Specific transfer boundary:** "Hardly" is not "hard"; it means almost not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0028 | hat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A shaped covering for the head.
+
+**Example:** A sun hat.
+
+**RRGM bridge:** A hat covers the head, and stands for a role ("wearing two hats").
+
+**Invariant MI [INV]:** A head covering.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Wearing many hats: holding several roles.
+
+**Count condition:** A head covering.
+
+**Specific transfer boundary:** Speaking "with a different hat on" changes the role, not the person's interests.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0029 | highway
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A main road, especially one connecting towns or cities.
+
+**Example:** The highway was closed.
+
+**RRGM bridge:** A highway is a main route.
+
+**Invariant MI [INV]:** A major road.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Infrastructure.
+
+**Count condition:** A main road.
+
+**Specific transfer boundary:** "My way or the highway" offers a false choice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0030 | historic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Famous or important in history.
+
+**Example:** A historic agreement.
+
+**RRGM bridge:** Historic marks what will be remembered.
+
+**Invariant MI [INV]:** Of historical importance.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Claims of historic moments are made in the moment.
+
+**Count condition:** Something significant in history.
+
+**Specific transfer boundary:** "Historic" (important) differs from "historical" (of the past).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0031 | hunt
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To chase and kill wild animals for food or sport; also to search determinedly.
+
+**Example:** They hunt deer; a job hunt.
+
+**RRGM bridge:** To hunt is to pursue.
+
+**Invariant MI [INV]:** To pursue game, or to search.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Predation.
+- [REL] "Witch hunt": persecution of a target group.
+
+**Count condition:** Pursuit of animals, or a search.
+
+**Specific transfer boundary:** Calling an inquiry a "witch hunt" is a claim; it can be true or a way to dodge scrutiny.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1332,3 +1332,116 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0045 | marine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the sea; as a noun, a member of a naval infantry force.
+
+**Example:** Marine life; she joined the Marines.
+
+**RRGM bridge:** Marine names what belongs to the sea, and sea soldiers.
+
+**Invariant MI [INV]:** Of the sea, or a naval soldier.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Marine ecosystems.
+
+**Count condition:** Something of the sea, or a marine soldier.
+
+**Specific transfer boundary:** Marine environments are harmed by what happens on land.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0046 | musical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to music; also skilled in music; as a noun, a play or film with songs.
+
+**Example:** A musical instrument; a Broadway musical.
+
+**RRGM bridge:** Musical names what belongs to music.
+
+**Invariant MI [INV]:** Of music, or a show with songs.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Musical traditions.
+
+**Count condition:** Something of music, or a stage show.
+
+**Specific transfer boundary:** Musical ability develops with practice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0047 | monthly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Done, produced or occurring once a month.
+
+**Example:** Monthly rent.
+
+**RRGM bridge:** Monthly marks a month's rhythm.
+
+**Invariant MI [INV]:** Once a month.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Frequency.
+
+**Count condition:** A monthly recurrence.
+
+**Specific transfer boundary:** Monthly figures can swing with the number of days.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0048 | monster
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large, ugly or frightening imaginary creature; also a cruel or wicked person; as an adjective, very large.
+
+**Example:** A sea monster; a monster hit.
+
+**RRGM bridge:** A monster is fear given a shape.
+
+**Invariant MI [INV]:** A frightening creature, or a cruel person.
+
+**Active domains:** [MYT], [PEJ]
+
+**Domain entries:**
+
+- [MYT] Monsters in myth and folklore.
+- [PEJ] Calling people monsters places them outside humanity, which can hide how ordinary harm is.
+
+**Count condition:** A frightening creature, a wicked person, or something huge.
+
+**Specific transfer boundary:** Frankenstein's creature was called a monster by those who never listened to it.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

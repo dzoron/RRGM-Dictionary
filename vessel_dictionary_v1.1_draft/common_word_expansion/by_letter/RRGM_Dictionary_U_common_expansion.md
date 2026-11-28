@@ -206,3 +206,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0008 | ultimate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Being the best or most extreme of its kind; also final.
+
+**Example:** The ultimate goal.
+
+**RRGM bridge:** Ultimate names the last or highest.
+
+**Invariant MI [INV]:** Final or supreme.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Superlative.
+
+**Count condition:** The final or greatest.
+
+**Specific transfer boundary:** An "ultimate" solution rarely is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

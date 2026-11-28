@@ -924,3 +924,87 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0033 | debut
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person's first public appearance or performance; also a first release.
+
+**Example:** Her debut album.
+
+**RRGM bridge:** A debut is a first appearance before an audience.
+
+**Invariant MI [INV]:** A first public appearance.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Public introduction.
+
+**Count condition:** A first appearance.
+
+**Specific transfer boundary:** A debut is not the whole career.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0034 | defeat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To win a victory over; also to stop something from succeeding; as a noun, a loss.
+
+**Example:** They defeated the rival team; a crushing defeat.
+
+**RRGM bridge:** Defeat is losing a contest, or causing another to lose.
+
+**Invariant MI [INV]:** A loss, or to overcome.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Grace in defeat.
+
+**Count condition:** A loss, or the act of overcoming.
+
+**Specific transfer boundary:** Losing an argument socially is not being wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0035 | democracy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A system of government in which power is held by the people, usually through elected representatives.
+
+**Example:** Parliamentary democracy.
+
+**RRGM bridge:** Democracy is rule that answers to the ruled.
+
+**Invariant MI [INV]:** Government by the people.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Elections, rights, free press and rule of law together.
+
+**Count condition:** A system of popular rule.
+
+**Specific transfer boundary:** Majority rule without minority rights is not full democracy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

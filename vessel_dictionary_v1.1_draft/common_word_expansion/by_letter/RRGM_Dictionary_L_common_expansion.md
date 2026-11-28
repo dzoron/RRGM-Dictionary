@@ -630,3 +630,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0023 | loud
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Producing much noise; also strongly expressed; also (of colours) bright and showy.
+
+**Example:** Loud music; loud complaints.
+
+**RRGM bridge:** Loud is high volume, of sound or of manner.
+
+**Invariant MI [INV]:** Of high volume or intensity.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Sound intensity in decibels.
+
+**Count condition:** Something noisy or forceful.
+
+**Specific transfer boundary:** The loudest voice is not the most correct.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0024 | license
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An official permit to do or own something; also freedom to act; as a verb, to authorise.
+
+**Example:** A driver's license; artistic license.
+
+**RRGM bridge:** A license grants permission under terms.
+
+**Invariant MI [INV]:** A permit, or freedom.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Copyright licenses set terms of use (e.g. CC BY-SA).
+- [REL] Licensing controls who may practise.
+
+**Count condition:** A permit, or latitude.
+
+**Specific transfer boundary:** A license grants the rights it names, and no more.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

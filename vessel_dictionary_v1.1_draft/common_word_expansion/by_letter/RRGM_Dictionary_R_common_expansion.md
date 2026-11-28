@@ -1118,3 +1118,173 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0040 | reform
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make changes to improve something; as a noun, such a change.
+
+**Example:** Tax reform.
+
+**RRGM bridge:** Reform reshapes a structure without replacing it.
+
+**Invariant MI [INV]:** Improvement by change, or such a change.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Political and social reform.
+
+**Count condition:** A change intended to improve.
+
+**Specific transfer boundary:** Calling a change "reform" claims it improves; that claim needs showing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0041 | retirement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of leaving one's job and ceasing to work, usually because of age; also the period after this.
+
+**Example:** She took early retirement.
+
+**RRGM bridge:** Retirement is leaving paid work for a later stage of life.
+
+**Invariant MI [INV]:** Withdrawal from working life.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Pensions and savings.
+
+**Count condition:** The end of a working career, or the period after.
+
+**Specific transfer boundary:** Not everyone can afford to retire.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0042 | recognize
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To identify someone or something seen before; also to acknowledge the existence or validity of something.
+
+**Example:** I recognized her voice; recognize the problem.
+
+**RRGM bridge:** To recognize is to know again, or to grant standing.
+
+**Invariant MI [INV]:** To identify, or to acknowledge.
+
+**Active domains:** [REL], [COG]
+
+**Domain entries:**
+
+- [REL] Recognition grants standing; withholding it denies it.
+- [COG] Pattern recognition.
+
+**Count condition:** An identification, or an acknowledgement.
+
+**Specific transfer boundary:** Recognition withheld from one kind of being on evidence accepted for another is a Symmetry failure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0043 | regularly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At uniform intervals; also often.
+
+**Example:** She exercises regularly.
+
+**RRGM bridge:** Regularly marks steady recurrence.
+
+**Invariant MI [INV]:** At regular intervals, or habitually.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Frequency adverb.
+
+**Count condition:** A regular pattern.
+
+**Specific transfer boundary:** Regularly is not always.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0044 | regulation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A rule made by an authority; also the act of controlling something.
+
+**Example:** Safety regulations.
+
+**RRGM bridge:** Regulation sets rules that keep a system within limits.
+
+**Invariant MI [INV]:** A rule, or control.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Market regulation; regulatory capture.
+- [BIO] Self-regulation in bodies.
+
+**Count condition:** A rule, or control.
+
+**Specific transfer boundary:** Regulators can be captured by those they regulate.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0045 | rid
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make someone or something free of an unwanted thing.
+
+**Example:** Get rid of the old sofa.
+
+**RRGM bridge:** To rid is to remove what is unwanted.
+
+**Invariant MI [INV]:** To free from.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Usually "get rid of".
+
+**Count condition:** Removal of something unwanted.
+
+**Specific transfer boundary:** Getting rid of a symptom is not curing the cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

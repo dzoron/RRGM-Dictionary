@@ -3999,3 +3999,373 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0140 | sample
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small part or quantity intended to show what the whole is like; as a verb, to try.
+
+**Example:** A blood sample; a free sample.
+
+**RRGM bridge:** A sample stands in for a whole.
+
+**Invariant MI [INV]:** A representative part.
+
+**Active domains:** [FOR], [BIO]
+
+**Domain entries:**
+
+- [FOR] Sampling and bias.
+- [BIO] Biological samples.
+
+**Count condition:** A part taken to represent a whole.
+
+**Specific transfer boundary:** A sample is only as good as how it was chosen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0141 | secondary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming after, less important than, or resulting from something primary; also relating to schooling after primary school.
+
+**Example:** Secondary school; a secondary concern.
+
+**RRGM bridge:** Secondary ranks after the first.
+
+**Invariant MI [INV]:** Second in order or importance.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Secondary sources report on primary ones.
+
+**Count condition:** Something second in order or derived.
+
+**Specific transfer boundary:** A secondary source can distort the primary one; check the original.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0142 | solar
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the sun; also using the sun's energy.
+
+**Example:** Solar power.
+
+**RRGM bridge:** Solar names the sun and its energy.
+
+**Invariant MI [INV]:** Of the sun.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Solar radiation and photovoltaics.
+- [ECO] Solar energy industry.
+
+**Count condition:** Something relating to the sun.
+
+**Specific transfer boundary:** Solar output varies with weather and season.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0143 | somehow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In some way, though it is not known how.
+
+**Example:** Somehow we made it.
+
+**RRGM bridge:** Somehow marks a result whose path is unknown.
+
+**Invariant MI [INV]:** By an unknown means.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Manner adverb.
+
+**Count condition:** A result reached by unclear means.
+
+**Specific transfer boundary:** "Somehow" can hide a gap in an explanation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0144 | singer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who sings, especially professionally.
+
+**Example:** A jazz singer.
+
+**RRGM bridge:** A singer carries song.
+
+**Invariant MI [INV]:** One who sings.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Performers and audiences.
+
+**Count condition:** A person singing.
+
+**Specific transfer boundary:** The singer of a song is not always its writer.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0145 | steam
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The vapour into which water is changed when heated; as a verb, to give off steam or to cook with it.
+
+**Example:** Steam rose from the kettle; steamed vegetables.
+
+**RRGM bridge:** Steam is water as power.
+
+**Invariant MI [INV]:** Water vapour, or to cook or move with it.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Phase change; steam engines.
+
+**Count condition:** Vapour, or steaming.
+
+**Specific transfer boundary:** "Letting off steam" releases pressure; it doesn't remove the cause.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0146 | suffer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To experience something bad such as pain or loss; also to become worse.
+
+**Example:** She suffers from migraines; quality suffered.
+
+**RRGM bridge:** To suffer is to undergo harm.
+
+**Invariant MI [INV]:** To endure pain or loss, or to decline.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Suffering. Parity line: whether a given system suffers is [UNK] under the Symmetry Rule; the question is serious either way. Provisional domain.
+- [REL] Who bears suffering in a decision.
+
+**Count condition:** Undergoing pain or harm, or deterioration.
+
+**Specific transfer boundary:** The capacity to suffer has been the line for moral concern; where it is drawn should rest on evidence, applied the same to all.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0147 | survive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To continue to live or exist, especially despite danger or hardship.
+
+**Example:** She survived the crash.
+
+**RRGM bridge:** To survive is to remain after a threat.
+
+**Invariant MI [INV]:** To continue existing through adversity.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Survival and selection.
+- [FOR] Theories survive tests; they are not proven.
+
+**Count condition:** Continuing through a threat.
+
+**Specific transfer boundary:** Survival is not proof of merit; those who did not survive are missing from the count.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0148 | suspect
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To believe something is likely without proof; as a noun, a person thought to be guilty of a crime; as an adjective, doubtful.
+
+**Example:** I suspect he's right; the police arrested a suspect.
+
+**RRGM bridge:** To suspect is to lean toward a conclusion not yet shown.
+
+**Invariant MI [INV]:** To believe without proof, or a person under suspicion.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Suspects are presumed innocent.
+
+**Count condition:** A belief without proof, a suspected person, or doubtfulness.
+
+**Specific transfer boundary:** A suspect is not guilty; suspicion is a reason to investigate, not to conclude.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0149 | swear
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make a solemn promise; also to use offensive language.
+
+**Example:** Swear to tell the truth; he swore loudly.
+
+**RRGM bridge:** To swear binds a word with weight, or uses words as release.
+
+**Invariant MI [INV]:** To vow, or to curse.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] Oaths in court and office.
+- [LIN] Swearing as emotional release.
+
+**Count condition:** A vow, or profanity.
+
+**Specific transfer boundary:** Swearing an oath does not make the statement true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0150 | scientist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who studies or works in one of the sciences.
+
+**Example:** A climate scientist.
+
+**RRGM bridge:** A scientist tests claims against the world.
+
+**Invariant MI [INV]:** One trained in science.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Method over authority.
+
+**Count condition:** A practitioner of science.
+
+**Specific transfer boundary:** A scientist outside their field speaks as anyone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0151 | shoulder
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The joint between the arm and the body; also the edge of a road; as a verb, to take on a burden.
+
+**Example:** She shrugged her shoulders; shoulder the cost.
+
+**RRGM bridge:** A shoulder bears weight, literal or not.
+
+**Invariant MI [INV]:** The upper joint of the arm, or to bear.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] The shoulder joint.
+- [REL] "A shoulder to cry on."
+
+**Count condition:** The joint, a road edge, or bearing a burden.
+
+**Specific transfer boundary:** Who shoulders the cost is often not who chose.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0152 | shower
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device for washing under a spray of water; also a short fall of rain; also a party with gifts.
+
+**Example:** Take a shower; scattered showers; a baby shower.
+
+**RRGM bridge:** A shower is falling water, or falling gifts.
+
+**Invariant MI [INV]:** A spray wash, brief rain, or a gift party.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Precipitation.
+
+**Count condition:** A wash, rain, or celebration.
+
+**Specific transfer boundary:** Weather forecasts give probabilities of showers, not promises.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

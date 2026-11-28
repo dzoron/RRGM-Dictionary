@@ -838,3 +838,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0030 | automatically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** By itself without direct human control; also without thinking.
+
+**Example:** The door opens automatically.
+
+**RRGM bridge:** Automatically marks action without a fresh decision.
+
+**Invariant MI [INV]:** Without direct control or deliberation.
+
+**Active domains:** [DIG], [COG]
+
+**Domain entries:**
+
+- [DIG] Automation.
+- [COG] Habits run automatically.
+
+**Count condition:** An action without conscious control.
+
+**Specific transfer boundary:** An automatic process still reflects the choices of whoever set it up.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0031 | adopt
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To take a child legally as one's own; also to take up an idea or method; also to formally accept.
+
+**Example:** They adopted a baby; adopt a new policy.
+
+**RRGM bridge:** To adopt is to take something on as one's own.
+
+**Invariant MI [INV]:** To take as one's own.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Adoption creates family by law and care.
+
+**Count condition:** Taking a child, an idea, or a proposal as one's own.
+
+**Specific transfer boundary:** Adopted children are fully family; adopting an idea doesn't make it yours originally.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

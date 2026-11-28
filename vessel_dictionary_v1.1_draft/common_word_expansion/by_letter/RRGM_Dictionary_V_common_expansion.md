@@ -147,3 +147,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0006 | valuable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Worth a lot of money; also very useful or important.
+
+**Example:** Valuable jewellery; valuable advice.
+
+**RRGM bridge:** Valuable marks what is worth keeping.
+
+**Invariant MI [INV]:** Of great worth.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Market value.
+
+**Count condition:** Something of high worth.
+
+**Specific transfer boundary:** Valuable to whom, by what measure?
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0007 | visual
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to seeing or sight.
+
+**Example:** Visual arts.
+
+**RRGM bridge:** Visual names what is seen.
+
+**Invariant MI [INV]:** Of sight.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] The visual system.
+
+**Count condition:** Something perceived by sight.
+
+**Specific transfer boundary:** Visual evidence can be edited.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

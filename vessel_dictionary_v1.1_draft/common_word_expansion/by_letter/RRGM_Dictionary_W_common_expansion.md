@@ -660,3 +660,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0024 | wealth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large amount of money or possessions; also a large amount of something.
+
+**Example:** Inherited wealth; a wealth of detail.
+
+**RRGM bridge:** Wealth is accumulated abundance.
+
+**Invariant MI [INV]:** Abundance of resources.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Wealth inequality; wealth versus income.
+- [REL] Admiring wealth can distort moral judgement.
+
+**Count condition:** Riches, or abundance.
+
+**Specific transfer boundary:** Wealth is not worth; much wealth is inherited.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

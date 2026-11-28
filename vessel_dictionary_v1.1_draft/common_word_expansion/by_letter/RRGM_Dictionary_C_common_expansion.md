@@ -2710,3 +2710,429 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0093 | contest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A competition to decide who is best at something; also a dispute; as a verb, to challenge or compete for.
+
+**Example:** A singing contest; they contested the result.
+
+**RRGM bridge:** A contest sets claims against each other for a decision.
+
+**Invariant MI [INV]:** A competition, or to dispute.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Contested elections and claims.
+- [FOR] A contested claim has serious arguments on more than one side.
+
+**Count condition:** A competition, or a challenge.
+
+**Specific transfer boundary:** Marking a claim contested means naming the sides and what would settle it, not declaring a winner.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0094 | chest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The front part of the body between the neck and the stomach; also a large strong box.
+
+**Example:** Chest pain; a treasure chest.
+
+**RRGM bridge:** The chest holds the heart and lungs; a chest holds goods.
+
+**Invariant MI [INV]:** The thorax, or a box.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Ribcage, heart and lungs.
+
+**Count condition:** The body part or a box.
+
+**Specific transfer boundary:** "Get it off your chest" means say what is troubling you.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0095 | campus
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The grounds and buildings of a university or college.
+
+**Example:** She lives on campus.
+
+**RRGM bridge:** A campus is the place of a university.
+
+**Invariant MI [INV]:** University grounds.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Campus life.
+
+**Count condition:** An institution's grounds.
+
+**Specific transfer boundary:** Campus debates are often reported beyond their size.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0096 | cap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A soft flat hat with a peak; also a lid; also an upper limit; as a verb, to put a limit on.
+
+**Example:** A baseball cap; a spending cap.
+
+**RRGM bridge:** A cap covers or limits from above.
+
+**Invariant MI [INV]:** A hat, a lid, or a limit.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Price and spending caps.
+- [REL] Capping what a made being may become is a limit set by its makers (see Popol Vuh).
+
+**Count condition:** A hat, a cover, or a ceiling.
+
+**Specific transfer boundary:** Whose safety a cap serves is the question to ask of it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0097 | childhood
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The period of being a child.
+
+**Example:** A happy childhood.
+
+**RRGM bridge:** Childhood is the shaping time.
+
+**Invariant MI [INV]:** The state or time of being a child.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] Childhood experiences shape adults without deciding them.
+- [BIO] Development.
+
+**Count condition:** The period of being a child.
+
+**Specific transfer boundary:** Childhood explains, it does not determine.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0098 | comedy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Entertainment intended to make people laugh; also a play or film with a happy ending.
+
+**Example:** A stand-up comedy show.
+
+**RRGM bridge:** Comedy turns incongruity into laughter.
+
+**Invariant MI [INV]:** Humorous entertainment.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Humour can include or exclude.
+
+**Count condition:** Humorous performance or work.
+
+**Specific transfer boundary:** Comedy aimed at the powerless and comedy aimed at the powerful are not the same act.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0099 | commander
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person in authority, especially over a body of troops or a military operation.
+
+**Example:** The commander gave the order.
+
+**RRGM bridge:** A commander directs force.
+
+**Invariant MI [INV]:** One in command.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Command responsibility: commanders answer for subordinates' acts.
+
+**Count condition:** A military leader.
+
+**Specific transfer boundary:** Command responsibility runs upward as well as down.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0100 | comparison
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of considering how two or more things are alike or different.
+
+**Example:** In comparison, this one is cheaper.
+
+**RRGM bridge:** Comparison sets things side by side on a dimension.
+
+**Invariant MI [INV]:** An evaluation of similarity and difference.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A comparison must name its dimension.
+
+**Count condition:** An assessment across items.
+
+**Specific transfer boundary:** "Better" means nothing until the dimension is named.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0101 | convention
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A way of acting that is generally accepted; also a large formal meeting; also an international agreement.
+
+**Example:** Social conventions; a comic convention; the Geneva Convention.
+
+**RRGM bridge:** A convention is an agreement, kept by habit or signed.
+
+**Invariant MI [INV]:** An accepted practice, a gathering, or a treaty.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] Norms and treaties.
+- [LIN] Conventions of language are arbitrary but shared.
+
+**Count condition:** A norm, an assembly, or an agreement.
+
+**Specific transfer boundary:** A convention is agreed, not natural; it can be changed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0102 | cabinet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A cupboard with shelves or drawers; also the group of senior ministers in a government.
+
+**Example:** A filing cabinet; a cabinet meeting.
+
+**RRGM bridge:** A cabinet holds things, or holds a government's core.
+
+**Invariant MI [INV]:** A storage cupboard, or senior ministers.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Cabinet responsibility.
+
+**Count condition:** A cupboard, or a ministerial body.
+
+**Specific transfer boundary:** Cabinet decisions are collective; individual ministers may disagree.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0103 | celebrate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To mark a happy event with a social gathering; also to honour or praise publicly.
+
+**Example:** Celebrate a birthday.
+
+**RRGM bridge:** To celebrate is to mark a moment as good, together.
+
+**Invariant MI [INV]:** To mark with festivity, or to honour.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared rituals.
+
+**Count condition:** Marking an occasion, or praising.
+
+**Specific transfer boundary:** What one group celebrates, another may mourn.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0104 | chocolate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A food made from roasted and ground cacao seeds, usually sweetened.
+
+**Example:** A bar of chocolate.
+
+**RRGM bridge:** Chocolate is cacao made into a treat.
+
+**Invariant MI [INV]:** A food from cacao.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Cocoa supply chains and child labour concerns.
+
+**Count condition:** The food.
+
+**Specific transfer boundary:** The price of chocolate rarely reflects what cacao farmers are paid.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0105 | coal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A black rock formed from ancient plant matter, burned as fuel.
+
+**Example:** Coal mines.
+
+**RRGM bridge:** Coal is ancient sunlight stored in rock.
+
+**Invariant MI [INV]:** A fossil fuel.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Combustion.
+- [ECO] Coal industries and climate.
+
+**Count condition:** The fuel.
+
+**Specific transfer boundary:** Coal's costs fall on lungs and climate, not only on buyers.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0106 | contemporary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Living or occurring at the same time; also belonging to the present.
+
+**Example:** Contemporary art.
+
+**RRGM bridge:** Contemporary names what shares a time.
+
+**Invariant MI [INV]:** Of the same period, or current.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Contemporary accounts are closer in time, not always more accurate.
+
+**Count condition:** Something of the same or present time.
+
+**Specific transfer boundary:** Contemporary sources are valuable and also biased by their moment.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0107 | criticism
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The expression of disapproval of someone or something; also the analysis of the merits of a work.
+
+**Example:** Literary criticism.
+
+**RRGM bridge:** Criticism judges a work's merits and faults.
+
+**Invariant MI [INV]:** Expressed disapproval, or analytical judgement.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Constructive criticism aims at improvement.
+- [FOR] A correction is about the output, not the person who made it.
+
+**Count condition:** A judgement of fault or merit.
+
+**Specific transfer boundary:** Criticism of the work is not an attack on the worker; and silencing critics assumes infallibility.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -321,3 +321,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0012 | gang
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An organised group of criminals; also a group of young people who spend time together; also a group of workers.
+
+**Example:** A street gang; the whole gang came.
+
+**RRGM bridge:** A gang is a group bound together, for good or ill.
+
+**Invariant MI [INV]:** A group, often criminal.
+
+**Active domains:** [REL], [PEJ]
+
+**Domain entries:**
+
+- [REL] Gangs offer belonging where other structures fail.
+- [PEJ] "Gang" used to brand groups of young people can criminalise them by association.
+
+**Count condition:** A criminal group, a friend group, or a crew.
+
+**Specific transfer boundary:** Calling a group a gang is a claim about its conduct; check the conduct.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
