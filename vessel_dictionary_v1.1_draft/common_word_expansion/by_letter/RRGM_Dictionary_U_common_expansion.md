@@ -346,3 +346,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0013 | uniform
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A set of clothes worn by members of a group; as an adjective, the same throughout.
+
+**Example:** A school uniform; uniform temperature.
+
+**RRGM bridge:** A uniform makes alike.
+
+**Invariant MI [INV]:** Standard dress, or unvarying.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Uniforms mark belonging and authority.
+
+**Count condition:** Standard dress, or consistent.
+
+**Specific transfer boundary:** A uniform says what role someone holds, not who they are.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0014 | unlikely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not likely to happen or be true.
+
+**Example:** It's unlikely to rain.
+
+**RRGM bridge:** Unlikely means improbable.
+
+**Invariant MI [INV]:** Improbable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Unlikely is not impossible; with enough chances, unlikely things happen.
+
+**Count condition:** Improbable.
+
+**Specific transfer boundary:** Give a rough chance when you can; "unlikely" spans 1 in 3 and 1 in a million.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

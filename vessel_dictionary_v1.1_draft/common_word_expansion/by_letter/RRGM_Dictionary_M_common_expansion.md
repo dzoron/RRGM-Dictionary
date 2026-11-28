@@ -1924,3 +1924,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0066 | manual
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Done by hand; as a noun, a book of instructions.
+
+**Example:** Manual labor; read the manual.
+
+**RRGM bridge:** Manual means by hand, or a handbook.
+
+**Invariant MI [INV]:** By hand, or a guide.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Manual override.
+
+**Count condition:** Hand-done, or a handbook.
+
+**Specific transfer boundary:** A manual describes how it should work; what it actually does may differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0067 | mask
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A covering for the face, to hide it, protect it, or for a role; as a verb, to hide.
+
+**Example:** A surgical mask; masking his feelings.
+
+**RRGM bridge:** A mask covers a face or a truth.
+
+**Invariant MI [INV]:** A face cover, or to conceal.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Masks filter airborne particles.
+- [REL] Social masks; masking is hiding traits to fit in, which costs effort.
+
+**Count condition:** A face cover, or concealment.
+
+**Specific transfer boundary:** Wearing a mask in a role is not lying; using one to deceive is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0068 | midnight
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Twelve o'clock at night.
+
+**Example:** At midnight.
+
+**RRGM bridge:** Midnight is the middle of the night.
+
+**Invariant MI [INV]:** 12 a.m.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] The day's boundary by convention.
+
+**Count condition:** Twelve at night.
+
+**Specific transfer boundary:** "Burning the midnight oil": working late.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0069 | mouse
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small rodent with a pointed nose and long tail; also a handheld device to move a pointer on a screen.
+
+**Example:** A field mouse; click the mouse.
+
+**RRGM bridge:** A mouse is a small rodent, or a pointer device.
+
+**Invariant MI [INV]:** A rodent, or a pointer.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Lab mice model much of biology.
+- [DIG] Pointer input.
+
+**Count condition:** A rodent, or a pointer.
+
+**Specific transfer boundary:** Results in mice often do not carry over to people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

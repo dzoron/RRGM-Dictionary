@@ -2171,3 +2171,260 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0077 | radical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the root or basis of something; also favoring complete political or social change; in chemistry, a reactive atom or group.
+
+**Example:** A radical idea; free radicals.
+
+**RRGM bridge:** Radical means going to the root.
+
+**Invariant MI [INV]:** Fundamental, or extreme in change.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Free radicals in chemistry.
+- [REL] Political label: used for reformers and extremists alike; who counts as radical shifts over time.
+
+**Count condition:** Root-level, or sweeping.
+
+**Specific transfer boundary:** Yesterday's radical idea can be today's common sense, and some stay rejected for good reason; judge each on its merits.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0078 | residential
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Designed for people to live in; also requiring residence.
+
+**Example:** A residential area; residential schools.
+
+**RRGM bridge:** Residential means for living in.
+
+**Invariant MI [INV]:** For homes.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] In Canada, residential schools removed Indigenous children from their families; the harm is documented and ongoing.
+
+**Count condition:** For living in.
+
+**Specific transfer boundary:** An ordinary word can carry a heavy history in one place.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0079 | reward
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something given in return for good work, effort or help; also money offered for information.
+
+**Example:** A reward for the lost dog's return.
+
+**RRGM bridge:** A reward pays back an act.
+
+**Invariant MI [INV]:** A return for an act.
+
+**Active domains:** [COG], [DIG]
+
+**Domain entries:**
+
+- [COG] Reward shapes learning in animals and machines.
+- [DIG] Reward signals in reinforcement learning; systems can learn to game them.
+
+**Count condition:** A return or prize.
+
+**Specific transfer boundary:** When a measure becomes the reward, people and systems learn to hit the measure instead of the goal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0080 | railroad
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A track of steel rails for trains; also a train system; as a verb, to force through without proper consideration.
+
+**Example:** The transcontinental railroad; railroaded into agreeing.
+
+**RRGM bridge:** A railroad carries trains; to railroad is to force through.
+
+**Invariant MI [INV]:** A train line, or to push through.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Railroads built nations, often with exploited labor.
+- [FOR] Railroading skips due process.
+
+**Count condition:** A train line, or forcing through.
+
+**Specific transfer boundary:** Being railroaded leaves no room to object; slow down and ask.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0081 | registration
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of officially recording something, such as a name or vehicle.
+
+**Example:** Voter registration.
+
+**RRGM bridge:** Registration enters into a record.
+
+**Invariant MI [INV]:** Official recording.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Registries give proof and also allow tracking.
+
+**Count condition:** Official recording.
+
+**Specific transfer boundary:** Registration makes something countable; who holds the register matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0082 | romance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A feeling of love and excitement in a relationship; also a love affair; also a story about love or adventure.
+
+**Example:** A summer romance; a romance novel.
+
+**RRGM bridge:** Romance is love with excitement, or its story.
+
+**Invariant MI [INV]:** Love and its stories.
+
+**Active domains:** [REL], [AFF], [LIN]
+
+**Domain entries:**
+
+- [REL] Romantic relationships.
+- [AFF] Romantic feeling. Provisional domain.
+- [LIN] Romance languages come from Latin, not from love.
+
+**Count condition:** Love, or a love story.
+
+**Specific transfer boundary:** Romance in stories and in life run on different timelines.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0083 | restriction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A rule or condition that limits something.
+
+**Example:** Travel restrictions.
+
+**RRGM bridge:** A restriction limits.
+
+**Invariant MI [INV]:** A limit.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Restrictions need justification proportional to what they limit.
+
+**Count condition:** A limit.
+
+**Specific transfer boundary:** A restriction should name its reason and its end.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0084 | rocket
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A vehicle or device pushed forward by expelling gas; as a verb, to rise very fast.
+
+**Example:** A rocket launch; prices rocketed.
+
+**RRGM bridge:** A rocket pushes by throwing mass back.
+
+**Invariant MI [INV]:** A jet-propelled craft, or to soar.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Newton's third law in action.
+
+**Count condition:** A propelled craft, or a fast rise.
+
+**Specific transfer boundary:** "It's not rocket science": a claim that something is simple, which is sometimes wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0085 | ruin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Physical destruction or collapse; also the remains of a destroyed building; as a verb, to spoil completely.
+
+**Example:** Roman ruins; you ruined the surprise.
+
+**RRGM bridge:** Ruin is destruction, or its remains.
+
+**Invariant MI [INV]:** Destruction, or remains.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Financial ruin.
+
+**Count condition:** Destruction, remains, or to spoil.
+
+**Specific transfer boundary:** One error rarely ruins a whole work; find what can be repaired.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1458,3 +1458,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0052 | aggressive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Ready or likely to attack or confront; also forceful and determined.
+
+**Example:** An aggressive dog; an aggressive marketing campaign.
+
+**RRGM bridge:** Aggressive means forceful, or hostile.
+
+**Invariant MI [INV]:** Hostile, or forceful.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Aggression in animals often guards territory or resources.
+- [REL] Passive-aggressive: hostility expressed indirectly.
+
+**Count condition:** Hostile or forceful.
+
+**Specific transfer boundary:** Assertive asks for what one needs; aggressive overrides others to get it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0053 | announcement
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A public statement giving information.
+
+**Example:** A big announcement.
+
+**RRGM bridge:** An announcement makes news known.
+
+**Invariant MI [INV]:** A public notice.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Whose news it is decides who announces it.
+
+**Count condition:** A public statement.
+
+**Specific transfer boundary:** An announcement says what is planned, not what has happened.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

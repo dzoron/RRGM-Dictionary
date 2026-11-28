@@ -372,3 +372,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0014 | virtual
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Almost or nearly; also existing in software or online rather than physically.
+
+**Example:** A virtual tie; a virtual meeting.
+
+**RRGM bridge:** Virtual means nearly, or simulated.
+
+**Invariant MI [INV]:** Almost, or computer-made.
+
+**Active domains:** [DIG], [COG]
+
+**Domain entries:**
+
+- [DIG] Virtual machines and virtual reality.
+- [COG] Whether virtual experiences are less real is debated.
+
+**Count condition:** Nearly, or digital.
+
+**Specific transfer boundary:** Virtual does not mean unreal; a virtual meeting is still a meeting.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

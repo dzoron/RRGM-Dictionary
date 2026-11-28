@@ -1000,3 +1000,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0036 | legislative
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to making laws.
+
+**Example:** Legislative power.
+
+**RRGM bridge:** Legislative means lawmaking.
+
+**Invariant MI [INV]:** Of lawmaking.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] The legislative branch makes laws; others apply and judge them.
+
+**Count condition:** Of lawmaking.
+
+**Specific transfer boundary:** Separating lawmaking from judging limits power.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0037 | laboratory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A room or building equipped for scientific experiments, research or testing.
+
+**Example:** A research laboratory.
+
+**RRGM bridge:** A laboratory is where tests are done.
+
+**Invariant MI [INV]:** A testing workspace.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Lab conditions control variables; results may differ outside.
+
+**Count condition:** A testing place.
+
+**Specific transfer boundary:** What works in the lab still needs the field.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

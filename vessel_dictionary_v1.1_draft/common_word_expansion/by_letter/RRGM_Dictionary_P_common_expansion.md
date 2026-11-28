@@ -3908,3 +3908,431 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0134 | participation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of taking part in something.
+
+**Example:** Voter participation.
+
+**RRGM bridge:** Participation is taking part.
+
+**Invariant MI [INV]:** Taking part.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Participation spreads ownership of a result.
+
+**Count condition:** Taking part.
+
+**Specific transfer boundary:** Being invited to participate is not the same as having influence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0135 | precious
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Of great value; also greatly loved; also overly refined.
+
+**Example:** Precious metals; precious time.
+
+**RRGM bridge:** Precious means valued highly.
+
+**Invariant MI [INV]:** Valuable, or cherished.
+
+**Active domains:** [ECO], [AFF]
+
+**Domain entries:**
+
+- [ECO] Precious metals and gems.
+- [AFF] Things held dear. Provisional domain.
+
+**Count condition:** Valuable or beloved.
+
+**Specific transfer boundary:** Precious to someone is a fact about care, not price.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0136 | pregnancy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of carrying a developing embryo or fetus in the body.
+
+**Example:** A healthy pregnancy.
+
+**RRGM bridge:** Pregnancy is carrying a developing child.
+
+**Invariant MI [INV]:** Being with child.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] About nine months in humans; prenatal care supports health.
+- [REL] Pregnancy news is private to share; it is the pregnant person's to announce.
+
+**Count condition:** Carrying a developing child.
+
+**Specific transfer boundary:** Guessing at someone's pregnancy out loud can hurt; let them tell.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0137 | premium
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A regular payment for insurance; also an extra charge; as an adjective, of high quality.
+
+**Example:** Insurance premiums; premium coffee.
+
+**RRGM bridge:** A premium is a payment, or a higher grade.
+
+**Invariant MI [INV]:** An insurance payment, an extra, or top quality.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Premium pricing.
+
+**Count condition:** A payment, a surcharge, or high quality.
+
+**Specific transfer boundary:** "Premium" on a label signals price; quality needs checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0138 | pretend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To act as if something is true when it is not, to deceive or as play.
+
+**Example:** Pretend to be asleep; let's pretend we're pirates.
+
+**RRGM bridge:** To pretend is to act as if.
+
+**Invariant MI [INV]:** To feign, or to play make-believe.
+
+**Active domains:** [COG], [FOR]
+
+**Domain entries:**
+
+- [COG] Pretend play builds imagination and theory of mind.
+- [FOR] Pretending to deceive differs from pretending in agreed play.
+
+**Count condition:** To feign or make-believe.
+
+**Specific transfer boundary:** Free fiction is pretending both sides agree to; aimed deception is pretending one side doesn't know.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0139 | priest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who performs religious ceremonies and duties in some religions.
+
+**Example:** The parish priest.
+
+**RRGM bridge:** A priest leads worship and rites.
+
+**Invariant MI [INV]:** A religious minister.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Priesthood in many faiths. Faith claims are held in their own domain.
+- [REL] Priests hold trust and authority in their communities.
+
+**Count condition:** A religious minister.
+
+**Specific transfer boundary:** The role varies greatly between traditions.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0140 | prominent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Important and well known; also standing out, easily seen.
+
+**Example:** A prominent lawyer; a prominent nose.
+
+**RRGM bridge:** Prominent means standing out.
+
+**Invariant MI [INV]:** Notable, or protruding.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Public standing.
+
+**Count condition:** Notable, or conspicuous.
+
+**Specific transfer boundary:** Prominence is visibility; it does not decide who is right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0141 | painful
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing physical pain or distress; also embarrassing or hard to watch.
+
+**Example:** A painful injury; a painful silence.
+
+**RRGM bridge:** Painful means causing pain.
+
+**Invariant MI [INV]:** Hurting.
+
+**Active domains:** [BIO], [AFF]
+
+**Domain entries:**
+
+- [BIO] Pain signals harm.
+- [AFF] Emotional pain. Provisional domain.
+
+**Count condition:** Hurtful.
+
+**Specific transfer boundary:** Painful truths are still truths; how they are delivered matters too.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0142 | preparation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of getting ready; also a substance made for use, such as a medicine.
+
+**Example:** Test preparation.
+
+**RRGM bridge:** Preparation is getting ready.
+
+**Invariant MI [INV]:** Readiness work.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Preparation reduces surprise.
+
+**Count condition:** Getting ready.
+
+**Specific transfer boundary:** Preparation cannot remove all surprise; leave room to adapt.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0143 | punch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To hit with the fist; also a drink of mixed juices; also a tool for making holes; also force or impact.
+
+**Example:** A punch in the face; fruit punch; the speech had punch.
+
+**RRGM bridge:** A punch is a hit, a drink, or impact.
+
+**Invariant MI [INV]:** A blow, a drink, or force.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] A punchline lands the joke.
+
+**Count condition:** A blow, a drink, or impact.
+
+**Specific transfer boundary:** "Punching down" mocks those with less power.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0144 | purple
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A color between red and blue.
+
+**Example:** A purple flower.
+
+**RRGM bridge:** Purple mixes red and blue.
+
+**Invariant MI [INV]:** A red-blue color.
+
+**Active domains:** [ECO], [LIN]
+
+**Domain entries:**
+
+- [ECO] Purple dye was once rare and costly, so it marked royalty.
+- [LIN] "Purple prose" is overwritten.
+
+**Count condition:** A red-blue color.
+
+**Specific transfer boundary:** Purple has no single wavelength; the brain builds it from red and blue signals.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0145 | piano
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large keyboard instrument in which keys make hammers strike strings; in music, softly.
+
+**Example:** She plays piano.
+
+**RRGM bridge:** A piano strikes strings with hammers.
+
+**Invariant MI [INV]:** A keyboard instrument, or softly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Short for pianoforte: soft-loud.
+
+**Count condition:** A keyboard instrument.
+
+**Specific transfer boundary:** The name means it could play both soft and loud.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0146 | praise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Words of approval or admiration; also worship.
+
+**Example:** Praise for the team; praise God.
+
+**RRGM bridge:** Praise expresses approval.
+
+**Invariant MI [INV]:** Approval, or worship.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] Praise in worship. Faith claims are held in their own domain.
+- [REL] Specific praise teaches more than general praise.
+
+**Count condition:** Approval or worship.
+
+**Specific transfer boundary:** Praise that is never earned stops meaning anything.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0147 | presentation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of showing or explaining something to an audience; also the way something is shown.
+
+**Example:** A slide presentation; food presentation.
+
+**RRGM bridge:** A presentation shows or explains.
+
+**Invariant MI [INV]:** A display or talk.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] How information is presented changes how it is judged.
+
+**Count condition:** A talk, or the look of something.
+
+**Specific transfer boundary:** The same facts in a different frame can change minds; check the frame.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0148 | psychology
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The scientific study of the mind and behavior; also the mental makeup of a person or group.
+
+**Example:** Child psychology.
+
+**RRGM bridge:** Psychology studies minds and behavior.
+
+**Invariant MI [INV]:** The science of mind.
+
+**Active domains:** [COG], [FOR]
+
+**Domain entries:**
+
+- [COG] Perception, memory, emotion, behavior.
+- [FOR] Many psychology findings failed to replicate; replication is now a central concern.
+
+**Count condition:** The science of mind.
+
+**Specific transfer boundary:** Pop psychology and research psychology are not the same.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

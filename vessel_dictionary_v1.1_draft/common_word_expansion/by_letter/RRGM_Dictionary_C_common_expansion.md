@@ -4162,3 +4162,203 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0144 | constitutional
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a constitution, especially a country's founding law; also relating to a person's physical makeup.
+
+**Example:** A constitutional right; a constitutional walk.
+
+**RRGM bridge:** Constitutional means of the founding rules, or of the body's makeup.
+
+**Invariant MI [INV]:** Of a constitution.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Constitutional questions decide what laws are allowed.
+
+**Count condition:** Of a constitution, or of one's makeup.
+
+**Specific transfer boundary:** Whether something is constitutional is a legal question; whether it is right is a separate one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0145 | communist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A supporter of communism, a political and economic system in which property is owned in common and classes are abolished; also a member of a communist party.
+
+**Example:** The Communist Party.
+
+**RRGM bridge:** A communist favors common ownership.
+
+**Invariant MI [INV]:** An advocate of common ownership.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Common or state ownership of production.
+- [REL] Supporters point to equality and an end to exploitation; critics point to one-party states, repression and economic failure in many communist regimes. "Communist" is also used as a blanket attack on opponents.
+
+**Count condition:** An advocate of communism.
+
+**Specific transfer boundary:** Theory and the record of states that claimed it are different things to judge; judge each on evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0146 | complaint
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A statement that something is wrong or unacceptable; also a formal accusation; also an illness.
+
+**Example:** A customer complaint; file a complaint.
+
+**RRGM bridge:** A complaint names a problem.
+
+**Invariant MI [INV]:** An expression of dissatisfaction.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A formal complaint starts a process; it is not yet a finding.
+
+**Count condition:** Dissatisfaction voiced, or a charge.
+
+**Specific transfer boundary:** A complaint is data; it may point to a real fault even when delivered badly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0147 | cure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A treatment that ends a disease or problem; as a verb, to heal; also to preserve meat or fish by salting or smoking.
+
+**Example:** A cure for the common cold; cured ham.
+
+**RRGM bridge:** A cure ends an illness, or preserves food.
+
+**Invariant MI [INV]:** A remedy, or a preserving method.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Cures versus treatments that manage symptoms.
+- [FOR] "Miracle cure" claims are a red flag.
+
+**Count condition:** A remedy, or preserving.
+
+**Specific transfer boundary:** Feeling better after a remedy is not proof the remedy caused it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0148 | chip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small piece broken off; also a thin slice of fried potato; also a microchip; also a gaming token.
+
+**Example:** A chip in the cup; potato chips; a computer chip.
+
+**RRGM bridge:** A chip is a small piece.
+
+**Invariant MI [INV]:** A fragment, a snack, a microchip, or a token.
+
+**Active domains:** [DIG], [ECO]
+
+**Domain entries:**
+
+- [DIG] Integrated circuits.
+- [ECO] Chip supply shapes global trade.
+
+**Count condition:** A fragment, a snack, or a microchip.
+
+**Specific transfer boundary:** "A chip on one's shoulder": a grudge carried ready for a fight.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0149 | calendar
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A chart showing the days, weeks and months of a year; also a schedule; also a system for dividing time.
+
+**Example:** The Gregorian calendar; check your calendar.
+
+**RRGM bridge:** A calendar organizes days.
+
+**Invariant MI [INV]:** A date chart, a schedule, or a time system.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Calendars track the sun, moon, or both.
+- [REL] Cultures keep different calendars.
+
+**Count condition:** A date chart, or a schedule.
+
+**Specific transfer boundary:** Calendar systems are agreements; the year begins where a culture says it does.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0150 | cape
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sleeveless garment fastened at the neck that hangs over the shoulders; also a point of land sticking out into the sea.
+
+**Example:** A superhero's cape; Cape Breton.
+
+**RRGM bridge:** A cape is a cloak, or a headland.
+
+**Invariant MI [INV]:** A cloak, or a headland.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Coastal headlands.
+
+**Count condition:** A cloak, or a point of land.
+
+**Specific transfer boundary:** Capes on coasts were landmarks for sailors.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

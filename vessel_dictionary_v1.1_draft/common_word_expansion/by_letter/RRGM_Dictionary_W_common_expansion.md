@@ -802,3 +802,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0029 | wildlife
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Wild animals and plants living in their natural environment.
+
+**Example:** Wildlife conservation.
+
+**RRGM bridge:** Wildlife is untamed nature.
+
+**Invariant MI [INV]:** Wild animals and plants.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Habitats and biodiversity.
+
+**Count condition:** Wild species.
+
+**Specific transfer boundary:** Feeding wildlife can harm it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0030 | wooden
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Made of wood; also stiff and awkward.
+
+**Example:** A wooden table; a wooden performance.
+
+**RRGM bridge:** Wooden means of wood, or stiff.
+
+**Invariant MI [INV]:** Of wood, or stiff.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Figurative for lifeless delivery.
+
+**Count condition:** Of wood, or stiff.
+
+**Specific transfer boundary:** A wooden delivery can still carry true content.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

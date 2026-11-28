@@ -1696,3 +1696,172 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0060 | fleet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A group of ships, vehicles or aircraft under one control; as an adjective, fast.
+
+**Example:** A naval fleet; a fleet of taxis.
+
+**RRGM bridge:** A fleet is a group of vehicles.
+
+**Invariant MI [INV]:** A group of vessels or vehicles.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Fleet management.
+
+**Count condition:** A group of vehicles, or swift.
+
+**Specific transfer boundary:** "Fleeting" means brief; same root, different sense.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0061 | foster
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To take care of a child who is not legally one's own for a time; also to encourage the growth of something.
+
+**Example:** A foster family; to foster creativity.
+
+**RRGM bridge:** To foster is to nurture.
+
+**Invariant MI [INV]:** To raise temporarily, or to encourage.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Foster care gives children homes when their own cannot.
+
+**Count condition:** To nurture, or to raise temporarily.
+
+**Specific transfer boundary:** Fostering care is a role, not ownership; the child's needs lead.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0062 | fundamental
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Forming a necessary base or core; of central importance.
+
+**Example:** Fundamental rights; fundamental physics.
+
+**RRGM bridge:** Fundamental means at the base.
+
+**Invariant MI [INV]:** Basic and essential.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] Fundamental forces and constants.
+- [FOR] A fundamental assumption, if wrong, collapses what rests on it.
+
+**Count condition:** Essential, foundational.
+
+**Specific transfer boundary:** Check fundamentals first; errors there spread to everything built on top.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0063 | faculty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A natural ability of the mind or body; also the teaching staff of a university or school, or a division of it.
+
+**Example:** The faculty of speech; the Faculty of Arts.
+
+**RRGM bridge:** A faculty is a power, or a teaching body.
+
+**Invariant MI [INV]:** An ability, or academic staff.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Mental faculties.
+
+**Count condition:** An ability, or teaching staff.
+
+**Specific transfer boundary:** "In full possession of one's faculties" is a legal and medical judgment.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0064 | fighter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or animal that fights; also a fast military aircraft; also someone who keeps trying.
+
+**Example:** A fighter jet; she's a fighter.
+
+**RRGM bridge:** A fighter fights, or refuses to quit.
+
+**Invariant MI [INV]:** One who fights, or a warplane.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "A fighter" praises persistence.
+
+**Count condition:** One who fights, or a jet.
+
+**Specific transfer boundary:** Calling someone ill "a fighter" can imply that those who die did not fight hard enough.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0065 | footage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Recorded film or video of an event.
+
+**Example:** Security footage.
+
+**RRGM bridge:** Footage is recorded video.
+
+**Invariant MI [INV]:** Video record.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Footage can be edited or generated.
+
+**Count condition:** Recorded video.
+
+**Specific transfer boundary:** Footage shows what the camera saw; check what came before and after the clip.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

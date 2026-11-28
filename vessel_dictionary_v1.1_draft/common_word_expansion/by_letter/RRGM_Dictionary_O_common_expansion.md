@@ -604,3 +604,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0022 | occupy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To live in or use a place; also to take control of a place by force; also to fill time or attention.
+
+**Example:** The house is occupied; the army occupied the city; occupied with work.
+
+**RRGM bridge:** To occupy is to fill or hold.
+
+**Invariant MI [INV]:** To fill, hold, or take over.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Military occupation and its legal status are often disputed.
+
+**Count condition:** To fill, hold, or seize.
+
+**Specific transfer boundary:** Holding a place and having a right to it are different questions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0023 | operator
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who operates a machine or business; also a person who connects phone calls; in math, a symbol for an operation.
+
+**Example:** A machine operator; a smooth operator.
+
+**RRGM bridge:** An operator runs something.
+
+**Invariant MI [INV]:** One who operates, or a math symbol.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Operators in code (+, -, and, or).
+
+**Count condition:** One who runs something, or a symbol.
+
+**Specific transfer boundary:** "Smooth operator" suggests skill at getting one's way.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

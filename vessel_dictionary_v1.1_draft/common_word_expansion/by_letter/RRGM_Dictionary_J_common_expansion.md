@@ -35,3 +35,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-J-0002 | jazz
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A type of music of African American origin with strong rhythm and improvisation.
+
+**Example:** A jazz club.
+
+**RRGM bridge:** Jazz is improvised rhythmic music.
+
+**Invariant MI [INV]:** An improvisational music.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Born from Black American communities in New Orleans.
+
+**Count condition:** Improvised music.
+
+**Specific transfer boundary:** In jazz, a "wrong" note can be made right by what follows.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

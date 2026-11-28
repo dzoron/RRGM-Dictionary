@@ -604,3 +604,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0022 | genius
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Exceptional intellectual or creative ability; also a person with it.
+
+**Example:** A musical genius.
+
+**RRGM bridge:** Genius is outstanding talent.
+
+**Invariant MI [INV]:** Exceptional ability, or one who has it.
+
+**Active domains:** [COG], [MYT]
+
+**Domain entries:**
+
+- [COG] Talent plus long practice, usually.
+- [MYT] Originally a guardian spirit in Roman belief.
+
+**Count condition:** Exceptional talent.
+
+**Specific transfer boundary:** The "lone genius" story hides the teachers, collaborators and luck behind most breakthroughs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0023 | greatly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very much; to a great degree.
+
+**Example:** Greatly improved.
+
+**RRGM bridge:** Greatly means very much.
+
+**Invariant MI [INV]:** Very much.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** Very much.
+
+**Specific transfer boundary:** "Greatly" needs a measure to mean more than emphasis.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0024 | grave
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place in the ground where a dead person is buried; as an adjective, serious.
+
+**Example:** A grave mistake.
+
+**RRGM bridge:** A grave is a burial place; grave means serious.
+
+**Invariant MI [INV]:** A burial site, or serious.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Burial rites. Faith claims are held in their own domain.
+
+**Count condition:** A burial place, or serious.
+
+**Specific transfer boundary:** "Grave" as serious signals weight; ask what makes it so.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

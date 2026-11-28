@@ -1381,3 +1381,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0047 | bang
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sudden loud noise; as a verb, to hit hard and noisily; also (bangs) hair cut across the forehead.
+
+**Example:** The door banged; she has bangs.
+
+**RRGM bridge:** A bang is a sudden loud sound.
+
+**Invariant MI [INV]:** A loud noise, or a hard hit.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] The Big Bang: the early expansion of the universe, not an explosion in space.
+
+**Count condition:** A loud sound, a hit, or a fringe of hair.
+
+**Specific transfer boundary:** "Big Bang" is a nickname; the theory describes expansion, not a blast from a point.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0048 | blast
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An explosion; also a strong gust of air; also a loud sound; informally, a great time.
+
+**Example:** A bomb blast; a blast of cold air; we had a blast.
+
+**RRGM bridge:** A blast is a sudden burst.
+
+**Invariant MI [INV]:** An explosion, a gust, or fun.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Blast waves.
+- [DIG] "Blast" an email: send to many at once.
+
+**Count condition:** An explosion, a gust, or a good time.
+
+**Specific transfer boundary:** Context decides whether "a blast" is danger or delight.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0049 | bat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A flying mammal active at night; also a club used to hit a ball in sports.
+
+**Example:** A fruit bat; a baseball bat.
+
+**RRGM bridge:** A bat flies, or hits.
+
+**Invariant MI [INV]:** A flying mammal, or a club.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Bats use echolocation; many eat insects or pollinate.
+
+**Count condition:** A mammal, or a club.
+
+**Specific transfer boundary:** "Didn't bat an eye": showed no reaction.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1542,3 +1542,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0055 | elementary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the basic parts of a subject; simple; also relating to the first years of school.
+
+**Example:** Elementary school; elementary particles.
+
+**RRGM bridge:** Elementary means basic.
+
+**Invariant MI [INV]:** Basic.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Elementary particles have no known smaller parts.
+
+**Count condition:** Basic, or of early school.
+
+**Specific transfer boundary:** Elementary does not mean easy; basics can be the hardest to explain.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0056 | ethnic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a group of people who share a culture, ancestry, language or traditions.
+
+**Example:** Ethnic communities; ethnic food.
+
+**RRGM bridge:** Ethnic names shared cultural belonging.
+
+**Invariant MI [INV]:** Of a cultural or ancestral group.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] Ethnicity is about culture and ancestry; it shapes identity and has been used to divide.
+- [LIN] Calling only minority foods or clothes "ethnic" treats the majority as having no ethnicity.
+
+**Count condition:** Of a shared culture or ancestry.
+
+**Specific transfer boundary:** Everyone has an ethnicity; "ethnic" for minorities only marks who counts as the default.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0057 | expense
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The cost of something; also a cost of doing a job that may be paid back.
+
+**Example:** At great expense; travel expenses.
+
+**RRGM bridge:** An expense is a cost.
+
+**Invariant MI [INV]:** A cost.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Expenses against income.
+
+**Count condition:** A cost.
+
+**Specific transfer boundary:** "At the expense of" names who or what paid the cost.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

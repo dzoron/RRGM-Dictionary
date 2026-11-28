@@ -1636,3 +1636,204 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0058 | difficulty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being hard to do or understand; also a problem or obstacle.
+
+**Example:** Breathing difficulty; financial difficulties.
+
+**RRGM bridge:** Difficulty is hardness, or a problem.
+
+**Invariant MI [INV]:** Hardness, or a problem.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Difficulty depends on the task and the person.
+
+**Count condition:** Hardness, or trouble.
+
+**Specific transfer boundary:** Something difficult for one person is easy for another; difficulty is relative to the doer.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0059 | desperate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling or showing hopelessness and willingness to do anything; also extremely serious.
+
+**Example:** Desperate for help; a desperate situation.
+
+**RRGM bridge:** Desperate means near hopeless.
+
+**Invariant MI [INV]:** Hopeless, or urgent.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Desperation narrows choice. Provisional domain.
+- [REL] Calling someone "desperate" can mock their need.
+
+**Count condition:** Hopeless, or in dire need.
+
+**Specific transfer boundary:** Desperate people make choices they would not make with options; give them options.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0060 | database
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An organized collection of data stored in a computer.
+
+**Example:** A customer database.
+
+**RRGM bridge:** A database stores organized data.
+
+**Invariant MI [INV]:** Organized stored data.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Tables, queries, indexes.
+
+**Count condition:** Stored, organized data.
+
+**Specific transfer boundary:** A database is only as good as what was entered; errors in, errors out.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0061 | discrimination
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unjust treatment of people based on group membership such as race, sex, age or religion; also the ability to tell differences.
+
+**Example:** Age discrimination; discrimination between tones.
+
+**RRGM bridge:** Discrimination is telling apart, or treating unfairly by group.
+
+**Invariant MI [INV]:** Unfair treatment by group, or distinguishing.
+
+**Active domains:** [FOR], [COG]
+
+**Domain entries:**
+
+- [FOR] Many laws ban discrimination in jobs, housing and services.
+- [COG] Perceptual discrimination: telling stimuli apart.
+
+**Count condition:** Unfair group treatment, or distinguishing.
+
+**Specific transfer boundary:** Telling things apart is a skill; treating people worse for their group is a harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0062 | disorder
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A lack of order; also public disturbance; also an illness that disrupts normal functioning.
+
+**Example:** The room was in disorder; a sleep disorder.
+
+**RRGM bridge:** Disorder is the absence of order, or a health condition.
+
+**Invariant MI [INV]:** Mess, unrest, or an illness.
+
+**Active domains:** [BIO], [PHY]
+
+**Domain entries:**
+
+- [BIO] Medical disorders.
+- [PHY] Entropy measures disorder.
+
+**Count condition:** Mess, unrest, or a condition.
+
+**Specific transfer boundary:** A diagnosis names a pattern to treat; it is not the whole person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0063 | documentary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A film or program presenting facts about real events or people; as an adjective, consisting of documents.
+
+**Example:** A nature documentary; documentary evidence.
+
+**RRGM bridge:** A documentary records the real.
+
+**Invariant MI [INV]:** A factual film, or document-based.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Documentaries select and frame; they are arguments, not raw records.
+
+**Count condition:** A factual film.
+
+**Specific transfer boundary:** Every documentary chose what to leave out.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0064 | darkness
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The absence of light; also evil or sadness.
+
+**Example:** In total darkness.
+
+**RRGM bridge:** Darkness is lack of light.
+
+**Invariant MI [INV]:** No light, or gloom.
+
+**Active domains:** [PHY], [MYT], [LIN]
+
+**Domain entries:**
+
+- [PHY] Darkness is absence, not a substance.
+- [MYT] Darkness as evil or the unknown in many traditions.
+- [LIN] Darkness used for evil can carry color bias when applied to people.
+
+**Count condition:** Absence of light, or gloom.
+
+**Specific transfer boundary:** Darkness is often only what we cannot yet see.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

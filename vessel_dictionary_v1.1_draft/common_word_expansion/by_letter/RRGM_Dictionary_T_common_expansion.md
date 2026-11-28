@@ -2115,3 +2115,204 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0075 | teen
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A teenager, a person aged 13 to 19; as an adjective, relating to teenagers.
+
+**Example:** Teen years.
+
+**RRGM bridge:** A teen is in the teenage years.
+
+**Invariant MI [INV]:** A person aged 13 to 19.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Adolescence and brain development.
+- [REL] Teens need growing independence with support.
+
+**Count condition:** A teenager.
+
+**Specific transfer boundary:** Generalizations about "teens" flatten a wide range of people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0076 | trap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device for catching animals; also a plan to trick someone; also a bad situation hard to escape.
+
+**Example:** A mouse trap; a debt trap.
+
+**RRGM bridge:** A trap catches.
+
+**Invariant MI [INV]:** A snare, a trick, or a bind.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Poverty traps.
+- [FOR] Trap questions force a false choice.
+
+**Count condition:** A snare or a trick.
+
+**Specific transfer boundary:** A question with only bad answers may be a trap; name the missing option.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0077 | trailer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An unpowered vehicle pulled by another; also a short preview of a film.
+
+**Example:** A camping trailer; the movie trailer.
+
+**RRGM bridge:** A trailer follows, or previews.
+
+**Invariant MI [INV]:** A towed vehicle, or a preview.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Trailer homes and their stigma.
+
+**Count condition:** A towed vehicle, or a preview.
+
+**Specific transfer boundary:** A trailer shows the best moments; the film may not match.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0078 | terminal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The end of a route, such as an airport or bus building; also a device for entering commands; as an adjective, at the end, or (of illness) leading to death.
+
+**Example:** Airport terminal; open a terminal.
+
+**RRGM bridge:** A terminal is an end point.
+
+**Invariant MI [INV]:** An end point, a station, or a command window.
+
+**Active domains:** [DIG], [BIO]
+
+**Domain entries:**
+
+- [DIG] Command-line terminals.
+- [BIO] Terminal illness.
+
+**Count condition:** An end station, a console, or final.
+
+**Specific transfer boundary:** Terminal means the end of a line, whatever the line is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0079 | toilet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A fixture for urinating and defecating into; also a room containing one.
+
+**Example:** Flush the toilet.
+
+**RRGM bridge:** A toilet is a fixture for bodily waste.
+
+**Invariant MI [INV]:** A lavatory.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Sanitation prevents disease.
+- [ECO] Billions still lack safe toilets.
+
+**Count condition:** A lavatory.
+
+**Specific transfer boundary:** Sanitation saved more lives than most medicines.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0080 | treaty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A formal written agreement between countries or nations.
+
+**Example:** A peace treaty; treaty rights.
+
+**RRGM bridge:** A treaty binds nations to terms.
+
+**Invariant MI [INV]:** An agreement between nations.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] International law.
+- [REL] In Canada, treaties with Indigenous nations are binding agreements; many were broken or not honored.
+
+**Count condition:** An agreement between nations.
+
+**Specific transfer boundary:** A treaty is only as strong as the will to keep it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0081 | triple
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Consisting of three parts; three times as much; as a verb, to increase by three times.
+
+**Example:** Triple the size; a triple jump.
+
+**RRGM bridge:** Triple means threefold.
+
+**Invariant MI [INV]:** Threefold.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Triple-checking means extra care.
+
+**Count condition:** Threefold.
+
+**Specific transfer boundary:** Triple growth from a tiny base is still small.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

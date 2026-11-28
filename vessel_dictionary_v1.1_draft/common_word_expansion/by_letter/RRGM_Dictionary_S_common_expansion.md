@@ -5824,3 +5824,289 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0204 | satellite
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An object that orbits a planet, natural (like the Moon) or artificial; also something dependent on a larger center.
+
+**Example:** A communications satellite; a satellite office.
+
+**RRGM bridge:** A satellite circles something larger.
+
+**Invariant MI [INV]:** An orbiting body, or a dependent branch.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Orbital mechanics.
+- [DIG] Satellite communications and GPS.
+
+**Count condition:** An orbiter, or an offshoot.
+
+**Specific transfer boundary:** Orbiting is falling while moving sideways fast enough to keep missing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0205 | shake
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To move quickly back and forth or up and down; also to upset; also a milkshake.
+
+**Example:** Shake well; she was shaken by the news; shake hands.
+
+**RRGM bridge:** To shake is to move in quick jolts, or to unsettle.
+
+**Invariant MI [INV]:** To jolt, or to unsettle.
+
+**Active domains:** [REL], [AFF]
+
+**Domain entries:**
+
+- [REL] Handshakes as greeting or agreement.
+- [AFF] Being shaken. Provisional domain.
+
+**Count condition:** To jolt, upset, or a drink.
+
+**Specific transfer boundary:** Shaken confidence is not proof of being wrong; check the reason.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0206 | shore
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The land along the edge of a sea, lake or river; as a verb, to shore up: to support.
+
+**Example:** Walking along the shore; shore up the wall.
+
+**RRGM bridge:** A shore is where land meets water.
+
+**Invariant MI [INV]:** The water's edge, or to prop up.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Shoreline habitats.
+
+**Count condition:** The water's edge, or to support.
+
+**Specific transfer boundary:** Shoring up a weak structure buys time; it doesn't fix the foundation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0207 | substantial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Large in size, amount or importance; also solid and strongly made.
+
+**Example:** A substantial increase.
+
+**RRGM bridge:** Substantial means of real size.
+
+**Invariant MI [INV]:** Considerable.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Substantial evidence" is a legal standard.
+
+**Count condition:** Considerable, or solid.
+
+**Specific transfer boundary:** How big is substantial? Ask for the number.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0208 | submit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To give in to authority or force; also to present something for consideration.
+
+**Example:** Submit the form; refused to submit.
+
+**RRGM bridge:** To submit is to hand in, or to give in.
+
+**Invariant MI [INV]:** To present, or to yield.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Submission under pressure is not consent.
+
+**Count condition:** To present, or to yield.
+
+**Specific transfer boundary:** Submitting work for review invites correction; that is how it improves.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0209 | sufficient
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Enough for a purpose.
+
+**Example:** Sufficient evidence.
+
+**RRGM bridge:** Sufficient means enough.
+
+**Invariant MI [INV]:** Enough.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Necessary versus sufficient: a condition can be needed without being enough.
+
+**Count condition:** Enough.
+
+**Specific transfer boundary:** Oxygen is necessary for fire but not sufficient.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0210 | suspended
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Hung from above; also temporarily stopped; also officially barred for a time.
+
+**Example:** Suspended from school; a suspended sentence.
+
+**RRGM bridge:** Suspended means hanging, or paused.
+
+**Invariant MI [INV]:** Hung, or paused.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] Particles suspended in a fluid.
+- [FOR] A suspended sentence is not served unless conditions are broken.
+
+**Count condition:** Hanging, paused, or barred.
+
+**Specific transfer boundary:** Suspension pauses; it is not a final decision.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0211 | slave
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who is legally owned by another and forced to work; also a person completely dominated by something.
+
+**Example:** The transatlantic slave trade.
+
+**RRGM bridge:** A slave is a person held as property.
+
+**Invariant MI [INV]:** A person owned and forced to work.
+
+**Active domains:** [ECO], [REL], [DIG]
+
+**Domain entries:**
+
+- [ECO] Slavery built vast wealth from stolen lives and labor; forced labor persists today.
+- [REL] Many now prefer "enslaved person", stressing that slavery was done to people, not who they were.
+- [DIG] "Master/slave" in computing is being replaced by terms such as primary/replica.
+
+**Count condition:** A person held as property.
+
+**Specific transfer boundary:** A person is never property; the word names what was done to them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0212 | stability
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The state of being steady and not likely to change or fail.
+
+**Example:** Economic stability; emotional stability.
+
+**RRGM bridge:** Stability is staying steady.
+
+**Invariant MI [INV]:** Steadiness.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Stable equilibrium returns after a push.
+- [REL] Stability for children supports growth.
+
+**Count condition:** Steadiness.
+
+**Specific transfer boundary:** Stability can protect, and can also block needed change.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0213 | steady
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Firmly fixed and not shaking; also regular and even; also calm and reliable.
+
+**Example:** A steady hand; steady growth.
+
+**RRGM bridge:** Steady means firm and even.
+
+**Invariant MI [INV]:** Firm, regular, or reliable.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Steady state: inputs balance outputs.
+
+**Count condition:** Firm or regular.
+
+**Specific transfer boundary:** Slow and steady can outlast fast and fragile.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

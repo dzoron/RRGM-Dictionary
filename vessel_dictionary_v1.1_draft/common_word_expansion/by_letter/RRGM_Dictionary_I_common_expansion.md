@@ -1233,3 +1233,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0044 | infection
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The invasion of the body by germs that cause disease; also something that spreads like disease.
+
+**Example:** An ear infection.
+
+**RRGM bridge:** An infection is germs taking hold.
+
+**Invariant MI [INV]:** Disease from microbes.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Bacteria, viruses, fungi and parasites.
+- [DIG] Malware infection.
+
+**Count condition:** A microbial invasion.
+
+**Specific transfer boundary:** Ideas are said to "infect" minds; the metaphor implies the ideas are harmful, which is a claim.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0045 | innovation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A new method, idea or product; also the act of introducing it.
+
+**Example:** Technological innovation.
+
+**RRGM bridge:** Innovation is the new, put to use.
+
+**Invariant MI [INV]:** Novelty applied.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Innovation drives growth.
+
+**Count condition:** Something new in use.
+
+**Specific transfer boundary:** New is not always better; innovation is judged by what it does.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0046 | invest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To put money into something to make a profit; also to spend time or effort on something for future benefit.
+
+**Example:** Invest in stocks; invest in friendships.
+
+**RRGM bridge:** To invest is to give now for later.
+
+**Invariant MI [INV]:** To commit resources for return.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Investment and risk.
+- [REL] Emotional investment.
+
+**Count condition:** To commit for future return.
+
+**Specific transfer boundary:** Past investment is no reason to keep going; that is the sunk-cost trap.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0047 | implementation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The process of putting a plan or decision into effect.
+
+**Example:** Implementation of the policy.
+
+**RRGM bridge:** Implementation turns plans into action.
+
+**Invariant MI [INV]:** Putting into effect.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] A software implementation of a design.
+
+**Count condition:** Carrying out.
+
+**Specific transfer boundary:** A good plan badly implemented fails; judge both.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
