@@ -639,3 +639,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0023 | aside
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To one side; out of the way; also apart from; as a noun, a remark not meant for everyone.
+
+**Example:** Step aside; aside from the cost, it's perfect.
+
+**RRGM bridge:** Aside moves something out of the main path, for now.
+
+**Invariant MI [INV]:** To the side, or apart from, or a side remark.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] In theatre, a line spoken to the audience.
+
+**Count condition:** A movement to one side, an exception, or a side remark.
+
+**Specific transfer boundary:** Setting a problem aside does not resolve it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0024 | afford
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To have enough money or time for something; also to be able to do something without serious harm; also to provide.
+
+**Example:** We can't afford a new car; the window affords a view.
+
+**RRGM bridge:** To afford is to have the margin for something.
+
+**Invariant MI [INV]:** To have the means for, or to provide.
+
+**Active domains:** [ECO], [COG]
+
+**Domain entries:**
+
+- [ECO] Affordability relative to income.
+- [COG] In design, an affordance is what an object makes possible.
+
+**Count condition:** Having means, or providing.
+
+**Specific transfer boundary:** "Can't afford" can mean lacks money or has chosen other priorities; they differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

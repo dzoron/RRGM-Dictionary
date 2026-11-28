@@ -235,3 +235,61 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0009 | gender
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The social and personal identity of being a man, woman, or another identity; also, in grammar, a class of nouns (such as masculine or feminine).
+
+**Example:** Gender equality; grammatical gender in French.
+
+**RRGM bridge:** Gender names identity and social role as distinct from biological sex, and also a grammar category.
+
+**Invariant MI [INV]:** A social and personal category of identity, or a grammatical noun class.
+
+**Active domains:** [REL], [LIN], [BIO]
+
+**Domain entries:**
+
+- [REL] Gender roles and expectations differ by culture and change over time; gender identity is how a person understands themselves.
+- [LIN] Grammatical gender is a noun class and need not track sex at all.
+- [BIO] Distinguished in usage from biological sex, though the two are often conflated.
+
+**Count condition:** A person's identity or social role, or a grammatical class.
+
+**Specific transfer boundary:** Grammatical gender says nothing about people. Expectations attached to gender come from culture, not from the word.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0010 | guest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person invited to visit or stay; also a customer at a hotel; also a performer appearing on someone else's show.
+
+**Example:** We have guests for dinner.
+
+**RRGM bridge:** A guest is welcomed into someone else's space.
+
+**Invariant MI [INV]:** A visitor received by a host.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Hospitality: duties of host and guest.
+
+**Count condition:** An invited visitor or customer.
+
+**Specific transfer boundary:** How a host treats a guest who can do nothing for them shows character.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

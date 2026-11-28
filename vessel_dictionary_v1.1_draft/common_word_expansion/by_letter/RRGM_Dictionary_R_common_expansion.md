@@ -604,3 +604,344 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0022 | recommend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To suggest something as good or suitable; also to advise.
+
+**Example:** I recommend the soup.
+
+**RRGM bridge:** To recommend is to vouch for something to another.
+
+**Invariant MI [INV]:** To put forward as worthy, or to advise.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Recommendation algorithms shape what people see.
+- [REL] A recommendation carries the recommender's credibility.
+
+**Count condition:** An endorsement or advice.
+
+**Specific transfer boundary:** Recommendations from those who profit from them need checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0023 | relevant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Closely connected or appropriate to the matter at hand.
+
+**Example:** Relevant experience.
+
+**RRGM bridge:** Relevant marks what bears on the question.
+
+**Invariant MI [INV]:** Pertinent.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Relevance to the claim being tested.
+
+**Count condition:** Something connected to the matter at hand.
+
+**Specific transfer boundary:** Calling evidence irrelevant is a claim to justify, not a way to discard it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0024 | republic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A state in which power is held by the people and their elected representatives, with no monarch.
+
+**Example:** The French Republic.
+
+**RRGM bridge:** A republic is a state ruled as a public thing, not a family's possession.
+
+**Invariant MI [INV]:** A state without a monarch, governed by representatives.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Res publica: the public matter.
+
+**Count condition:** A non-monarchical state.
+
+**Specific transfer boundary:** Being called a republic does not guarantee democratic rule.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0025 | reserve
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To keep something for later use; also to book; as a noun, a supply kept back, an area of protected land, or a quality of not showing feelings.
+
+**Example:** Reserve a table; a nature reserve; emotional reserve.
+
+**RRGM bridge:** To reserve is to hold back for later.
+
+**Invariant MI [INV]:** To set aside, a stock held back, or restraint.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Reserves of money or resources.
+- [BIO] Nature reserves protect habitats.
+
+**Count condition:** A setting aside, a stock, a protected area, or restraint.
+
+**Specific transfer boundary:** Reserved manner is not absence of feeling.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0026 | row
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A line of people or things side by side; also (rhyming with "now") a noisy argument; as a verb, to move a boat with oars.
+
+**Example:** The front row; they had a row; row the boat.
+
+**RRGM bridge:** A row is a line, or a quarrel, or the pull of oars.
+
+**Invariant MI [INV]:** A line, a quarrel, or to propel with oars.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Rows in tables and matrices.
+
+**Count condition:** A line, an argument, or rowing.
+
+**Specific transfer boundary:** Spelling is the same; pronunciation separates the senses.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0027 | reasonable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fair and sensible; also not too expensive; also acceptable.
+
+**Example:** A reasonable request; reasonable prices.
+
+**RRGM bridge:** Reasonable names what can be supported by reasons.
+
+**Invariant MI [INV]:** Fair, sensible, or moderate.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Beyond reasonable doubt" in law.
+
+**Count condition:** Something fair, sensible, or moderately priced.
+
+**Specific transfer boundary:** What seems reasonable often depends on who is judging.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0028 | register
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An official list or record; also the range of a voice or instrument; also the level of formality of language; as a verb, to put on a list, or to notice.
+
+**Example:** The voters' register; a formal register; she registered for the course.
+
+**RRGM bridge:** A register records officially, or sets the level of speech.
+
+**Invariant MI [INV]:** An official record, a range, a style level, or to enrol.
+
+**Active domains:** [LIN], [DIG]
+
+**Domain entries:**
+
+- [LIN] Register: formal versus informal language.
+- [DIG] Processor registers hold values.
+
+**Count condition:** A record, a range, a style level, or enrolment.
+
+**Specific transfer boundary:** Absence from a register is not absence from the world.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0029 | resolution
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A firm decision; also the solving of a problem; also a formal statement by a group; also the detail an image shows.
+
+**Example:** New Year's resolution; high resolution.
+
+**RRGM bridge:** Resolution is the point where something settles, and how finely detail is seen.
+
+**Invariant MI [INV]:** A decision, a solving, a formal motion, or image detail.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] Resolution as level of detail at which a pattern is examined.
+- [DIG] Screen and image resolution.
+
+**Count condition:** A decision, a solution, a formal statement, or degree of detail.
+
+**Specific transfer boundary:** At low resolution, different things can look the same.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0030 | rural
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the countryside rather than towns.
+
+**Example:** Rural communities.
+
+**RRGM bridge:** Rural names life away from cities.
+
+**Invariant MI [INV]:** Of the countryside.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Rural economies and services.
+
+**Count condition:** Something of the countryside.
+
+**Specific transfer boundary:** Rural areas are often missed by services planned from cities.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0031 | random
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Made or happening without method or conscious choice; informally, odd or unexpected.
+
+**Example:** A random sample; a random comment.
+
+**RRGM bridge:** Random names outcomes with no pattern to predict.
+
+**Invariant MI [INV]:** Without pattern or plan.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Random sampling; pseudo-random generators in computing.
+
+**Count condition:** Something without determinable pattern.
+
+**Specific transfer boundary:** People are bad at spotting true randomness; streaks occur by chance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0032 | rent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Regular payment for the use of property; as a verb, to pay for or allow the use of something.
+
+**Example:** The rent is due.
+
+**RRGM bridge:** Rent is paying for use without owning.
+
+**Invariant MI [INV]:** Payment for use of property.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Rent levels and housing affordability; rent-seeking means profit without production.
+
+**Count condition:** Payment for use, or to hire.
+
+**Specific transfer boundary:** Rent paid builds no equity for the renter.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0033 | represent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To act or speak on behalf of others; also to be a sign or symbol of; also to depict.
+
+**Example:** She represents the district; the dove represents peace.
+
+**RRGM bridge:** To represent is to stand in for: people, ideas or things.
+
+**Invariant MI [INV]:** To act for, to symbolise, or to depict.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] Representation in government.
+- [LIN] Signs represent what they stand for.
+
+**Count condition:** Acting on behalf of, standing for, or depicting.
+
+**Specific transfer boundary:** A representation is not the thing; a map is not the territory.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

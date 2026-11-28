@@ -3575,3 +3575,231 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0125 | seek
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To try to find or get something; to ask for.
+
+**Example:** Seek advice.
+
+**RRGM bridge:** To seek is to go looking.
+
+**Invariant MI [INV]:** To search for or try to obtain.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Inquiry.
+
+**Count condition:** An act of searching or requesting.
+
+**Specific transfer boundary:** Seeking only confirming evidence is confirmation bias.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0126 | solo
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Done by one person alone; as a noun, a piece of music for one performer.
+
+**Example:** A solo flight; a guitar solo.
+
+**RRGM bridge:** Solo names one acting alone.
+
+**Invariant MI [INV]:** Alone, or a performance by one.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Solo work still rests on others' support.
+
+**Count condition:** A single performer or actor.
+
+**Specific transfer boundary:** Solo credit can hide the people who made it possible.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0127 | salt
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A white crystalline substance (sodium chloride) used to season and preserve food; in chemistry, a compound formed from an acid and a base.
+
+**Example:** Pass the salt.
+
+**RRGM bridge:** Salt preserves and seasons; it was once paid as wages.
+
+**Invariant MI [INV]:** Sodium chloride, or an ionic compound.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Essential in small amounts; harmful in excess.
+- [ECO] Salt was historically valuable ("salary").
+
+**Count condition:** The seasoning, or a chemical salt.
+
+**Specific transfer boundary:** "Take it with a grain of salt" means be sceptical.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0128 | scare
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To frighten; as a noun, a sudden fright, or a public panic.
+
+**Example:** The dog scared me; a health scare.
+
+**RRGM bridge:** A scare is a jolt of fear.
+
+**Invariant MI [INV]:** To frighten, or a fright.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Fear. Provisional domain.
+- [REL] Scares can be used to drive policy or sales.
+
+**Count condition:** A fright, or an episode of public alarm.
+
+**Specific transfer boundary:** A scare campaign uses fear to steer; check the actual risk.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0129 | statistics
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The science of collecting and analysing numerical data; also the data themselves.
+
+**Example:** Crime statistics.
+
+**RRGM bridge:** Statistics turns many cases into patterns that can be compared.
+
+**Invariant MI [INV]:** The study of data, or numerical facts.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Sampling, averages, variance, significance.
+
+**Count condition:** Data analysis, or numerical data.
+
+**Specific transfer boundary:** Statistics can mislead by choice of measure, sample or comparison; always ask what was counted.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0130 | switch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device for turning electricity on and off; as a verb, to change from one thing to another.
+
+**Example:** Flip the switch; she switched jobs.
+
+**RRGM bridge:** A switch changes state with one move.
+
+**Invariant MI [INV]:** A control for changing state, or to change.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Electrical switches.
+- [DIG] Network switches route data.
+
+**Count condition:** A control device, or a change.
+
+**Specific transfer boundary:** A switched position can look like a reversal; ask whether the reasons changed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0131 | sing
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make musical sounds with the voice.
+
+**Example:** She sings in a choir.
+
+**RRGM bridge:** To sing is to carry words on melody.
+
+**Invariant MI [INV]:** To produce music with the voice.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Vocal production; birdsong.
+- [REL] Singing together builds community.
+
+**Count condition:** Vocal music-making.
+
+**Specific transfer boundary:** "Sing" can also mean confess, informally.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0132 | senator
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A member of a senate.
+
+**Example:** The senator voted against the bill.
+
+**RRGM bridge:** A senator holds a seat in an upper house.
+
+**Invariant MI [INV]:** A member of a senate.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Elected or appointed depending on the country.
+
+**Count condition:** A senate member.
+
+**Specific transfer boundary:** A senator's vote is theirs, not their constituents' directly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

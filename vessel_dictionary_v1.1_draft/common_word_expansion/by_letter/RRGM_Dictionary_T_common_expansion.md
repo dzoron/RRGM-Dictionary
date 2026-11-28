@@ -1148,3 +1148,144 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0041 | ticket
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A piece of paper or electronic record giving the right to enter a place or travel; also an official notice of a traffic offence; also a request logged in a support system.
+
+**Example:** A train ticket; a parking ticket; open a ticket.
+
+**RRGM bridge:** A ticket grants access, or records a fault or request.
+
+**Invariant MI [INV]:** A token of entitlement, a fine notice, or a tracked request.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Support tickets track issues.
+
+**Count condition:** An admission token, a fine, or a logged request.
+
+**Specific transfer boundary:** Closing a ticket is not solving the problem.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0042 | territory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An area of land under the control of a ruler or state; also an area defended by an animal; also a field of knowledge or activity.
+
+**Example:** Disputed territory; new territory for her.
+
+**RRGM bridge:** Territory is space claimed and defended.
+
+**Invariant MI [INV]:** A controlled or claimed area.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Territorial animals.
+- [REL] Territorial disputes.
+
+**Count condition:** An area claimed or controlled.
+
+**Specific transfer boundary:** A claim to territory is a claim; who held it before matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0043 | typical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having the usual qualities of a type; also characteristic of someone.
+
+**Example:** A typical day.
+
+**RRGM bridge:** Typical marks the common case.
+
+**Invariant MI [INV]:** Representative of a type.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Typical is not average and not universal.
+
+**Count condition:** A representative example.
+
+**Specific transfer boundary:** "Typical of them" turns one act into a stereotype.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0044 | tooth
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Each of the hard white structures in the mouth used for biting and chewing; also a projecting point on a gear or saw.
+
+**Example:** A loose tooth; the teeth of a comb.
+
+**RRGM bridge:** A tooth is a hard point for biting or gripping.
+
+**Invariant MI [INV]:** A biting structure, or a projection.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Enamel and dentin.
+
+**Count condition:** A dental structure, or a projection.
+
+**Specific transfer boundary:** "Long in the tooth" means old.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0045 | tip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The pointed end of something; also a small extra payment for service; also a helpful piece of advice; as a verb, to tilt.
+
+**Example:** The tip of the iceberg; leave a tip; a useful tip.
+
+**RRGM bridge:** A tip is a point, a small gift, or a small piece of advice.
+
+**Invariant MI [INV]:** An end point, a gratuity, advice, or to tilt.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Tipping customs vary and can subsidise low wages.
+
+**Count condition:** A point, a gratuity, advice, or tilting.
+
+**Specific transfer boundary:** "The tip of the iceberg" means most is hidden.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

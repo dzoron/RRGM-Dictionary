@@ -489,3 +489,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0018 | largely
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To a great extent; mostly.
+
+**Example:** The plan was largely successful.
+
+**RRGM bridge:** Largely names the main share.
+
+**Invariant MI [INV]:** For the most part.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A majority extent.
+
+**Specific transfer boundary:** "Largely" leaves room for important exceptions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0019 | lane
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A narrow road; also a division of a road for one line of traffic; also a marked track in a race or pool.
+
+**Example:** A country lane; the fast lane.
+
+**RRGM bridge:** A lane is a narrow way, or one channel among several.
+
+**Invariant MI [INV]:** A narrow road or a marked track.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Stay in your lane" can mean respect expertise, or be used to silence.
+
+**Count condition:** A narrow road or a marked channel.
+
+**Specific transfer boundary:** "Stay in your lane" can be used to dismiss someone's view rather than answer it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

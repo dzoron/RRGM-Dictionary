@@ -1045,3 +1045,88 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0037 | folks
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Informal: people in general; also one's parents or family.
+
+**Example:** Hi folks; I'm visiting my folks.
+
+**RRGM bridge:** Folks is a warm word for people.
+
+**Invariant MI [INV]:** People, or one's family.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Informal, friendly register.
+
+**Count condition:** People addressed or referred to casually.
+
+**Specific transfer boundary:** "Ordinary folks" in politics is a framing used by every side.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0038 | flag
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A piece of cloth with a design used as a symbol of a country or group, or as a signal; as a verb, to mark for attention, or to become tired.
+
+**Example:** The national flag; flag this email.
+
+**RRGM bridge:** A flag is a sign raised to be seen.
+
+**Invariant MI [INV]:** A symbolic cloth, or to mark for attention.
+
+**Active domains:** [REL], [DIG]
+
+**Domain entries:**
+
+- [REL] Flags carry identity and strong feeling.
+- [DIG] Flagging content for review.
+
+**Count condition:** A banner, or a marker.
+
+**Specific transfer boundary:** A flagged item is marked for review, not judged.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0039 | fruit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The sweet, fleshy part of a plant that contains seeds and can be eaten; also the result of work.
+
+**Example:** Fresh fruit; the fruit of her labour.
+
+**RRGM bridge:** Fruit is what a plant offers to spread its seeds, and what effort yields.
+
+**Invariant MI [INV]:** A seed-bearing plant product, or a result.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Botanical fruit includes tomatoes and nuts.
+
+**Count condition:** An edible plant product, or an outcome.
+
+**Specific transfer boundary:** "Low-hanging fruit" is the easy part, not always the important part.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -581,3 +581,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0021 | independence
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Freedom from control by others; also the state of a country governing itself.
+
+**Example:** The country gained independence in 1960.
+
+**RRGM bridge:** Independence is standing without being held up or held down by another.
+
+**Invariant MI [INV]:** Self-governance, or freedom from dependence.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Independence and interdependence coexist; no one is wholly independent.
+
+**Count condition:** Self-rule or self-reliance.
+
+**Specific transfer boundary:** Independence on paper can coexist with economic dependence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

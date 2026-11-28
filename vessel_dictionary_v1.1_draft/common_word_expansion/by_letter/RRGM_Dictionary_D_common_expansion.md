@@ -667,3 +667,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0024 | delivery
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The bringing of goods or letters to a place; also the way someone speaks in public; also childbirth.
+
+**Example:** Free delivery; her delivery was confident.
+
+**RRGM bridge:** Delivery brings something to where it is needed.
+
+**Invariant MI [INV]:** Conveyance to a destination, a manner of speaking, or giving birth.
+
+**Active domains:** [ECO], [BIO]
+
+**Domain entries:**
+
+- [ECO] Delivery logistics and gig work.
+- [BIO] Childbirth.
+
+**Count condition:** A conveyance, a speaking style, or a birth.
+
+**Specific transfer boundary:** Confident delivery is not correct content.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0025 | deserve
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To be worthy of a reward or punishment because of what one has done.
+
+**Example:** She deserves a break.
+
+**RRGM bridge:** To deserve is to have earned an outcome.
+
+**Invariant MI [INV]:** To merit by one's actions or qualities.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Desert and justice; who decides what is deserved.
+
+**Count condition:** An outcome earned by conduct.
+
+**Specific transfer boundary:** Outcomes and desert often come apart; getting something is not proof of deserving it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0026 | decade
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A period of ten years.
+
+**Example:** The last decade.
+
+**RRGM bridge:** A decade is ten years taken as a unit.
+
+**Invariant MI [INV]:** Ten years.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] 10-year period.
+
+**Count condition:** A ten-year span.
+
+**Specific transfer boundary:** Decades as eras ("the sixties") are labels drawn afterwards.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0027 | diet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The kinds of food a person or animal usually eats; also a restricted eating plan; also a legislative assembly in some countries.
+
+**Example:** A healthy diet; the Japanese Diet.
+
+**RRGM bridge:** A diet is what a body takes in.
+
+**Invariant MI [INV]:** Habitual food intake, or a regimen, or an assembly.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Nutrition.
+- [ECO] The diet industry.
+
+**Count condition:** Usual food, a regimen, or a parliament.
+
+**Specific transfer boundary:** Restrictive dieting can harm; and diet culture ties food to moral worth, which it isn't.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

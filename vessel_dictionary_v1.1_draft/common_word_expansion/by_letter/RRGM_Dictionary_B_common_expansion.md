@@ -642,3 +642,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0021 | bomb
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A container of explosive material designed to explode; as a verb, to attack with bombs; informally, to fail badly.
+
+**Example:** The bomb was defused; the film bombed.
+
+**RRGM bridge:** A bomb releases destructive energy all at once.
+
+**Invariant MI [INV]:** An explosive weapon, or to attack with one, or (informally) to fail.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Rapid release of energy.
+- [REL] Bombing of civilians is a war crime under international law.
+
+**Count condition:** An explosive device, an attack, or a failure.
+
+**Specific transfer boundary:** The slang sense ("the show bombed") is unrelated to violence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0022 | bell
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A hollow metal instrument that rings when struck; also a device that makes a ringing sound as a signal.
+
+**Example:** The church bell rang; ring the doorbell.
+
+**RRGM bridge:** A bell is sound made to call attention.
+
+**Invariant MI [INV]:** A ringing instrument or signal device.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Resonant vibration.
+- [REL] Bells mark time, worship and alarm.
+
+**Count condition:** A ringing instrument or alert.
+
+**Specific transfer boundary:** "Rings a bell" means seems familiar, which is not the same as remembered correctly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0023 | boyfriend
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A male partner in a romantic relationship.
+
+**Example:** Her boyfriend is a chef.
+
+**RRGM bridge:** Boyfriend names a romantic partner, not yet a spouse.
+
+**Invariant MI [INV]:** A male romantic partner.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Relationship terms vary by age and culture.
+
+**Count condition:** A man in a romantic relationship with someone.
+
+**Specific transfer boundary:** The word says nothing about the relationship's seriousness.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0024 | bunch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A number of things growing or fastened together; informally, a group or a lot.
+
+**Example:** A bunch of grapes; a bunch of friends.
+
+**RRGM bridge:** A bunch is many held together.
+
+**Invariant MI [INV]:** A cluster or group.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Informal quantifier.
+
+**Count condition:** A cluster, or many.
+
+**Specific transfer boundary:** "A bunch" hides the count.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

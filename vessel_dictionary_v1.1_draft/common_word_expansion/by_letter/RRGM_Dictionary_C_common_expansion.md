@@ -2109,3 +2109,176 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0072 | creative
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having or showing the ability to make new things or think of new ideas.
+
+**Example:** A creative solution.
+
+**RRGM bridge:** Creative names the power to bring something new into being.
+
+**Invariant MI [INV]:** Imaginative and inventive.
+
+**Active domains:** [COG], [ECO]
+
+**Domain entries:**
+
+- [COG] Combining ideas in new ways.
+- [ECO] Creative industries.
+
+**Count condition:** Something showing invention.
+
+**Specific transfer boundary:** "Creative accounting" means misleading figures.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0073 | corporation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large company or group of companies authorised to act as a single legal entity.
+
+**Example:** A multinational corporation.
+
+**RRGM bridge:** A corporation is many people made into one legal body.
+
+**Invariant MI [INV]:** A legal entity separate from its members.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Limited liability and shareholders.
+- [REL] Corporate personhood: rights granted to companies are debated.
+
+**Count condition:** A company with legal personhood.
+
+**Specific transfer boundary:** Limited liability protects owners; it can also shift costs onto others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0074 | conduct
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The way a person behaves; as a verb, to organise and carry out, to direct music, or to transmit heat or electricity.
+
+**Example:** Professional conduct; she conducted the orchestra; copper conducts electricity.
+
+**RRGM bridge:** Conduct is what is actually done, and the leading of something through.
+
+**Invariant MI [INV]:** Behaviour, or to direct, or to transmit.
+
+**Active domains:** [REL], [PHY], [FOR]
+
+**Domain entries:**
+
+- [REL] Conduct over claims: what someone does tells more than what they say.
+- [PHY] Electrical and thermal conductivity.
+- [FOR] Intent is inferred from repeated conduct when not declared.
+
+**Count condition:** Behaviour, direction of an activity, or transmission.
+
+**Specific transfer boundary:** One act is conduct; a pattern of conduct is evidence of intent.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0075 | chat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To talk in a friendly informal way; also to exchange messages online; as a noun, an informal conversation.
+
+**Example:** We chatted over coffee; a chat app.
+
+**RRGM bridge:** A chat is easy talk, spoken or typed.
+
+**Invariant MI [INV]:** Informal conversation.
+
+**Active domains:** [DIG], [REL]
+
+**Domain entries:**
+
+- [DIG] Chat interfaces, including conversational AI.
+- [REL] Small talk builds connection.
+
+**Count condition:** Informal talk or messaging.
+
+**Specific transfer boundary:** A chat log records words, not tone; meaning can be lost.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0076 | cheese
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A food made from pressed milk curds.
+
+**Example:** Bread and cheese.
+
+**RRGM bridge:** Cheese is milk preserved by curdling and ageing.
+
+**Invariant MI [INV]:** A food made from coagulated milk.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Bacteria and moulds in cheese-making.
+
+**Count condition:** The dairy food.
+
+**Specific transfer boundary:** "Cheesy" means corny.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0077 | competitive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to competition; also strongly wanting to win; also (of prices) as good as rivals'.
+
+**Example:** A competitive market; competitive prices.
+
+**RRGM bridge:** Competitive names striving against rivals.
+
+**Invariant MI [INV]:** Involving or inclined to competition.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Competitive markets.
+
+**Count condition:** A contest-oriented setting or character.
+
+**Specific transfer boundary:** Competitive prices can hide lower quality or worse pay somewhere.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

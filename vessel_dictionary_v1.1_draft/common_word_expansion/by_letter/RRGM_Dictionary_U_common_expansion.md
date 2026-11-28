@@ -122,3 +122,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0005 | upset
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unhappy, disappointed or worried; also to knock over; also an unexpected defeat.
+
+**Example:** She was upset; the cup was upset; a big upset in the final.
+
+**RRGM bridge:** Upset names a balance tipped, of feeling or of things.
+
+**Invariant MI [INV]:** Distressed, overturned, or an unexpected result.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Distress. Provisional domain.
+
+**Count condition:** Distress, a knocking-over, or a surprise defeat.
+
+**Specific transfer boundary:** Telling someone not to be upset does not address why they are.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

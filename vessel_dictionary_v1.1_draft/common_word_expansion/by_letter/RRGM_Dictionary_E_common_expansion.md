@@ -777,3 +777,60 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0028 | entertainment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Things that amuse or interest people, such as films, music or games; also the act of entertaining.
+
+**Example:** The entertainment industry.
+
+**RRGM bridge:** Entertainment holds attention for enjoyment.
+
+**Invariant MI [INV]:** Amusement or the provision of it.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] A large industry competing for attention.
+
+**Count condition:** Amusing activities or their provision.
+
+**Specific transfer boundary:** Built to hold attention is not built to inform.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0029 | extreme
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very great in degree; also furthest from the centre; also far beyond what is usual or reasonable.
+
+**Example:** Extreme heat; extreme views.
+
+**RRGM bridge:** Extreme marks the far end of a scale.
+
+**Invariant MI [INV]:** At the outer limit.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] "Extremist" can label views far from the mainstream; who sets the centre matters.
+- [FOR] Extreme values (outliers) in data.
+
+**Count condition:** Something at the far end of a range.
+
+**Specific transfer boundary:** Calling a view extreme is a position on a scale, not an argument against it; the label is used by every side.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

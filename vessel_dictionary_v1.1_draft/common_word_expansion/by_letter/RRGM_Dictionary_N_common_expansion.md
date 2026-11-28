@@ -208,3 +208,32 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0008 | newspaper
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A printed or online publication with news, articles and advertisements, usually published daily or weekly.
+
+**Example:** She reads the newspaper every morning.
+
+**RRGM bridge:** A newspaper gathers the day's events into a record.
+
+**Invariant MI [INV]:** A periodical publication of news.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Editorial lines shape coverage.
+- [ECO] Advertising and subscription models.
+
+**Count condition:** A news publication.
+
+**Specific transfer boundary:** A newspaper report is one account; check it against others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

@@ -1911,3 +1911,117 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0064 | perfectly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a perfect way; also completely or very.
+
+**Example:** It fits perfectly; perfectly reasonable.
+
+**RRGM bridge:** Perfectly marks an exact fit, or full degree.
+
+**Invariant MI [INV]:** Flawlessly, or completely.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** An exact fit, or emphasis.
+
+**Specific transfer boundary:** "Perfectly fine" can mean merely acceptable.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0065 | painting
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A picture made with paint; also the activity or art of applying paint.
+
+**Example:** An oil painting.
+
+**RRGM bridge:** A painting is an image laid down in pigment.
+
+**Invariant MI [INV]:** A painted picture, or the act of painting.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] The art market.
+- [REL] Paintings record and shape how a culture sees.
+
+**Count condition:** A painted work, or the craft.
+
+**Specific transfer boundary:** A painting of an event is an interpretation, not a record.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0066 | prize
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Something given to a winner or for outstanding achievement; as a verb, to value highly.
+
+**Example:** She won first prize; a prized possession.
+
+**RRGM bridge:** A prize is a reward that marks a win.
+
+**Invariant MI [INV]:** A reward for winning, or to value.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Prizes confer recognition and status.
+
+**Count condition:** An award, or high valuation.
+
+**Specific transfer boundary:** Who sits on the jury shapes who wins the prize.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0067 | plot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The main events of a story; also a secret plan to do something harmful; also a small piece of land.
+
+**Example:** The plot of the film; a plot to kill the king; a garden plot.
+
+**RRGM bridge:** A plot is a planned sequence: in a story, a conspiracy, or a parcel of land.
+
+**Invariant MI [INV]:** A story's sequence of events, a conspiracy, or a parcel of land.
+
+**Active domains:** [LIN], [FOR]
+
+**Domain entries:**
+
+- [LIN] Narrative structure.
+- [FOR] To plot data is to graph it.
+
+**Count condition:** A narrative, a conspiracy, a land parcel, or a graph.
+
+**Specific transfer boundary:** A claimed plot is a claim; conspiracies need evidence like any other.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

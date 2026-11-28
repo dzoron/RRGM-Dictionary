@@ -1162,3 +1162,31 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0039 | mainly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** More than anything else; mostly.
+
+**Example:** Mainly sunny.
+
+**RRGM bridge:** Mainly names the dominant part.
+
+**Invariant MI [INV]:** Chiefly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Degree adverb.
+
+**Count condition:** A dominant share.
+
+**Specific transfer boundary:** Mainly is not wholly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+

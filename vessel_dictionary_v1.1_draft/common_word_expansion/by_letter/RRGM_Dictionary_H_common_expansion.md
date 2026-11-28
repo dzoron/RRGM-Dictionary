@@ -639,3 +639,59 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0023 | hang
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To attach or be attached from above without support from below; also to spend time casually ("hang out"); also (of a computer) to stop responding.
+
+**Example:** Hang your coat; the program hung.
+
+**RRGM bridge:** To hang is to be held from above.
+
+**Invariant MI [INV]:** To suspend, or to linger, or to freeze.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] A hung process stops responding.
+
+**Count condition:** Suspension, lingering, or freezing.
+
+**Specific transfer boundary:** "Hang in there" means keep going.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0024 | heaven
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In many religions, the place where God or the gods live and where the good go after death; also the sky; also a place or state of great happiness.
+
+**Example:** Heaven on earth; the heavens.
+
+**RRGM bridge:** Heaven names the highest place, in faith and in feeling.
+
+**Invariant MI [INV]:** A divine realm, the sky, or bliss.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Paradise in many traditions. Faith claims are held in their own domain.
+
+**Count condition:** A spiritual realm, the sky, or great joy.
+
+**Specific transfer boundary:** As an exclamation ("heavens!") it carries no claim of belief.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
