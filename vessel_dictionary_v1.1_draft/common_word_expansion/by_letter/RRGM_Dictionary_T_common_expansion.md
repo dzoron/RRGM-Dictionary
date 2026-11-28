@@ -293,6 +293,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0102 | tropical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Of or found in the tropics; also very hot and humid.
+
+**Example:** Tropical fruit.
+
+**RRGM bridge:** Tropical means of the tropics.
+
+**Invariant MI [INV]:** Of hot regions.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Tropical forests hold much of Earth's species.
+
+**Count condition:** Of the tropics.
+
+**Specific transfer boundary:** Tropical rainforests are among the most diverse places on Earth.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0103 | tactic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A planned action to achieve a specific goal.
+
+**Example:** A delaying tactic.
+
+**RRGM bridge:** A tactic is a planned move.
+
+**Invariant MI [INV]:** A maneuver.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Tactics versus strategy: moves versus the overall plan.
+
+**Count condition:** A planned move.
+
+**Specific transfer boundary:** Name the tactic and it loses power.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0104 | treasure
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A collection of precious things; also something or someone very valuable; as a verb, to value highly.
+
+**Example:** Buried treasure; treasure every moment.
+
+**RRGM bridge:** Treasure is wealth, or what is cherished.
+
+**Invariant MI [INV]:** Riches, or something precious.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Cherishing. Provisional domain.
+
+**Count condition:** Riches, or something prized.
+
+**Specific transfer boundary:** "One person's trash is another's treasure."
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0105 | trophy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A cup or other object given as a prize; also something kept as a sign of success.
+
+**Example:** The championship trophy.
+
+**RRGM bridge:** A trophy marks a win.
+
+**Invariant MI [INV]:** A prize.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Recognition.
+
+**Count condition:** A prize.
+
+**Specific transfer boundary:** "Trophy" for a person treats them as a prize to display.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0106 | tweet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The chirp of a small bird; also a short post on the social platform formerly called Twitter.
+
+**Example:** Birds tweeting; she tweeted the news.
+
+**RRGM bridge:** A tweet is a chirp, or a short post.
+
+**Invariant MI [INV]:** A chirp, or a post.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Short-form social media.
+
+**Count condition:** A chirp, or a post.
+
+**Specific transfer boundary:** A tweet is short; important claims rarely fit.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

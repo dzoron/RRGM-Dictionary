@@ -770,6 +770,316 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0266 | sadly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a sad way; also unfortunately.
+
+**Example:** Sadly, it failed.
+
+**RRGM bridge:** Sadly means unfortunately.
+
+**Invariant MI [INV]:** Unfortunately.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Sorrow. Provisional domain.
+
+**Count condition:** Unfortunately.
+
+**Specific transfer boundary:** "Sadly" frames a fact as loss; that is a judgment.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0267 | significance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The quality of being important or meaningful; also in statistics, the likelihood a result is not due to chance.
+
+**Example:** Historical significance; statistical significance.
+
+**RRGM bridge:** Significance is importance, or a test against chance.
+
+**Invariant MI [INV]:** Importance, or statistical meaning.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Statistically significant does not mean large or important.
+
+**Count condition:** Importance.
+
+**Specific transfer boundary:** A significant result may be tiny; ask the effect size.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0268 | soap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A substance used with water to wash; also a soap opera.
+
+**Example:** Wash with soap.
+
+**RRGM bridge:** Soap cleans.
+
+**Invariant MI [INV]:** A cleanser.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Soap breaks down the fatty layer of many germs.
+
+**Count condition:** A cleanser.
+
+**Specific transfer boundary:** "Soapbox": a platform for loud opinions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0269 | spray
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Liquid sent through the air in tiny drops; also a device for this; as a verb, to scatter liquid.
+
+**Example:** Sea spray; spray paint.
+
+**RRGM bridge:** A spray scatters drops.
+
+**Invariant MI [INV]:** A mist, or to scatter.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Atomized liquid.
+
+**Count condition:** A mist.
+
+**Specific transfer boundary:** "Spray and pray": acting widely and hoping something hits.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0270 | structural
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the structure of something.
+
+**Example:** Structural damage; structural change.
+
+**RRGM bridge:** Structural means of the structure.
+
+**Invariant MI [INV]:** Of structure.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Structural unemployment.
+- [REL] Structural problems come from how systems are built, not single people.
+
+**Count condition:** Of structure.
+
+**Specific transfer boundary:** Structural problems need structural fixes, not only individual effort.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0271 | suite
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A set of connected rooms; also a set of matching furniture; also a set of related software; also a musical work in several parts.
+
+**Example:** A hotel suite; an office suite.
+
+**RRGM bridge:** A suite is a matched set.
+
+**Invariant MI [INV]:** A set.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Software suites.
+
+**Count condition:** A set.
+
+**Specific transfer boundary:** Not "sweet"; same sound, different word.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0272 | scandal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An action or event regarded as morally or legally wrong, causing public outrage; also outrage or gossip about it.
+
+**Example:** A political scandal.
+
+**RRGM bridge:** A scandal is public outrage at wrongdoing.
+
+**Invariant MI [INV]:** A disgrace.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Scandals shape trust in institutions.
+
+**Count condition:** A public disgrace.
+
+**Specific transfer boundary:** A scandal's size in the news is not its size in harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0273 | shine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To give out or reflect bright light; also to be very good at something; as a noun, brightness.
+
+**Example:** The sun shone; she shines at math.
+
+**RRGM bridge:** To shine is to give light, or to excel.
+
+**Invariant MI [INV]:** To glow, or to excel.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Reflection and emission.
+
+**Count condition:** To glow, or to excel.
+
+**Specific transfer boundary:** Shine is surface; check what is underneath.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0274 | simultaneously
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At the same time.
+
+**Example:** Two events happened simultaneously.
+
+**RRGM bridge:** Simultaneously means at once.
+
+**Invariant MI [INV]:** At the same time.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Relativity: simultaneity depends on the observer's frame.
+
+**Count condition:** At once.
+
+**Specific transfer boundary:** Two things at the same time are not thereby linked.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0275 | substitute
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or thing that takes the place of another; as a verb, to use in place of.
+
+**Example:** A substitute teacher; substitute honey for sugar.
+
+**RRGM bridge:** A substitute stands in.
+
+**Invariant MI [INV]:** A replacement.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Substitute goods.
+
+**Count condition:** A replacement.
+
+**Specific transfer boundary:** A substitute fills a role; it may not do everything the original did.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0276 | surveillance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Close watching of a person or group, especially by police, government or companies.
+
+**Example:** Video surveillance.
+
+**RRGM bridge:** Surveillance is watching closely.
+
+**Invariant MI [INV]:** Monitoring.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Data collection and tracking.
+- [FOR] Surveillance laws balance safety and privacy.
+
+**Count condition:** Monitoring.
+
+**Specific transfer boundary:** Those watched change their behavior; surveillance shapes as well as sees.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

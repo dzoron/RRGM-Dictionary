@@ -62,6 +62,92 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0033 | garbage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Waste material to be thrown away; also nonsense.
+
+**Example:** Take out the garbage; that's garbage.
+
+**RRGM bridge:** Garbage is waste, or nonsense.
+
+**Invariant MI [INV]:** Trash, or rubbish talk.
+
+**Active domains:** [DIG], [ECO]
+
+**Domain entries:**
+
+- [DIG] "Garbage in, garbage out": bad input gives bad output.
+- [ECO] Waste management.
+
+**Count condition:** Trash, or nonsense.
+
+**Specific transfer boundary:** Garbage in, garbage out: check the data before the result.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0034 | gospel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The teaching of Jesus; also one of the first four books of the New Testament; also a style of Christian music; also something taken as absolutely true.
+
+**Example:** The Gospel of John; gospel music; taken as gospel.
+
+**RRGM bridge:** Gospel is good news in Christian teaching, or anything held as certain.
+
+**Invariant MI [INV]:** Christian teaching, a type of music, or unquestioned truth.
+
+**Active domains:** [MYT], [REL]
+
+**Domain entries:**
+
+- [MYT] The Gospels in Christianity. Faith claims are held in their own domain.
+- [REL] Gospel music from Black American churches shaped soul, blues and rock.
+
+**Count condition:** Christian teaching, music, or certain truth.
+
+**Specific transfer boundary:** Taking anything "as gospel" removes it from checking; outside faith, that is a risk.
+
+**Epistemic status:** [DEF]; [MYT] faith claims held in their own domain
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0035 | gentleman
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A polite or honorable man; also (formal) any man.
+
+**Example:** Ladies and gentlemen.
+
+**RRGM bridge:** A gentleman is a courteous man.
+
+**Invariant MI [INV]:** A courteous man.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Once a class title; now about conduct.
+
+**Count condition:** A courteous man.
+
+**Specific transfer boundary:** "Gentlemen's agreement": unwritten and based on trust; also used to exclude.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-G-0002 | generally
 
 Discovery route: frequency-gap (route only, not a tag)

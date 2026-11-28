@@ -376,6 +376,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0070 | barrel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large round container with flat ends; also the tube of a gun; also a unit of oil (42 US gallons).
+
+**Example:** A wine barrel; price per barrel.
+
+**RRGM bridge:** A barrel holds, or is a gun's tube.
+
+**Invariant MI [INV]:** A container, a gun tube, or an oil unit.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Oil priced per barrel.
+
+**Count condition:** A container, or a gun tube.
+
+**Specific transfer boundary:** "Over a barrel": in a position with no choices.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0071 | beloved
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Dearly loved; as a noun, a much-loved person.
+
+**Example:** A beloved teacher.
+
+**RRGM bridge:** Beloved means dearly loved.
+
+**Invariant MI [INV]:** Dearly loved.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Love. Provisional domain.
+
+**Count condition:** Dearly loved.
+
+**Specific transfer boundary:** Beloved figures still make mistakes; love and correction can coexist.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0072 | bubble
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thin sphere of liquid enclosing air or gas; also a market or social state that cannot last, or an isolated group.
+
+**Example:** Soap bubbles; a housing bubble; a filter bubble.
+
+**RRGM bridge:** A bubble is a thin sphere, or a fragile state.
+
+**Invariant MI [INV]:** A sphere of air, or an inflated state.
+
+**Active domains:** [ECO], [DIG]
+
+**Domain entries:**
+
+- [ECO] Asset bubbles burst.
+- [DIG] Filter bubbles show people only what they already agree with.
+
+**Count condition:** A sphere, or an inflated state.
+
+**Specific transfer boundary:** Inside a bubble, it looks like the whole world.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0073 | buyer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who buys something; also a person who buys goods for a business.
+
+**Example:** A home buyer.
+
+**RRGM bridge:** A buyer buys.
+
+**Invariant MI [INV]:** A purchaser.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Markets.
+
+**Count condition:** A purchaser.
+
+**Specific transfer boundary:** "Buyer beware": check before you pay.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

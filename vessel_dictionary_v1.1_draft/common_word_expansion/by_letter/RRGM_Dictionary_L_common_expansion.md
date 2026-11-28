@@ -146,6 +146,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0048 | lap
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The flat area formed by the thighs when sitting; also one circuit of a track; as a verb, to drink with the tongue, or (of water) to wash gently.
+
+**Example:** Sit on my lap; ran ten laps; waves lapping.
+
+**RRGM bridge:** A lap is a seated thigh, or a circuit.
+
+**Invariant MI [INV]:** A seated thigh, a circuit, or to lick up.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "In the lap of luxury".
+
+**Count condition:** A thigh, a circuit, or to lick.
+
+**Specific transfer boundary:** "Lapped" in a race means passed by someone a full circuit ahead.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0049 | liver
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large organ that cleans the blood, stores energy and makes bile; also this organ from an animal as food.
+
+**Example:** Liver disease; liver and onions.
+
+**RRGM bridge:** The liver filters and stores.
+
+**Invariant MI [INV]:** A blood-filtering organ.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] The liver can regenerate.
+
+**Count condition:** An organ.
+
+**Specific transfer boundary:** The liver can regrow much of itself after damage.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0050 | lease
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A contract by which one party rents land, a building or equipment to another for a set time.
+
+**Example:** Sign a lease.
+
+**RRGM bridge:** A lease rents for a term.
+
+**Invariant MI [INV]:** A rental contract.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Leasing.
+
+**Count condition:** A rental contract.
+
+**Specific transfer boundary:** "A new lease on life": a fresh start.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0051 | legislature
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The body of people with the power to make laws.
+
+**Example:** The provincial legislature.
+
+**RRGM bridge:** A legislature makes laws.
+
+**Invariant MI [INV]:** A lawmaking body.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Legislatures pass, amend and repeal laws.
+
+**Count condition:** A lawmaking body.
+
+**Specific transfer boundary:** A legislature represents voters; it is checked by courts and elections.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

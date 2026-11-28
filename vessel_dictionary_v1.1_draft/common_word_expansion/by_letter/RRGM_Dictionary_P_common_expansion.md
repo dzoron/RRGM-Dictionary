@@ -457,6 +457,261 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0187 | parliamentary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a parliament.
+
+**Example:** Parliamentary democracy.
+
+**RRGM bridge:** Parliamentary means of parliament.
+
+**Invariant MI [INV]:** Of a parliament.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Parliamentary systems: the government answers to the legislature.
+
+**Count condition:** Of parliament.
+
+**Specific transfer boundary:** Parliamentary procedure exists so disagreement can proceed in order.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0188 | patent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A legal right to be the only one to make or sell an invention for a time; as an adjective, obvious.
+
+**Example:** Patent pending; a patent lie.
+
+**RRGM bridge:** A patent protects an invention, or means obvious.
+
+**Invariant MI [INV]:** An invention right, or plain.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Patents reward invention and can block access.
+- [FOR] Patents expire; then anyone may use the invention.
+
+**Count condition:** An invention right, or obvious.
+
+**Specific transfer boundary:** Patents trade secrecy for a limited monopoly; the knowledge is published.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0189 | perception
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The ability to see, hear or become aware of something through the senses; also an interpretation or impression.
+
+**Example:** Visual perception; public perception.
+
+**RRGM bridge:** Perception is sensing and interpreting.
+
+**Invariant MI [INV]:** Sensing, or an impression.
+
+**Active domains:** [COG], [REL]
+
+**Domain entries:**
+
+- [COG] Perception is built by the brain from signals; it can be fooled.
+- [REL] Perception shapes reputation.
+
+**Count condition:** Sensing, or a view.
+
+**Specific transfer boundary:** Perception is evidence of how things seem, which is not always how they are.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0190 | physician
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A medical doctor.
+
+**Example:** Consult your physician.
+
+**RRGM bridge:** A physician is a doctor.
+
+**Invariant MI [INV]:** A doctor.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Medical practice.
+
+**Count condition:** A doctor.
+
+**Specific transfer boundary:** Ask a physician or pharmacist about medicines rather than guessing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0191 | proceed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To begin or continue a course of action; also to move forward.
+
+**Example:** Proceed with caution.
+
+**RRGM bridge:** To proceed is to go on.
+
+**Invariant MI [INV]:** To continue.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Proceed only when what would stop you has been checked.
+
+**Count condition:** To go on.
+
+**Specific transfer boundary:** "Proceed" assumes the go-ahead was given; check it was.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0192 | proceedings
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A series of actions or events; especially legal action or the official record of a meeting.
+
+**Example:** Court proceedings; conference proceedings.
+
+**RRGM bridge:** Proceedings are the steps of a process.
+
+**Invariant MI [INV]:** A process, or its record.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Legal proceedings.
+
+**Count condition:** A process, or a record.
+
+**Specific transfer boundary:** Published proceedings record what was said, not that it was right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0193 | pupil
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A student, especially a child at school; also the dark round opening in the center of the eye.
+
+**Example:** The teacher's pupils; dilated pupils.
+
+**RRGM bridge:** A pupil is a student, or the eye's opening.
+
+**Invariant MI [INV]:** A student, or the eye's aperture.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Pupils widen in dim light.
+
+**Count condition:** A student, or the eye's center.
+
+**Specific transfer boundary:** Pupil and teacher can trade places.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0194 | partial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not complete; also favoring one side; also having a liking for.
+
+**Example:** A partial recovery; a partial judge; partial to cake.
+
+**RRGM bridge:** Partial means incomplete, or biased.
+
+**Invariant MI [INV]:** Incomplete, or biased.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] An impartial judge has no stake in the outcome.
+
+**Count condition:** Incomplete, or biased.
+
+**Specific transfer boundary:** Partial in two senses; a partial account may also be a partial one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0195 | propaganda
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Information, often biased or misleading, spread to promote a political cause or point of view.
+
+**Example:** Wartime propaganda.
+
+**RRGM bridge:** Propaganda pushes a cause by shaping belief.
+
+**Invariant MI [INV]:** Biased persuasion.
+
+**Active domains:** [REL], [FOR]
+
+**Domain entries:**
+
+- [REL] Used by states, parties, movements and companies.
+- [FOR] Propaganda often uses true facts, chosen and framed.
+
+**Count condition:** Biased persuasion.
+
+**Specific transfer boundary:** Calling the other side's message propaganda and your own information is a test to fail; apply it both ways.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)

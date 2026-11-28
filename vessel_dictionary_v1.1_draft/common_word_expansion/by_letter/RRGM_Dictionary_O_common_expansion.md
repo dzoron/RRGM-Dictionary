@@ -176,6 +176,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0034 | oak
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large tree that produces acorns and has strong hard wood.
+
+**Example:** An oak table.
+
+**RRGM bridge:** An oak is a hardwood tree.
+
+**Invariant MI [INV]:** An acorn tree.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Oaks support many species.
+
+**Count condition:** A hardwood tree.
+
+**Specific transfer boundary:** "Mighty oaks from little acorns grow."
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0035 | ours
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Belonging to us.
+
+**Example:** The house is ours.
+
+**RRGM bridge:** Ours means belonging to us.
+
+**Invariant MI [INV]:** Of us.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared ownership; who counts as "us".
+
+**Count condition:** Belonging to us.
+
+**Specific transfer boundary:** The shared object is ours; keep it at the center.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-O-0001 | official
 
 Discovery route: frequency-gap (route only, not a tag)

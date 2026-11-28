@@ -1,0 +1,21 @@
+@ C2-O-0034 | oak
+cm: A large tree that produces acorns and has strong hard wood.
+ex: An oak table.
+br: An oak is a hardwood tree.
+inv: An acorn tree.
+[BIO] Oaks support many species.
+cc: A hardwood tree.
+tb: "Mighty oaks from little acorns grow."
+st: [DEF]
+k: discovery
+
+@ C2-O-0035 | ours
+cm: Belonging to us.
+ex: The house is ours.
+br: Ours means belonging to us.
+inv: Of us.
+[REL] Shared ownership; who counts as "us".
+cc: Belonging to us.
+tb: The shared object is ours; keep it at the center.
+st: [DEF]
+k: discovery

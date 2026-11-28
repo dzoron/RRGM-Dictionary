@@ -1,0 +1,76 @@
+@ C2-M-0083 | metro
+cm: An underground railway system in a city; also a metropolitan area.
+ex: Take the metro.
+br: A metro is a city railway.
+inv: A subway, or a city area.
+[ECO] Urban transit.
+cc: A subway.
+tb: "Metro area" counts the city and its suburbs.
+st: [DEF]
+k: discovery
+
+@ C2-M-0084 | metropolitan
+cm: Relating to a large city and its surroundings.
+ex: The metropolitan area.
+br: Metropolitan means of a big city.
+inv: Of a major city.
+[ECO] Urban regions.
+cc: Of a big city.
+tb: City and metro figures can differ a lot; check which is used.
+st: [DEF]
+k: discovery
+
+@ C2-M-0085 | mixture
+cm: A combination of different things.
+ex: A mixture of flour and water; mixed feelings.
+br: A mixture blends parts.
+inv: A blend.
+[PHY] Mixtures keep their parts' properties; compounds don't.
+cc: A blend.
+tb: Mixed results are results; report the mixture.
+st: [DEF]
+k: discovery
+
+@ C2-M-0086 | mysterious
+cm: Difficult or impossible to understand or explain.
+ex: A mysterious stranger.
+br: Mysterious means hard to explain.
+inv: Puzzling.
+[COG] Mystery invites inquiry.
+cc: Puzzling.
+tb: Mysterious now is not mysterious forever; it may be unexplained, not inexplicable.
+st: [DEF]
+k: discovery
+
+@ C2-M-0087 | marathon
+cm: A long-distance running race of 42.195 km (26.2 miles); also a long, difficult activity.
+ex: Run a marathon; a marathon session.
+br: A marathon is a long race, or a long effort.
+inv: A long race, or an endurance task.
+[BIO] Endurance.
+cc: A long race.
+tb: Long work is a marathon; pace it.
+st: [DEF]
+k: discovery
+
+@ C2-M-0088 | marvel
+cm: A wonderful or astonishing person or thing; as a verb, to be filled with wonder.
+ex: A marvel of engineering.
+br: A marvel is a wonder.
+inv: A wonder, or to wonder at.
+[AFF] Wonder. Provisional domain.
+cc: A wonder.
+tb: Marveling is the first step; asking how is the second.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ C2-M-0089 | moreover
+cm: In addition to what has been said.
+ex: Moreover, it was cheap.
+br: Moreover adds a point.
+inv: Besides.
+[LIN] Connective.
+cc: Besides.
+tb: Each "moreover" should add evidence, not repeat it.
+st: [DEF]
+k: discovery

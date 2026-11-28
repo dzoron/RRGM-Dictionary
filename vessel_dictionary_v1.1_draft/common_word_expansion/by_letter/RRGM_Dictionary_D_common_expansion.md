@@ -434,6 +434,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0089 | diabetes
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A disease in which the body cannot properly control the level of sugar in the blood.
+
+**Example:** Type 1 and type 2 diabetes.
+
+**RRGM bridge:** Diabetes is a disorder of blood sugar control.
+
+**Invariant MI [INV]:** A blood sugar disease.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Type 1 involves little or no insulin; type 2 involves the body's response to insulin.
+
+**Count condition:** A blood sugar disease.
+
+**Specific transfer boundary:** Diabetes is managed with medical care; advice on doses belongs with a doctor.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0090 | deadly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing or able to cause death; also extremely; also very accurate.
+
+**Example:** A deadly virus; deadly serious.
+
+**RRGM bridge:** Deadly means lethal.
+
+**Invariant MI [INV]:** Lethal, or extreme.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Lethality.
+
+**Count condition:** Lethal, or extreme.
+
+**Specific transfer boundary:** "Seven deadly sins": a tradition's list of serious faults.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0091 | determination
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Firmness of purpose; also the process of deciding or establishing something.
+
+**Example:** Grit and determination; a determination of fault.
+
+**RRGM bridge:** Determination is resolve, or a ruling.
+
+**Invariant MI [INV]:** Resolve, or a finding.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] A legal determination.
+
+**Count condition:** Resolve, or a finding.
+
+**Specific transfer boundary:** Determination can carry you through, or past the point of stopping.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)

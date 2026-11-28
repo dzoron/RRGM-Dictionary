@@ -316,6 +316,176 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0112 | rifle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A gun with a long barrel, fired from the shoulder; as a verb, to search quickly through something.
+
+**Example:** A hunting rifle; rifle through drawers.
+
+**RRGM bridge:** A rifle is a long gun; to rifle is to rummage.
+
+**Invariant MI [INV]:** A long gun, or to rummage.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Firearm laws.
+
+**Count condition:** A long gun, or to search.
+
+**Specific transfer boundary:** The spiral "rifling" in the barrel spins the bullet for accuracy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0113 | rival
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or group competing with another for the same goal.
+
+**Example:** Rival teams.
+
+**RRGM bridge:** A rival competes for the same thing.
+
+**Invariant MI [INV]:** A competitor.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Rivals can push each other to improve.
+
+**Count condition:** A competitor.
+
+**Specific transfer boundary:** A rival who corrects you is useful.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0114 | runner
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who runs; also a messenger; also a blade or strip on which something slides; also a plant stem that grows along the ground.
+
+**Example:** A marathon runner; sled runners.
+
+**RRGM bridge:** A runner runs or slides.
+
+**Invariant MI [INV]:** One who runs, a messenger, or a slide strip.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Strawberry runners.
+
+**Count condition:** One who runs, or a slide strip.
+
+**Specific transfer boundary:** "Front-runner": the leader so far, not the winner.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0115 | rat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A rodent larger than a mouse with a long tail; informally, a person who betrays others, or an informer.
+
+**Example:** Rats in the alley; he ratted them out.
+
+**RRGM bridge:** A rat is a rodent, or a betrayer.
+
+**Invariant MI [INV]:** A rodent, or an informer.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Rats are intelligent and adaptable.
+- [PEJ] "Rats" for groups of people likens them to vermin; the mechanism has been used to justify violence.
+
+**Count condition:** A rodent, or a betrayer.
+
+**Specific transfer boundary:** Calling an informer a rat assumes loyalty matters more than what was reported.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0116 | resolve
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To settle or find a solution to a problem; also to decide firmly; as a noun, firm determination.
+
+**Example:** Resolve the dispute; show resolve.
+
+**RRGM bridge:** To resolve is to settle, or to decide.
+
+**Invariant MI [INV]:** To settle, or determination.
+
+**Active domains:** [PHY], [REL]
+
+**Domain entries:**
+
+- [PHY] Resolution: the finest detail an instrument can separate.
+- [REL] Resolving conflict.
+
+**Count condition:** To settle, or determination.
+
+**Specific transfer boundary:** A resolved conflict leaves both sides able to live with the outcome.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0117 | revolutionary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Involving or causing a complete change; also relating to a political revolution.
+
+**Example:** A revolutionary idea; revolutionary forces.
+
+**RRGM bridge:** Revolutionary means overturning.
+
+**Invariant MI [INV]:** Radical, or of revolution.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Political revolutions.
+
+**Count condition:** Overturning.
+
+**Specific transfer boundary:** "Revolutionary" in ads usually means new; ask what changed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)

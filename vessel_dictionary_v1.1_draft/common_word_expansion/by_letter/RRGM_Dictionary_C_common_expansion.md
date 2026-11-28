@@ -629,6 +629,374 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0193 | carpet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thick woven covering for floors; as a verb, to cover thickly.
+
+**Example:** A red carpet; carpeted with leaves.
+
+**RRGM bridge:** A carpet covers a floor.
+
+**Invariant MI [INV]:** A floor covering.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Carpet trade.
+
+**Count condition:** A floor covering.
+
+**Specific transfer boundary:** "Swept under the carpet": hidden rather than dealt with.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0194 | ceiling
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The upper inside surface of a room; also an upper limit.
+
+**Example:** A high ceiling; a price ceiling; glass ceiling.
+
+**RRGM bridge:** A ceiling is the top of a room, or a limit.
+
+**Invariant MI [INV]:** A room's top surface, or a cap.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Price and debt ceilings.
+- [REL] The "glass ceiling": an unseen barrier to promotion for some groups.
+
+**Count condition:** A room's top, or a limit.
+
+**Specific transfer boundary:** An invisible ceiling is still a ceiling; measure who gets past it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0195 | cherry
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small round red or black fruit with a stone; also the tree that bears it.
+
+**Example:** Cherry blossoms; cherry pie.
+
+**RRGM bridge:** A cherry is a small stone fruit.
+
+**Invariant MI [INV]:** A red stone fruit.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Cherry trees.
+- [FOR] Cherry-picking: choosing only the evidence that supports a view.
+
+**Count condition:** A stone fruit.
+
+**Specific transfer boundary:** Cherry-picked data can make any case; ask for the full set.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0196 | chill
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An unpleasant feeling of coldness; as a verb, to make cold; informally, to relax.
+
+**Example:** A chill in the air; chill the wine; just chill.
+
+**RRGM bridge:** A chill is cold; to chill is to cool or relax.
+
+**Invariant MI [INV]:** Coldness, or to relax.
+
+**Active domains:** [AFF], [FOR]
+
+**Domain entries:**
+
+- [AFF] A chill of fear. Provisional domain.
+- [FOR] "Chilling effect": discouraging speech through fear of consequences.
+
+**Count condition:** Cold, or to relax.
+
+**Specific transfer boundary:** A chilling effect works without any law being used; fear does it.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0197 | consecutive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Following one after another without a break.
+
+**Example:** Three consecutive wins.
+
+**RRGM bridge:** Consecutive means in an unbroken row.
+
+**Invariant MI [INV]:** Successive.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Streaks can arise by chance.
+
+**Count condition:** In a row.
+
+**Specific transfer boundary:** A streak feels meaningful; check how likely it is by chance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0198 | costume
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Clothes worn to look like someone or something else; also the clothing style of a time or place.
+
+**Example:** A Halloween costume; period costume.
+
+**RRGM bridge:** A costume is dress for a role.
+
+**Invariant MI [INV]:** Dress for a role or era.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Costumes as play or performance.
+
+**Count condition:** Role dress.
+
+**Specific transfer boundary:** Some costumes mock real cultures; ask whose dress it is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0199 | cinema
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A theater where films are shown; also films as an art form.
+
+**Example:** French cinema.
+
+**RRGM bridge:** Cinema is film, or a movie theater.
+
+**Invariant MI [INV]:** Film, or a movie theater.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared viewing.
+
+**Count condition:** Film, or a theater.
+
+**Specific transfer boundary:** Cinema shapes how history is remembered.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0200 | colonial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a colony or colonialism.
+
+**Example:** Colonial rule; colonial architecture.
+
+**RRGM bridge:** Colonial means of colonies.
+
+**Invariant MI [INV]:** Of colonies.
+
+**Active domains:** [REL], [ECO]
+
+**Domain entries:**
+
+- [REL] Colonialism took land and power from Indigenous and local peoples; its effects continue.
+- [ECO] Resource extraction.
+
+**Count condition:** Of colonies.
+
+**Specific transfer boundary:** "Colonial" style names a look; colonial rule names a history of harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0201 | contrary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Opposite in nature or direction; as a noun, the opposite.
+
+**Example:** Contrary to popular belief; on the contrary.
+
+**RRGM bridge:** Contrary means opposite.
+
+**Invariant MI [INV]:** Opposed.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Contrary evidence should be sought, not avoided.
+
+**Count condition:** Opposite.
+
+**Specific transfer boundary:** Look for the evidence contrary to your view first.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0202 | couch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long upholstered seat for several people; as a verb, to express in a particular way.
+
+**Example:** Sit on the couch; couched in polite terms.
+
+**RRGM bridge:** A couch is a sofa; to couch is to phrase.
+
+**Invariant MI [INV]:** A sofa, or to phrase.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] How something is couched shapes how it is received.
+
+**Count condition:** A sofa, or to phrase.
+
+**Specific transfer boundary:** Polite phrasing can couch a hard truth or hide one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0203 | crush
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To press hard enough to break or flatten; also to defeat completely; as a noun, a brief strong attraction, or a dense crowd.
+
+**Example:** Crush garlic; a crush on someone.
+
+**RRGM bridge:** To crush is to press flat; a crush is an attraction.
+
+**Invariant MI [INV]:** To squash, or an infatuation.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Infatuation. Provisional domain.
+
+**Count condition:** To squash, defeat, or an infatuation.
+
+**Specific transfer boundary:** Crushing an opponent wins once; it rarely makes peace.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0204 | casino
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building or room where gambling games are played.
+
+**Example:** A Las Vegas casino.
+
+**RRGM bridge:** A casino hosts gambling.
+
+**Invariant MI [INV]:** A gambling house.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] The house edge: casinos win on average.
+
+**Count condition:** A gambling house.
+
+**Specific transfer boundary:** The house always wins on average; that is the business model.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0205 | counsel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Advice, especially from someone knowledgeable; also a lawyer giving legal advice; as a verb, to advise.
+
+**Example:** Seek counsel; counsel for the defense.
+
+**RRGM bridge:** Counsel is advice, or a lawyer.
+
+**Invariant MI [INV]:** Advice, or legal advisor.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Right to counsel.
+
+**Count condition:** Advice, or a lawyer.
+
+**Specific transfer boundary:** Good counsel helps you decide; it does not decide for you.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

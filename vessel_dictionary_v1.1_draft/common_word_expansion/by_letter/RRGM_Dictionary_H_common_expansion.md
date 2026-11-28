@@ -119,6 +119,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0053 | hammer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A tool with a heavy head on a handle, used for hitting nails; as a verb, to hit repeatedly.
+
+**Example:** A hammer and nails; hammered out a deal.
+
+**RRGM bridge:** A hammer strikes.
+
+**Invariant MI [INV]:** A striking tool.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] "When all you have is a hammer, everything looks like a nail."
+
+**Count condition:** A striking tool.
+
+**Specific transfer boundary:** One method applied to everything misses what it cannot see.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

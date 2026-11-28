@@ -149,6 +149,202 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0083 | metro
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An underground railway system in a city; also a metropolitan area.
+
+**Example:** Take the metro.
+
+**RRGM bridge:** A metro is a city railway.
+
+**Invariant MI [INV]:** A subway, or a city area.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Urban transit.
+
+**Count condition:** A subway.
+
+**Specific transfer boundary:** "Metro area" counts the city and its suburbs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0084 | metropolitan
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to a large city and its surroundings.
+
+**Example:** The metropolitan area.
+
+**RRGM bridge:** Metropolitan means of a big city.
+
+**Invariant MI [INV]:** Of a major city.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Urban regions.
+
+**Count condition:** Of a big city.
+
+**Specific transfer boundary:** City and metro figures can differ a lot; check which is used.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0085 | mixture
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A combination of different things.
+
+**Example:** A mixture of flour and water; mixed feelings.
+
+**RRGM bridge:** A mixture blends parts.
+
+**Invariant MI [INV]:** A blend.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Mixtures keep their parts' properties; compounds don't.
+
+**Count condition:** A blend.
+
+**Specific transfer boundary:** Mixed results are results; report the mixture.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0086 | mysterious
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Difficult or impossible to understand or explain.
+
+**Example:** A mysterious stranger.
+
+**RRGM bridge:** Mysterious means hard to explain.
+
+**Invariant MI [INV]:** Puzzling.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Mystery invites inquiry.
+
+**Count condition:** Puzzling.
+
+**Specific transfer boundary:** Mysterious now is not mysterious forever; it may be unexplained, not inexplicable.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0087 | marathon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long-distance running race of 42.195 km (26.2 miles); also a long, difficult activity.
+
+**Example:** Run a marathon; a marathon session.
+
+**RRGM bridge:** A marathon is a long race, or a long effort.
+
+**Invariant MI [INV]:** A long race, or an endurance task.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Endurance.
+
+**Count condition:** A long race.
+
+**Specific transfer boundary:** Long work is a marathon; pace it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0088 | marvel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A wonderful or astonishing person or thing; as a verb, to be filled with wonder.
+
+**Example:** A marvel of engineering.
+
+**RRGM bridge:** A marvel is a wonder.
+
+**Invariant MI [INV]:** A wonder, or to wonder at.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Wonder. Provisional domain.
+
+**Count condition:** A wonder.
+
+**Specific transfer boundary:** Marveling is the first step; asking how is the second.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0089 | moreover
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In addition to what has been said.
+
+**Example:** Moreover, it was cheap.
+
+**RRGM bridge:** Moreover adds a point.
+
+**Invariant MI [INV]:** Besides.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Connective.
+
+**Count condition:** Besides.
+
+**Specific transfer boundary:** Each "moreover" should add evidence, not repeat it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

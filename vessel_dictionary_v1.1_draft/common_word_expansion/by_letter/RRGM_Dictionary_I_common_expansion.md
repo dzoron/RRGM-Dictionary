@@ -120,6 +120,177 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0058 | identification
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of recognizing who or what someone or something is; also a document proving identity; also a feeling of sharing qualities with someone.
+
+**Example:** Photo identification; identification with a character.
+
+**RRGM bridge:** Identification is recognizing, or proving who.
+
+**Invariant MI [INV]:** Recognition, ID, or empathy.
+
+**Active domains:** [FOR], [COG]
+
+**Domain entries:**
+
+- [FOR] Eyewitness identification is often mistaken.
+- [COG] Identifying with others.
+
+**Count condition:** Recognition, ID, or empathy.
+
+**Specific transfer boundary:** Confident identification is not reliable identification.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0059 | illustrate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To explain or make clear with examples or pictures; also to provide pictures for a book.
+
+**Example:** To illustrate the point.
+
+**RRGM bridge:** To illustrate is to make clear by example.
+
+**Invariant MI [INV]:** To exemplify, or to draw for.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Illustrations aid understanding.
+
+**Count condition:** To show by example.
+
+**Specific transfer boundary:** An illustration shows a case; it does not prove the rule.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0060 | icon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or thing regarded as a symbol; also a religious image; also a small symbol on a screen.
+
+**Example:** A cultural icon; a desktop icon.
+
+**RRGM bridge:** An icon is a symbol.
+
+**Invariant MI [INV]:** A symbol, a sacred image, or a screen symbol.
+
+**Active domains:** [MYT], [DIG]
+
+**Domain entries:**
+
+- [MYT] Religious icons. Faith claims are held in their own domain.
+- [DIG] Interface icons.
+
+**Count condition:** A symbol.
+
+**Specific transfer boundary:** An icon stands for something; it is not the thing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0061 | indigenous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Originating or occurring naturally in a particular place; also relating to the original inhabitants of a land and their descendants.
+
+**Example:** Indigenous peoples; indigenous plants.
+
+**RRGM bridge:** Indigenous means native, first to a place.
+
+**Invariant MI [INV]:** Native.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] Indigenous peoples hold distinct cultures, languages and rights, including treaty rights in Canada.
+- [BIO] Native species.
+
+**Count condition:** Native.
+
+**Specific transfer boundary:** Capitalized "Indigenous" names peoples; let each nation's own name lead.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0062 | infinite
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without limits or end.
+
+**Example:** Infinite patience.
+
+**RRGM bridge:** Infinite means without end.
+
+**Invariant MI [INV]:** Endless.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Mathematical infinities come in different sizes.
+
+**Count condition:** Endless.
+
+**Specific transfer boundary:** Infinite is a math concept; in daily speech it usually means very large.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0063 | inter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To bury a dead body; also a prefix meaning between or among.
+
+**Example:** Interred in the family plot; international.
+
+**RRGM bridge:** To inter is to bury; inter- means between.
+
+**Invariant MI [INV]:** To bury, or between.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Prefix in many words.
+
+**Count condition:** To bury, or between.
+
+**Specific transfer boundary:** The prefix "inter-" names relation; the verb names an ending.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)

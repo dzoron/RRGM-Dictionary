@@ -318,6 +318,205 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0072 | acre
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A unit of land area equal to 4,840 square yards (about 4,047 square meters).
+
+**Example:** A ten-acre farm.
+
+**RRGM bridge:** An acre is a land measure.
+
+**Invariant MI [INV]:** A land unit.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Land measure.
+
+**Count condition:** A land unit.
+
+**Specific transfer boundary:** An acre is about three-quarters of a soccer field.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0073 | adoption
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The legal process of taking another's child as one's own; also the act of starting to use something.
+
+**Example:** Adoption of a child; technology adoption.
+
+**RRGM bridge:** Adoption takes on.
+
+**Invariant MI [INV]:** Taking a child as one's own, or taking up.
+
+**Active domains:** [REL], [DIG]
+
+**Domain entries:**
+
+- [REL] Adoptive families.
+- [DIG] Adoption curves.
+
+**Count condition:** Taking on.
+
+**Specific transfer boundary:** Adoptive parents are parents.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0074 | anonymous
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having no name that is known; also lacking distinctive features.
+
+**Example:** An anonymous donor; anonymous survey.
+
+**RRGM bridge:** Anonymous means unnamed.
+
+**Invariant MI [INV]:** Unnamed.
+
+**Active domains:** [DIG], [FOR]
+
+**Domain entries:**
+
+- [DIG] Anonymized data can often be re-identified.
+- [FOR] Anonymous sources need corroboration.
+
+**Count condition:** Unnamed.
+
+**Specific transfer boundary:** Anonymity protects speakers and also hides accountability.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0075 | artistic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having or showing creative skill; also relating to art.
+
+**Example:** Artistic talent.
+
+**RRGM bridge:** Artistic means creative.
+
+**Invariant MI [INV]:** Creative.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Art and expression.
+
+**Count condition:** Creative.
+
+**Specific transfer boundary:** Artistic license allows change; it does not change facts.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0076 | attendance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of being present; also the number of people present.
+
+**Example:** Class attendance.
+
+**RRGM bridge:** Attendance is being there.
+
+**Invariant MI [INV]:** Presence.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Showing up.
+
+**Count condition:** Presence.
+
+**Specific transfer boundary:** Attendance counts bodies, not attention.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0077 | aviation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The design, development and flying of aircraft.
+
+**Example:** The aviation industry.
+
+**RRGM bridge:** Aviation is flight.
+
+**Invariant MI [INV]:** Flying.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] Lift and drag.
+- [FOR] Aviation safety reports errors without blame to learn from them.
+
+**Count condition:** Flying.
+
+**Specific transfer boundary:** Aviation became safe by treating every error as data.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0078 | annually
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Once a year; every year.
+
+**Example:** Paid annually.
+
+**RRGM bridge:** Annually means yearly.
+
+**Invariant MI [INV]:** Yearly.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Annual reports.
+
+**Count condition:** Yearly.
+
+**Specific transfer boundary:** Annual figures hide changes within the year.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-A-0001 | actually
 
 Discovery route: frequency-gap (route only, not a tag)

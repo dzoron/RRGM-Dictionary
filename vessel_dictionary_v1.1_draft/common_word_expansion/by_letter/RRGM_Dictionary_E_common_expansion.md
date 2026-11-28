@@ -204,6 +204,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0076 | earl
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A British nobleman ranking above a viscount and below a marquess.
+
+**Example:** The Earl of Grey.
+
+**RRGM bridge:** An earl is a British noble.
+
+**Invariant MI [INV]:** A noble rank.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Inherited titles.
+
+**Count condition:** A noble rank.
+
+**Specific transfer boundary:** Earl Grey tea is named after a prime minister who was an earl.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0077 | endless
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having or seeming to have no end.
+
+**Example:** Endless possibilities; an endless meeting.
+
+**RRGM bridge:** Endless means without end.
+
+**Invariant MI [INV]:** Unending.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Few things are truly endless; most only seem so.
+
+**Count condition:** Unending.
+
+**Specific transfer boundary:** "Endless" usually means "longer than I want."
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0078 | embrace
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To hold someone closely in one's arms; also to accept or support something willingly.
+
+**Example:** A warm embrace; embrace change.
+
+**RRGM bridge:** To embrace is to hug, or to accept.
+
+**Invariant MI [INV]:** To hug, or to adopt.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Embrace as care.
+
+**Count condition:** A hug, or acceptance.
+
+**Specific transfer boundary:** Embracing an idea fully makes it hard to see its faults.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0079 | exhibit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To show publicly; also to show a quality; as a noun, something displayed, or an item of evidence in court.
+
+**Example:** Exhibit signs of stress; Exhibit A.
+
+**RRGM bridge:** To exhibit is to show.
+
+**Invariant MI [INV]:** To display, or an item shown.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Court exhibits.
+
+**Count condition:** To display, or a displayed item.
+
+**Specific transfer boundary:** "Exhibit A" leads with the strongest evidence; ask for the rest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

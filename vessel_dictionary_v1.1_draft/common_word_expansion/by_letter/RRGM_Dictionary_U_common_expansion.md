@@ -175,6 +175,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0021 | underlying
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Lying beneath; also forming the basis of something, often hidden.
+
+**Example:** Underlying causes.
+
+**RRGM bridge:** Underlying means beneath, or at the root.
+
+**Invariant MI [INV]:** Basic, hidden.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Treat the underlying cause, not only the symptom.
+
+**Count condition:** At the root.
+
+**Specific transfer boundary:** The underlying problem is often not the one first presented.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-U-0001 | university
 
 Discovery route: frequency-gap (route only, not a tag)

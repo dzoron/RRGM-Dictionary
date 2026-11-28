@@ -62,6 +62,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0026 | nominate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To formally propose someone for a role or award.
+
+**Example:** Nominated for an Oscar.
+
+**RRGM bridge:** To nominate is to put forward.
+
+**Invariant MI [INV]:** To propose.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Nominations and elections.
+
+**Count condition:** To propose.
+
+**Specific transfer boundary:** Nomination is not selection.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0027 | notion
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An idea, belief or concept; also a vague understanding; also an impulse.
+
+**Example:** The notion of justice.
+
+**RRGM bridge:** A notion is an idea.
+
+**Invariant MI [INV]:** An idea.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Concepts.
+
+**Count condition:** An idea.
+
+**Specific transfer boundary:** A vague notion should be sharpened before it is argued.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-N-0001 | national
 
 Discovery route: frequency-gap (route only, not a tag)

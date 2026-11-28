@@ -62,6 +62,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0020 | verse
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Writing arranged with rhythm; also a section of a poem or song; also a numbered line of the Bible or other scripture.
+
+**Example:** A verse and chorus; chapter and verse.
+
+**RRGM bridge:** A verse is a line or section of rhythm.
+
+**Invariant MI [INV]:** Poetry, or a section of it.
+
+**Active domains:** [LIN], [MYT]
+
+**Domain entries:**
+
+- [LIN] Verse versus prose.
+- [MYT] Scripture verses. Faith claims are held in their own domain.
+
+**Count condition:** Poetry, or a section.
+
+**Specific transfer boundary:** "Chapter and verse": exact sourcing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0021 | vintage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The year or place in which a wine was made; also something old and of high quality.
+
+**Example:** Vintage clothes.
+
+**RRGM bridge:** Vintage means of a good older year.
+
+**Invariant MI [INV]:** Old and valued.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Vintage markets.
+
+**Count condition:** Old and valued.
+
+**Specific transfer boundary:** Old is not automatically better; vintage claims quality.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-V-0001 | various
 
 Discovery route: frequency-gap (route only, not a tag)
