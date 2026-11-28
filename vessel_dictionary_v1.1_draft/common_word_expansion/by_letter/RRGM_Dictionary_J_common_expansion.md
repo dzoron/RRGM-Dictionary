@@ -6,6 +6,34 @@ New headwords added for very common English words the baseline missed. Unreviewe
 
 ---
 
+## C2-J-0003 | judicial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to courts, judges or justice.
+
+**Example:** Judicial review.
+
+**RRGM bridge:** Judicial means of the courts.
+
+**Invariant MI [INV]:** Of courts.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Judicial independence.
+
+**Count condition:** Of courts.
+
+**Specific transfer boundary:** Judicial independence protects against power, including the government's.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-J-0001 | journalist
 
 Discovery route: frequency-gap (route only, not a tag)

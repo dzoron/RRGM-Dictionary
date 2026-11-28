@@ -174,6 +174,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0041 | wallet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small flat case for money and cards; also a digital store of money or credentials.
+
+**Example:** Lost my wallet; a crypto wallet.
+
+**RRGM bridge:** A wallet holds money.
+
+**Invariant MI [INV]:** A money case.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Digital wallets.
+
+**Count condition:** A money case.
+
+**Specific transfer boundary:** "Vote with your wallet": spending as choice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0042 | workshop
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A room where things are made or repaired; also a meeting for discussion and practical work.
+
+**Example:** A woodworking workshop; a writing workshop.
+
+**RRGM bridge:** A workshop is a place or session for making.
+
+**Invariant MI [INV]:** A work room, or a training session.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Collaborative learning.
+
+**Count condition:** A work room, or a session.
+
+**Specific transfer boundary:** Workshopping a draft means improving it together.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-W-0001 | woman
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -997,6 +997,178 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0206 | cattle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Large farm animals, cows and bulls, kept for milk or meat.
+
+**Example:** Herds of cattle.
+
+**RRGM bridge:** Cattle are cows and bulls.
+
+**Invariant MI [INV]:** Livestock.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Domesticated bovines.
+- [ECO] Beef and dairy.
+
+**Count condition:** Livestock.
+
+**Specific transfer boundary:** Treating people "like cattle" means herding without regard.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0207 | classroom
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A room where classes are taught.
+
+**Example:** A quiet classroom.
+
+**RRGM bridge:** A classroom is for teaching.
+
+**Invariant MI [INV]:** A teaching room.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Learning spaces.
+
+**Count condition:** A teaching room.
+
+**Specific transfer boundary:** Much learning happens outside the classroom.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0208 | convenient
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fitting in well with a person's needs or plans; also near and easy to reach.
+
+**Example:** A convenient time.
+
+**RRGM bridge:** Convenient means easy and suitable.
+
+**Invariant MI [INV]:** Handy.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Convenience costs.
+
+**Count condition:** Handy.
+
+**Specific transfer boundary:** A conveniently timed fact deserves a second look.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0209 | crop
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A plant grown in large amounts, especially for food; also a harvest; as a verb, to cut short.
+
+**Example:** Wheat crops; crop the photo.
+
+**RRGM bridge:** A crop is a grown harvest; to crop is to trim.
+
+**Invariant MI [INV]:** A harvest, or to trim.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Agriculture.
+- [DIG] Cropping an image changes what it shows.
+
+**Count condition:** A harvest, or to trim.
+
+**Specific transfer boundary:** A cropped photo can change its meaning.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0210 | conviction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A firmly held belief; also a formal declaration of guilt in court.
+
+**Example:** Strong convictions; a criminal conviction.
+
+**RRGM bridge:** A conviction is a firm belief, or a guilty verdict.
+
+**Invariant MI [INV]:** A belief, or a guilty finding.
+
+**Active domains:** [FOR], [COG]
+
+**Domain entries:**
+
+- [FOR] Convictions in court can be overturned.
+- [COG] Strength of conviction is not evidence.
+
+**Count condition:** A belief, or a verdict.
+
+**Specific transfer boundary:** Hold convictions firmly enough to act and loosely enough to revise.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0211 | cow
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A grown female of cattle; as a verb, to frighten into submission.
+
+**Example:** Dairy cows; cowed by threats.
+
+**RRGM bridge:** A cow is a female bovine.
+
+**Invariant MI [INV]:** A female bovine, or to intimidate.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Dairy and beef.
+- [PEJ] "Cow" as an insult for a woman mocks body and worth; the mechanism likens women to livestock.
+
+**Count condition:** A female bovine, or to cow.
+
+**Specific transfer boundary:** "Holy cow" is an exclamation; "sacred cow" is something shielded from criticism.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

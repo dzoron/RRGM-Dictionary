@@ -291,6 +291,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0064 | immune
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Protected from a disease; also exempt from something.
+
+**Example:** Immune system; immune from prosecution.
+
+**RRGM bridge:** Immune means protected.
+
+**Invariant MI [INV]:** Protected, or exempt.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Immune responses.
+- [FOR] Legal immunity.
+
+**Count condition:** Protected, or exempt.
+
+**Specific transfer boundary:** No one is immune to bias; checking is the protection.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0065 | inflation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A general rise in prices over time; also filling something with air.
+
+**Example:** High inflation.
+
+**RRGM bridge:** Inflation is rising prices, or filling with air.
+
+**Invariant MI [INV]:** Price rise, or swelling.
+
+**Active domains:** [ECO], [PHY]
+
+**Domain entries:**
+
+- [ECO] Inflation reduces buying power.
+- [PHY] Cosmic inflation: rapid early expansion of the universe.
+
+**Count condition:** Rising prices.
+
+**Specific transfer boundary:** "Grade inflation" and "word inflation": when everything is excellent, nothing is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0066 | ingredient
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** One of the items combined to make something, especially food.
+
+**Example:** Fresh ingredients; key ingredient.
+
+**RRGM bridge:** An ingredient is a part of a mix.
+
+**Invariant MI [INV]:** A component.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Food components.
+
+**Count condition:** A component.
+
+**Specific transfer boundary:** The "secret ingredient" is often care.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0067 | inspection
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Careful examination.
+
+**Example:** A safety inspection.
+
+**RRGM bridge:** Inspection is close checking.
+
+**Invariant MI [INV]:** Examination.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Inspections catch errors early.
+
+**Count condition:** Examination.
+
+**Specific transfer boundary:** Inspect your own work as closely as others'.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0068 | inventory
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A complete list of items; also the goods a business holds.
+
+**Example:** Take inventory.
+
+**RRGM bridge:** An inventory is a full list.
+
+**Invariant MI [INV]:** A stock list.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Stock on hand.
+
+**Count condition:** A stock list.
+
+**Specific transfer boundary:** Taking inventory first shows what you have before planning what you need.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -712,6 +712,483 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0196 | parade
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A public procession, especially celebrating a special day; as a verb, to march, or to display showily.
+
+**Example:** A Pride parade; paraded his wealth.
+
+**RRGM bridge:** A parade is a public march, or a show.
+
+**Invariant MI [INV]:** A procession, or a display.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Parades as public celebration and protest.
+
+**Count condition:** A procession, or a showing off.
+
+**Specific transfer boundary:** "Rain on someone's parade": spoil their pleasure.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0197 | paradise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In some religions, heaven or the garden of Eden; also an ideal or very beautiful place.
+
+**Example:** A tropical paradise.
+
+**RRGM bridge:** Paradise is a perfect place.
+
+**Invariant MI [INV]:** Heaven, or an ideal place.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Eden and paradise in many faiths. Faith claims are held in their own domain.
+
+**Count condition:** Heaven, or an idyll.
+
+**Specific transfer boundary:** "Fool's paradise": happiness built on illusion.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0198 | perceive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To become aware of something through the senses; also to understand or regard in a particular way.
+
+**Example:** Perceive a sound; perceived as rude.
+
+**RRGM bridge:** To perceive is to sense or to interpret.
+
+**Invariant MI [INV]:** To notice, or to regard.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Perception is active construction.
+
+**Count condition:** To sense, or to see as.
+
+**Specific transfer boundary:** How something is perceived and what it is can differ; both matter.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0199 | preliminary
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Coming before and preparing for something more important; as a noun, a first round or step.
+
+**Example:** Preliminary results.
+
+**RRGM bridge:** Preliminary means early and provisional.
+
+**Invariant MI [INV]:** Initial, provisional.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Preliminary findings may change.
+
+**Count condition:** Initial.
+
+**Specific transfer boundary:** A preliminary result is a draft; treat it as one.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0200 | premiere
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The first public performance or showing of a film, play or show.
+
+**Example:** The film's premiere.
+
+**RRGM bridge:** A premiere is a first showing.
+
+**Invariant MI [INV]:** A debut.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Openings.
+
+**Count condition:** A first showing.
+
+**Specific transfer boundary:** Not "premier" (first in rank, or a provincial leader in Canada).
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0201 | presidency
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The office or term of a president.
+
+**Example:** During his presidency.
+
+**RRGM bridge:** A presidency is a president's office or term.
+
+**Invariant MI [INV]:** A president's office or term.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Executive power.
+
+**Count condition:** A president's office.
+
+**Specific transfer boundary:** A presidency is judged by actions in office, not promises.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0202 | par
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The usual or expected standard; in golf, the number of strokes expected for a hole.
+
+**Example:** On par with; below par.
+
+**RRGM bridge:** Par is the standard.
+
+**Invariant MI [INV]:** The norm.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Par value.
+
+**Count condition:** The standard.
+
+**Specific transfer boundary:** "Par for the course": normal, often for something bad.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0203 | portfolio
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A collection of a person's work; also a collection of investments; also a government minister's responsibilities.
+
+**Example:** An artist's portfolio; a stock portfolio.
+
+**RRGM bridge:** A portfolio collects work or holdings.
+
+**Invariant MI [INV]:** A work collection, investments, or a ministry.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Diversified portfolios spread risk.
+
+**Count condition:** A collection.
+
+**Specific transfer boundary:** A portfolio shows the best work; ask about the rest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0204 | productivity
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The rate at which goods or work are produced; also effectiveness.
+
+**Example:** Worker productivity.
+
+**RRGM bridge:** Productivity is output per effort.
+
+**Invariant MI [INV]:** Output rate.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Productivity growth.
+
+**Count condition:** Output rate.
+
+**Specific transfer boundary:** Productivity gains do not always reach workers' pay.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0205 | patrol
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of moving around an area to watch and protect it; also a group doing this.
+
+**Example:** Police patrol.
+
+**RRGM bridge:** A patrol watches an area.
+
+**Invariant MI [INV]:** A guarding round.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Policing.
+
+**Count condition:** A guarding round.
+
+**Specific transfer boundary:** Where patrols go shapes where problems are found.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0206 | pearl
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A hard, smooth, round gem formed inside an oyster; also something very valuable.
+
+**Example:** A pearl necklace; pearls of wisdom.
+
+**RRGM bridge:** A pearl is a gem from an oyster.
+
+**Invariant MI [INV]:** An oyster gem.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Formed around an irritant.
+
+**Count condition:** A gem.
+
+**Specific transfer boundary:** A pearl grows around an irritant; some value forms around difficulty.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0207 | peer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person of the same age, status or ability; as a verb, to look closely.
+
+**Example:** Peer pressure; peer review; peer into the dark.
+
+**RRGM bridge:** A peer is an equal; to peer is to look hard.
+
+**Invariant MI [INV]:** An equal, or to look closely.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Peer review checks work before publication.
+
+**Count condition:** An equal, or to squint.
+
+**Specific transfer boundary:** Peer review helps but is not proof; reviewed work can still be wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0208 | pepper
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A hot spice from dried berries; also a vegetable (sweet or hot); as a verb, to sprinkle.
+
+**Example:** Salt and pepper; red peppers.
+
+**RRGM bridge:** Pepper is a spice or vegetable.
+
+**Invariant MI [INV]:** A spice, or a vegetable.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Capsaicin makes chili hot.
+
+**Count condition:** A spice or vegetable.
+
+**Specific transfer boundary:** "Peppered with questions": many, fast.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0209 | pig
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A domestic animal with a broad snout, kept for meat; informally, a greedy or dirty person.
+
+**Example:** A pig farm.
+
+**RRGM bridge:** A pig is a farm animal.
+
+**Invariant MI [INV]:** A hog.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Pigs are intelligent and social.
+- [PEJ] "Pig" is used as an insult for greedy people, for women's bodies, and for police; the mechanism likens people to animals seen as dirty.
+
+**Count condition:** A hog.
+
+**Specific transfer boundary:** Pigs are cleaner and smarter than the insult suggests.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0210 | pile
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A heap of things laid on top of each other; also a large amount; also a post driven into the ground for support.
+
+**Example:** A pile of books.
+
+**RRGM bridge:** A pile is a heap.
+
+**Invariant MI [INV]:** A heap.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Piles support buildings on soft ground.
+
+**Count condition:** A heap.
+
+**Specific transfer boundary:** A pile of weak evidence is still weak.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0211 | plug
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device for connecting to electricity; also a stopper; informally, a mention promoting something.
+
+**Example:** Pull the plug; a shameless plug.
+
+**RRGM bridge:** A plug connects or stops.
+
+**Invariant MI [INV]:** A connector, a stopper, or a promotion.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Plug-ins extend software.
+
+**Count condition:** A connector, a stopper, or a promotion.
+
+**Specific transfer boundary:** "Pull the plug": stop something, often abruptly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0212 | provision
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of providing; also a condition in a legal document; as a plural, supplies of food.
+
+**Example:** Provision of services; a provision in the contract.
+
+**RRGM bridge:** A provision is a supply, or a clause.
+
+**Invariant MI [INV]:** Supplying, a clause, or supplies.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Contract provisions.
+
+**Count condition:** Supply, or a clause.
+
+**Specific transfer boundary:** Read the provisions; the fine print governs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)

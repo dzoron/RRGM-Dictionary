@@ -433,6 +433,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0107 | thou
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Old or poetic word for "you" (singular, as subject); informally, a thousand.
+
+**Example:** Thou shalt not; ten thou.
+
+**RRGM bridge:** Thou is old singular "you".
+
+**Invariant MI [INV]:** You (archaic), or a thousand.
+
+**Active domains:** [LIN], [MYT]
+
+**Domain entries:**
+
+- [LIN] Once the familiar form, like French "tu".
+- [MYT] Common in older scripture translations. Faith claims are held in their own domain.
+
+**Count condition:** Archaic "you".
+
+**Specific transfer boundary:** "Thou" was once informal; time made it sound formal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0108 | tier
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** One of several levels or layers.
+
+**Example:** A three-tier cake; the top tier.
+
+**RRGM bridge:** A tier is a level.
+
+**Invariant MI [INV]:** A layer.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Pricing tiers.
+
+**Count condition:** A level.
+
+**Specific transfer boundary:** Tiered systems sort people; ask who sets the levels.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0109 | tackle
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make a determined effort to deal with a problem; also to stop an opponent in sport; as a noun, equipment for fishing.
+
+**Example:** Tackle the issue; fishing tackle.
+
+**RRGM bridge:** To tackle is to take on.
+
+**Invariant MI [INV]:** To take on, or gear.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Tackling problems together.
+
+**Count condition:** To take on, or equipment.
+
+**Specific transfer boundary:** Tackle the problem, not the person.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0110 | torture
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of causing severe pain to someone as punishment, to force information, or for cruelty; also great suffering.
+
+**Example:** Torture is banned under international law.
+
+**RRGM bridge:** Torture is deliberate infliction of severe pain.
+
+**Invariant MI [INV]:** Inflicting severe suffering.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Prohibited absolutely under international law; information gained by torture is unreliable.
+
+**Count condition:** Deliberate cruelty.
+
+**Specific transfer boundary:** Torture produces what the torturer wants to hear, not what is true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -1,0 +1,33 @@
+@ C2-B-0074 | bacon
+cm: Salted or smoked meat from the back or sides of a pig.
+ex: Bacon and eggs.
+br: Bacon is cured pork.
+inv: Cured pork.
+[BIO] Processed meat.
+cc: Cured pork.
+tb: "Bring home the bacon": earn a living.
+st: [DEF]
+k: discovery
+
+@ C2-B-0075 | bean
+cm: A seed from a plant, often eaten as food; also a coffee seed.
+ex: Black beans; coffee beans.
+br: A bean is an edible seed.
+inv: A seed.
+[BIO] Legumes fix nitrogen in soil.
+cc: A seed.
+tb: "Spill the beans": reveal a secret.
+st: [DEF]
+k: discovery
+
+@ C2-B-0076 | buffalo
+cm: A large wild ox; in North America, the bison.
+ex: Herds of buffalo.
+br: A buffalo is a wild ox.
+inv: A bison or wild ox.
+[BIO] Bison nearly vanished from overhunting.
+[REL] Bison central to many Plains Indigenous nations.
+cc: A wild ox.
+tb: The slaughter of the bison was also a strike at the peoples who relied on them.
+st: [DEF]
+k: discovery

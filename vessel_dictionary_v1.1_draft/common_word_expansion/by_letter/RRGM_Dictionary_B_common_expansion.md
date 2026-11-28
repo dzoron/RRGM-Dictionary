@@ -489,6 +489,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0074 | bacon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Salted or smoked meat from the back or sides of a pig.
+
+**Example:** Bacon and eggs.
+
+**RRGM bridge:** Bacon is cured pork.
+
+**Invariant MI [INV]:** Cured pork.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Processed meat.
+
+**Count condition:** Cured pork.
+
+**Specific transfer boundary:** "Bring home the bacon": earn a living.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0075 | bean
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A seed from a plant, often eaten as food; also a coffee seed.
+
+**Example:** Black beans; coffee beans.
+
+**RRGM bridge:** A bean is an edible seed.
+
+**Invariant MI [INV]:** A seed.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Legumes fix nitrogen in soil.
+
+**Count condition:** A seed.
+
+**Specific transfer boundary:** "Spill the beans": reveal a secret.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0076 | buffalo
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large wild ox; in North America, the bison.
+
+**Example:** Herds of buffalo.
+
+**RRGM bridge:** A buffalo is a wild ox.
+
+**Invariant MI [INV]:** A bison or wild ox.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Bison nearly vanished from overhunting.
+- [REL] Bison central to many Plains Indigenous nations.
+
+**Count condition:** A wild ox.
+
+**Specific transfer boundary:** The slaughter of the bison was also a strike at the peoples who relied on them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

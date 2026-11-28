@@ -518,6 +518,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0092 | depressed
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feeling very unhappy and without hope; also having a mental health condition of persistent low mood; also (of an area) poor and inactive; also pushed down.
+
+**Example:** A depressed economy.
+
+**RRGM bridge:** Depressed means low, in mood or in level.
+
+**Invariant MI [INV]:** Low in mood, or reduced.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Clinical depression is a treatable condition.
+- [ECO] Depressed regions.
+
+**Count condition:** Low, or reduced.
+
+**Specific transfer boundary:** Feeling sad and clinical depression differ; persistent low mood deserves care.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0093 | dine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To eat dinner.
+
+**Example:** Dine out.
+
+**RRGM bridge:** To dine is to eat a meal.
+
+**Invariant MI [INV]:** To eat dinner.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Shared meals.
+
+**Count condition:** To eat.
+
+**Specific transfer boundary:** Dining together builds ties.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0094 | duration
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The length of time something lasts.
+
+**Example:** For the duration.
+
+**RRGM bridge:** Duration is how long.
+
+**Invariant MI [INV]:** Length of time.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Time intervals.
+
+**Count condition:** Length of time.
+
+**Specific transfer boundary:** Duration and value are different; brief things can matter.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)

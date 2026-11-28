@@ -118,6 +118,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0028 | northwest
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The direction or region between north and west.
+
+**Example:** The Northwest Territories.
+
+**RRGM bridge:** Northwest lies between north and west.
+
+**Invariant MI [INV]:** Between north and west.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Compass direction.
+
+**Count condition:** Between north and west.
+
+**Specific transfer boundary:** Direction depends on where you stand.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-N-0001 | national
 
 Discovery route: frequency-gap (route only, not a tag)

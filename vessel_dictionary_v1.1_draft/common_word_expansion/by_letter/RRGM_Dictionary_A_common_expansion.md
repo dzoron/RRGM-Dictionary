@@ -517,6 +517,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0079 | accomplished
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Highly skilled; also completed.
+
+**Example:** An accomplished pianist; mission accomplished.
+
+**RRGM bridge:** Accomplished means skilled, or done.
+
+**Invariant MI [INV]:** Skilled, or completed.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Achievement.
+
+**Count condition:** Skilled, or done.
+
+**Specific transfer boundary:** "Mission accomplished" said too early is a famous error.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0080 | admission
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of letting someone enter; also the cost of entry; also a confession.
+
+**Example:** Admission free; an admission of guilt.
+
+**RRGM bridge:** Admission is entry, or confession.
+
+**Invariant MI [INV]:** Entry, or an acknowledgment.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Admissions in court.
+
+**Count condition:** Entry, or confession.
+
+**Specific transfer boundary:** Admitting an error is the start of correcting it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0081 | aboard
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** On or into a ship, train, plane or other vehicle.
+
+**Example:** Welcome aboard.
+
+**RRGM bridge:** Aboard means on board.
+
+**Invariant MI [INV]:** On board.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Welcome aboard": joining a team.
+
+**Count condition:** On board.
+
+**Specific transfer boundary:** Getting everyone aboard takes explaining where you are going.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0082 | accent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A way of pronouncing a language typical of a place or group; also emphasis; also a mark on a letter.
+
+**Example:** A Scottish accent; accent on safety.
+
+**RRGM bridge:** An accent is a way of speaking, or emphasis.
+
+**Invariant MI [INV]:** A pronunciation, emphasis, or a mark.
+
+**Active domains:** [LIN], [REL]
+
+**Domain entries:**
+
+- [LIN] Everyone has an accent.
+- [REL] Accent bias: judging intelligence by accent.
+
+**Count condition:** A pronunciation, or emphasis.
+
+**Specific transfer boundary:** An accent shows where someone learned to speak, not how well they think.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0083 | addiction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A condition of being unable to stop using a substance or doing an activity despite harm.
+
+**Example:** Drug addiction.
+
+**RRGM bridge:** Addiction is compulsive use despite harm.
+
+**Invariant MI [INV]:** Compulsive dependence.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Changes in reward pathways; treatable.
+- [REL] Stigma makes people less likely to seek help.
+
+**Count condition:** Compulsive dependence.
+
+**Specific transfer boundary:** Addiction is a health condition; treatment and support work better than shame.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-A-0001 | actually
 
 Discovery route: frequency-gap (route only, not a tag)

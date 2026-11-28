@@ -258,6 +258,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0052 | lesbian
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A woman who is attracted to women; as an adjective, relating to such women.
+
+**Example:** Lesbian couples.
+
+**RRGM bridge:** A lesbian is a woman attracted to women.
+
+**Invariant MI [INV]:** A woman attracted to women.
+
+**Active domains:** [REL], [PEJ]
+
+**Domain entries:**
+
+- [REL] An identity term used by many with pride; LGBTQ+ communities.
+- [PEJ] Used as an insult, the word treats an identity as shameful; the mechanism turns a description into an accusation.
+
+**Count condition:** A woman attracted to women.
+
+**Specific transfer boundary:** Self-identification leads; it is the person's word to use.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0053 | lean
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To be in a sloping position; also to rely on; as an adjective, thin, or efficient.
+
+**Example:** Lean on me; lean meat; lean times.
+
+**RRGM bridge:** To lean is to tilt or rely; lean means thin.
+
+**Invariant MI [INV]:** To incline, rely, or slim.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Lean production cuts waste.
+
+**Count condition:** To tilt, rely, or slim.
+
+**Specific transfer boundary:** Too lean, and there is no slack for shocks.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0054 | lecture
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A talk given to teach a group; also a long serious scolding.
+
+**Example:** A university lecture; don't lecture me.
+
+**RRGM bridge:** A lecture teaches, or scolds.
+
+**Invariant MI [INV]:** A teaching talk, or a reprimand.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Passive learning.
+
+**Count condition:** A talk, or a scolding.
+
+**Specific transfer boundary:** A lecture that does not listen does not persuade.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

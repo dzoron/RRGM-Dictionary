@@ -345,6 +345,176 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0090 | mathematics
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The science of numbers, quantities, shapes and patterns, and their relations.
+
+**Example:** Applied mathematics.
+
+**RRGM bridge:** Mathematics studies pattern and quantity.
+
+**Invariant MI [INV]:** The science of number and structure.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] The language of physics.
+- [FOR] Proof is mathematics' standard.
+
+**Count condition:** The science of number and form.
+
+**Specific transfer boundary:** Whether math is discovered or invented is an open question.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0091 | medication
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A substance used to treat or prevent illness.
+
+**Example:** Take your medication.
+
+**RRGM bridge:** Medication is medicine.
+
+**Invariant MI [INV]:** Medicine.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Drugs and their effects.
+
+**Count condition:** Medicine.
+
+**Specific transfer boundary:** For doses, follow the label or ask a pharmacist or doctor.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0092 | meaningful
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having meaning or purpose; also significant.
+
+**Example:** A meaningful conversation.
+
+**RRGM bridge:** Meaningful means full of meaning.
+
+**Invariant MI [INV]:** Significant.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Meaning and memory.
+
+**Count condition:** Significant.
+
+**Specific transfer boundary:** Meaningful to whom? Meaning lives in relation.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0093 | migration
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Movement of people or animals from one place to another.
+
+**Example:** Bird migration; human migration.
+
+**RRGM bridge:** Migration is moving to a new place.
+
+**Invariant MI [INV]:** Movement between places.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Seasonal animal migrations.
+- [DIG] Data migration between systems.
+
+**Count condition:** Movement.
+
+**Specific transfer boundary:** Humans have always migrated; it is one of our oldest habits.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0094 | missile
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A weapon directed by remote control or automatically; also any object thrown.
+
+**Example:** A ballistic missile.
+
+**RRGM bridge:** A missile is a guided weapon.
+
+**Invariant MI [INV]:** A projectile weapon.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Arms control.
+
+**Count condition:** A projectile weapon.
+
+**Specific transfer boundary:** The word comes from "to send".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0095 | motivate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To give someone a reason or encouragement to act.
+
+**Example:** Motivated by curiosity.
+
+**RRGM bridge:** To motivate is to move to act.
+
+**Invariant MI [INV]:** To inspire to act.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Intrinsic motivation lasts longer than pressure.
+
+**Count condition:** To inspire.
+
+**Specific transfer boundary:** People are motivated by different things; ask, don't assume.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

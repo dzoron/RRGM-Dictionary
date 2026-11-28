@@ -148,6 +148,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0036 | grandmother
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The mother of one's father or mother.
+
+**Example:** My grandmother's recipe.
+
+**RRGM bridge:** A grandmother is a parent's mother.
+
+**Invariant MI [INV]:** A parent's mother.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Family elders.
+
+**Count condition:** A parent's mother.
+
+**Specific transfer boundary:** Grandmothers often carry family memory.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-G-0002 | generally
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -316,6 +316,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0080 | earthquake
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sudden violent shaking of the ground caused by movements in the Earth's crust.
+
+**Example:** A magnitude 7 earthquake.
+
+**RRGM bridge:** An earthquake is ground shaking from crust movement.
+
+**Invariant MI [INV]:** A seismic event.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Plate tectonics.
+
+**Count condition:** A quake.
+
+**Specific transfer boundary:** Each step on the magnitude scale is about 32 times more energy.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0081 | elderly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Old or aging, used as a polite term.
+
+**Example:** Elderly relatives.
+
+**RRGM bridge:** Elderly means old.
+
+**Invariant MI [INV]:** Aged.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Some prefer "older adults"; elders hold knowledge in many cultures.
+
+**Count condition:** Old.
+
+**Specific transfer boundary:** Age is a number; ability varies widely.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0082 | embarrassing
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing a feeling of self-consciousness, shame or awkwardness.
+
+**Example:** An embarrassing mistake.
+
+**RRGM bridge:** Embarrassing causes awkward shame.
+
+**Invariant MI [INV]:** Awkward, shaming.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Embarrassment. Provisional domain.
+
+**Count condition:** Awkward.
+
+**Specific transfer boundary:** Embarrassment passes; avoiding a correction to escape it costs more.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

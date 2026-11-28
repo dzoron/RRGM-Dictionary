@@ -147,6 +147,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0054 | harbor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A place on the coast where ships shelter; as a verb, to keep a thought or feeling secretly, or to shelter someone.
+
+**Example:** Boats in the harbor; harbor a grudge.
+
+**RRGM bridge:** A harbor shelters ships; to harbor is to keep or hide.
+
+**Invariant MI [INV]:** A port, or to hold within.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Ports.
+
+**Count condition:** A port, or to keep.
+
+**Specific transfer boundary:** Harboring a doubt quietly lets it grow; say it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0055 | harsh
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unpleasantly rough or strong; also cruel or severe.
+
+**Example:** Harsh weather; harsh criticism.
+
+**RRGM bridge:** Harsh means rough or severe.
+
+**Invariant MI [INV]:** Severe.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Harsh delivery can block a fair point.
+
+**Count condition:** Severe.
+
+**Specific transfer boundary:** Honest need not be harsh.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0056 | horn
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A hard pointed growth on the head of some animals; also a brass instrument; also a device that makes a warning sound.
+
+**Example:** A ram's horn; French horn; honk the horn.
+
+**RRGM bridge:** A horn is a growth, an instrument, or an alarm.
+
+**Invariant MI [INV]:** A bony growth, a brass instrument, or a signal.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Horns and antlers differ: horns stay, antlers shed.
+
+**Count condition:** A growth, an instrument, or a signal.
+
+**Specific transfer boundary:** "Toot your own horn": boast.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

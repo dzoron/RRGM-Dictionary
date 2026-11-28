@@ -1080,6 +1080,542 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0277 | satisfaction
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The pleasure felt when needs or wishes are met; also the meeting of a requirement.
+
+**Example:** Customer satisfaction; job satisfaction.
+
+**RRGM bridge:** Satisfaction is a need met.
+
+**Invariant MI [INV]:** Contentment, or fulfillment.
+
+**Active domains:** [AFF], [ECO]
+
+**Domain entries:**
+
+- [AFF] Contentment. Provisional domain.
+- [ECO] Satisfaction surveys.
+
+**Count condition:** Contentment.
+
+**Specific transfer boundary:** Satisfaction scores measure feeling, not quality.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0278 | scratch
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To mark or cut a surface with something sharp; also to rub the skin to relieve itching; as a noun, a shallow mark.
+
+**Example:** A scratch on the car; start from scratch.
+
+**RRGM bridge:** A scratch is a shallow mark; to scratch is to scrape.
+
+**Invariant MI [INV]:** A mark, or to scrape.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] "From scratch": from the beginning.
+
+**Count condition:** A mark, or to scrape.
+
+**Specific transfer boundary:** "Up to scratch": good enough.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0279 | shade
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Darkness and coolness caused by shelter from direct sunlight; also a variety of a color; also a slight amount; informally, a subtle insult.
+
+**Example:** Sit in the shade; a shade of blue; throwing shade.
+
+**RRGM bridge:** Shade is shelter from light, or a variation.
+
+**Invariant MI [INV]:** Shadow, a tint, or a slight degree.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Shade-loving plants.
+- [REL] "Throwing shade": subtle disrespect.
+
+**Count condition:** Shadow, a tint, or a degree.
+
+**Specific transfer boundary:** "Shades of gray": cases that are not black and white.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0280 | sheriff
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An elected officer in a US county responsible for keeping the peace; also a court officer in some countries.
+
+**Example:** The county sheriff.
+
+**RRGM bridge:** A sheriff keeps local peace.
+
+**Invariant MI [INV]:** A county officer.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Law enforcement roles vary by country.
+
+**Count condition:** A county officer.
+
+**Specific transfer boundary:** The title has different powers in different places.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0281 | shy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Nervous or timid in the company of others; as a verb, to avoid; also short of a number.
+
+**Example:** A shy child; shy away from; two shy of ten.
+
+**RRGM bridge:** Shy means timid.
+
+**Invariant MI [INV]:** Timid, or short of.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Social nervousness. Provisional domain.
+
+**Count condition:** Timid.
+
+**Specific transfer boundary:** Shy is not unfriendly; quiet people often have the most to say.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0282 | sometime
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At some unspecified time; as an adjective, former.
+
+**Example:** Let's meet sometime.
+
+**RRGM bridge:** Sometime means at some point.
+
+**Invariant MI [INV]:** At an unspecified time.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Not "sometimes" (now and then).
+
+**Count condition:** At some point.
+
+**Specific transfer boundary:** "Sometime" without a date often means never; set one if it matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0283 | strictly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that involves rigid rules; also exactly or completely.
+
+**Example:** Strictly forbidden; strictly speaking.
+
+**RRGM bridge:** Strictly means rigidly, or exactly.
+
+**Invariant MI [INV]:** Rigidly, or precisely.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Strictly speaking": in the exact sense.
+
+**Count condition:** Rigidly, or exactly.
+
+**Specific transfer boundary:** Strictly speaking it may be true; ask if it is the sense that matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0284 | sunshine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Direct light from the sun; also cheerfulness.
+
+**Example:** A day of sunshine.
+
+**RRGM bridge:** Sunshine is sunlight.
+
+**Invariant MI [INV]:** Sunlight, or cheer.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Sunlight helps the skin make vitamin D.
+
+**Count condition:** Sunlight.
+
+**Specific transfer boundary:** "Sunshine laws": rules that make government records public.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0285 | salad
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A cold dish of mixed raw or cooked vegetables, often with dressing.
+
+**Example:** A green salad.
+
+**RRGM bridge:** A salad is mixed cold vegetables.
+
+**Invariant MI [INV]:** A cold mixed dish.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Food.
+
+**Count condition:** A cold mixed dish.
+
+**Specific transfer boundary:** "Word salad": words that do not make sense together.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0286 | scholarship
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Money given to support a student's education; also serious academic study.
+
+**Example:** A full scholarship; careful scholarship.
+
+**RRGM bridge:** A scholarship funds study, or is learned work.
+
+**Invariant MI [INV]:** Study funding, or academic learning.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Good scholarship cites and checks.
+
+**Count condition:** Funding, or learning.
+
+**Specific transfer boundary:** Scholarship is a practice anyone can learn: cite, check, revise.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0287 | soup
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A liquid food made by boiling meat, fish or vegetables.
+
+**Example:** Chicken soup.
+
+**RRGM bridge:** Soup is liquid food.
+
+**Invariant MI [INV]:** A broth dish.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Food.
+
+**Count condition:** A broth.
+
+**Specific transfer boundary:** "Primordial soup": early Earth's chemistry from which life may have begun.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0288 | southeast
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The direction or region between south and east.
+
+**Example:** Southeast Asia.
+
+**RRGM bridge:** Southeast lies between south and east.
+
+**Invariant MI [INV]:** Between south and east.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Compass direction.
+
+**Count condition:** Between south and east.
+
+**Specific transfer boundary:** Direction depends on where you stand.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0289 | stake
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A strong pointed post driven into the ground; also a share or interest in something; also money bet.
+
+**Example:** A tent stake; a stake in the company; high stakes.
+
+**RRGM bridge:** A stake is a post, a share, or a bet.
+
+**Invariant MI [INV]:** A post, a share, or a wager.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Stakeholders.
+- [FOR] Ask what stake a source has in the claim.
+
+**Count condition:** A post, a share, or a bet.
+
+**Specific transfer boundary:** High stakes call for more checking, not less.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0290 | strain
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Force that stretches or pulls; also a pressure that causes worry or injury; also a variety of plant, animal or virus.
+
+**Example:** Muscle strain; under strain; a new strain of flu.
+
+**RRGM bridge:** Strain is stress, or a variety.
+
+**Invariant MI [INV]:** Stress, an injury, or a type.
+
+**Active domains:** [PHY], [BIO]
+
+**Domain entries:**
+
+- [PHY] Strain measures deformation under stress.
+- [BIO] Strains of microbes.
+
+**Count condition:** Stress, injury, or a type.
+
+**Specific transfer boundary:** Strain shows before failure; watch for it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0291 | swift
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Happening quickly; as a noun, a fast-flying bird.
+
+**Example:** A swift response.
+
+**RRGM bridge:** Swift means quick.
+
+**Invariant MI [INV]:** Fast.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Swifts spend most of their lives flying.
+
+**Count condition:** Fast.
+
+**Specific transfer boundary:** Swift is good when the direction is right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0292 | stair
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** One of a set of steps leading from one floor to another.
+
+**Example:** Climb the stairs.
+
+**RRGM bridge:** A stair is a step.
+
+**Invariant MI [INV]:** A step.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Stairs are barriers for some; ramps include.
+
+**Count condition:** A step.
+
+**Specific transfer boundary:** Taking it one stair at a time still reaches the top.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0293 | stare
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To look fixedly at someone or something for a long time.
+
+**Example:** Stop staring.
+
+**RRGM bridge:** To stare is to look long and hard.
+
+**Invariant MI [INV]:** To gaze fixedly.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Staring can intimidate or exclude.
+
+**Count condition:** To gaze.
+
+**Specific transfer boundary:** "Staring you in the face": obvious but unseen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0294 | statistical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the collection and analysis of numerical data.
+
+**Example:** Statistical analysis.
+
+**RRGM bridge:** Statistical means of statistics.
+
+**Invariant MI [INV]:** Of statistics.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Statistics describe groups, not individuals.
+
+**Count condition:** Of statistics.
+
+**Specific transfer boundary:** A statistical trend does not decide any single case.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0295 | stranger
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person one does not know; also a newcomer to a place.
+
+**Example:** Don't talk to strangers; no stranger to hard work.
+
+**RRGM bridge:** A stranger is someone unknown.
+
+**Invariant MI [INV]:** An unknown person.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Hospitality to strangers in many traditions.
+
+**Count condition:** An unknown person.
+
+**Specific transfer boundary:** Every friend was once a stranger.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -119,6 +119,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0022 | vocal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the voice; also expressing opinions openly and strongly.
+
+**Example:** Vocal cords; a vocal critic.
+
+**RRGM bridge:** Vocal means of the voice, or outspoken.
+
+**Invariant MI [INV]:** Of the voice, or outspoken.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] The voice.
+- [REL] The vocal few may not reflect the quiet many.
+
+**Count condition:** Of the voice, or outspoken.
+
+**Specific transfer boundary:** The loudest group is not necessarily the largest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0023 | vegetable
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A plant or part of a plant used as food.
+
+**Example:** Eat your vegetables.
+
+**RRGM bridge:** A vegetable is an edible plant part.
+
+**Invariant MI [INV]:** An edible plant.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Botanically, tomatoes are fruits; culinarily, vegetables.
+
+**Count condition:** An edible plant.
+
+**Specific transfer boundary:** Calling a person a "vegetable" is dehumanizing; say what their condition is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-V-0001 | various
 
 Discovery route: frequency-gap (route only, not a tag)

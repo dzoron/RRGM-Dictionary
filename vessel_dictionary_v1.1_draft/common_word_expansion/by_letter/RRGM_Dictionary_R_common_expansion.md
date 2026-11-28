@@ -486,6 +486,146 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0118 | realistic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Showing a sensible and practical idea of what can be achieved; also representing things as they are.
+
+**Example:** A realistic goal; realistic painting.
+
+**RRGM bridge:** Realistic means grounded in what is.
+
+**Invariant MI [INV]:** Practical, or lifelike.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Realistic expectations reduce disappointment.
+
+**Count condition:** Practical, or lifelike.
+
+**Specific transfer boundary:** "Be realistic" can be good advice or a way to shrink ambition.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0119 | remark
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A comment; as a verb, to say something as a comment, or to notice.
+
+**Example:** A rude remark.
+
+**RRGM bridge:** A remark is a comment.
+
+**Invariant MI [INV]:** A comment.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Passing remarks can land hard.
+
+**Count condition:** A comment.
+
+**Specific transfer boundary:** A remark is small to the speaker and may be large to the hearer.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0120 | retain
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To continue to have or keep; also to hire a lawyer or service.
+
+**Example:** Retain heat; retain staff.
+
+**RRGM bridge:** To retain is to keep.
+
+**Invariant MI [INV]:** To keep.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Memory retention.
+
+**Count condition:** To keep.
+
+**Specific transfer boundary:** What is retained depends on what is reviewed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0121 | rocky
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Full of rocks; also unstable and full of difficulties.
+
+**Example:** A rocky beach; a rocky start.
+
+**RRGM bridge:** Rocky means stony, or shaky.
+
+**Invariant MI [INV]:** Stony, or unstable.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Rocky habitats.
+
+**Count condition:** Stony, or shaky.
+
+**Specific transfer boundary:** A rocky start does not decide the finish.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0122 | rod
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thin straight bar of wood or metal; also a fishing pole.
+
+**Example:** A curtain rod; a fishing rod.
+
+**RRGM bridge:** A rod is a thin bar.
+
+**Invariant MI [INV]:** A bar, or a fishing pole.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Rod cells in the eye see in dim light.
+
+**Count condition:** A bar.
+
+**Specific transfer boundary:** "Spare the rod": an old saying used to justify hitting children; evidence now shows harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)
