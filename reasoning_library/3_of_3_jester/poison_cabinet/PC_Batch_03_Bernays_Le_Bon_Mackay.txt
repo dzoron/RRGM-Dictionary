@@ -1,0 +1,258 @@
+The Poison Cabinet — PC-Batch-03 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-03 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-05 (Bernays), PC-06 (Le Bon), PC-11 (Mackay)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+
+
+---
+
+Pilot PC-05 — Edward L. Bernays, Propaganda
+Bibliographic Anchor: Edward L. Bernays, Propaganda (New York: Horace Liveright, 1928).
+Bounded Scope: Bernays's operational model of public relations ("engineering of consent")—specifically third-party authority intermediation (routing commercial or political aims through independent-looking institutions and opinion leaders), identity/group-membership framing over direct product argument, and creating staged news events ("circumstances") that generate organic-looking coverage.
+Risk Marker: Mass persuasion and indirect influence mechanics (quarantined strictly for detection and provenance auditing).
+
+
+---
+
+PC-05-P01 | WARN — Third-Party Authority Laundering Masks an Interested Sponsor Behind Neutral Experts
+[SOURCE RECONSTRUCTION | Chapters 2 & 4 — Group Leaders & Indirect Endorsement] Bernays argues that direct advertising from an interested seller triggers immediate public skepticism, whereas funding an independent-sounding institute, commissioning a medical or professional panel, or recruiting respected group leaders lets the exact same message arrive wearing the costume of neutral expert advice.
+
+[BACKWARD] Listeners discount claims proportional to perceived self-interest. Inserting a prestige intermediary (Sponsor -> Funded Panel/Institute -> Public) preserves the sponsor's agenda while resetting the audience's skepticism filter back to zero.
+
+[FORWARD] Whenever an authoritative report, survey, or expert endorsement pushes a concrete commercial or policy choice, trace the funding and governance lineage back to the root sponsor. Separate the intermediary's prestige from the underlying empirical evidence and disclosed conflicts (paired with Luna US-09-P02).
+
+[COUNTERPATH] Industry-funded research or trade-group studies are NOT automatically false—many legitimate safety standards, clinical trials, and engineering benchmarks require corporate funding to exist. Provenance tracing triggers higher verification rigor (checking raw methods, independent replication, and conflict disclosure), never automatic dismissal.
+
+[ALICE TEST] A newly formed "National Sleep Safety Council" publishes a study urging offices to replace all standard lighting with Brand X bulbs; a funding footnote shows Brand X supplied 95% of the council's budget. How should Alice evaluate the study? Flag third-party authority laundering; separate the neutral-sounding organizational name from the sponsor lineage, and audit raw methodology and independent peer replication before accepting the recommendation.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / EPI — Indirect Authority Intermediation & Provenance Masking
+Resolution: Tracing evidential lineage past surface institutional labels back to funding and incentive roots.
+M_I (Identity / Invariant): The true evidential strength of the underlying claim, independent of who funded or voiced it.
+E_S (Structure / Carrier): Prestige front organization or commissioned panel laundering an interested pitch into neutral testimony.
+E (Bound Expression, E = M_I × E_S): Lineage-audited evaluation preventing borrowed prestige from substituting for independent verification.
+Non-Conflation: A neutral-sounding institutional wrapper (E_S) does not turn a sponsored claim into independent corroboration (M_I).
+
+
+---
+
+PC-05-P02 | WARN — Routing Claims Through Group Identity Bypasses Direct Evidence Evaluation
+[SOURCE RECONSTRUCTION | Chapter 3 — The New Propagandists & Group Psychology] Bernays observes that modern persuasion rarely argues feature-by-feature on bare utility; instead, it links a product, policy, or stance to an existing identity group, aspiration, or social fear (such as liberty, modernity, sophistication, or belonging), so accepting the claim feels like affirming who you are.
+
+[BACKWARD] Once a factual or practical choice is fused to social identity, evaluating the claim objectively becomes psychologically costly—rejecting the claim feels like betraying your tribe or losing status (direct upstream engine for Festinger's dissonance in PC-35-P01).
+
+[FORWARD] Whenever a pitch leans heavily on "people like us," "modern thinkers," "real patriots," or aspirational lifestyle imagery instead of measurable performance specs, explicitly strip the identity wrapper off the core proposition and evaluate the bare claim in neutral language.
+
+[COUNTERPATH] Shared cultural values and community standards ARE legitimate inputs to normative decisions (what kind of neighborhood, workplace, or norms people prefer). The failure occurs when identity signaling is used to smuggle unverified factual claims or suppress technical risk audits.
+
+[ALICE TEST] A software vendor markets an untested cloud migration tool with the slogan "Forward-thinking leaders don't cling to legacy fear—join the innovators," providing zero uptime benchmarks or rollback specs. Audit the pitch. Strip away the identity framing (innovator vs. fearful laggard); request concrete SLA metrics, failure-mode testing, and migration cost bounds before making a decision.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / RHET — Identity-Coupled Persuasion & Affective Substitution
+Resolution: Separating descriptive/technical claims from tribal membership signals.
+M_I (Identity / Invariant): The bare factual or operational performance of the proposal.
+E_S (Structure / Carrier): Aspirational identity framing ("innovators," "true insiders") substituting belonging for evidence.
+E (Bound Expression, E = M_I × E_S): De-framed neutral restatement restoring evidence-first evaluation.
+Non-Conflation: Agreeing with an identity label (E_S) is not evidence that the attached technical or factual claim (M_I) holds.
+
+
+---
+
+PC-05-P03 | WARN — Staged Events Manufacture Apparent Public Consensus Before Reporting Begins
+[SOURCE RECONSTRUCTION | Chapters 2 & 5 — Creating Circumstances / Pseudo-Events] Bernays explains that instead of begging editors to print an advertisement, a public-relations architect stages a visible public event—a parade, a celebrity endorsement, a petition, or an industry summit—so journalists legitimately report the event as spontaneous public news, making engineered momentum look like organic grassroots consensus.
+
+[BACKWARD] Observers use independent media coverage as a rough gauge of organic public demand. When a single coordinated campaign creates both the spectacle AND the press release, ten news stories covering the same staged event look like ten independent confirmations when they share one synthetic origin (converging directly with Luna US-16-P02 and Math Module 06 Unit 6.5).
+
+[FORWARD] When sudden widespread consensus or viral outrage erupts around a topic, check origin topology: did multiple independent actors reach the same conclusion from separate evidence, or are dozens of outlets echoing one staged campaign, press packet, or coordinated launch?
+
+[COUNTERPATH] Coordinated public demonstrations, open letters, and awareness campaigns are also completely lawful and authentic tools of civic organizing—coordination alone does not make the underlying grievance or idea wrong. Audit the substance separately from whether the visibility was organic or staged.
+
+[ALICE TEST] Twelve industry blogs publish near-identical praise for a new proprietary standard within 48 hours of an invitation-only summit hosted by the standard's creator. Does the 12-article wave prove broad independent developer consensus? No. Trace the shared origin (1 coordinated press/summit source, not 12 independent field evaluations); wait for independent production deployments and external benchmarks.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / SYS — Manufactured Consensus & Single-Origin Echo Amplification
+Resolution: Distinguishing independent multi-source convergence (rank = N) from coordinated single-source echoes (rank = 1).
+M_I (Identity / Invariant): Actual independent adoption and verified merit.
+E_S (Structure / Carrier): Staged spectacle ("pseudo-event") generating synchronized multi-channel coverage from one origin.
+E (Bound Expression, E = M_I × E_S): Origin-topology audit collapsing synchronized echoes back to their true independent sample size (1).
+Non-Conflation: High media volume (E_S) generated by one staged trigger is not independent statistical corroboration (M_I).
+
+
+---
+
+Pilot PC-06 — Gustave Le Bon, The Crowd: A Study of the Popular Mind
+Bibliographic Anchor: Gustave Le Bon, Psychologie des Foules (Paris: Félix Alcan, 1895; standard English translation The Crowd: A Study of the Popular Mind, London: T. Fisher Unwin, 1896).
+Bounded Scope: Le Bon's three core mechanisms of crowd persuasion—bare assertion + repetition, prestige contagion, and anonymity-driven deindividuation—paired explicitly with modern social-psychology counterpaths correcting Le Bon's 19th-century elitist overgeneralizations.
+Risk Marker: Mass-psychology and demagogic persuasion mechanics; contains historically dated 19th-century elitist/essentialist views in the source text that are strictly rejected and excluded from extracted invariants.
+
+
+---
+
+PC-06-P01 | WARN — Bare Assertion Plus Repetition Mimics Evidence Without Adding Information
+[SOURCE RECONSTRUCTION | Book II, Chapter 3 — Affirmation and Repetition] Le Bon notes that stripped-down, confident assertion—free of nuance, caveats, or proof—paired with relentless repetition lodges an idea in memory until listeners mistake sheer familiarity for established truth.
+
+[BACKWARD] Human memory systems use processing fluency ("I've heard this phrase ten times and it comes to mind effortlessly") as a cheap shortcut for truth (confirmed in modern cognitive psychology as the illusory truth effect). Repeating the exact same unsupported claim N times adds zero bits of new evidence, yet increases perceived certainty.
+
+[FORWARD] Separate exposure frequency from evidential weight. Whenever a confident slogan or meme feels "obviously true" simply because you have seen it everywhere, trace it back to its first primary source and verify whether any proof was ever attached.
+
+[COUNTERPATH] Legitimate safety checklists, foundational mathematical axioms, and clear public-health warnings also rely on concise repetition so critical rules stick under stress. Repetition is an effective memory carrier—the error is treating familiarity as a substitute for initial verification.
+
+[ALICE TEST] Across an internal chat archive, 40 different messages confidently repeat "Database X corrupts UTF-8 strings under load," but none link a bug ticket; tracing back shows all 40 trace to one unverified guess from two years ago. How should Alice score the claim? Flag repetition-without-evidence (rank = 1 unverified rumor repeated 40 times); require a reproducible test case or documented bug report before treating the claim as fact.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / INFO — Illusory Truth & Zero-Information Repetition
+Resolution: Information gain (delta_I = 0 for identical copies) vs. subjective familiarity weighting.
+M_I (Identity / Invariant): The true evidential support of the proposition (unchanged by repetition).
+E_S (Structure / Carrier): Confident, caveat-free slogans echoed across many exposures.
+E (Bound Expression, E = M_I × E_S): Provenance-reset audit stripping away familiarity inflation to inspect original proof.
+Non-Conflation: Cognitive fluency from repetition (E_S) adds zero evidential rank to an unverified claim (M_I).
+
+
+---
+
+PC-06-P02 | WARN — Prestige Contagion Short-Circuits Independent Verification
+[SOURCE RECONSTRUCTION | Book II, Chapter 3 — Contagion and Prestige] Le Bon describes prestige (acquired via rank, title, wealth, or aura of past success) as a paralyzing cognitive halo that suspends critical inspection, allowing an opinion endorsed by one high-status figure to spread contagiously across a group without anyone checking the math.
+
+[BACKWARD] In complex domains where direct verification takes time, deferring to a prestigious figure acts as a social shortcut. When everyone in the room defers to the same prestigious anchor simultaneously, the entire group enters an information cascade where private doubts are silenced and zero independent checking actually happens.
+
+[FORWARD] Apply strict blind / prestige-stripped auditing on high-stakes proposals: evaluate the technical claims, numbers, and failure modes as if an anonymous junior intern submitted them. Never allow past success in Domain A (or a prestigious title) to exempt a claim in Domain B from verification.
+
+[COUNTERPATH] Earned domain prestige based on a verified track record does legitimately help prioritize which hypotheses to inspect first when time is scarce—the discipline is using prestige for triage order, never as a final verification stamp.
+
+[ALICE TEST] A celebrated Nobel laureate in chemistry publicly endorses an unreviewed software cryptography scheme, and three engineering managers approve adopting it without a security audit because of the laureate's reputation. Diagnose the failure. Flag prestige contagion and cross-domain halo transfer; strip the credential from the evaluation and require an independent cryptographic review before deployment.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / EPI — Prestige Halo & Information-Cascade Suppression
+Resolution: Separating speaker status/domain credentials from domain-specific verification.
+M_I (Identity / Invariant): Actual security/correctness of the proposed system under domain test.
+E_S (Structure / Carrier): High-status credential halo triggering contagious deference across observers.
+E (Bound Expression, E = M_I × E_S): Anonymous-equivalent technical audit breaking prestige cascades.
+Non-Conflation: Earned prestige in one field (E_S) does not transfer deductive validity into an unaudited claim (M_I).
+
+
+---
+
+PC-06-P03 | WARN — Crowd Anonymity Dilutes Individual Accountability and Critical Friction
+[SOURCE RECONSTRUCTION | Book I, Chapter 2 — Anonymity & Diminished Responsibility] Le Bon observes that inside a large anonymous crowd, individuals experience a sense of numerical invincibility and diffused personal accountability, lowering the internal brakes that normally make a lone person pause, verify facts, or refuse destructive escalation.
+
+[BACKWARD] When responsibility is split across N anonymous participants (1/N perceived ownership per person), nobody feels personally accountable for verifying the target or bearing the downstream cost of error—producing collective stampedes, online pile-ons, or institutional rubber-stamping that almost no single member would sign their name to alone.
+
+[FORWARD] Whenever high-stakes decisions happen in large groups, committees, or viral mob dynamics, restore named individual sign-off and pre-discussion independent voting (written blind estimates BEFORE open group discussion) so critical friction survives group momentum.
+
+[COUNTERPATH] Modern empirical crowd sociology (e.g., Reicher, McPhail) decisively refuted Le Bon's claim that crowds automatically turn into mindless, irrational beasts—real crowds frequently exhibit high solidarity, self-policing, and coherent shared norms (e.g., disaster rescue cooperation). Treat anonymity-driven diffusion as a conditional structural hazard, never a blanket dismissal of collective action or public assembly.
+
+[ALICE TEST] A 15-person approval committee rubber-stamps a flawed vendor contract in 5 minutes because everyone assumes someone else read the liability clauses. How should the workflow be repaired? Eliminate diffused accountability by assigning named sign-off owners to distinct audit domains (security, legal, cost) and collecting written findings prior to group convergence.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / GOV — Responsibility Diffusion & Anonymity Friction Loss
+Resolution: Individual accountability attribution (1/1) vs. diluted collective cover (1/N).
+M_I (Identity / Invariant): Actual decision quality and explicit ownership of risk verification.
+E_S (Structure / Carrier): Large anonymous or unowned group setting dissolving personal verification brakes.
+E (Bound Expression, E = M_I × E_S): Named-owner and blind-review architecture restoring individual audit friction.
+Non-Conflation: Collective consensus inside an unowned crowd (E_S) is not equivalent to verified multi-agent diligence (M_I).
+
+
+---
+
+Pilot PC-11 — Charles Mackay, Extraordinary Popular Delusions and the Madness of Crowds
+Bibliographic Anchor: Charles Mackay, Memoirs of Extraordinary Popular Delusions (London: Richard Bentley, 1841; revised edition Memoirs of Extraordinary Popular Delusions and the Madness of Crowds, 1852).
+Bounded Scope: Classic financial bubble accounts (the Mississippi Scheme, the South Sea Bubble, and Tulipomania)—extracting the structural mechanics of price-value decoupling and FOMO herding, PLUS a mandatory archival-critique KEEP card auditing Mackay's own exaggerations using modern economic history (Anne Goldgar, Peter Garber).
+Risk Marker: Speculative mania mechanics AND secondary-source legend contamination (self-auditing the source text itself).
+
+
+---
+
+PC-11-P01 | WARN — Rising Price Mistaken for Rising Fundamental Value Creates Self-Feeding Speculative Loops
+[SOURCE RECONSTRUCTION | Vol. I — The Mississippi Scheme & The South Sea Bubble] Mackay recounts how joint-stock fever in 1719–1720 detached share prices completely from underlying cash flows or trading assets—culminating in notorious South Sea era promotions (including a famously mocked prospectus for "carrying on an undertaking of great advantage, but nobody to know what it is") where buyers purchased solely because prices had risen yesterday and were expected to rise tomorrow.
+
+[BACKWARD] In a healthy valuation, price tracks an external anchor (future earnings, productive capacity, or scarcity-backed utility). In a pure momentum loop, price becomes its own proof: rising price attracts new buyers, whose bids push price higher, turning a circular feedback loop into apparent confirmation until new inflow stops and the collapse unwinds exponentially (Module 09 growth-regime reversal).
+
+[FORWARD] Audit any rapidly surging asset, metric, or hype cycle with one separation test: If you could NOT resell this to someone else for 5 years, what intrinsic cash flow, utility, or measurable output would it generate on its own? When the entire thesis depends on finding a "greater fool" at a higher price, classify the regime as SPECULATIVE MOMENTUM — HIGH COLLAPSE RISK.
+
+[COUNTERPATH] Rapid price appreciation does NOT automatically prove a bubble—genuine technological breakthroughs, supply shocks, or newly discovered productive capacity can legitimately reprice an asset dramatically higher. Distinguish bubble from repricing strictly via verifiable fundamental cash flows and capacity math, never by price slope alone.
+
+[ALICE TEST] A pitch deck justifies buying a non-revenue software token solely by showing a chart where its price tripled every month for 4 months, with no customer revenue, active utility, or cash-flow projection. Audit the thesis. Flag price-as-value circularity (self-feeding momentum detached from fundamental yield); halt valuation endorsement until measurable intrinsic utility or sustainable cash flow is demonstrated.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / DYN — Speculative Reflexivity & Price-Value Decoupling
+Resolution: Separating exogenous fundamental yield from endogenous bid-momentum feedback.
+M_I (Identity / Invariant): Intrinsic productive value / sustainable cash flow of the underlying asset.
+E_S (Structure / Carrier): Market ticker price rising via self-reinforcing buyer inflow ("greater fool" loop).
+E (Bound Expression, E = M_I × E_S): Fundamental-anchor audit testing whether price growth is supported by underlying output or circular momentum.
+Non-Conflation: Market price trajectory (E_S) is a transaction record of current bids, NOT an automatic measure of durable intrinsic value (M_I).
+
+
+---
+
+PC-11-P02 | WARN — Visible Neighbor Windfalls Convert Prudent Caution Into Perceived Loss (FOMO Herding)
+[SOURCE RECONSTRUCTION | Vol. I — South Sea & Mississippi Contagion Dynamics] Mackay observes a recurring psychological tipping point during bubbles: sober skeptics who accurately recognize absurdity in Month 1 often cave and buy right near the peak in Month 6—not because the fundamentals improved, but because watching less careful neighbors collect paper fortunes makes staying cautious feel like actively losing money.
+
+[BACKWARD] Social comparison rewrites a neutral baseline ($0 gain, $0 risk) into a felt relative loss ("everyone else got rich and I missed out"). Once caution feels painful, regret-aversion flips from protecting capital to chasing the crowd—pulling the last, most risk-averse participants into the market at the worst possible risk/reward ratio (Module 11 Unit 11.6 asymmetric tail cliff).
+
+[FORWARD] Pre-commit written valuation ceilings and walk-away boundaries before hype peaks. Remind decision-makers explicitly that watching a risky bet pay off for someone else does NOT validate the process (outcome bias—compare Vessel's "survived, not proven" cluster) and that missing a bubble's middle carries zero real loss compared to catching its crash.
+
+[COUNTERPATH] Observing peers succeed in a genuinely new domain can be a healthy prompt to re-examine whether your initial skepticism missed a real structural shift (updating like a Scout rather than staying stubborn). Re-evaluate the fundamentals calmly—never enter purely to relieve social envy.
+
+[ALICE TEST] An IT director initially rejects an unaudited AI vendor for lacking security compliance, but three months later demands signing immediately after hearing two competitor firms boasted about fast deployments. How should Alice advise? Flag FOMO herding and outcome-chasing; check whether the vendor actually fixed the security compliance gaps—competitor hype does not remove unpatched risk.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / ECON — Relative-Deprivation Herding & Late-Cycle Capitulation
+Resolution: Absolute risk-return invariance vs. social-comparison regret distortion.
+M_I (Identity / Invariant): The true forward expected value and downside ruin risk at current entry terms.
+E_S (Structure / Carrier): Neighbor windfall narratives reframing prudent non-participation as immediate loss.
+E (Bound Expression, E = M_I × E_S): Pre-committed boundary audit insulating entry criteria from social envy.
+Non-Conflation: Watching another actor survive a high-risk bet (E_S) does not reduce your forward risk of ruin (M_I).
+
+
+---
+
+PC-11-P03 | KEEP — Audit Even Classic Cautionary Tales Against Primary Archives Before Citing Them as Fact
+[SOURCE RECONSTRUCTION | Methodological Self-Audit on Mackay's "Tulipomania" Chapter] Mackay's most famous chapter depicts 1637 Dutch tulip trading as an empire-wide financial apocalypse where ordinary chimney sweeps mortgaged homes for single bulbs and collapsed the Dutch economy. Modern archival historians (notably Anne Goldgar's Tulipmania, 2007, and economist Peter Garber, 1989–2000) audited primary Dutch city ledgers and found that Mackay uncritically copied 17th-century Calvinist anti-luxury satirical pamphlets—in reality, trading was largely confined to a tiny circle of wealthy merchants using futures contracts, few people went bankrupt, and the Dutch economy did not crash.
+
+[BACKWARD] Even books dedicated to exposing human gullibility can fall victim to source-chain corruption: copying dramatic moralizing propaganda from 200 years earlier because the story fits the author's theme too neatly (direct convergence with Luna US-02-P01 and US-16-P02).
+
+[FORWARD] Never treat a famous anecdote, textbook parable, or classic warning tale as primary empirical evidence merely because it supports a true general principle! Separate the structural mechanism (speculative bubbles are real) from the historical accuracy of a specific viral story (check primary ledgers before citing dramatic figures).
+
+[COUNTERPATH] Discovering that a famous illustrative anecdote was exaggerated does NOT refute the underlying structural principle it was used to illustrate (speculative bubbles genuinely occurred in the South Sea, 1929, and 2000 even though 1637 Tulip Mania was smaller than Mackay claimed). Correct the historical citation without throwing out the valid mechanism.
+
+[ALICE TEST] An analyst cites Mackay's 1841 claim that "1637 Tulip Mania ruined the entire Dutch economy" as hard statistical evidence inside an executive risk report. How should Alice respond? Preserve the valid structural warning about speculative bubbles, but flag Mackay's Tulip Mania figures as historically overstated (derived from satirical pamphlets rather than primary Dutch financial archives) and recommend citing verified archival bubbles instead.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: HIST / EPI — Secondary-Source Legend Auditing & Anecdote-Mechanism Separation
+Resolution: Primary archival verification vs. inherited rhetorical parables.
+M_I (Identity / Invariant): Separating genuine historical facts (archival Dutch ledgers) from valid abstract mechanisms (speculative momentum).
+E_S (Structure / Carrier): Famous 1841 cautionary anecdote recycled uncritically from 17th-century moralizing pamphlets.
+E (Bound Expression, E = M_I × E_S): Source-hygiene audit retaining the sound mechanism while correcting the exaggerated historical carrier.
+Non-Conflation: A compelling story illustrating a real mechanism (E_S) is NOT primary archival proof that the story happened as told (M_I).
+
+
+---
+
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 03 exposes a tight single invariant repeating across three centuries and five different works—already proving how fast the Poison Cabinet compresses toward a finite basis:
+
+PC-05-P03 (Bernays's staged pseudo-event) <-> PC-06-P01 (Le Bon's bare repetition) <-> PC-11-P03 (Mackay recycling pamphlets) <-> Luna US-16-P02 (Orwell's dependent records) <-> JØ Math Module 06 Unit 6.5 (Hidden Linear Dependency): Five completely separate domains collapse onto ONE exact mathematical invariant—Independent Rank vs. Echo Count (rank = 1 != N). Forty repeated chat rumors, twelve summit blog posts, three copied database rows, and two rescaled linear equations all share the exact same failure: counting dependent copies as independent confirmations.
+PC-05-P01 (Bernays's third-party laundering) <-> Luna US-09-P02 (Flaubert's conflicted adviser) <-> PC-07-P03 (Swift's disinterest disclaimer): Together these three cards form a complete Incentive-Lineage Calibration Triad—detecting hidden conflicts, tracing sponsors through neutral fronts, and refusing to treat lack of profit as proof of truth.
+PC-05-P02 (Bernays's identity framing) <-> PC-35-P01 (Festinger's dissonance defense): Identity coupling is the upstream installation switch that makes downstream empirical disconfirmation feel like personal annihilation.
+PC-11-P02 (Mackay's FOMO herding) <-> Vessel's "outcome isn't merit / survived, not proven" cluster: Watching a reckless neighbor collect a paper gain tricks the observer into confusing a lucky variance outcome with a safe forward process.
+
+
+---
+
+
+End of PC-Batch-03 (Candidate v0.1)
+Running Total (The Poison Cabinet): 9 of 50 works piloted | 27 candidate paths (24 WARN / 3 KEEP).
+Next Suggested Batch: PC-Batch-04 (PC-14 Maurer The Big Con, PC-16 McLean & Elkind The Smartest Guys in the Room, PC-19 Carreyrou Bad Blood).

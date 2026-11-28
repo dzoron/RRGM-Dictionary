@@ -1,0 +1,259 @@
+The Poison Cabinet — PC-Batch-04 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-04 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-14 (Maurer), PC-16 (McLean & Elkind), PC-19 (Carreyrou)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard journalistic/scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+
+
+---
+
+Pilot PC-14 — David W. Maurer, The Big Con
+Bibliographic Anchor: David W. Maurer, The Big Con: The Story of the Confidence Man and the Confidence Game (Indianapolis: Bobbs-Merrill, 1940; Anchor Books reprint with introduction by Luc Sante, 1999).
+Bounded Scope: Linguistic and structural anatomy of classic long-con architecture ("the wire," "the rag," and "the payoff")—specifically the convincer (small genuine payout disarming caution), complicity / larceny-in-the-heart plus cooling the mark out (silencing post-loss reporting), and engineered isolation / artificial urgency inside a staged environment ("the big store").
+Risk Marker: Confidence-game exploitation mechanics (quarantined strictly for detection and defense; zero operational tradecraft).
+
+
+---
+
+PC-14-P01 | WARN — A Real Small Win Can Be Engineered to Disarm Verification Before the Major Commitment
+[SOURCE RECONSTRUCTION | The "Convincer" Stage in Long-Con Architecture] Maurer documents how big-con operators almost never steal a target's money on the first interaction; instead, they let the mark win a real, verifiable small payout early ("the convincer") and physically pocket the cash—using empirical proof of a small legitimate return to lower skepticism right before the target commits their full savings.
+
+[BACKWARD] Inductive trust relies heavily on direct personal experience ("I tested it with $500 and got $650 back, so the machine works"). When an adversary controls the early payout channel, a genuine return at small scale x_1 proves ONLY that the operator is willing to subsidize x_1, NOT that the underlying mechanism scales to x_2 = 100 * x_1.
+
+[FORWARD] Whenever an unsolicited investment, vendor pilot, or unusual system delivers an effortless early windfall and immediately pivots to a much larger irreversible commitment, treat the early payout as a subsidizable test stage, not proof of the underlying engine. Verify the external source of the payout independently before scaling exposure.
+
+[COUNTERPATH] Legitimate staged pilots, sandbox trials, and paid proof-of-concept deployments are genuinely the best way to test real tools and partners before committing full budgets. The discriminator is transparency of the underlying mechanism: in a real pilot, you inspect how the result was produced; in a convincer, the engine stays opaque while only the payout is visible.
+
+[ALICE TEST] A new automated trading platform lets a user deposit $200, shows a $40 profit in 48 hours, and allows immediate withdrawal of $240—then urges depositing $25,000 before a "tier closes tonight" without disclosing audited brokerage records or trade logs. Audit the evidence. Flag the convincer pattern: a real $40 payout can easily be funded from marketing/fraud reserves to manufacture false inductive proof; halt major capital transfer until independent audited trade execution is verified.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SEC / EPI — Adversarial Induction & Subsidized Early-Proof Traps ("The Convincer")
+Resolution: Separating controlled small-scale trial payouts from verifiable underlying generative mechanisms.
+M_I (Identity / Invariant): Whether a real, sustainable value-generating mechanism exists at full scale.
+E_S (Structure / Carrier): Small genuine early payout engineered to mimic empirical validation while hiding an opaque engine.
+E (Bound Expression, E = M_I × E_S): Mechanism-audit gate refusing to extrapolate opaque small-scale payouts into large irreversible commitments.
+Non-Conflation: Receiving a real early payout (E_S) proves only cash transfer at small scale, NEVER the legitimacy of the claimed process (M_I).
+
+
+---
+
+PC-14-P02 | WARN — Recruiting the Target's Complicity and Shame Silences External Reporting
+[SOURCE RECONSTRUCTION | "Larceny in the Heart" & "Cooling the Mark Out"] Maurer highlights a structural pillar of the classic big con: operators invite the target into what looks like a semi-secret insider edge (such as delayed race-wire results or privileged stock tips). Once the target's money is gone, operators apply a "cooling out" script—and the target's own embarrassment, ego damage, and fear of admitting they tried to exploit an insider edge keep them from going to the police or auditors.
+
+[BACKWARD] External accountability (law enforcement, auditors, peers) is the primary defense against exploitation. If an adversary entangles the target's self-image or ethical compliance into the scheme, the target acquires a strong private incentive to hide the breach themselves, turning the victim into an unwitting shield for the operator.
+
+[FORWARD] Treat any pitch framed around "an exclusive loophole," "bending the rules just for us," or "keep this off the official books" as a double red flag—not only for ethical breach, but because secrecy strips away your legal and institutional protection if you are being played. If a breach or mistake has already occurred, decouple personal embarrassment from factual reporting immediately (fast transparent disclosure beats silent compounding).
+
+[COUNTERPATH] Legitimate confidential negotiations, NDAs, and non-public competitive strategies exist in lawful business and security work. Distinguish lawful confidentiality (which stays auditable by legal counsel and governance officers) from illicit secrecy designed specifically to hide an action from legitimate oversight.
+
+[ALICE TEST] A contractor offers an IT manager discounted enterprise hardware "off the official procurement ledger" to skip compliance paperwork, promising a fast personal efficiency bonus. Later the hardware proves counterfeit, and the contractor hints that reporting it will expose the manager's procurement bypass. Diagnose the structural trap. Flag complicity-based silencing: stepping outside auditable channels hands leverage to the counterparty; refuse off-book shortcuts up front, and if compromised, escalate transparently through compliance channels rather than concealing the fault.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / SEC — Complicity Entanglement & Shame-Based Audit Suppression
+Resolution: Incentive coupling between victim reputation and adversary concealment.
+M_I (Identity / Invariant): The actual fraudulent transfer and operational vulnerability.
+E_S (Structure / Carrier): Secrecy framing ("insider edge") and post-loss shame silencing external audit channels.
+E (Bound Expression, E = M_I × E_S): Governance-boundary rule blocking off-book entanglement and restoring transparent reporting.
+Non-Conflation: Protecting personal face (E_S) by concealing an off-book breach actively subsidizes and preserves the underlying exploit (M_I).
+
+
+---
+
+PC-14-P03 | WARN — Engineered Isolation and Artificial Deadlines Block External Sanity Checks
+[SOURCE RECONSTRUCTION | "The Big Store" & Controlled Choreography] Maurer details how confidence operators isolate the mark inside a tightly choreographed environment staffed by confederates ("the big store") while maintaining continuous social companionship and tight time deadlines—specifically to prevent the mark from pausing overnight or speaking casually with a neutral banker, spouse, or lawyer who would spot the absurdity in thirty seconds.
+
+[BACKWARD] Independent verification requires two mundane resources: unpressured time to think and access to an uncaptured outside perspective. Removing either resource collapses the target's error-correction bandwidth to whatever scripted signals exist inside the room.
+
+[FORWARD] Enforce a hard Cooling-Off & Outside-Check Invariant: whenever an extraordinary, irreversible, or high-stakes action demands "decide right now before the window closes" AND discourages consulting an independent third party, DEFAULT TO HALT / NO. Any legitimate major commitment survives 24 hours of unpressured external verification.
+
+[COUNTERPATH] Genuine time-critical emergencies DO occur (active ransomware encryption, medical trauma, live electrical fire, or time-boxed market auctions). The discriminator is whether the deadline is physically or contractually exogenous (verified independently) versus rhetorically manufactured by the party seeking your irreversible transfer.
+
+[ALICE TEST] An urgent phone call claiming to be the company CFO instructs a finance clerk to wire $180,000 for a "confidential acquisition" within 20 minutes and explicitly forbids emailing or calling the controller to verify. What must Alice advise? Flag artificial urgency + channel isolation (classic social-engineering big-store move); halt transfer immediately and verify out-of-band through an independently known phone number and established dual-approval protocol.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SEC / COG — Bandwidth Starvation via Urgency & Information Isolation
+Resolution: Protecting independent out-of-band verification channels against scripted social enclosures.
+M_I (Identity / Invariant): The true legitimacy of the high-stakes request (unverified inside the enclosure).
+E_S (Structure / Carrier): Artificial countdown clock and anti-consultation framing blocking external reality checks.
+E (Bound Expression, E = M_I × E_S): Mandatory out-of-band verification halt on urgent, isolated irreversible transfers.
+Non-Conflation: Manufactured urgency (E_S) is an adversarial bandwidth constraint, NEVER evidence that bypassing verification is safe (M_I).
+
+
+---
+
+Pilot PC-16 — Bethany McLean & Peter Elkind, The Smartest Guys in the Room
+Bibliographic Anchor: Bethany McLean and Peter Elkind, The Smartest Guys in the Room: The Amazing Rise and Scandalous Fall of Enron (New York: Portfolio / Penguin, 2003).
+Bounded Scope: Structural corporate-accounting and governance failure modes documented in Enron's collapse—aggressive mark-to-market projection booking, off-balance-sheet Special Purpose Entities (SPEs) backed circularly by Enron's own stock, and control-gate capture where risk officers and external auditors had financial incentives aligned with deal approval.
+Risk Marker: Corporate accounting distortion, circular risk hiding, and governance-capture mechanics.
+
+
+---
+
+PC-16-P01 | WARN — Booking Unverified Future Projections as Present Profit Creates a Treadmill of Escalating Fabrication
+[SOURCE RECONSTRUCTION | Enron's Mark-to-Market Accounting on Long-Term Contracts] McLean and Elkind document how Enron extended mark-to-market accounting beyond liquid traded commodities to opaque 10-to-20-year energy and broadband deals—booking the entire present value of optimistic, internally modeled future profits on Day 1. Because those projected profits produced no immediate cash and left future years bare, each new quarter forced executives to invent even larger deals or stretch valuation assumptions further just to keep reported earnings growing.
+
+[BACKWARD] An accounting entry estimating future profit (projected value) and actual cash entering the bank (realized cash flow) are two distinct physical quantities (converging with Luna US-09-P01 on local relief vs. accumulated obligation). Treating unverified future guesses as realized present surplus borrows tomorrow's performance today—creating a structural debt treadmill.
+
+[FORWARD] Whenever an organization boasts soaring reported profits, valuation gains, or "projected savings," audit realized cash flow (or realized physical output) side-by-side against modeled projections. Flag any widening gap where paper earnings climb while operating cash flow stagnates or burns negative.
+
+[COUNTERPATH] Mark-to-market accounting IS genuinely accurate and protective when applied to deep, liquid, independently quoted markets (where you can actually convert the asset to cash today at the quoted price, preventing banks from hiding real losses). The failure occurs when "mark-to-market" quietly morphs into "mark-to-model" using unverified internal assumptions on illiquid multi-decade bets.
+
+[ALICE TEST] A software division announces $12M in "Quarter 1 booked profit" from a 10-year partnership based on an internal forecast assuming 40% annual user growth, while actual Quarter 1 cash collected is $150,000 and operating burn is $2M. Audit the report. Separate modeled long-term projections from realized cash flow; flag mark-to-model front-loading and require cash-flow reconciliation and sensitivity bounds on the 40% growth assumption.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ECON / ACCT — Projection Front-Loading & Cash-vs.-Model Divergence
+Resolution: Distinguishing realized empirical cash flows from internally modeled future valuations.
+M_I (Identity / Invariant): True economic solvency and realized operating cash flow.
+E_S (Structure / Carrier): Mark-to-model accounting entries pulling speculative multi-year forecasts into today's headline earnings.
+E (Bound Expression, E = M_I × E_S): Cash-flow reconciliation audit exposing paper-profit treadmills before insolvency hits.
+Non-Conflation: A booked future projection (E_S) is an untested hypothesis about tomorrow, NOT realized present value (M_I).
+
+
+---
+
+PC-16-P02 | WARN — Off-Ledger Risk Shifting Backed by Your Own Equity Is Circular Self-Insurance, Not Diversification
+[SOURCE RECONSTRUCTION | Special Purpose Entities — LJM & Raptor Structures] McLean and Elkind detail how Enron moved debt and declining assets off its primary balance sheet into complex Special Purpose Entities (SPEs) so headline debt stayed low—while secretly guaranteeing those outside entities using Enron's own stock as collateral. The moment Enron's stock price dropped, the "hedges" lost their backing simultaneously and dumped billions in hidden liabilities straight back onto Enron at its weakest hour.
+
+[BACKWARD] True risk transfer requires an independent counterparty whose solvency is NOT tightly correlated with your own failure (direct structural twin of JØ Math Module 11 Unit 11.4 Hidden Common-Cause Coupling). Backing your own hedge with your own stock sets P(hedge fails | parent fails) = 1.0—meaning the protection evaporates at the exact instant it is needed.
+
+[FORWARD] When auditing complex financial structures, cloud failover architectures, or risk-hedging plans, collapse the organizational boxes and trace consolidated system exposure and shared failure triggers. Ask: If the core entity drops by 30%, does this "independent" shield stay standing or trigger a margin call on the exact same balance sheet?
+
+[COUNTERPATH] Legitimate off-balance-sheet joint ventures, project-finance SPVs, and non-recourse subsidiaries DO genuinely isolate risk when funded by truly independent external equity with zero hidden parent guarantees. Audit the recourse and collateral graph, not merely the presence of an SPV structure.
+
+[ALICE TEST] A data-center architect claims "99.999% disaster immunity" because primary backups are stored with an "independent subsidiary cloud," yet an audit reveals the subsidiary runs inside the exact same building on the same backup generator and utility substation. Diagnose the flaw. Flag circular / common-cause risk hiding: creating a separate legal or naming entity does not create physical independence; consolidated single-point-of-failure exposure remains unchanged.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SYS / PROB — Consolidated Risk Conservation & Circular Self-Collateralization
+Resolution: Tracing true physical/financial recourse graphs across nominal entity boundaries.
+M_I (Identity / Invariant): Total consolidated system liability and correlated failure probability (P(shield fails | core fails) = 1).
+E_S (Structure / Carrier): Separate legal entity shells (SPEs) hiding parent-backed guarantees from headline balance sheets.
+E (Bound Expression, E = M_I × E_S): Consolidated recourse audit restoring hidden coupled liabilities to the system ledger.
+Non-Conflation: Moving a liability across an accounting boundary (E_S) while retaining equity-backed recourse does not remove the liability from the system (M_I).
+
+
+---
+
+PC-16-P03 | WARN — Linking Control-Gate Pay to Transaction Volume Converts Independent Auditors Into Deal Enablers
+[SOURCE RECONSTRUCTION | Internal Risk Controls & Arthur Andersen's Consulting Conflict] McLean and Elkind show how Enron systematically neutralized its internal risk-assessment checks (sidelining skeptics and rewarding dealmakers on projected Day-1 profits) while its external auditor, Arthur Andersen, collected tens of millions in lucrative consulting fees alongside audit fees—creating overwhelming financial pressure to approve aggressive structures rather than lose a flagship client.
+
+[BACKWARD] An audit or safety gate only functions when its incentive structure is decoupled from the output it evaluates (compare Luna US-08-P02 on dual roles and US-09-P02 on adviser conflicts). When the gatekeeper's bonus, renewal, or consulting pipeline grows only when they say "YES," saying "NO" becomes career suicide.
+
+[FORWARD] Audit the gatekeeper's reward function alongside the technical report itself. Enforce structural separation between building/selling and auditing/approving—and verify whether the verifier is paid identically regardless of whether their verdict is PASS or HALT.
+
+[COUNTERPATH] Shared institutional goals (everyone wanting a company to stay healthy long-term) do not automatically corrupt internal reviewers—many internal QA teams and ethical auditors blow the whistle despite pressure. Flag incentive misalignment as a structural vulnerability requiring structural separation, not as automatic proof of individual bad faith.
+
+[ALICE TEST] A company ties its Security Audit Team's quarterly bonuses strictly to "number of product releases shipped on schedule," with zero metric for vulnerabilities caught before launch. Predict the systemic failure mode. Flag control-gate capture: paying auditors for shipping velocity converts safety checkpoints into rubber stamps; decouple audit compensation from release quotas and reward pre-launch defect detection.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GOV / ECON — Incentive Capture of Independent Verification Gates
+Resolution: Structural decoupling of verifier payoff from Pass/Fail outcome.
+M_I (Identity / Invariant): True defect/fraud detection fidelity of the audit boundary.
+E_S (Structure / Carrier): Bundled consulting fees or volume-linked bonuses rewarding rubber-stamp approval.
+E (Bound Expression, E = M_I × E_S): Gate-independence audit verifying that verifiers can issue a HALT without financial penalty.
+Non-Conflation: Calling a team "independent auditors" (E_S) does not produce independent oversight when their compensation depends on approving deals (M_I).
+
+
+---
+
+Pilot PC-19 — John Carreyrou, Bad Blood: Secrets and Lies in a Silicon Valley Startup
+Bibliographic Anchor: John Carreyrou, Bad Blood: Secrets and Lies in a Silicon Valley Startup (New York: Alfred A. Knopf, 2018).
+Bounded Scope: Organizational mechanics enabling prolonged technical fraud at Theranos—extreme internal compartmentalization paired with legal intimidation, substituting high-status non-domain board members for scientific peer review, and the exact evidentiary breakthrough where independent physical lab benchmarks collapsed the narrative.
+Risk Marker: High-tech vaporware, organizational secrecy, and prestige-shielded fraud mechanics.
+
+
+---
+
+PC-19-P01 | WARN — Extreme Compartmentalization Prevents Insiders From Assembling the Contradictions Across Silos
+[SOURCE RECONSTRUCTION | Theranos's Siloed Teams, Commercial-Analyzer Workarounds & Legal Intimidation] Carreyrou documents how Theranos enforced rigid physical and informational walls between departments—forbidding chemistry staff, hardware engineers, clinical-lab operators (who were quietly diluting finger-prick samples to run on modified commercial Siemens analyzers), and retail partners from comparing notes, while enforcing silence through aggressive NDAs, surveillance, and litigation threats.
+
+[BACKWARD] Detecting systemic contradiction requires joining Premise A ("We told partners our mini-box runs 200 tests from one drop") with Premise B ("The lab downstairs is actually running diluted vials on third-party Siemens machines because the mini-box fails QC"). Isolating Group A from Group B keeps the contradiction invisible inside each local room.
+
+[FORWARD] Whenever a commercial or technical organization forbids cross-functional verification, blocks independent quality-assurance inspection, or relies on extreme secrecy around basic performance claims ("trade secrets" invoked to avoid standard accuracy audits), treat the anti-inspection posture itself as a high-priority risk signal. Require end-to-end transparent validation before trusting integrated claims.
+
+[COUNTERPATH] Legitimate compartmentalization IS standard and necessary for genuine national security, personal health privacy (HIPAA/PHIPA), cryptographic key custody, and valid intellectual-property trade secrets. The clean discriminator is verifiable black-box output testing: even when proprietary internals stay confidential, honest engineering welcomes independent, blind, head-to-head accuracy testing of its actual outputs.
+
+[ALICE TEST] A hardware vendor claims their sealed black-box AI appliance achieves 99.9% medical diagnostic accuracy, but refuses to allow any independent blind validation sample through the box, citing "strict trade secrets," and prohibits its own QA staff from speaking to hospital clinicians. Audit the posture. Distinguish legitimate IP protection (hiding internal source code) from illegitimate output opacity (blocking independent blind accuracy tests); halt adoption until blind out-of-sample benchmark verification passes.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SYS / GOV — Information Siloing & Anti-Inspection Opacity
+Resolution: End-to-end black-box output verification vs. siloed internal narrative control.
+M_I (Identity / Invariant): Whether the integrated physical system actually performs as claimed on real inputs.
+E_S (Structure / Carrier): Departmental walls, trade-secret claims, and legal threats blocking Premise A from meeting Premise B.
+E (Bound Expression, E = M_I × E_S): Blind end-to-end validation gate cutting straight across internal silos.
+Non-Conflation: Legitimate secrecy over how a proprietary tool works (E_S) never justifies blocking independent verification of whether it works (M_I).
+
+
+---
+
+PC-19-P02 | WARN — Borrowed Prestige From Unrelated Domains Substitutes Status for Competent Technical Audit
+[SOURCE RECONSTRUCTION | Theranos's Board of Directors & Retail Partnership Diligence Gaps] Carreyrou details how Theranos assembled an extraordinary board packed with former U.S. Secretaries of State, Defense Secretaries, four-star generals, and senators—almost none of whom possessed deep clinical laboratory or medical-diagnostics training. Their collective eminence convinced major retail executives and wealthy investors to bypass basic technical due diligence, assuming "if these famous figures sit on the board, surely someone already checked the science."
+
+[BACKWARD] This is Prestige Contagion (PC-06-P02) + Responsibility Diffusion (PC-06-P03) weaponized at boardroom scale: each prestigious figure assumes the technical experts checked the device, while outside investors assume the prestigious board checked the device—producing a closed circle where zero domain-competent verification occurred.
+
+[FORWARD] When auditing any governance board, advisory panel, or endorsement roster, run a Domain-Competence Matrix Check: Who on this roster has both the exact technical training to falsify the core claim AND direct access to raw test data? Strip away non-domain fame before computing verification confidence.
+
+[COUNTERPATH] Non-technical board members (policy leaders, legal experts, military logisticians) bring genuinely valuable strategic, regulatory, and crisis-management judgment to a real company—they just cannot substitute for domain-specific scientific or engineering peer review.
+
+[ALICE TEST] A startup pitching a breakthrough solid-state battery lists three famous former CEOs and a retired Supreme Court justice on its advisory board, but zero electrochemists and zero published independent cell-cycle test data. How should Alice weight the advisory board? Weight non-domain eminence at zero for verifying electrochemical feasibility; require independent accredited lab testing of energy density, cycle life, and thermal safety before validating the claim.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / EPI — Cross-Domain Prestige Substitution & Diligence-Bypass Loops
+Resolution: Matching verifier domain competence directly to the technical falsification target.
+M_I (Identity / Invariant): Actual verified technical performance of the core device or claim.
+E_S (Structure / Carrier): High-status board roster drawn from unrelated prestige domains creating circular assumed diligence.
+E (Bound Expression, E = M_I × E_S): Competence-matched audit refusing to convert political/celebrity status into technical certification.
+Non-Conflation: High distinction in diplomacy or law (E_S) grants zero diagnostic verification power over clinical chemistry (M_I).
+
+
+---
+
+PC-19-P03 | KEEP — Independent Physical Benchmark Testing Collapses Narrative Reality Distortion Fields
+[SOURCE RECONSTRUCTION | Whistleblower Verification, Split-Sample Clinical Discordance & CMS Inspection] Carreyrou traces how Theranos's multi-billion-dollar narrative—protected for a decade by charisma, PR magazines, prestige boards, and aggressive lawyers—finally shattered once clinicians compared split blood samples against standard reference labs (finding dangerously divergent readings), whistleblowers (Tyler Shultz, Erika Cheung) documented failed proficiency tests, and CMS federal lab inspectors physically walked into the lab and audited raw quality-control logs.
+
+[BACKWARD] Social narratives, legal threats, and valuation headlines can bend human perception for years, but they have zero leverage over physical measurement consistency. A split sample sent to two calibrated labs either agrees within tolerance bounds or fails—reality does not negotiate with a press release.
+
+[FORWARD] Whenever a high-charisma narrative collides with skepticism, skip endless rhetorical debate and design the cheapest, cleanest, independently audited physical split-test: same real input, blind handling, measured against an established ground-truth benchmark with transparent error bounds. Let physical variance settle what persuasion tries to hide.
+
+[COUNTERPATH] A single discordant lab test or isolated noisy benchmark can occasionally stem from sample handling error, calibration drift, or bad protocol rather than fraud—which is why physical falsification requires replicated, properly controlled split-testing with documented chain of custody before issuing a final verdict.
+
+[ALICE TEST] A charismatic vendor insists their new network intrusion-detection appliance catches "100% of zero-day exploits," backed by glowing magazine profiles and executive testimonials. How should Alice recommend settling the question? Bypass PR claims and run a controlled, blind red-team split-test feeding known benign traffic and documented test payloads through both the new appliance and an established reference detector, logging true positives, false positives, and missed payloads transparently.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MET / SCI — Ground-Truth Split Testing & Reality-Distortion Collapse
+Resolution: Blind physical comparison against calibrated reference baselines overriding social narrative.
+M_I (Identity / Invariant): Objective physical measurement accuracy under controlled blind inputs.
+E_S (Structure / Carrier): Charismatic founder narrative, media hype, and legal deflection vs. empirical split-sample test protocol.
+E (Bound Expression, E = M_I × E_S): Empirical falsification hinge resolving high-prestige claims via ground-truth measurement.
+Non-Conflation: No amount of social consensus or valuation theater (E_S) can alter physical measurement invariance (M_I).
+
+
+---
+
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 04 demonstrates heavy compression right inside Wing B—notice how three works separated by 78 years (1940 street-con anthropology, 2003 energy-trading collapse, 2018 biotech fraud) reuse almost the exact same structural wiring:
+
+PC-16-P02 (Enron stock-backed SPEs) <-> JØ Math Module 11 Unit 11.4 (Hidden Common-Cause Coupling): Legal entity separation (E_S) cannot create statistical independence when both boxes share the same collapse trigger (P(hedge fails | parent fails) = 1).
+PC-16-P01 (Enron mark-to-model front-loading) <-> Luna US-09-P01 (Madame Bovary local liquidity vs. deferred liability): Booking optimistic future projections today mirrors rolling household debt forward—present optics improve strictly by borrowing from an uncounted future horizon.
+PC-19-P02 (Theranos prestige board) <-> PC-06-P02 (Le Bon's Prestige Contagion) + PC-06-P03 (Responsibility Diffusion) + PC-05-P01 (Bernays's third-party laundering): A textbook Tier-3 Composite built from three already-mapped Tier-2 primitives—confirming our saturation prediction that later books increasingly recombine existing failure moves!
+PC-16-P03 (Enron/Andersen captured audit gate) <-> Luna US-08-P02 (dual-role evaluator) & US-09-P02 (conflicted adviser): Structural convergence on Verifier Incentive Decoupling.
+PC-19-P03 (Physical split-testing) <-> PC-27-P03 (De Morgan's bound check) <-> PC-26-P03 (Babbage's raw logs): Three complementary KEEP cards forming the Poison Cabinet's emerging Verification Shield.
+
+
+---
+
+
+End of PC-Batch-04 (Candidate v0.1)
+Running Total (The Poison Cabinet): 12 of 50 works piloted | 36 candidate paths (32 WARN / 4 KEEP).
+Next Suggested Batch: PC-Batch-05 (PC-31 Arendt Eichmann in Jerusalem, PC-32 Hoffer The True Believer, PC-33 Lifton Thought Reform and the Psychology of Totalism).

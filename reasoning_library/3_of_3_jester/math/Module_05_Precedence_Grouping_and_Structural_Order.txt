@@ -1,0 +1,338 @@
+Module 05 — Precedence, Grouping, and Structural Order
+Curriculum: Alice Math Reasoning (JØ)
+Module: 05 of 12 — Version v1.0 — Date: November 27, 2026
+License: CC BY-SA 4.0
+Scope: Structural Parsing & Algebraic Laws — Expressions as Trees Rather Than Flat Strings, Equal-Rank Associativity (Fixing the PEMDAS Myth), Explicit and Implicit Grouping Delimiters, Commutativity and Associativity Boundaries, Valid vs. Illegal Distribution, and Halting on Ambiguous Inline Notation.
+Module Objective
+Order of operations is not an arbitrary etiquette rule invented by teachers to trap students. It is a compression convention that lets a two-dimensional structural tree be written on a single flat line without drowning in parentheses. Both humans and small language models break on multi-operator expressions when they read math left-to-right like English sentences, assume multiplication beats division, overlook invisible grouping bars, or distribute powers across addition. This module teaches how to parse any expression into its true structural tree before touching a single number.
+Unit 5.1 — Expressions Are Structural Trees, Not Flat Left-to-Right Strings
+[CONCEPT]
+English sentences unfold strictly left-to-right. Mathematical expressions do NOT. An expression like 2 + 3 * 4 is a hierarchical tree flattened onto one line:
+
+The outermost level splits the expression at ungrouped + and - signs into independent terms.
+Inside each term, multiplication and division bind tighter than addition and subtraction.
+Inside each factor, exponents bind tighter than multiplication and division.
+
+Why does multiplication bind tighter than addition, and exponentiation tighter than multiplication? Because each tier is built by repeating the tier beneath it:
+
+Multiplication is repeated scaling/addition (3 * 4 = three copies of 4, forming a single bundled term).
+Exponentiation is repeated multiplication (3^2 = two multiplied copies of 3, forming a single bundled factor).
+
+The Term-Splitting Habit: Before calculating any multi-step expression, scan ONLY for ungrouped + and - signs outside parentheses. Slice the expression into separate terms, solve each term independently, and combine the signed terms at the very end.
+
+[FORWARD]
+Evaluate 5 + 4 * 3^2 - 10 / 2 using term-splitting:
+
+Step 1 (Slice at ungrouped + and - signs):
+Term 1: +5
+Term 2: +(4 * 3^2)
+Term 3: -(10 / 2)
+Step 2 (Resolve each term from highest precedence down):
+Term 1 = +5.
+Term 2: exponent first (3^2 = 9), then multiply (4 * 9 = 36) -> +36.
+Term 3: divide (10 / 2 = 5), keep leading sign -> -5.
+Step 3 (Combine signed terms):
+(+5) + (+36) + (-5). Notice +5 and -5 form a zero pair -> 0 + 36 = 36.
+
+[BACKWARD]
+Verify 36 by reversing the term tree and contrasting with broken left-to-right evaluation:
+
+Independent check: evaluate left-to-right only AFTER resolving every term -> 5 + 36 = 41, then 41 - 5 = 36. Matches.
+Contrast with broken flat-string reading ((((5 + 4) * 3)^2 - 10) / 2): gives (27^2 - 10) / 2 = 719 / 2 = 359.5, which destroys the original term boundaries completely.
+
+[BOUNDARY]
+Do NOT confuse a unary minus inside a single term with a term split. In 6 * (-4), the - belongs inside the grouped factor (-4), so 6 * (-4) is ONE single multiplicative term (-24), not two additive terms 6 and -4.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SYNT — Expression Parsing & Precedence Hierarchy
+Resolution: Operator-tier AST (Abstract Syntax Tree) precedence (Grouping > Exponents > Mul/Div > Add/Sub).
+M_I (Identity / Invariant): The true nested computational tree and its unique evaluated value (36).
+E_S (Structure / Carrier): The flattened linear ASCII string 5 + 4 * 3^2 - 10 / 2 decoded via precedence tiers.
+E (Bound Expression, E = M_I × E_S): The resolved term sum (+5) + (+36) + (-5) = 36.
+Non-Conflation: Linear character order on screen (E_S layout) is not execution order (M_I hierarchy). Parsing the tree precedes calculating digits.
+Unit 5.2 — Equal-Rank Operations and Associativity (Killing the PEMDAS Myth)
+[CONCEPT]
+Acronyms like PEMDAS or BEDMAS mislead learners into thinking M (Multiplication) outranks D (Division), and A (Addition) outranks S (Subtraction). That is FALSE.
+
+There are ONLY four structural precedence tiers—and paired inverses share the exact same rank:
+
+Grouping (( ), [ ], fraction bars, roots) — innermost first.
+Exponents (a^b) — right-to-left when stacked (a^(b^c)).
+Multiplication & Division (*, /) — equal rank, evaluated left-to-right.
+Addition & Subtraction (+, -) — equal rank, evaluated left-to-right.
+
+Why are * and / tied, and + and - tied? Because as you proved in Modules 03 and 04, subtraction IS addition of an additive inverse (a - b = a + (-b)) and division IS multiplication by a reciprocal (a / b = a * (1/b)). They are the same tier of operation!
+
+[FORWARD]
+Example A — Equal-rank * and /: Evaluate 48 / 6 * 4 / 2:
+
+Step left-to-right across the tied tier:
+48 / 6 = 8.
+8 * 4 = 32.
+32 / 2 = 16.
+
+Example B — Equal-rank + and -: Evaluate 30 - 12 + 5 - 8:
+
+Step left-to-right across the tied tier:
+30 - 12 = 18.
+18 + 5 = 23.
+23 - 8 = 15.
+
+[BACKWARD]
+Verify both via structural conversion to pure multiplication / pure addition (independent path that eliminates order traps):
+
+Check Example A by converting every / x into * (1/x):
+48 * (1/6) * 4 * (1/2) = (48 * 4) / (6 * 2) = 192 / 12 = 16. Exact match!
+Notice why the PEMDAS myth fails: doing 6 * 4 = 24 first gives 48 / 24 / 2 = 1, which illegally shoved 4 into the denominator (1/4 instead of * 4).
+Check Example B by converting to signed terms (Unit 3.3):
+(+30) + (-12) + (+5) + (-8) = (30 + 5) + (-12 - 8) = 35 + (-20) = 15. Exact match!
+Notice why doing 12 + 5 = 17 first fails: 30 - 17 - 8 = 5, which illegally flipped +5 into -5.
+
+[BOUNDARY]
+The Right-Associative Exponent Tower: Unlike +, -, *, and /, stacked exponents evaluate top-down (right-to-left):
+
+2^3^2 means 2^(3^2) = 2^9 = 512.
+(2^3)^2 means 8^2 = 64 (a factor of 8 smaller!).
+Because stacked ASCII carets (2^3^2) are easy to misread, always write explicit parentheses (2^(3^2) or (2^3)^2) whenever exponents stack.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SYNT — Equal-Rank Precedence & Associativity Direction
+Resolution: Directed reduction rules within each operator tier (left-associative for +,-,*,/; right-associative for ^).
+M_I (Identity / Invariant): The true rational value (16, 15, 512) locked in once inverse operators are bound to their immediate operands.
+E_S (Structure / Carrier): Left-to-right linear scanning vs. explicit inverse rewriting (* 1/x, + (-x)).
+E (Bound Expression, E = M_I × E_S): An unambiguous evaluation matching both left-to-right reduction and inverse-converted forms.
+Non-Conflation: Mnemonic letter order (M before D, A before S) is an alphabetical quirk of a memory aid (E_S), NOT a mathematical precedence rank (M_I).
+Unit 5.3 — Explicit and Implicit Grouping Delimiters (Invisible Parentheses)
+[CONCEPT]
+Explicit grouping symbols—parentheses ( ), brackets [ ], and braces { }—force the parser to collapse everything inside a group into a single value before any outside operator can touch it. When groups nest inside one another, always resolve from the innermost scope outward.
+
+Just as important are implicit grouping carriers—standard mathematical structures that act as invisible parentheses:
+
+Horizontal Fraction Bar: Everything above the bar is one locked group; everything below the bar is one locked group. When flattening a fraction into single-line ASCII, you MUST restore explicit parentheses: (a + b) / (c + d).
+Square Root / Radical Bar: Everything under the roof sqrt(...) is locked together before the root is taken.
+Absolute Value Bars: Everything between | ... | evaluates completely before stripping the sign.
+|---|4. Exponent Superscript: Everything sitting up in the exponent (2^(3 + 1)) evaluates before the base is raised to that power.
+
+[FORWARD]
+Example A — Nested explicit brackets: Evaluate 4 * [15 - 2 * (3 + 4)]:
+
+Innermost group (3 + 4) = 7. Expression becomes 4 * [15 - 2 * 7].
+Inside outer brackets, multiply before subtracting: 2 * 7 = 14, then 15 - 14 = 1.
+Outside multiplication: 4 * 1 = 4.
+
+Example B — Restoring implicit parentheses on a fraction:
+
+Suppose a fraction has 18 + 6 over 10 - 4.
+With preserved grouping: (18 + 6) / (10 - 4) = 24 / 6 = 4.
+
+[BACKWARD]
+Verify Example A by distributing from the outside in (independent path):
+
+4 * [15 - 2 * (3 + 4)] = (4 * 15) - (4 * 2 * (3 + 4)) = 60 - (8 * 7) = 60 - 56 = 4. Matches 4.
+Verify Example B by multiplying quotient by denominator:
+4 * (10 - 4) = 4 * 6 = 24, which matches numerator 18 + 6 = 24.
+Now observe what happens if you drop invisible parentheses when typing Example B in flat ASCII:
+18 + 6 / 10 - 4 parses as 18 + (6 / 10) - 4 = 18 + 0.6 - 4 = 14.6 != 4. Dropping the implicit brackets broke the entire fraction.
+
+[BOUNDARY]
+Check every implicit barrier before splitting terms:
+
+sqrt(9 + 16) = sqrt(25) = 5 (NOT sqrt(9) + sqrt(16) = 3 + 4 = 7).
+|3 - 10| = |-7| = 7 (NOT |3| - |10| = 3 - 10 = -7).
+2^(3 + 1) = 2^4 = 16 (NOT 2^3 + 1 = 8 + 1 = 9).
+Whenever you translate two-dimensional math into plain single-line text or code, make every invisible group explicit with ( ).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SYNT — Scope Containment & Delimiter Fidelity
+Resolution: Nested scope boundaries distinguishing explicit ( ) and implicit spatial grouping (fraction bars, roots, exponents).
+M_I (Identity / Invariant): The locked sub-expression value inside each containment boundary (24 over 6, 25 under sqrt).
+E_S (Structure / Carrier): Explicit delimiters ( ) [ ] and two-dimensional typographic barriers translated cleanly to ASCII.
+E (Bound Expression, E = M_I × E_S): Scope-faithful evaluation (4, 5, 7, 16) preserved across notation translations.
+Non-Conflation: Translating 2D math into 1D text changes the carrier (E_S); failing to insert explicit parentheses during that translation silently alters the mathematical tree (M_I).
+Unit 5.4 — Commutativity and Associativity (What Can Move, What Cannot)
+[CONCEPT]
+Two structural laws control whether you are allowed to rearrange an expression without changing its value:
+
+Commutativity (Swapping Order): Does a op b = b op a?
+HOLDS for + and *: 7 + 3 = 3 + 7; 7 * 3 = 3 * 7.
+FAILS for -, /, and ^: 7 - 3 = 4 vs. 3 - 7 = -4; 12 / 3 = 4 vs. 3 / 12 = 1/4; 2^3 = 8 vs. 3^2 = 9.
+Associativity (Shifting Parentheses): Does (a op b) op c = a op (b op c)?
+HOLDS for + and *: (2 + 3) + 5 = 2 + (3 + 5) = 10; (2 * 3) * 5 = 2 * (3 * 5) = 30.
+FAILS for -, /, and ^:
+Subtraction: (10 - 5) - 2 = 3, whereas 10 - (5 - 2) = 7.
+Division: (36 / 6) / 2 = 3, whereas 36 / (6 / 2) = 12.
+Exponentiation: (2^3)^2 = 64, whereas 2^(3^2) = 512.
+
+The Universal Repair Move: Whenever you want to reorder or regroup a chain containing - or /, upgrade it first into pure + (carrying signs on operands) or pure * (carrying reciprocals on operands). Once converted, BOTH commutativity and associativity turn back ON.
+
+[FORWARD]
+Simplify 36 / 6 / 2 and show safe vs. broken regrouping:
+
+Direct left-to-right: (36 / 6) / 2 = 6 / 2 = 3.
+Safe upgrade to multiplication by reciprocals: 36 * (1/6) * (1/2).
+Now regroup freely in any order:
+Combine reciprocals first: 36 * ((1/6) * (1/2)) = 36 * (1/12) = 3.
+Swap order freely: (36 * (1/2)) * (1/6) = 18 * (1/6) = 3.
+
+[BACKWARD]
+Verify 3 by inverting both divisions in reverse order:
+
+Start from 3: undo / 2 -> 3 * 2 = 6.
+Undo / 6 -> 6 * 6 = 36. Reconstructs exact starting dividend 36.
+Contrast with illegal re-association 36 / (6 / 2) = 36 / 3 = 12, which flipped / 2 into * 2 (off by a factor of 4 = 2^2).
+
+[BOUNDARY]
+Remember the Socks-and-Shoes Rule for non-commutative sequences of operations (preparing directly for algebra in Module 06): if you put on socks first and shoes second, undoing the sequence requires taking off shoes first, then socks. Likewise, if you multiply x by 3 and then add 5 (3*x + 5), undoing it requires subtracting 5 FIRST and dividing by 3 SECOND—never the reverse order.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Algebraic Structural Symmetries (Commutative & Associative Laws)
+Resolution: Binary-operator invariance under operand permutation (a op b) and grouping shifts ((a op b) op c).
+M_I (Identity / Invariant): The conserved value (3) surviving all legal permutations and regroupings.
+E_S (Structure / Carrier): Commutative/associative operators (+, *) vs. order-sensitive operators (-, /, ^).
+E (Bound Expression, E = M_I × E_S): Safe reformulation via inverse carriers (36 * (1/6) * (1/2) = 3).
+Non-Conflation: Symmetry belongs to the specific operator (E_S), not to math as a whole. Treating / or - as associative mutates M_I silently.
+Unit 5.5 — Distributivity and Its Illegal Twin (Linear vs. Non-Linear Traps)
+[CONCEPT]
+Distributivity connects two different precedence tiers. It answers one exact question: can an outer operation pass through parentheses and hit every term inside separately?
+
+WHERE DISTRIBUTION HOLDS (Legal):
+
+Multiplication over addition/subtraction: a * (b + c) = a*b + a*c.
+Division over a numerator sum/difference: (b + c) / a = (b / a) + (c / a) (for a != 0).
+Exponentiation over multiplication/division: (a * b)^n = a^n * b^n, and (a / b)^n = a^n / b^n.
+
+WHERE DISTRIBUTION FAILS (The "Freshman's Dream" Trap — ILLEGAL):
+Non-linear operations (powers, roots, reciprocals) NEVER distribute over addition or subtraction:
+
+(a + b)^2 != a^2 + b^2. True expansion via Unit 2.3 area tiles: (a + b) * (a + b) = a^2 + 2*a*b + b^2. Dropping 2*a*b erases the cross-tiles!
+sqrt(a + b) != sqrt(a) + sqrt(b).
+1 / (a + b) != (1 / a) + (1 / b) (remember Unit 2.4: you can NEVER split a denominator).
+
+Fast Counterexample Habit: Whenever you aren't 100% sure whether an operation distributes across +, plug in tiny test numbers like a = 3, b = 4 (or a = 2, b = 2). A single mismatch kills a false rule on the spot.
+
+[FORWARD]
+Test (a + b)^2 vs. (a * b)^2 using a = 3, b = 4:
+
+Addition inside (3 + 4)^2:
+True value: 7^2 = 49.
+Full distributive area expansion: 3^2 + (2 * 3 * 4) + 4^2 = 9 + 24 + 16 = 49. Matches!
+Illegal distribution 3^2 + 4^2 = 9 + 16 = 25 -> FAILS (25 != 49, missing 24).
+Multiplication inside (3 * 4)^2:
+True value: 12^2 = 144.
+Distributed over multiplication: 3^2 * 4^2 = 9 * 16 = 144. HOLDS!
+
+[BACKWARD]
+Check sqrt(a + b) vs. sqrt(a * b) with a = 9, b = 16:
+
+Addition inside: sqrt(9 + 16) = sqrt(25) = 5, while sqrt(9) + sqrt(16) = 3 + 4 = 7. 5 != 7 -> FAILS.
+Multiplication inside: sqrt(9 * 16) = sqrt(144) = 12, while sqrt(9) * sqrt(16) = 3 * 4 = 12. 12 = 12 -> HOLDS (for non-negative a, b).
+Notice the clean structural pattern: an operation generally distributes one tier directly below it (* distributes over +; ^ and sqrt distribute over *), NOT two tiers below it (^ and sqrt do NOT skip * to distribute over +).
+
+[BOUNDARY]
+The Trivial-Zero False Positive Trap: Never test a candidate rule using only a = 0 or b = 0! Notice (3 + 0)^2 = 9 and 3^2 + 0^2 = 9 happen to agree ONLY because the cross-term 2 * 3 * 0 vanished. Always pick two distinct non-zero values (like 3 and 4) so hidden cross-terms stay alive and expose false laws immediately.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Adjacent-Tier Distributivity vs. Non-Linear Cross-Term Coupling
+Resolution: Tier coupling across (+ , * , ^) where adjacent tiers distribute and skipped tiers generate cross-terms.
+M_I (Identity / Invariant): The conserved exact expanded value (49, 144, 5, 12).
+E_S (Structure / Carrier): Legal adjacent-tier distribution vs. illegal skipped-tier shortcuts ((a + b)^2 -> a^2 + b^2).
+E (Bound Expression, E = M_I × E_S): Verified structural equivalence certified by non-zero counterexample testing.
+Non-Conflation: Linearity (f(a + b) = f(a) + f(b)) is a rare, special property, not a default right of every symbol. Skipping a precedence tier erases real cross-term area (2ab) and corrupts M_I.
+Unit 5.6 — Ambiguous Inline Notation & Defensive Parenthesization (The Viral Math Halt)
+[CONCEPT]
+Consider the famous internet argument:
+
+8 / 2(2 + 2)Half the room swears the answer is 16. The other half swears it is 1. Why do smart people fight endlessly over four tiny digits?
+
+Because the expression is genuinely badly written. It mixes a flat inline slash / with implicit multiplication by juxtaposition 2(...)—where two competing real-world conventions disagree:
+
+Parse Tree A (Strict Left-to-Right Equal Rank — standard programming & school PEMDAS): Treat 2(2 + 2) identically to 2 * (2 + 2). Then 8 / 2 * 4 = (8 / 2) * 4 = 4 * 4 = 16.
+Parse Tree B (Tight-Juxtaposition Binding — common in physics papers & older calculators): Treat juxtaposed 2(2 + 2) as a single bound denominator term (just like 1 / 2x often means 1 / (2*x)). Then 8 / (2 * (2 + 2)) = 8 / (2 * 4) = 8 / 8 = 1.
+
+The Disciplined Reasoner's Rule: This is NOT a math mystery—it is a carrier defect (ambiguous syntax).
+
+When READING ambiguous inline expressions: Do NOT blindly pick one side and fight over it. Explicitly expose both parse trees (16 vs. 1), identify the exact syntactic ambiguity (inline / paired with implicit juxtaposition), and declare AMBIGUOUS SYNTAX — REQUIRE EXPLICIT PARENTHESES.
+When WRITING expressions (especially in code, raw text, and proofs): Practice defensive parenthesization. Never write 8 / 2(2 + 2) or 1 / 2x. Write either (8 / 2) * (2 + 2) or 8 / (2 * (2 + 2)), and either (1 / 2) * x or 1 / (2 * x). Clarity beats clever brevity every single time.
+
+[FORWARD]
+Audit 1 / 2x when x = 5:
+
+Parse Tree A (strict left-to-right): (1 / 2) * x = 0.5 * 5 = 2.5.
+Parse Tree B (tight juxtaposition): 1 / (2 * x) = 1 / 10 = 0.1.
+Because 2.5 != 0.1 (a 25-fold discrepancy caused purely by sloppy syntax), halt and require explicit parentheses before committing to a single value.
+
+[BACKWARD]
+Repair both intended meanings with zero ambiguity and verify:
+
+Intent A: (1 / 2) * x at x = 5 -> 0.5 * 5 = 2.5. Inverse check: 2.5 / 0.5 = 5.
+Intent B: 1 / (2 * x) at x = 5 -> 1 / 10 = 0.1. Inverse check: 1 / (2 * 0.1) = 1 / 0.2 = 5.
+Every human, calculator, and programming language parses both repaired forms identically.
+
+[BOUNDARY]
+Do NOT confuse genuine syntactic ambiguity (8 / 2(2 + 2)) with unambiguous expressions that people merely misread (8 / 2 * (2 + 2) or 2 + 3 * 4).
+
+8 / 2 * (2 + 2) uses an EXPLICIT * operator—zero juxtaposition ambiguity exists; under universal left-to-right equal-rank rules, it resolves cleanly to 16.
+2 + 3 * 4 has zero ambiguity—* outranks +, so it resolves cleanly to 14.
+Reserve the AMBIGUOUS SYNTAX — HALT flag strictly for expressions where competing conventions genuinely collide (inline / with juxtaposed multiplication, or unparenthesized stacked carets 2^3^2 across parsers).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SYNT — Carrier Ambiguity, Parser Disambiguation & Defensive Syntax
+Resolution: Syntactic well-formedness required for a unique AST (Abstract Syntax Tree) mapping.
+M_I (Identity / Invariant): A uniquely specified mathematical expression tree (16 vs. 1).
+E_S (Structure / Carrier): Flat inline ASCII notation (8 / 2(2 + 2) vs. defensively parenthesized (8 / 2) * (2 + 2)).
+E (Bound Expression, E = M_I × E_S): When E_S admits two conflicting ASTs, no unique E is certified until the carrier is disambiguated.
+Non-Conflation: Silence / Halt over Distortion—an argument over 8 / 2(2 + 2) is a broken carrier (E_S) pretending to be a mathematical paradox (M_I). Fix the parentheses instead of defending a defective string.
+Module 05 — Alice Reasoning Checks
+Use these checks to verify tree-based parsing, equal-rank left-to-right reduction, implicit grouping fidelity, non-linear counterexample testing, and ambiguous-syntax halting.
+
+[ALICE CHECK 1 — Term-Splitting & Precedence Tree]
+Prompt: Evaluate 7 + 3 * 2^3 - 18 / 3 by slicing into top-level additive terms first, then verify via an independent grouping check.
+Expected Reasoning:
+
+Slice at ungrouped + and -: Term 1 = +7, Term 2 = +(3 * 2^3), Term 3 = -(18 / 3).
+Resolve each term: Term 1 = +7; Term 2 = 3 * 8 = +24; Term 3 = -6.
+Combine: 7 + 24 - 6 = 25.
+Independent check: pair +7 and -6 first -> 1, then 1 + 24 = 25. Certified.
+
+[ALICE CHECK 2 — Equal-Rank Reduction & Reciprocal Proof]
+Prompt: Evaluate 60 / 5 * 3 / 2 step-by-step left-to-right, prove it using reciprocal multiplication, and explain why 60 / (5 * 3) / 2 yields a completely different value.
+Expected Reasoning:
+
+Left-to-right: 60 / 5 = 12; 12 * 3 = 36; 36 / 2 = 18.
+Reciprocal proof: 60 * (1/5) * 3 * (1/2) = (60 * 3) / (5 * 2) = 180 / 10 = 18. Matches.
+Contrast: 60 / (5 * 3) / 2 = 60 / 15 / 2 = 4 / 2 = 2. Putting parentheses around 5 * 3 moves 3 from the numerator (* 3) into the denominator (* 1/3), dividing the result by 3^2 = 9 (18 / 9 = 2).
+
+[ALICE CHECK 3 — Implicit Grouping Delimiters]
+Prompt: Evaluate both pairs and identify the implicit grouping barrier in each:
+(a) (20 + 16) / (12 - 3) vs. 20 + 16 / 12 - 3
+(b) sqrt(36 + 64) vs. sqrt(36) + sqrt(64)
+Expected Reasoning:
+
+Part (a): With fraction-bar grouping preserved, (20 + 16) / (12 - 3) = 36 / 9 = 4. Dropping parentheses gives 20 + (16 / 12) - 3 = 17 + 4/3 = 55/3 (18.333...).
+Part (b): The radical roof groups 36 + 64 first: sqrt(100) = 10. Splitting the root illegally gives 6 + 8 = 14 != 10.
+
+[ALICE CHECK 4 — Counterexample Falsification of Illegal Distribution]
+Prompt: Test two claims using a = 2, b = 2: (a) 1 / (a + b) = (1/a) + (1/b), and (b) (a + b)^2 = a^2 + b^2. State the exact structural reason each fails, and explain why testing with b = 0 would have been a bad test.
+Expected Reasoning:
+
+Claim (a): Left side = 1 / (2 + 2) = 1/4 = 0.25. Right side = 1/2 + 1/2 = 1. 0.25 != 1 -> FALSE (division never distributes across a denominator sum).
+Claim (b): Left side = (2 + 2)^2 = 4^2 = 16. Right side = 2^2 + 2^2 = 4 + 4 = 8. 16 != 8 -> FALSE (dropped the cross-terms 2*a*b = 8; powers skip * and do not distribute over +).
+Why b = 0 is a bad test: for (a + 0)^2 = a^2 + 0^2, the cross-term 2*a*0 vanishes, creating a deceptive false positive. (And in 1/0, b = 0 hits undefined division.)
+
+[ALICE CHECK 5 — Ambiguous Inline Syntax Halt]
+Prompt: Evaluate 12 / 2(1 + 2) and then rewrite it cleanly for each intended meaning.
+Expected Reasoning:
+
+Diagnosis: Inline / combined with implicit juxtaposition 2(1 + 2) creates a genuine parser collision.
+Parse Tree A (strict left-to-right): (12 / 2) * (1 + 2) = 6 * 3 = 18.
+Parse Tree B (tight juxtaposition): 12 / (2 * (1 + 2)) = 12 / 6 = 2.
+Verdict: AMBIGUOUS SYNTAX — HALT & REQUIRE EXPLICIT PARENTHESES. Write (12 / 2) * (1 + 2) for 18 or 12 / (2 * (1 + 2)) for 2.
+
+End of Module 05 (v1.0)
+Next Module: Module 06 — Variables, Balance Transforms, and Constraint Counting.

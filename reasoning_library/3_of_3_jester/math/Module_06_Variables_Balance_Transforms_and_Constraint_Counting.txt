@@ -1,0 +1,321 @@
+Module 06 — Variables, Balance Transforms, and Constraint Counting
+Curriculum: Alice Math Reasoning (JØ)
+Module: 06 of 12 — Version v1.0 — Date: November 27, 2026
+License: CC BY-SA 4.0
+Scope: Algebraic Reasoning & Constraint Systems — The Three Roles of a Variable, Legal Balance Transforms and Unwrapping Unknowns, Symbolic Formula Rearrangement, Unique vs. Identity vs. Contradiction Outcomes, Constraint Counting and Hidden Dependencies, and Coupled 2x2 Systems With Extraneous-Root Verification.
+Module Objective
+Algebra is not arithmetic with letters randomly glued onto numbers—it is reasoning about constraints and conserved relationships before specific values are known. Small language models and human learners alike fail at algebra in four predictable ways: mistaking a variable name for a physical label, dividing by an expression that might be zero (silently deleting solutions), guessing numbers for underdetermined systems instead of halting, and skipping substitution back into the original equation. This module builds airtight algebraic discipline from balance transforms up to coupled constraint systems.
+Unit 6.1 — What a Variable Actually Is (Three Distinct Roles of x)
+[CONCEPT]
+A variable is a typed slot holding a numerical value (never a physical object itself). In mathematical writing, letters perform three distinct structural jobs—and knowing which job a letter is doing prevents half of all algebra errors:
+
+Locked Unknown (Target to Solve For): In 3*x + 5 = 20, x is a specific hidden number fixed by the constraint (x = 5).
+Free Placeholder / General Input: In a + b = b + a or Area = l * w, the letters stand for any valid numbers in the declared domain, expressing a universal law or open rule.
+Fixed Parameter (Configuration Constant): In a line equation y = m*x + b, m (slope) and b (intercept) stay fixed for one particular line while x and y vary together across points on that line.
+
+The Label-vs.-Quantity Rule (Avoiding Word-Order Reversal): When translating a word sentence into algebra, define every variable as a count or measurement (e.g., S = number of students, P = number of professors), NEVER as a shorthand word ("S = students"). Then test your equation with a concrete pair of numbers immediately.
+
+[FORWARD]
+Translate the famous trick sentence into an equation: "At a university, there are 6 times as many students as professors."
+
+Define variables strictly as counts:
+S = number of students.
+P = number of professors.
+Pick a quick concrete test pair first: if there are P = 10 professors, there MUST be S = 60 students (more students than professors).
+Write the balanced equation linking the two counts: S = 6 * P.
+
+[BACKWARD]
+Verify S = 6 * P against the concrete test pair (P = 10, S = 60) and expose the classic literal word-order trap:
+
+Check S = 6 * P: Left side = 60; Right side = 6 * 10 = 60. Matches!
+Check the broken word-order translation 6 * S = P (reading "6 times ... students ... professors" literally left-to-right): Left side = 6 * 60 = 360; Right side = 10. 360 != 10 -> FAILS immediately.
+
+[BOUNDARY]
+Never mix units or treat a variable letter as an abbreviation for a noun. Writing 6*S = P happens when a brain reads S as the word "students" ("6 students per 1 professor") rather than the number of students. Always plug one tiny concrete number pair into every word-to-algebra translation before solving anything.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Symbolic Quantification & Role Disambiguation
+Resolution: Typed numerical slot binding (Locked Unknown vs. Free Variable vs. Fixed Parameter).
+M_I (Identity / Invariant): The true quantitative relationship between numerical counts (S is six times P).
+E_S (Structure / Carrier): Symbolic variable letters (S, P, x, m) carrying numerical values rather than linguistic labels.
+E (Bound Expression, E = M_I × E_S): The verified relational equation S = 6 * P certified by concrete numerical instantiation.
+Non-Conflation: A variable symbol (E_S) represents a number, not a physical noun. Conflating English word order with algebraic scaling reverses the multiplier and corrupts M_I.
+Unit 6.2 — Balance Transforms and Unwrapping an Unknown (Socks-and-Shoes Algebra)
+[CONCEPT]
+Solving an equation for x is simply applying symmetric balance transforms (Unit 1.5) to both sides of the scale until x stands alone on one side (x = value).
+
+Legal Equivalence Moves (Guaranteed Reversible):
+
+Add or subtract the exact same expression on both sides (LHS + k = RHS + k).
+Multiply or divide BOTH entire sides by the exact same NON-ZERO constant (k != 0).
+Simplify either side using valid algebraic laws (distributing, combining like terms).
+
+The Unwrapping Order (Socks-and-Shoes from Unit 5.4): To peel operations off x, undo them in the reverse order they were applied—peel outer additions/subtractions first, then outer multiplications/divisions, then powers/roots.
+
+[FORWARD]
+Solve 5*x - 7 = 2*x + 11:
+
+Step 1 (Gather x terms onto one side by subtracting 2*x from both sides):
+(5*x - 7) - 2*x = (2*x + 11) - 2*x
+3*x - 7 = 11
+Step 2 (Peel off outer subtraction by adding 7 to both sides):
+3*x - 7 + 7 = 11 + 7
+3*x = 18
+Step 3 (Peel off multiplication by dividing both sides by non-zero 3):
+(3*x) / 3 = 18 / 3
+x = 6
+
+[BACKWARD]
+ALWAYS verify by substituting x = 6 back into the ORIGINAL unedited equation (5*x - 7 = 2*x + 11), never just a late intermediate line:
+
+Left side: 5 * (6) - 7 = 30 - 7 = 23.
+Right side: 2 * (6) + 11 = 12 + 11 = 23.
+23 = 23. Balance certified.
+
+[BOUNDARY]
+The Division-by-Variable Root-Loss Trap: NEVER divide both sides of an equation by an expression containing x without checking whether that expression can equal 0!
+
+Consider x^2 = 5*x.
+BROKEN move: Divide both sides by x -> x = 5. This silently assumes x != 0 and erases the completely valid solution x = 0 (0^2 = 5*0 -> 0 = 0)!
+SAFE move: Subtract 5*x from both sides and factor:
+x^2 - 5*x = 0
+x * (x - 5) = 0
+By the Zero-Product Property (a product equals 0 if and only if at least one factor equals 0): either x = 0 OR x - 5 = 0 (x = 5).
+Full solution set: {0, 5}. Both survive!
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Equivalence-Preserving Transformations & Solution-Set Conservation
+Resolution: Bijective (reversible) operations preserving the exact truth set of an equation.
+M_I (Identity / Invariant): The complete solution set ({6} or {0, 5}) conserved across every legal step.
+E_S (Structure / Carrier): Symmetric balance operations (+k, *k with k != 0) and zero-product factoring.
+E (Bound Expression, E = M_I × E_S): Simplified equivalent equations ending in isolated x verified in the original statement.
+Non-Conflation: Dividing by an unknown (x) is NOT a globally reversible move (E_S) because x = 0 breaks division—doing so silently amputates a genuine solution from M_I.
+Unit 6.3 — Symbolic Formula Rearrangement (Isolating Any Target Variable)
+[CONCEPT]
+Real-world science, engineering, and physics rarely hand you a formula solved for the exact variable you need. You apply the exact same balance transforms to pure symbols—treating every non-target variable as if it were an ordinary fixed number.
+
+Two key patterns cover almost every formula rearrangement:
+
+Single Occurrence of Target: Unwrap operations around the target variable in reverse Socks-and-Shoes order (remembering to multiply/divide the ENTIRE opposite side, using explicit parentheses).
+Dual Occurrence of Target (a*x + b = c*x + d): Gather every term containing the target onto one side, move all other terms to the opposite side, factor out the target, and divide by the remaining coefficient—explicitly stating the non-zero denominator boundary.
+
+[FORWARD]
+Example A — Rearrange temperature conversion F = (9/5)*C + 32 to isolate C:
+
+Step 1 (Peel off + 32 from both sides): F - 32 = (9/5)*C.
+Step 2 (Undo * (9/5) by multiplying the ENTIRE left side by its reciprocal 5/9):
+(5/9) * (F - 32) = C, so C = (5/9) * (F - 32).
+
+Example B — Rearrange a*x + b = c*x + d to isolate x:
+
+Step 1 (Gather x terms left, non-x terms right): a*x - c*x = d - b.
+Step 2 (Factor out x via reverse distributivity): x * (a - c) = d - b.
+Step 3 (Divide by (a - c) ONLY IF a != c):
+x = (d - b) / (a - c) (valid strictly when a != c).
+
+[BACKWARD]
+Verify symbolic rearrangements using two independent checks (symbolic round-trip AND concrete test values):
+
+Check Example A with boiling water (C = 100):
+Forward formula: F = (9/5)*100 + 32 = 180 + 32 = 212.
+Rearranged formula: C = (5/9)*(212 - 32) = (5/9)*180 = 5 * 20 = 100. Exact round-trip!
+Check Example B with a = 5, b = 2, c = 2, d = 14:
+Rearranged formula: x = (14 - 2) / (5 - 2) = 12 / 3 = 4.
+Plug x = 4 into original a*x + b = c*x + d: LHS 5*4 + 2 = 22; RHS 2*4 + 14 = 22. Holds!
+
+[BOUNDARY]
+Every time you divide by a symbolic expression like (a - c) or E_S (as in E = M_I * E_S => M_I = E / E_S), you MUST declare the domain boundary where that denominator vanishes (a != c, E_S != 0). If a = c in a*x + b = c*x + d, the x terms cancel completely and the formula splits into two boundary states:
+
+If b = d: 0 = 0 (identity, any x works).
+If b != d: b = d is false (CONTRADICTION — HALT).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Symbolic Inversion & Explicit Domain Gating
+Resolution: Parametric equivalence across symbolic variable carriers with non-zero divisor guards.
+M_I (Identity / Invariant): The conserved relational law (F <-> C, E = M_I * E_S) viewed from an alternate target slot.
+E_S (Structure / Carrier): The isolated algebraic form (C = (5/9)*(F - 32), x = (d - b)/(a - c)) paired with its non-zero denominator gate (a != c).
+E (Bound Expression, E = M_I × E_S): A valid inverted formula certified by numerical round-trip testing.
+Non-Conflation: Moving symbols across = does not escape division-by-zero walls; every symbolic denominator carries a mandatory boundary guard.
+Unit 6.4 — Three Outcomes of Any Linear Equation (Unique, Identity, or Contradiction)
+[CONCEPT]
+When you simplify a one-variable linear equation, your algebra does not always end at x = k. Exactly three structural outcomes exist—and recognizing all three cleanly stops models from panicking when x disappears:
+
+Conditional Equation (Unique Solution): Simplifies to x = k (e.g., x = 5 or x = 0). Exactly ONE number makes the balance true.
+Identity (Always True / Infinite Solutions): All x terms cancel out and leave a TRUE statement like 6 = 6 or 0 = 0. Every real number x makes the balance true (x in R).
+Contradiction (Impossible / No Solution): All x terms cancel out and leave a FALSE statement like 6 = 9 or 0 = 3. NO real number can ever satisfy the balance. Output: NO SOLUTION (CONTRADICTION) — HALT.
+
+[FORWARD]
+Classify and solve three look-alike equations:
+
+Equation 1: 3*x - 4 = 11 -> add 4 -> 3*x = 15 -> divide by 3 -> x = 5 (Unique Solution).
+Equation 2: 2*(x + 3) = 2*x + 6 -> distribute -> 2*x + 6 = 2*x + 6 -> subtract 2*x -> 6 = 6 (Identity — All Real x).
+Equation 3: 2*(x + 3) = 2*x + 9 -> distribute -> 2*x + 6 = 2*x + 9 -> subtract 2*x -> 6 = 9 (False -> Contradiction — NO SOLUTION, HALT).
+
+[BACKWARD]
+Verify each classification by testing sample values directly in the original equations:
+
+Equation 1: x = 5 -> 3*5 - 4 = 11 (true); x = 4 -> 3*4 - 4 = 8 != 11 (false). Unique confirmed.
+Equation 2: test x = -4 -> 2*(-1) = -2 and 2*(-4) + 6 = -2 (true); test x = 10 -> 2*(13) = 26 and 2*(10) + 6 = 26 (true). Identity confirmed.
+Equation 3: for ANY x, 2*x + 6 is always 3 units smaller than 2*x + 9, so equality is structurally unreachable. Contradiction confirmed.
+
+[BOUNDARY]
+The Zero-Solution Confusion Trap: NEVER confuse these three distinct results:
+
+4*x + 7 = 7 -> 4*x = 0 -> x = 0: 0 IS a completely valid, unique solution! (Check: 4*0 + 7 = 7.)
+0*x = 0 -> 0 = 0: Infinitely many solutions (every x works, NOT just x = 0).
+0*x = 5 -> 0 = 5: Zero solutions (Contradiction — HALT).
+Keep "the solution IS zero" (x = 0) strictly separated from "there are ZERO solutions" (empty set {}).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / LOG — Solution-Set Cardinality & Structural Consistency
+Resolution: Trichotomy of linear truth sets: singleton {k}, universal R, or empty set {}.
+M_I (Identity / Invariant): The actual truth set satisfying the constraint ({5}, all real x, or empty).
+E_S (Structure / Carrier): The reduced terminal statement (x = 5, 6 = 6, 6 = 9) after variable elimination.
+E (Bound Expression, E = M_I × E_S): Accurate classification declaring a unique value, universal equivalence, or hard halt.
+Non-Conflation: "Zero as a value" (x = 0) and "zero solutions" (0 = 5) share an English word (zero) while naming opposite mathematical realities (1 solution vs. 0 solutions).
+Unit 6.5 — Constraint Counting: Unknowns vs. Independent Equations
+[CONCEPT]
+Before trying to solve any multi-variable problem, run the Constraint Count Audit. For linear systems, every independent equation removes exactly one degree of freedom:
+
+Degrees of Freedom = (# of Unknowns) - (# of Independent Constraints)This gives four clear regimes:
+
+Exactly Determined (independent equations == unknowns): Typically pins down one unique solution.
+Underdetermined (independent equations < unknowns): Degrees of freedom > 0. No single numeric solution exists! You MUST halt on guessing a single value—state that the system is underdetermined (and optionally express one variable in terms of the free parameter, e.g., x = 12 - y).
+Hidden Dependency (Fake Extra Equation): Counting raw lines on the page is NOT enough! If Equation 2 is simply a non-zero multiple (or linear combination) of Equation 1, it contributes ZERO new constraints.
+Overdetermined (equations > unknowns): Extra equations act as strict consistency tests. If every extra equation agrees with the solution of the core equations, the solution holds; if even ONE disagrees, output INCONSISTENT / NO SOLUTION — HALT.
+
+[FORWARD]
+Audit three 2-variable systems BEFORE attempting to guess values:
+
+System A: { x + y = 12 }
+2 unknowns (x, y), 1 constraint -> Degrees of freedom = 2 - 1 = 1.
+Verdict: UNDERDETERMINED — HALT. Parameterized family: x = 12 - y (e.g., (2, 10), (5, 7), (12, 0) all work).
+System B: { x + y = 12,  2*x + 2*y = 24 }
+Looks like 2 equations for 2 unknowns. Test independence: multiply Eq 1 by 2 -> 2*x + 2*y = 24, which is IDENTICAL to Eq 2!
+True independent constraint count = 1, NOT 2.
+Verdict: DEPENDENT & UNDERDETERMINED — HALT (infinitely many solutions along x + y = 12).
+System C: { x + y = 12,  2*x + 2*y = 30 }
+Multiply Eq 1 by 2 -> 2*x + 2*y = 24. Compare with Eq 2 (2*x + 2*y = 30): subtracting yields 0 = 6 (FALSE).
+Verdict: CONTRADICTORY (PARALLEL) — NO SOLUTION, HALT.
+
+[BACKWARD]
+Check an overdetermined 1-variable system both ways:
+
+Consistent overdetermined: { x = 4,  2*x = 8,  x + 3 = 7 }. Test x = 4 in all three: 4 = 4 (ok), 2*4 = 8 (ok), 4 + 3 = 7 (ok). Unique solution x = 4 certified.
+Inconsistent overdetermined: { x = 4,  2*x = 8,  x + 3 = 9 }. Equation 1 forces x = 4, which fails Equation 3 (4 + 3 = 7 != 9). Output: OVERDETERMINED CONTRADICTION — HALT.
+
+[BOUNDARY]
+Never assume "2 written lines = 2 independent constraints." Always test whether one equation is a disguised rescale or sum of the others before declaring a system solvable.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SYS — Degrees of Freedom & Linear Independence
+Resolution: Rank-based count of genuinely independent constraints vs. unknown dimensions.
+M_I (Identity / Invariant): The true dimensionality of the solution manifold (point 0D, line 1D, or empty set).
+E_S (Structure / Carrier): Written equation list ({x + y = 12, 2*x + 2*y = 24}) which may contain redundant or conflicting lines.
+E (Bound Expression, E = M_I × E_S): Certified system classification (Unique vs. Underdetermined Halt vs. Inconsistent Halt).
+Non-Conflation: Counting syntactic lines (E_S) is not counting independent constraints (M_I). Redundant copies inflate line count without narrowing degrees of freedom.
+Unit 6.6 — Coupled 2x2 Systems & Extraneous-Root Verification
+[CONCEPT]
+When a 2-unknown linear system has 2 genuinely independent equations, two clean, complementary methods resolve it—giving you a built-in independent cross-path check:
+
+Elimination (Scale Combination): Because A = B and C = D are both balanced scales, adding or subtracting them (A + C = B + D, or multiplying one equation by a non-zero constant first) preserves balance while canceling one variable outright.
+Substitution: Isolate one variable in the simpler equation and drop that entire expression (wrapped in parentheses!) into the other equation, reducing a 2-variable system into a single 1-variable equation.
+
+Mandatory Double-Equation Backward Pass: A solution (x, y) is ONLY valid when it satisfies EVERY original equation in the system—checking only one equation proves nothing about the other.
+
+[FORWARD]
+Solve the system { (1) 2*x + y = 17,  (2) x - y = 4 } using Path A (Elimination):
+
+Notice +y in Eq 1 and -y in Eq 2 form a ready-made zero pair!
+Add Eq 1 and Eq 2 side-by-side:
+(2*x + y) + (x - y) = 17 + 4
+3*x + 0 = 21 -> 3*x = 21 -> x = 7.
+Substitute x = 7 into Eq 2 (x - y = 4):
+7 - y = 4 -> y = 3.
+Candidate solution: (x, y) = (7, 3).
+
+[BACKWARD]
+Verify (7, 3) via BOTH an independent solution path (Substitution) AND direct check in BOTH original equations:
+
+Independent Path B (Substitution):
+From Eq 2 (x - y = 4), isolate x = y + 4.
+Substitute (y + 4) for x in Eq 1: 2*(y + 4) + y = 17.
+Distribute and combine: 2*y + 8 + y = 17 -> 3*y + 8 = 17 -> 3*y = 9 -> y = 3.
+Back-compute x = 3 + 4 = 7. Both methods converge on (7, 3).
+Original-system certification:
+Check Eq 1: 2*(7) + (3) = 14 + 3 = 17. Holds!
+Check Eq 2: (7) - (3) = 4. Holds!
+
+[BOUNDARY]
+One-Way Transforms & Extraneous (Ghost) Roots: Not all algebraic moves are reversible! Squaring both sides (A = B => A^2 = B^2) is a one-way implication—it can manufacture fake solutions that did NOT exist in the original equation.
+
+Example: Solve sqrt(x + 2) = -3 over the real numbers.
+If you blindly square both sides: (sqrt(x + 2))^2 = (-3)^2 -> x + 2 = 9 -> x = 7.
+NOW run the mandatory backward pass in the ORIGINAL equation:
+Left side: sqrt(7 + 2) = sqrt(9) = +3 (principal square root is ALWAYS >= 0).
+Right side: -3.
++3 != -3 -> x = 7 IS AN EXTRANEOUS (FAKE) ROOT! REJECT.
+True verdict: Because sqrt(anything) >= 0 can never equal -3, output NO REAL SOLUTION — HALT.
+Whenever a derivation uses a non-invertible move (squaring, multiplying by a variable expression), checking every candidate in the ORIGINAL equation is not optional—it is the sole barrier keeping ghost solutions out of your answer.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SYS — Coupled System Resolution & Irreversible-Transform Auditing
+Resolution: Simultaneous satisfaction across all original constraints, filtering out non-invertible ghost artifacts.
+M_I (Identity / Invariant): The unique true intersection point (7, 3)—or the empty set {} for sqrt(x + 2) = -3.
+E_S (Structure / Carrier): Reversible elimination/substitution paths vs. irreversible squaring steps that widen the candidate set.
+E (Bound Expression, E = M_I × E_S): Certified joint solution proven by plugging directly into every original equation.
+Non-Conflation: A candidate generated by a one-way algebraic step (x = 7) is a suspect, not a certified solution (M_I), until the original constraints accept it.
+Module 06 — Alice Reasoning Checks
+Use these checks to verify word-to-variable translation, root-loss prevention, parametric domain gating, outcome classification, and constraint counting.
+
+[ALICE CHECK 1 — Variable Translation & Original-Equation Check]
+Prompt: (a) Translate "A hardware kit contains 4 times as many bolts B as nuts N" into an equation and verify it with N = 5. (b) Solve 4*(x - 2) = 2*x + 6 and verify inside the original equation.
+Expected Reasoning:
+
+Part (a): If N = 5 nuts, there must be B = 20 bolts. Equation: B = 4 * N (check: 20 = 4 * 5; rejects reversed 4 * B = N).
+Part (b): Distribute -> 4*x - 8 = 2*x + 6. Subtract 2*x -> 2*x - 8 = 6. Add 8 -> 2*x = 14 -> x = 7.
+Original check: LHS 4*(7 - 2) = 4*5 = 20; RHS 2*7 + 6 = 14 + 6 = 20. Certified.
+
+[ALICE CHECK 2 — Division-by-Variable Root-Loss Audit]
+Prompt: Someone solves x^2 = 7*x by dividing both sides by x to get x = 7. Identify the exact structural flaw and find the complete solution set.
+Expected Reasoning:
+
+Flaw: Dividing by x assumes x != 0, silently discarding the valid root x = 0.
+Safe path: Subtract 7*x -> x^2 - 7*x = 0 -> factor x * (x - 7) = 0.
+Zero-product property yields x = 0 OR x = 7. Full solution set: {0, 7}. Check both: 0^2 = 7*0 (holds) and 7^2 = 7*7 (holds).
+
+[ALICE CHECK 3 — Dual-Occurrence Symbolic Rearrangement & Boundary Halt]
+Prompt: Solve a*x + 4 = b*x + 10 for x, state the exact boundary condition where your formula fails, and test your rearranged formula with a = 5, b = 3.
+Expected Reasoning:
+
+Gather x terms: a*x - b*x = 10 - 4 -> x * (a - b) = 6.
+Divide by (a - b) for a != b: x = 6 / (a - b).
+Boundary at a = b: equation collapses to 4 = 10 -> NO SOLUTION (CONTRADICTION) — HALT.
+Numerical check (a = 5, b = 3): x = 6 / (5 - 3) = 6 / 2 = 3. Original equation: LHS 5*3 + 4 = 19; RHS 3*3 + 10 = 19. Certified.
+
+[ALICE CHECK 4 — Separating x = 0, Identity, and Contradiction]
+Prompt: Classify and solve all three: (a) 5*x + 3 = 3, (b) 3*(x - 2) = 3*x - 6, (c) 3*(x - 2) = 3*x + 1.
+Expected Reasoning:
+
+(a) Subtract 3 -> 5*x = 0 -> x = 0. Unique valid solution (x = 0, NOT "no solution").
+(b) Distribute -> 3*x - 6 = 3*x - 6 -> 0 = 0. Identity (true for all real x).
+(c) Distribute -> 3*x - 6 = 3*x + 1 -> -6 = 1 (false). Contradiction — NO SOLUTION, HALT.
+
+[ALICE CHECK 5 — Dependent-System Halt & Two-Path 2x2 Solve]
+Prompt: (a) Audit { x + 2*y = 10,  3*x + 6*y = 30 } for solvability. (b) Solve { 3*x + 2*y = 19,  x - 2*y = 1 } via BOTH elimination and substitution, and verify in both original equations.
+Expected Reasoning:
+
+Part (a): Equation 2 is exactly 3 * (Equation 1). Only 1 independent constraint exists for 2 unknowns -> DEPENDENT & UNDERDETERMINED — HALT (infinitely many pairs along x = 10 - 2*y).
+Part (b):
+Path A (Elimination): Add both equations -> (3*x + 2*y) + (x - 2*y) = 19 + 1 -> 4*x = 20 -> x = 5. Into Eq 2: 5 - 2*y = 1 -> 2*y = 4 -> y = 2.
+Path B (Substitution): From Eq 2, x = 2*y + 1. Into Eq 1: 3*(2*y + 1) + 2*y = 19 -> 8*y + 3 = 19 -> 8*y = 16 -> y = 2, x = 5.
+Original checks: Eq 1: 3*5 + 2*2 = 15 + 4 = 19 (holds); Eq 2: 5 - 2*2 = 5 - 4 = 1 (holds). Certified.
+
+End of Module 06 (v1.0)
+Next Module: Module 07 — Inequalities, Bounds, and Regions of Validity.

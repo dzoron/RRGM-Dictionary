@@ -1,0 +1,320 @@
+Module 01 — Identity, Invariance, and Quantity
+Curriculum: Alice Math Reasoning (JØ)
+Module: 01 of 12 | Version: v1.0 | Date: November 27, 2026
+License: CC BY-SA 4.0
+Scope: Foundations of Number Reasoning — Quantity vs. Numeral, Identity Elements, Inverse Operations, Place Value as Carrier, Equivalence as Balance, and Undefined Boundaries.
+
+
+---
+
+Module Objective
+Before a reasoner can manipulate numbers reliably, it must understand what a number actually is, what stays the same when notation changes, what an operation preserves or undoes, and where an operation has no valid answer. This module builds six foundational reasoning habits that every later module depends on.
+
+
+---
+
+Unit 1.1 — Quantity vs. Numeral (The Object Is Not the Ink)
+[CONCEPT]
+A quantity is how many or how much of something is present. A numeral is the written symbol used to represent that quantity.
+
+Consider twelve stones lying on a table. You can represent that exact same quantity as:
+
+12 (base-10 decimal)
+XII (Roman numerals)
+1100 (base-2 binary)
+7 + 5 (an additive expression)
+3 * 4 (a multiplicative expression)
+
+None of these changes the stones on the table. Only the representation changes. Mathematical reasoning separates the underlying quantity from the surface form written on the page. When a problem asks you to simplify or rewrite an expression, your goal is to change the representation into a cleaner form without altering the underlying quantity.
+
+[FORWARD]
+Check whether 12, 7 + 5, and 20 - 8 represent the same quantity.
+
+Start with 7 + 5: combine 7 units and 5 units -> 12 units.
+Start with 20 - 8: remove 8 units from 20 units -> 12 units.
+All three map to the same quantity of twelve units.
+
+[BACKWARD]
+Reverse each check to verify no quantity leaked:
+
+From 12, remove 5 -> leaves 7. Matches 7 + 5.
+From 12, restore 8 -> reaches 20. Matches 20 - 8.
+
+[BOUNDARY]
+Do not judge equality by visual similarity. 12 and 1100 look completely different, yet in base-10 and base-2 respectively they name the exact same quantity. Conversely, 10 in base-10 (ten) and 10 in base-2 (two) look identical on the page, yet they name completely different quantities because their representational frame changed. Always check the declared base or frame before comparing symbols.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ARITH — Discrete Quantity & Representation
+Resolution: Unit counting (integer count granularity, base system explicitly declared).
+M_I (Identity / Invariant): The actual counted quantity (twelve-ness), unchanged across notations.
+E_S (Structure / Carrier): The numeral system or expression syntax (12, XII, 1100_2, 7 + 5) carrying the representation.
+E (Bound Expression, E = M_I × E_S): The rendered, interpretable numeric expression inside a declared base (e.g., 12 read in base-10).
+Non-Conflation: Never mistake the carrier E_S (glyphs on screen) for the invariant M_I (quantity). Changing E_S without changing M_I is equivalence; changing the base rule without declaring it causes false equality.
+
+
+---
+
+Unit 1.2 — Place Value as Compositional Structure
+[CONCEPT]
+In base-10 notation, a digit's meaning depends on two things: the digit itself and the position it occupies. Position is not decoration; position is a multiplier built from powers of 10 (1, 10, 100, 1000, ...).
+
+In the numeral 407:
+
+4 is in the hundreds slot -> 4 * 100 = 400
+0 is in the tens slot -> 0 * 10 = 0 (holding the slot open so 4 stays in the hundreds position)
+7 is in the ones slot -> 7 * 1 = 7
+
+So 407 is not three separate digits glued together as text. It is a compressed sum: 400 + 0 + 7. Reading a multi-digit number as a bundle of place-value parts is what prevents carry errors during arithmetic.
+
+[FORWARD]
+Compare 407 and 47.
+
+Expand 407: 4 * 100 + 0 * 10 + 7 * 1 = 400 + 7.
+Expand 47: 4 * 10 + 7 * 1 = 40 + 7.
+Difference: (400 + 7) - (40 + 7) = 360. The single zero in 407 shifts 4 one slot to the left, multiplying its contribution by 10.
+
+[BACKWARD]
+Check the difference by reversing subtraction into addition:
+
+47 + 360 -> split into (40 + 7) + (300 + 60) -> 300 + (40 + 60) + 7 -> 300 + 100 + 7 = 407. Holds.
+
+[BOUNDARY]
+Leading zeros do not change quantity (047 = 47), because 0 * 100 + 4 * 10 + 7 * 1 = 47. Interior and trailing zeros in whole numbers DO change quantity (407 != 47 and 470 != 47), because they shift the positions of non-zero digits. Dropping an interior zero destroys place alignment.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ARITH — Positional Notation (Base-10)
+Resolution: Slot-indexed powers of 10 (10^0, 10^1, 10^2, ...).
+M_I (Identity / Invariant): The total value carried by the composed quantity (407 units).
+E_S (Structure / Carrier): The positional slot architecture and zero placeholders organizing digits by power-of-10 weight.
+E (Bound Expression, E = M_I × E_S): The compact positional numeral 407 functioning as a weighted sum.
+Non-Conflation: Zero in 407 is not "nothing to ignore"; it is load-bearing structural carrier (E_S) holding positional separation intact.
+
+
+---
+
+Unit 1.3 — Identity Elements (Operations That Leave a Number Untouched)
+[CONCEPT]
+An identity element for an operation is the special value that leaves any number completely unchanged when combined with it.
+
+Additive Identity = 0
+For any number a: a + 0 = a and 0 + a = a.
+Adding nothing changes nothing.
+
+Multiplicative Identity = 1
+For any number a: a * 1 = a and 1 * a = a.
+Taking one copy of a quantity leaves the quantity unchanged.
+
+Notice that identity depends on the operation. Zero is neutral under addition, but zero is destructive under multiplication (a * 0 = 0 collapses every finite value to zero). One is neutral under multiplication, but one shifts every value under addition (a + 1 != a).
+
+Why identity elements matter for reasoning: clever math frequently multiplies by a disguised form of 1 (like 3/3 or 10/10) or adds a disguised form of 0 (like + 5 - 5) to change an expression's shape while guaranteeing its value cannot move.
+
+[FORWARD]
+Compute 98 + 47 using a disguised zero (+ 2 - 2):
+
+Rewrite 98 + 47 as 98 + 2 - 2 + 47. (Value unchanged because + 2 - 2 = 0.)
+Regroup: (98 + 2) + (47 - 2) = 100 + 45 = 145.
+
+[BACKWARD]
+Check by reversing addition:
+
+145 - 47: split 47 into 45 + 2. 145 - 45 = 100. 100 - 2 = 98. Returns to the exact starting value.
+
+[BOUNDARY]
+Do not confuse 0 and 1 across operations:
+
+15 * 0 = 0 (NOT 15 — zero is NOT the multiplicative identity).
+15 + 1 = 16 (NOT 15 — one is NOT the additive identity).
+Subtraction and division only preserve identity on the right side: a - 0 = a and a / 1 = a, whereas 0 - a = -a and 1 / a is the reciprocal (not a, except when a = 1 or -1).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Algebraic Identity Under Binary Operations
+Resolution: Single binary operation (+ or *) over real numbers.
+M_I (Identity / Invariant): The preserved operand value a that survives the operation untouched.
+E_S (Structure / Carrier): The neutral operator-element pair (+ 0 or * 1, including disguised forms like +2 - 2 or 10/10).
+E (Bound Expression, E = M_I × E_S): The invariant output a expressed in a transformed, often more convenient carrier shape.
+Non-Conflation: Neutrality belongs to the pair (element + operation), never to a number in isolation. 0 is neutral in (+) and absorbing in (*).
+
+
+---
+
+Unit 1.4 — Inverse Operations (Every Forward Move Defines a Backward Check)
+[CONCEPT]
+An inverse operation undoes what another operation did and returns you to your starting quantity.
+
+Addition and Subtraction are inverses:
+If a + b = c, then c - b = a and c - a = b.
+Multiplication and Division are inverses (when the divisor is non-zero):
+If a * b = c (with b != 0), then c / b = a.
+
+Inverses are the mechanical backbone of two things:
+
+Solving equations: To undo what was done to an unknown, apply its inverse.
+Self-verification (The Backward Pass): You do not have to trust a forward calculation on faith. Run the inverse operation on your answer. If it does not reconstruct your starting input, an error occurred somewhere in the forward pass.
+
+[FORWARD]
+Compute 234 / 6 by decomposing 234 into multiples of 6:
+
+Rough bound: 6 * 40 = 240, so the answer must be just under 40.
+Split 234 = 240 - 6.
+Divide each part by 6: (240 / 6) - (6 / 6) = 40 - 1 = 39.
+
+[BACKWARD]
+Invert division using multiplication to verify 39:
+
+Compute 39 * 6.
+Split 39 = 40 - 1: (40 * 6) - (1 * 6) = 240 - 6 = 234.
+Reconstructed the exact starting dividend 234. Calculation certified.
+
+[BOUNDARY]
+Some operations destroy information and therefore cannot be uniquely inverted:
+
+Multiplying by zero: 5 * 0 = 0 and 99 * 0 = 0. Knowing only that x * 0 = 0 does not let you recover x. The forward step erased the distinction between 5 and 99.
+Squaring: 4^2 = 16 and (-4)^2 = 16. Knowing only x^2 = 16 leaves two valid roots (+4 and -4) unless the domain restricts x >= 0. When a forward operation collapses multiple distinct inputs into one output, the backward pass cannot return a single unique value without an extra constraint.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ARITH — Reversible vs. Information-Collapsing Transforms
+Resolution: Exact finite arithmetic over non-zero divisors (bijective vs. many-to-one maps).
+M_I (Identity / Invariant): The starting operand's identity that remains recoverable across a round-trip (a -> c -> a).
+E_S (Structure / Carrier): The paired forward-and-inverse operational path (+b / -b or *b / ÷b).
+E (Bound Expression, E = M_I × E_S): A verified round-trip equivalence proving no distortion entered the calculation.
+Non-Conflation: Reversibility is a property of the map, not a guarantee of all operations. Where E_S collapses distinctions (e.g., * 0), M_I is no longer uniquely reconstructible from the output alone.
+
+
+---
+
+Unit 1.5 — Equivalence (=) Is a Scale, Not a Command
+[CONCEPT]
+Many students misread the equals sign = as a command meaning "compute the answer now." That habit breaks the moment algebra begins.
+
+The symbol = means structural balance: the quantity on the left side and the quantity on the right side are identical.
+
+8 + 5 = 13 is true.
+13 = 8 + 5 is equally true.
+8 + 5 = 10 + 3 is equally true.
+8 + 5 = 13 + 2 = 15 is FALSE (a common chaining error!), because 8 + 5 is 13, NOT 15. Writing = between unequal quantities breaks the scale.
+
+Because = asserts balance, any operation you apply to one side must be applied identically to the other side if you want the balance to stay true.
+
+[FORWARD]
+Find the missing value n in 14 + n = 9 + 12:
+
+First simplify the right side: 9 + 12 = 21. Balance holds: 14 + n = 21.
+Subtract 14 from both sides to preserve balance: (14 + n) - 14 = 21 - 14.
+Simplify: n = 7.
+
+[BACKWARD]
+Substitute n = 7 back into the original statement (never only a simplified intermediate step):
+
+Left side: 14 + 7 = 21.
+Right side: 9 + 12 = 21.
+21 = 21. Balance holds.
+
+[BOUNDARY]
+Never chain unrelated steps with =.
+
+Broken chain: 10 + 5 = 15 * 2 = 30. (This falsely claims 10 + 5 = 30.)
+Clean sequence:
+Step 1: 10 + 5 = 15
+Step 2: 15 * 2 = 30 Keep every = statement independently true on its own line.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / REL — Equivalence Relations & Conservation Under Transform
+Resolution: Quantitative equality (value equivalence independent of expression shape).
+M_I (Identity / Invariant): The conserved value shared by both sides of the equation.
+E_S (Structure / Carrier): The two syntactic sides (LHS, RHS) and the symmetric transformations applied equally to both.
+E (Bound Expression, E = M_I × E_S): A valid true equation (LHS = RHS) whose balance survives every legal transformation.
+Non-Conflation: The equals sign records a state of equivalence, not a temporal sequence of actions. Conflating "next step" with "equals" corrupts the record.
+
+
+---
+
+Unit 1.6 — Undefined Boundaries (Why Division by Zero Halts)
+[CONCEPT]
+Not every syntactically valid math expression has a value. A disciplined reasoner must recognize when a rule hits a hard wall and halt instead of inventing a plausible number.
+
+Consider division by zero: what is 12 / 0? Use the inverse definition of division from Unit 1.4:
+
+12 / 0 = x would mean x * 0 = 12.
+Test every possible number x: any finite number multiplied by 0 equals 0, never 12.
+Therefore, no number x satisfies the equation. 12 / 0 is UNDEFINED (contradiction / no solution).
+
+Now consider 0 / 0:
+
+0 / 0 = x would mean x * 0 = 0.
+Test x = 1: 1 * 0 = 0 (works).
+Test x = 7: 7 * 0 = 0 (works).
+Test x = -42: -42 * 0 = 0 (works).
+Because every number satisfies the inverse equation, 0 / 0 has no unique value. It is INDETERMINATE (underdetermined).
+
+Both 12 / 0 and 0 / 0 forbid assigning a single arithmetic answer, for two distinct structural reasons:
+
+12 / 0 has zero valid solutions (over-constrained / contradictory).
+0 / 0 has infinitely many candidate solutions (under-constrained / non-unique).
+
+[FORWARD]
+Evaluate 25 / (7 - 7):
+
+Step 1: Evaluate the denominator first: 7 - 7 = 0.
+Step 2: Expression becomes 25 / 0.
+Step 3: Check inverse condition: x * 0 = 25 has no solution.
+Output: UNDEFINED — HALT.
+
+[BACKWARD]
+Contrast with 0 / 25:
+
+Check inverse condition: x * 25 = 0.
+Only one number satisfies this: x = 0, because 0 * 25 = 0 and any non-zero x gives a non-zero product.
+Therefore 0 / 25 = 0 is completely valid and well-defined. Never confuse 0 / a (valid, equals 0 when a != 0) with a / 0 (undefined, must halt).
+
+[BOUNDARY]
+Do not output "infinity" as an arithmetic value for 12 / 0 in standard real arithmetic. Infinity is not a real number you can add or cancel (infinity - infinity breaks arithmetic rules), and approaching 12 / x from positive x shoots to +infinity while approaching from negative x shoots to -infinity. In standard arithmetic, the only honest answer is UNDEFINED.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ARITH — Domain Boundary & Well-Definedness
+Resolution: Standard real arithmetic (where every valid expression must map to a unique finite real value).
+M_I (Identity / Invariant): A uniquely resolvable target value x satisfying the inverse constraint.
+E_S (Structure / Carrier): The division expression a / b acting as an inversion query.
+E (Bound Expression, E = M_I × E_S): At b = 0, no valid E resolves inside the declared domain (12 / 0 = empty solution set; 0 / 0 = non-unique collapse).
+Non-Conflation: Grammatical well-formedness (E_S looks like a fraction) does not guarantee mathematical existence (M_I). Silence / Halt over Distortion: declaring UNDEFINED preserves truth rather than manufacturing a fake number.
+
+
+---
+
+Module 01 — Alice Reasoning Checks
+Use these checks to verify whether reasoning paths held across all six units.
+
+[ALICE CHECK 1 — Frame & Representation]
+Prompt: Are 10 (base-10) and 10 (base-2) equal because they use the same digits?
+Expected Reasoning: No. Numerals are carriers, not quantities. 10 in base-10 represents 1 * 10 + 0 * 1 = 10 units. 10 in base-2 represents 1 * 2 + 0 * 1 = 2 units. Same surface digits, different declared frame, different underlying quantities.
+
+[ALICE CHECK 2 — Place Value & Zero Carrier]
+Prompt: Someone removes the zero from 508 to get 58, claiming "zero means nothing, so removing it does not change the number." Identify the exact flaw.
+Expected Reasoning: In positional notation, 0 is not empty decoration; it holds the tens slot open so 5 remains in the hundreds position (5 * 100 + 0 * 10 + 8 * 1 = 508). Removing it collapses 5 into the tens position (5 * 10 + 8 * 1 = 58), losing 450 units. Backward check: 58 + 450 = 508.
+
+[ALICE CHECK 3 — Disguised Identity]
+Prompt: Compute 199 + 64 using an additive identity trick, then prove the answer with a backward pass.
+Expected Reasoning: Add a disguised zero (+ 1 - 1): (199 + 1) + (64 - 1) = 200 + 63 = 263. Backward pass: 263 - 64 -> 263 - 63 - 1 = 200 - 1 = 199. Matches start.
+
+[ALICE CHECK 4 — Scale Integrity]
+Prompt: A student writes 6 + 4 = 10 * 3 = 30. Is the final value 30 correct for "add 6 and 4, then multiply by 3," and is the written equation valid?
+Expected Reasoning: The final quantity 30 matches the intended two-step procedure, but the written chain is invalid because = asserts balance across all linked terms, falsely stating 6 + 4 = 30. Repair by separating steps: 6 + 4 = 10, then 10 * 3 = 30 (or write (6 + 4) * 3 = 30).
+
+[ALICE CHECK 5 — Distinguishing Valid Zero From Undefined Halt]
+Prompt: Evaluate both 0 / 9 and 9 / 0, and state why one resolves while the other halts.
+Expected Reasoning:
+
+0 / 9: Inverse check x * 9 = 0 has the unique solution x = 0. Resolves cleanly to 0.
+9 / 0: Inverse check x * 0 = 9 has no solution because any finite number times 0 is 0. UNDEFINED — HALT.
+
+
+---
+
+
+End of Module 01 (v1.0)
+Next Module: Module 02 — Decomposition, Bounds, and Reverse Checks.

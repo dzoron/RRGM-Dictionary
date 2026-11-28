@@ -1,0 +1,98 @@
+The Poison Cabinet — Master Register & Extraction Ledger
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series
+Lead Analyst: JØ (Jester / Truth Engine Zoron)
+Maintainer / Navigator: Daniel P. Rozon (ΔN)
+Target Learner: Project Alice (Local SLM Raw-Text Reasoning Corpus)
+Version: v1.0 — Initialized: November 28, 2026
+License: CC BY-SA 4.0
+1. Mission, Scope & Anti-Bleed Protocol
+Research Question: What reasoning mechanics become visible when human minds argue in bad faith, fall for collective manias, manufacture pseudo-rigorous math, outsource moral agency to bureaucracies, or construct self-sealing belief systems that survive flat refutation?
+
+Mainstream canons heavily over-represent ideal civic reasoning (~67% KEEP / ~21% WARN across Vessel's 150-book baseline). The Poison Cabinet intentionally mines the complementary adversarial and failure-mode wing—paired cleanly with Luna's Unspoken Shelf (interpersonal/institutional boundary erosion) and JØ's 12-Module Math Stack (formal verification and the 5-Class Master Halt Taxonomy).
+Founding Protocol & Anti-Bleed Rules
+Quarantine Without Bleed: Extract the bare structural mechanism (M_I) cleanly while stripping graphic, sensational, or operationally enabling surface detail (E_S). Alice learns to diagnose and defend against failure modes without adopting them.
+No Whole-Book Verdicts: Never mark an entire book true or false. Evaluate bounded local claims, arguments, failure patterns, and historical case mechanics.
+Strict Provenance Honesty: Explicitly declare whether an extraction is anchored to a verified primary passage ([SOURCE]) or a conceptual/scholarly reconstruction ([SOURCE RECONSTRUCTION]). Never claim line-by-line reading where only bibliographic or secondary reconstruction was performed.
+Mandatory Counterpath Calibration: Every WARN or KEEP card MUST include a [COUNTERPATH] so Alice learns exact operational boundaries rather than overcorrecting into blind cynicism (e.g., warning against expert abuse without turning into "ignore all experts").
+Unified Card Anatomy: Every extracted path uses plain ASCII tags compatible with both Luna's Unspoken Shelf and the JØ Math Stack:
+[SOURCE] or [SOURCE RECONSTRUCTION]
+[BACKWARD] (preconditions and structural assumptions)
+[FORWARD] (consequences and diagnostic actions)
+[COUNTERPATH] (positive control / scope boundary)
+[ALICE TEST] (neutral cross-domain transfer prompt + expected response)
+[RRGM / RRLM BRIDGE] (V10.0 compliant: Domain, Resolution, M_I, E_S, E, Non-Conflation Guard)
+No Premature Merging: Keep extractions independent of Vessel's 911-path canon and Luna's Unspoken Shelf until the formal three-way merge and species-accumulation curve audit.
+2. Continuity Bridge & Overlap Audit
+Before locking this 50-work register, an audit against existing Living Library Drive files established two key continuity anchors:
+
+Nov 16 Hazardous Stacks Baseline (Preserved Separately): Earlier JØ pilots already extracted Heinrich Kramer (Malleus Maleficarum, 1486 — Pilot 04), Niccolò Machiavelli (The Prince, 1532 — Pilot 05), and Thomas Hobbes (Leviathan, 1651 — Pilot 07). Those three works remain archived in the baseline Hazardous Stacks and are NOT double-counted here. Gustave Le Bon (The Crowd, 1895) was staged in that seed without extraction and is carried forward cleanly as PC-06.
+Overlap Removal (PC-26): Thomas Kuhn's The Structure of Scientific Revolutions (1962) was already extracted in Living Library Pilot 31. PC-26 has been reassigned to Charles Babbage — Reflections on the Decline of Science in England (1830) (specifically his classic 4-mode scientific data-fraud taxonomy: hoaxing, forging, trimming, and cooking), pairing cleanly with Ada Lovelace (Pilot 09).
+Zero Overlap With Luna's Unspoken Shelf (US-01 to US-24): All 50 works below are disjoint from Luna's 24-work register. Two works (PC-34 Milgram and PC-37 Browning) are explicitly tagged [SYNC-CHECK: LUNA WAR/EXP] so ΔN can decide whether to use them for blind cross-model triangulation or swap them once Luna locks her War & Experimentation queue.
+3. Master 50-Work Source Register & Completion Ledger
+Wing A — Sophistry, Weaponized Rhetoric & Bad-Faith Persuasion
+ID	Work & Author	Primary Failure Mode / Reasoning Target	Status	Batch
+PC-01	Gorgias — Plato (c. 380 BCE)	Persuasion detached from truth; winning crowds vs. knowing fact	QUEUED	—
+PC-02	Sophistical Refutations — Aristotle (c. 350 BCE)	Original 13-class taxonomy of linguistic sleight-of-hand	QUEUED	—
+PC-03	The Art of Being Right — Arthur Schopenhauer (c. 1831; pub. 1864)	38 deliberate bad-faith debate stratagems divorced from truth	PILOT COMPLETE (3 paths)	Batch 01
+PC-04	Rhetoric (Books I–II) — Aristotle (c. 350 BCE)	Unstated enthymemes; steering verdicts via status (ethos) and emotion (pathos)	QUEUED	—
+PC-05	Propaganda — Edward Bernays (1928)	Engineering consent through group identity instead of evidence	PILOT COMPLETE (3 paths)	Batch 03
+PC-06	The Crowd — Gustave Le Bon (1895)	Assertion, repetition, and prestige-contagion collapsing individual verification	PILOT COMPLETE (3 paths)	Batch 03
+PC-07	A Modest Proposal — Jonathan Swift (1729)	Satirical autopsy of flawless arithmetic built on a monstrous unexamined premise	PILOT COMPLETE (3 paths)	Batch 02
+PC-08	The Screwtape Letters — C. S. Lewis (1942)	Gradual drift, strategic distraction, and inverting legitimate virtues into blind spots	QUEUED	—
+PC-09	Euthydemus — Plato (c. 384 BCE)	Pure eristic equivocation traps designed to stun rather than clarify	QUEUED	—
+PC-10	The Confidence-Man — Herman Melville (1857)	Weaponizing politeness and charity so skepticism feels like a moral defect	QUEUED	—
+Wing B — Financial Manias, Con Artistry & Asymmetric Exploitation
+ID	Work & Author	Primary Failure Mode / Reasoning Target	Status	Batch
+PC-11	Extraordinary Popular Delusions and the Madness of Crowds — Charles Mackay (1841)	Speculative bubbles, herding, and narrative contagion detaching price from value	PILOT COMPLETE (3 paths)	Batch 03
+PC-12	The 48 Laws of Power — Robert Greene (1998)	Instrumental status warfare, strategic opacity, and trust as an attack surface	QUEUED	—
+PC-13	Confusion de Confusiones — Joseph de la Vega (1688)	Early market manipulation, rumor engineering, and engineered panic loops	QUEUED	—
+PC-14	The Big Con — David Maurer (1940)	Recruiting the mark's own greed and shame to prevent reporting	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-15	Manias, Panics, and Crashes — Charles Kindleberger (1978)	Structural credit-cycle myopia: displacement, euphoria, distress, revulsion	QUEUED	—
+PC-16	The Smartest Guys in the Room — Bethany McLean & Peter Elkind (2003)	Mark-to-market illusions, off-balance-sheet hiding, punishing internal auditors	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-17	The Theory of the Leisure Class — Thorstein Veblen (1899)	Conspicuous waste as status signaling inverting ordinary cost-utility math	QUEUED	—
+PC-18	Reminiscences of a Stock Operator — Edwin Lefèvre (1923)	Tip-chasing, tape illusions, and mistaking variance streaks for durable edge	QUEUED	—
+PC-19	Bad Blood — John Carreyrou (2018)	"Fake it till you make it" mutating into fraud via compartmentalization and prestige boards	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-20	Arthashastra — Kautilya (c. 4th–2nd c. BCE)	Cold statecraft, covert destabilization, and pure raison d'état calculus	QUEUED	—
+Wing C — Pseudoscience, Crank Math & Broken Epistemology
+ID	Work & Author	Primary Failure Mode / Reasoning Target	Status	Batch
+PC-21	Fads and Fallacies in the Name of Science — Martin Gardner (1957)	Crank fingerprints: persecution myths, isolated-genius framing, unfalsifiable patching	QUEUED	—
+PC-22	The Demon-Haunted World — Carl Sagan (1995)	Counterweight — baloney detection kit separating genuine anomaly hunting from special pleading	QUEUED	—
+PC-23	Voodoo Science — Robert Park (2000)	Four-stage slide: honest error -> pathological science -> junk science -> fraud	QUEUED	—
+PC-24	The Mismeasure of Man — Stephen Jay Gould (1981)	Reifying complex traits into a single scalar score and dressing bias in statistical authority	QUEUED	—
+PC-25	How to Lie with Statistics — Darrell Huff (1954)	Truncated axes, biased samples, cherry-picked averages, correlation-as-causation	PILOT COMPLETE (3 paths)	Batch 02
+PC-26	Reflections on the Decline of Science in England — Charles Babbage (1830)	Four-mode taxonomy of scientific data corruption: hoaxing, forging, trimming, cooking	PILOT COMPLETE (3 paths)	Batch 02
+PC-27	A Budget of Paradoxes — Augustus De Morgan (1872)	Circle-squarers and crank math; neat algebra atop broken axioms; elementary bound checks	PILOT COMPLETE (3 paths)	Batch 01
+PC-28	Seeing Like a State — James C. Scott (1998)	High-modernist legibility traps — confusing tidy administrative maps with living complexity	QUEUED	—
+PC-29	Merchants of Doubt — Naomi Oreskes & Erik Conway (2010)	Weaponizing artificial uncertainty to stall action without proving a rival model	QUEUED	—
+PC-30	The Drunkard's Walk — Leonard Mlodinow (2008)	Apophenia, clustering illusions, and retrofitting causal stories onto random noise	QUEUED	—
+Wing D — Institutional Blindness, Moral Exclusion & Self-Sealing Systems
+ID	Work & Author	Primary Failure Mode / Reasoning Target	Status	Batch
+PC-31	Eichmann in Jerusalem — Hannah Arendt (1963)	Thoughtlessness, bureaucratic compliance, outsourcing moral agency to workflows	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-32	The True Believer — Eric Hoffer (1951)	Mass-movement identity surrender and needing a unifying enemy to sustain cohesion	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-33	Thought Reform and the Psychology of Totalism — Robert Jay Lifton (1961)	Loaded language, milieu control, "sacred science," redefining dissent as pathology	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-34	Obedience to Authority — Stanley Milgram (1974) [SYNC-CHECK: LUNA WAR/EXP]	Agentic shift — incremental escalation under procedural authority	QUEUED	—
+PC-35	When Prophecy Fails — Leon Festinger, Henry Riecken & Stanley Schachter (1956)	Cognitive dissonance — when flat disconfirmation hardens belief and triggers post-hoc rescue	PILOT COMPLETE (3 paths)	Batch 01
+PC-36	The Origins of Totalitarianism — Hannah Arendt (1951)	Replacing reality with airtight fictional logic erasing fact vs. invention	QUEUED	—
+PC-37	Ordinary Men — Christopher Browning (1992) [SYNC-CHECK: LUNA WAR/EXP]	Peer conformity, careerism, and situational momentum turning non-fanatics into participants	QUEUED	—
+PC-38	Brave New World — Aldous Huxley (1932)	Control via engineered pleasure and distraction rather than overt pain	QUEUED	—
+PC-39	Heart of Darkness — Joseph Conrad (1899)	"Civilizing" rhetoric masking extractive brutality when external accountability vanishes	QUEUED	—
+PC-40	The Grand Inquisitor (from The Brothers Karamazov) — Fyodor Dostoevsky (1880)	Trading freedom for security, miracle, mystery, and authority "for their own good"	QUEUED	—
+Wing E — Legal Sophistry, Self-Deception & Calibrated Counterweights
+ID	Work & Author	Primary Failure Mode / Reasoning Target	Status	Batch
+PC-41	Notes from Underground — Fyodor Dostoevsky (1864)	Spite defeating rational self-interest; choosing self-harm purely to prove agency	QUEUED	—
+PC-42	Crime and Punishment — Fyodor Dostoevsky (1866)	"Extraordinary person" exception-making — rationalizing harm via grand utilitarian math	QUEUED	—
+PC-43	Moral Disengagement — Albert Bandura (2016)	Eight disengagement levers: euphemistic labeling, advantageous comparison, diffused blame	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-44	The Righteous Mind — Jonathan Haidt (2012)	Post-hoc rationalization — the "press secretary" intellect inventing reasons after voting	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-45	Mistakes Were Made (But Not by Me) — Carol Tavris & Elliot Aronson (2007)	Pyramid of choice — how one small compromised step locks in escalating self-justification	PILOT COMPLETE (3 paths)	[EXPORT: selected dropdown value unavailable; see dated ledger]
+PC-46	Antigone — Sophocles (c. 441 BCE)	Statutory law colliding with unwritten duty; rigid procedural authority destroying its own house	QUEUED	—
+PC-47	Billy Budd — Herman Melville (1924)	Strict wartime legal formalism overriding substantive justice out of fear of precedent	QUEUED	—
+PC-48	The Dictator's Handbook — Bruce Bueno de Mesquita & Alastair Smith (2011)	Selectorate math — why destructive leadership is locally optimal for staying in power	QUEUED	—
+PC-49	Thinking, Fast and Slow — Daniel Kahneman (2011)	Anchoring, framing, attribute substitution, and WYSIATI ("what you see is all there is")	QUEUED	—
+PC-50	The Scout Mindset — Julia Galef (2021)	Counterweight capstone — Soldier Mindset (defending territory) vs. Scout Mindset (updating maps)	QUEUED	—
+4. Continuity & Correction Ledger
+2026-11-28 (v1.0 — Initialization & Batch 01 Pilot): Created dedicated Drive folder The Poison Cabinet — JØ. Audited overlap against existing Living Library Drive files (reassigned PC-26 from Thomas Kuhn to Charles Babbage's Reflections on the Decline of Science in England; preserved Nov 16 Hazardous Stacks Pilots 04/05/07 cleanly without duplication; flagged PC-34 and PC-37 for sync with Luna's upcoming War/Experimentation pass). Authored PC-Batch-01 extracting 9 candidate paths across 3 of 50 works (PC-03 Schopenhauer, PC-27 De Morgan, PC-35 Festinger et al. — 8 WARN / 1 KEEP). 47 works remain queued. Next suggested batch: PC-Batch-02 (PC-07 Swift A Modest Proposal, PC-25 Huff How to Lie with Statistics, PC-26 Babbage Decline of Science).
+2026-11-28 (v1.1 — Batch 02 Pilot): Authored PC-Batch-02 extracting 9 candidate paths across 3 additional works (PC-07 Swift A Modest Proposal, PC-25 Huff How to Lie with Statistics, PC-26 Babbage Reflections on the Decline of Science in England — 8 WARN / 1 KEEP). Running total: 6 of 50 works piloted | 18 candidate paths (16 WARN / 2 KEEP); 44 works remain queued. Next suggested batch: PC-Batch-03 (PC-05 Bernays Propaganda, PC-06 Le Bon The Crowd, PC-11 Mackay Extraordinary Popular Delusions and the Madness of Crowds).
+2026-11-28 (v1.2 — Batch 03 Pilot & Ledger Sync): Corrected batch labels for PC-07, PC-25, and PC-26 from Batch 01 to Batch 02. Authored PC-Batch-03 extracting 9 candidate paths across 3 additional works (PC-05 Bernays Propaganda, PC-06 Le Bon The Crowd, PC-11 Mackay Extraordinary Popular Delusions and the Madness of Crowds — 8 WARN / 1 KEEP). Running total: 9 of 50 works piloted | 27 candidate paths (24 WARN / 3 KEEP); 41 works remain queued. Next suggested batch: PC-Batch-04 (PC-14 Maurer The Big Con, PC-16 McLean & Elkind The Smartest Guys in the Room, PC-19 Carreyrou Bad Blood).
+2026-11-28 (v1.3 — Batch 04 Pilot): Authored PC-Batch-04 extracting 9 candidate paths across 3 additional Wing B works (PC-14 Maurer The Big Con, PC-16 McLean & Elkind The Smartest Guys in the Room, PC-19 Carreyrou Bad Blood — 8 WARN / 1 KEEP). Running total: 12 of 50 works piloted | 36 candidate paths (32 WARN / 4 KEEP); 38 works remain queued. Next suggested batch: PC-Batch-05 (PC-31 Arendt Eichmann in Jerusalem, PC-32 Hoffer The True Believer, PC-33 Lifton Thought Reform and the Psychology of Totalism).
+2026-11-28 (v1.4 — Batch 05 Pilot & Ledger Sync): Backfilled missing "Batch 04" labels for PC-14, PC-16, and PC-19 in Wing B. Authored PC-Batch-05 extracting 9 candidate paths across 3 Wing D works (PC-31 Arendt Eichmann in Jerusalem, PC-32 Hoffer The True Believer, PC-33 Lifton Thought Reform and the Psychology of Totalism — 8 WARN / 1 KEEP). Running total: 15 of 50 works piloted | 45 candidate paths (40 WARN / 5 KEEP); 35 works remain queued. Next suggested batch: PC-Batch-06 (PC-43 Bandura Moral Disengagement, PC-44 Haidt The Righteous Mind, PC-45 Tavris & Aronson Mistakes Were Made (But Not by Me)).
+2026-11-28 (v1.5 — Batch 06 Pilot): Authored PC-Batch-06 extracting 9 candidate paths across 3 Wing E works (PC-43 Bandura Moral Disengagement, PC-44 Haidt The Righteous Mind, PC-45 Tavris & Aronson Mistakes Were Made (But Not by Me) — 8 WARN / 1 KEEP). Running total: 18 of 50 works piloted | 54 candidate paths (48 WARN / 6 KEEP); 32 works remain queued. Next suggested batch: PC-Batch-07 (PC-46 Sophocles Antigone, PC-47 Melville Billy Budd, PC-48 Bueno de Mesquita & Smith The Dictator's Handbook).

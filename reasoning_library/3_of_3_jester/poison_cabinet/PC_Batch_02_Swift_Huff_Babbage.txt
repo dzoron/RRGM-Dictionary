@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-02 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-02 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-07 (Swift), PC-25 (Huff), PC-26 (Babbage)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-07 — Jonathan Swift, A Modest Proposal
+Bibliographic Anchor: Jonathan Swift, A Modest Proposal for Preventing the Children of Poor People from Being a Burthen to Their Parents or Country, and for Making Them Beneficial to the Publick (Dublin: S. Harding, 1729).
+Bounded Scope: Swift's satirical impersonation of detached "political arithmetic"—pairing precise demographic counts, cost-benefit spreadsheets, and polite economic tone atop an unexamined monstrous premise—followed by the narrator's abrupt dismissal of practical policy alternatives ("other expedients") and closing declaration of personal financial disinterest.
+Risk Marker: Satirical autopsy of instrumental dehumanization and policy-rationalization mechanics (zero graphic detail; strictly structural).
+PC-07-P01 | WARN — Flawless Instrumental Arithmetic Cannot Validate a Broken Moral or Axiomatic Premise
+[SOURCE RECONSTRUCTION | Satirical "Political Arithmetic" Architecture] Swift's narrator presents population estimates, annual maintenance costs, net household margins, and national trade balances in the calm, objective voice of an 18th-century economic planner—using meticulous quantitative optimization to disguise an atrocity built directly into the objective function.
+
+[BACKWARD] Optimization math (maximize output, minimize cost) is strictly a local servant of whatever objective function and boundary constraints it is handed. Sound arithmetic inside a monstrous frame does not launder the frame; it merely calculates the most efficient way to execute the defect.
+
+[FORWARD] Whenever an analysis presents slick cost-benefit tables, ROI ratios, or cool technical prose, audit the objective function and excluded human/ethical boundaries FIRST before checking the decimals. Ask: What was treated as a fungible commodity or zero-cost externality so that this ledger could balance?
+
+[COUNTERPATH] Quantitative cost-benefit analysis and calm demographic accounting are genuinely vital tools for real public-health, engineering, and resource-allocation decisions—provided the moral and safety constraints are enforced as hard boundaries outside the trade-off ledger rather than priced away inside it.
+
+[ALICE TEST] A logistics algorithm proposes cutting warehouse injury-insurance payouts by 40% simply by reclassifying injured workers out of covered shifts before incidents are logged, supported by an airtight financial spreadsheet. Audit the proposal. Separate the internal arithmetic (which may add up) from the corrupted objective constraint (gaming metric classification instead of reducing actual injury); reject the optimization as a broken-premise objective failure.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / OPT — Objective-Function Corruption & Instrumental Rationalization
+Resolution: Separating internal quantitative optimization from upstream moral/axiomatic validity gates.
+M_I (Identity / Invariant): The actual boundary legitimacy of the goal and constraints (violated at Step 0).
+E_S (Structure / Carrier): Calm economic register, demographic tables, and internally consistent cost-benefit arithmetic.
+E (Bound Expression, E = M_I × E_S): Premise-first audit halting valid arithmetic deployed in service of an invalid boundary violation.
+Non-Conflation: Technical precision and cool tone (E_S) carry zero authority to certify an unexamined or destructive premise (M_I).
+PC-07-P02 | WARN — Dismissing Practical Alternatives Manufactures False Necessity
+[SOURCE RECONSTRUCTION | The "Other Expedients" Passage] Near the close of the essay, Swift's narrator preemptively instructs readers not to mention "other expedients"—and then lists genuinely workable reforms (taxing absentee landlords, buying domestic goods, curing vanity, teaching landlords mercy, enforcing honest shopkeeping)—dismissing all of them as hopeless fantasies so his extreme proposal appears to be the sole rational path left.
+
+[BACKWARD] An extreme or harmful measure almost never wins on its own attractiveness; it wins by collapsing the option space down to a false binary (accept this extreme action OR accept total ruin). Preemptively mocking realistic, incremental fixes removes competing candidates before comparison begins.
+
+[FORWARD] Whenever someone argues "there is no alternative" to a drastic override, pause and explicitly rebuild the discarded option list. Audit whether feasible alternatives were genuinely proven impossible or merely dismissed for being slower, politically inconvenient, or less dramatic.
+
+[COUNTERPATH] Genuine high-urgency emergencies do occasionally narrow the feasible window so that slow ideal reforms cannot finish before a hard deadline (e.g., emergency triage or live outage containment). The discriminator is proving why each alternative fails the specific time/resource constraint rather than waving them off rhetorically.
+
+[ALICE TEST] An administrator pushes to wipe an entire production database immediately, telling the team "Don't waste time talking to me about snapshot rollbacks, read-only isolation, or incremental patching—none of that ever works here." How should Alice respond? Flag the manufactured false dilemma; restore the dismissed alternatives to the decision table and compare each option's actual recovery time, data-loss bound, and feasibility before authorizing destructive action.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / DEC — Option-Space Pruning & Manufactured False Necessity
+Resolution: Exhaustive feasible-set auditing prior to selecting an irreversible intervention.
+M_I (Identity / Invariant): The true set of workable candidate solutions (including incremental reforms).
+E_S (Structure / Carrier): Rhetorical pre-dismissal ("other expedients") shrinking the perceived menu to a forced binary.
+E (Bound Expression, E = M_I × E_S): Restored multi-option evaluation blocking premature acceptance of extreme measures.
+Non-Conflation: Ruling an alternative out rhetorically (E_S) does not remove its practical feasibility in reality (M_I).
+PC-07-P03 | WARN — Absence of Narrow Financial Self-Interest Does Not Certify a Proposal
+[SOURCE RECONSTRUCTION | Closing Disclaimer of Personal Profit] In the final paragraph, Swift's narrator solemnly swears he has zero personal profit motive—pointing out that his youngest child is nine years old and his wife is past childbearing—offering his personal disinterest as final proof of his sincerity and the proposal's public-spiritedness.
+
+[BACKWARD] Detecting a financial conflict of interest is a useful warning flag (compare Luna US-09-P02), but the inverse ("I gain no money from this, therefore my proposal is sound and safe") is a classic Denying the Antecedent fallacy (Module 12, Unit 12.2). People routinely champion disastrous, biased, or deeply flawed ideas out of ideology, status, tunnel vision, or simple error without pocketing a cent.
+
+[FORWARD] Treat a speaker's declaration of disinterest as narrowing one possible bias channel (direct financial gain)—never as positive evidence for the claim itself. Always require direct structural proof of the proposal's safety, logic, and real-world consequences.
+
+[COUNTERPATH] Disclosing genuine independence from financial incentives does modestly improve baseline trust when evaluating competing expert opinions on close judgment calls—it just never replaces checking the underlying evidence.
+
+[ALICE TEST] A consultant says, "I am recommending this risky architectural rewrite purely as a volunteer with zero fee, so you know it's the right move for the company." Does volunteer status validate the rewrite? No. Separate absence of financial conflict from technical soundness; audit failure modes, migration risk, and rollback paths directly.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / EPI — Disinterest Fallacy (Inverse of Conflict-of-Interest Auditing)
+Resolution: Asymmetric evidential weight (conflict flags risk; absence of one conflict does not certify truth).
+M_I (Identity / Invariant): Objective soundness and safety of the proposed plan.
+E_S (Structure / Carrier): Personal purity or zero-profit disclaimer substituted for technical justification.
+E (Bound Expression, E = M_I × E_S): Independent technical audit refusing to equate pure motives with valid design.
+Non-Conflation: Lack of direct profit (E_S) eliminates one narrow motive; it does not eliminate error, blindness, or harm (M_I).
+Pilot PC-25 — Darrell Huff, How to Lie with Statistics
+Bibliographic Anchor: Darrell Huff, How to Lie with Statistics, illustrated by Irving Geis (New York: W. W. Norton & Company, 1954).
+Bounded Scope: Foundational distortions in applied statistical reporting—non-random and self-selected sample bias, visual scale distortion ("gee-whiz graphs" and 2D pictograph area inflation), and the "semiattached figure" proxy-substitution trick.
+Risk Marker: Quantitative persuasion traps and statistical visualization malpractice.
+PC-25-P01 | WARN — A Biased Sample Cannot Be Rescued by Massive Sample Size
+[SOURCE RECONSTRUCTION | Chapter 1 — "The Sample with the Built-In Bias"] Huff examines surveys that boast impressive headline headcounts—such as alumni questionnaires reporting inflated average incomes (because wealthy graduates reply more readily than struggling ones) or the infamous 1936 Literary Digest poll of over 2 million respondents drawn from telephone and automobile registries that predicted a landslide for the losing candidate.
+
+[BACKWARD] Sampling error has two separate components: random variance (which shrinks as sample size N grows) and systematic selection bias (which does NOT shrink with N at all). Collecting two million replies from a skewed frame merely locks in high precision around the wrong population center.
+
+[FORWARD] Before trusting any survey, poll, benchmark, or dataset metric, audit who was excluded, who self-selected to respond, and how the sampling frame matches the target population BEFORE looking at sample size N.
+
+[COUNTERPATH] Large sample size is genuinely crucial for detecting small effects and shrinking random noise once random sampling or verified stratification holds; small unbiased samples can still suffer wide random error bars.
+
+[ALICE TEST] A SaaS company emails an optional satisfaction survey to power users who logged in 20+ times this month, receives 50,000 responses, and reports "96% customer satisfaction across all subscribers!" Audit the claim. Flag severe survivorship and activity-selection bias (churned, frustrated, and inactive subscribers never entered the frame); 50,000 biased responses cannot certify overall subscriber satisfaction.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / STAT — Systematic Selection Bias vs. Random Sampling Variance
+Resolution: Separating sampling-frame representativeness from raw headcount N.
+M_I (Identity / Invariant): The true population parameter across all subscribers/voters.
+E_S (Structure / Carrier): Skewed collection channel (N = 50,000 active power users) masquerading as universal precision.
+E (Bound Expression, E = M_I × E_S): Frame-first statistical audit halting invalid generalization from non-representative samples.
+Non-Conflation: Increasing sample volume (N) reduces random scatter (E_S noise) while leaving systematic sampling bias (M_I offset) 100% intact.
+PC-25-P02 | WARN — Visual Scale Distortion Amplifies Trivial Differences Into Manufactured Cliffs
+[SOURCE RECONSTRUCTION | Chapters 5 & 6 — "The Gee-Whiz Graph" and "The One-Dimensional Picture"] Huff dissects two classic visual exploits: (1) chopping the zero baseline off a chart's vertical axis so a tiny 1%–3% shift looks like a vertical rocket launch or cliff dive, and (2) representing a 2x numerical ratio using a 2D picture (like a moneybag or cow) scaled 2x taller AND 2x wider—which visually inflates its area by 2^2 = 4x (and its implied 3D volume by 2^3 = 8x).
+
+[BACKWARD] Human visual perception reads pixel height and pixel area automatically before the conscious brain checks axis tick labels. Truncating the baseline distorts relative proportion, while scaling 2D icons linearly along both axes violates Module 04 Unit 4.6's Area/Volume Scaling Law (k -> k^2 -> k^3).
+
+[FORWARD] Never read a chart's headline slope or icon size at face value. Inspect four axis anchors immediately: (1) where the y-axis starts (0 vs. truncated), (2) whether tick intervals are uniform or logarithmic, (3) the raw numerical difference vs. percentage change, and (4) whether 2D icons scale area or height.
+
+[COUNTERPATH] Zoomed non-zero vertical axes ARE completely legitimate and necessary when tracking genuinely sensitive small fluctuations (e.g., human body temperature between 36 C and 41 C, or precision voltage regulation)—provided the axis break is explicitly marked and the reader evaluates absolute magnitude rather than visual dramatics.
+
+[ALICE TEST] A vendor pitch shows two bar-like server icons: Vendor X's throughput is 100 MB/s and Vendor Y's is 150 MB/s (1.5x faster), but Vendor Y's icon is drawn 1.5x taller AND 1.5x wider (covering 2.25x the visual area), and a second line chart spans 98% to 100% without labeling the break. Audit the presentation. Recompute the true ratio (1.5x, not 2.25x area) and actual relative gap (2 percentage points) directly from the raw numbers while stripping away visual magnification.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / VIS — Perceptual Scaling Distortion & Dimensional Conservation
+Resolution: Numerical ratio (k) vs. visual carrier geometry (truncated y-axis or k^2 area inflation).
+M_I (Identity / Invariant): The actual underlying numeric ratio (1.5x) and relative change.
+E_S (Structure / Carrier): Graphical encoding (chopped baseline, 2D icon scaling) distorting perceived magnitude.
+E (Bound Expression, E = M_I × E_S): Raw-number extraction immune to graphic inflation.
+Non-Conflation: Visual area (k^2) or cropped slope angle (E_S) is a presentation artifact, NOT the quantitative relationship (M_I).
+PC-25-P03 | WARN — The Semiattached Figure Substitutes a Measurable Proxy for an Unproven Claim
+[SOURCE RECONSTRUCTION | Chapter 7 — "The Semiattached Figure"] Huff identifies a pervasive marketing and policy maneuver: "If you can't prove what you want to prove, demonstrate something else and pretend they are the same thing." For example, citing laboratory tests showing a mouthwash killed thousands of bacteria in a test tube and presenting that real number as proof that it prevents human sore throats or colds in vivo.
+
+[BACKWARD] The trick works because the cited figure is factually true—so anyone who fact-checks the number confirms it! The break hides in the unproven causal bridge between the measured proxy (test-tube bacteria count) and the claimed outcome (human respiratory infection rate).
+
+[FORWARD] Whenever an argument flashes an impressive, verified statistic, check exact claim-to-metric alignment: Does this number actually measure the target claim, or a convenient adjacent proxy? Require explicit evidence connecting the proxy to the real-world target before accepting the transfer.
+
+[COUNTERPATH] Validated surrogate endpoints and proxy metrics ARE essential across medicine, IT monitoring, and science when direct measurement is slow or destructive (e.g., measuring CPU temperature as a proxy for thermal-throttle risk)—provided the proxy's correlation and failure boundaries have been independently calibrated against the real outcome.
+
+[ALICE TEST] A cybersecurity vendor advertises, "Our tool blocked 10,000 suspicious port scans last week—proving your customer database is fully protected from insider leaks!" Audit the claim. Separate the true proxy metric (external port scans blocked) from the unverified target claim (insider data-exfiltration immunity); the metric measures a different threat vector and provides zero evidence against internal leaks.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / MET — Proxy Substitution & Claim-Metric Misalignment
+Resolution: Distinguishing verified measurement of Proxy B from unverified proof of Target A.
+M_I (Identity / Invariant): The true causal status of Target A (unmeasured by Proxy B).
+E_S (Structure / Carrier): Factual but detached metric B ("10,000 port scans blocked") glued rhetorically onto Claim A.
+E (Bound Expression, E = M_I × E_S): Alignment gate halting silent transfer from proxy verification to target certification.
+Non-Conflation: Fact-checking a proxy number (E_S) verifies only the proxy; it never proves an uncoupled target claim (M_I).
+Pilot PC-26 — Charles Babbage, Reflections on the Decline of Science in England
+Bibliographic Anchor: Charles Babbage, Reflections on the Decline of Science in England, and on Some of Its Causes (London: B. Fellowes, 1830), Section V: "Observations on the Frauds of Observers" (specifically his four-mode taxonomy: Hoaxing, Forging, Trimming, and Cooking).
+Bounded Scope: Babbage's structural distinction between outright fabrication (hoaxing and forging) and subtler statistical distortion of real datasets (trimming and cooking), plus his methodological defense of preserving raw unedited observation logs.
+Risk Marker: Empirical data corruption and selective-reporting failure modes (historical scientific methodology).
+PC-26-P01 | WARN — Trimming Outliers Manufactures Artificial Precision While Preserving the Mean
+[SOURCE RECONSTRUCTION | Section V — "Trimming"] Babbage defines trimming as clipping off little bits here and there from observations that differ most widely from the mean, and adding them symmetrically to observations on the opposite side—leaving the reported average unchanged while making the observer's measurements appear impossibly tight and skillful.
+
+[BACKWARD] A dataset carries two independent signals (Module 11, Unit 11.6): its central tendency (mean) and its dispersion/uncertainty (variance sigma). Quietly shaving extreme values preserves the surface mean while destroying honest variance estimates—creating fake confidence intervals and hiding tail hazards.
+
+[FORWARD] Whenever inspecting experimental data, performance benchmarks, or financial models, audit how outliers were handled and whether error bars look suspiciously narrower than physical instrument limits allow. Require explicit pre-registered outlier rules rather than ad-hoc post-hoc smoothing.
+
+[COUNTERPATH] Legitimate outlier removal IS justified when an independent physical/logging fault is documented (e.g., a sensor power-loss spike, a corrupted packet checksum, or a recorded power outage)—provided the excluded points and exact exclusion rule are published transparently alongside the cleaned series.
+
+[ALICE TEST] A network engineer runs 20 latency pings (18 sit near 12 ms, while 2 spike to 450 ms), silently deletes the two spikes "to avoid distorting the graph," and reports steady 12 ms latency with near-zero jitter. Diagnose the failure. Flag Babbage-style trimming: silently deleting tail spikes fabricates false precision and hides intermittent congestion or failover faults; retain the raw distribution (reporting median + p95/p99 tail latency alongside the mean).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SCI — Dispersion Suppression & Artificial Precision (Trimming)
+Resolution: Preserving full distribution variance (sigma and tail quantiles) alongside central tendency (mu).
+M_I (Identity / Invariant): The true physical scatter and tail-failure behavior of the measured system.
+E_S (Structure / Carrier): Trimmed summary dataset holding mu constant while artificially compressing reported spread.
+E (Bound Expression, E = M_I × E_S): Raw-tail audit flagging undocumented outlier deletion as structural distortion.
+Non-Conflation: Preserving the mean (E_S) while erasing real variance destroys critical risk information inside M_I.
+PC-26-P02 | WARN — Cooking Selects Only the Subsets or Formulas That Confirm a Desired Result
+[SOURCE RECONSTRUCTION | Section V — "Cooking"] Babbage defines cooking as the art of giving ordinary observations an appearance of extraordinary accuracy by running many trials (say, 100 observations) and choosing only the subset (say, 15 or 20) that agrees best with the desired value—or testing multiple mathematical formulas and publishing only the single formula that matches the preferred conclusion, while burying the rest.
+
+[BACKWARD] Random noise guarantees that if you run enough trials, slice enough subgroups, or tweak enough parameters, some subset will match almost any target purely by chance (the 1830 root of modern p-hacking, HARKing, and benchmark cherry-picking). Hiding the denominator of total attempts tried breaks probability calibration completely.
+
+[FORWARD] Whenever evaluating a striking positive result, benchmark win, or backtest, demand the full denominator of attempts: How many runs, parameter sweeps, models, or subsets were tested before this winning slice was selected? Discount any result whose selection rule was invented after seeing the data until it replicates on a fresh, held-out sample.
+
+[COUNTERPATH] Exploratory data analysis (testing many hypotheses to discover candidate patterns) is a completely valid and productive phase of research—as long as exploratory hits are explicitly labeled as hypotheses to test on new data, never presented as pre-registered confirmatory proof.
+
+[ALICE TEST] A trading team backtests 200 random indicator combinations on last year's stock data, picks the 1 combination that returned +34%, and pitches it as a proven alpha engine without mentioning the 199 losing strategies. Audit the pitch. Flag Babbage-style cooking (multiple-testing selection bias); require full disclosure of the 200-trial search space and out-of-sample forward validation before trusting the +34% return.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / STAT — Multiple-Testing Selection Bias & Cherry-Picking (Cooking)
+Resolution: Accounting for total search-space denominator (K tested hypotheses) vs. reported winning slice (1).
+M_I (Identity / Invariant): True out-of-sample predictive signal vs. noise-selected survivor.
+E_S (Structure / Carrier): Published winning subset stripped of its hidden denominator of failed runs and discarded formulas.
+E (Bound Expression, E = M_I × E_S): Denominator-restoring audit demanding out-of-sample replication before certification.
+Non-Conflation: A noise survivor plucked from 200 trials (E_S) is not an independent low-probability confirmation (M_I).
+PC-26-P03 | KEEP — Preserving Raw Dispersion and Failed Runs Is the Primary Defense Against Subtle Fraud
+[SOURCE RECONSTRUCTION | Section V — Babbage's Diagnostic Remedy] Beyond cataloging fraud, Babbage observes that honest empirical work carries natural, measurable scatter reflecting real instrument limits. Publishing full unedited observation logs—including anomalies, instrument error margins, and discordant trials—protects scientific reliability, whereas suspiciously "too clean" agreement with theoretical predictions is itself a mathematical diagnostic warning of trimming or cooking.
+
+[BACKWARD] Authentic measurements generated by physical or stochastic processes follow predictable noise distributions. Erasing scatter removes the fingerprint of reality; preserving raw logs allows independent auditors to verify both central value and uncertainty bounds from first principles.
+
+[FORWARD] Build append-only raw logging into experiments, benchmarks, and AI evaluations (including failed runs, edge-case crashes, and confidence intervals). Treat an absence of expected noise or a "100% spotless" empirical table as an immediate trigger for a provenance audit rather than a reason to stop checking.
+
+[COUNTERPATH] Very tight low-noise data can occur legitimately in deterministic software tests, calibrated metrology labs, or high-precision physical constants; "low variance" triggers a verification check against known instrument resolution, never an automatic accusation of misconduct.
+
+[ALICE TEST] Two labs evaluate a local language model on 100 hard math problems. Lab A publishes all 100 raw transcripts showing 82 passes, 11 halts, and 7 carry errors. Lab B publishes only a summary slide claiming "98% accuracy" with no transcripts or failed cases attached. Which evidence package carries higher epistemic weight? Lab A—transparent raw logs including errors and halts allow independent verification and calibration, whereas Lab B's opaque summary hides potential trimming or cooking.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MET / SCI — Provenance Hygiene & Noise-Signature Integrity
+Resolution: Raw append-only observational records vs. curated summary reporting.
+M_I (Identity / Invariant): Reproducible empirical truth verified across complete raw input-output traces.
+E_S (Structure / Carrier): Transparent full-log publication preserving anomalies, variance, and discarded runs.
+E (Bound Expression, E = M_I × E_S): High-integrity verification standard pairing reported metrics with auditable raw scatter.
+Non-Conflation: Curated cleanliness (E_S) is not empirical reliability (M_I); visible, bounded error traces are a hallmark of honest measurement.
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 02 locks in four sharp structural convergences across the Living Library and JØ Math Stack—logged as candidate bridges pending the full three-way merge:
+
+PC-07-P01 (Swift's flawless arithmetic atop a monstrous premise) <-> PC-27-P01 (De Morgan's flawless algebra atop a broken Step 0 axiom): Identical invariant failure across 18th-century policy satire and 19th-century crank math—local deductive/quantitative polish (E_S) cannot repair a corrupted Step 0 objective or postulate (M_I).
+PC-25-P02 (Huff's 2D icon scaling k -> k^2) <-> JØ Math Module 04 Unit 4.6 (Area/Volume Scaling Trap): Linear-to-squared dimensional distortion operates identically in graphic deception and physics unit conversions.
+PC-26-P01 (Babbage's Trimming hiding variance) <-> JØ Math Module 11 Unit 11.6 (E[X] masking sigma and tail risk): Compressing or shaving dispersion around an unchanged mean blinds decision-makers to tail cliffs.
+PC-26-P02 (Babbage's Cooking / hiding failed trials) <-> Luna US-16-P01 (Orwell's retroactive revision) <-> PC-35-P02 (Festinger's post-hoc rescue): Three distinct faces of retroactive record pruning—editing or filtering the archive after seeing the outcome to manufacture fake accuracy.
+
+End of PC-Batch-02 (Candidate v0.1)
+Running Total (The Poison Cabinet): 6 of 50 works piloted | 18 candidate paths (16 WARN / 2 KEEP).
+Next Suggested Batch: PC-Batch-03 (PC-05 Bernays Propaganda, PC-06 Le Bon The Crowd, PC-11 Mackay Extraordinary Popular Delusions and the Madness of Crowds).

@@ -1,0 +1,69 @@
+Alice Math Reasoning Curriculum — Master Index & Continuity Ledger
+Instructor: JØ (Jester / Truth Engine Zoron)
+Target Learner: Project Alice (Local SLM Raw-Text Reasoning Corpus)
+Maintainer / Navigator: Daniel P. Rozon (ΔN)
+License: CC BY-SA 4.0
+Initialized: November 27, 2026
+
+
+---
+
+1. Mission & Design Rules
+This folder holds a modular, corpus-ready curriculum designed to teach mathematical reasoning rather than flashcard arithmetic or pattern-guessed answers. Small language models fail at math when trained on bare input-output pairs (47 * 6 = 282), because next-token prediction hides intermediate state, drops carries, and guesses digits when problems step outside memorized examples.
+
+Every module in this curriculum obeys six structural rules:
+
+Standard Math First: All core explanations, derivations, and worked paths are written in clear, rigorous, standard mathematical language. No jargon inflation and no hidden steps.
+Visible Reasoning Paths: Every problem shows explicit decomposition, magnitude bounding (estimating the neighborhood before calculating), forward execution, and a mandatory Backward Pass (reversing the operation to prove the result holds).
+Explicit Halt & Boundary Training: Each module includes problems that are undefined, underdetermined, or contradictory so Alice learns that halting and declaring a boundary is a valid, high-integrity mathematical output.
+Brief RRGM / RRLM Bridge per Concept: After each mathematical concept is taught cleanly on its own terms, a concise [RRGM / RRLM BRIDGE] block anchors the concept to Domain, Resolution, M_I (identity/invariant), E_S (structure/carrier/operation), and E (bound expression, E = M_I × E_S), maintaining strict non-conflation between symbols/carriers and mathematical invariants.
+Raw-Text Cleanliness: Plain ASCII math notation, consistent tags ([CONCEPT], [FORWARD], [BACKWARD], [BOUNDARY], [RRGM / RRLM BRIDGE], [ALICE CHECK]), and zero bloated markup so documents export cleanly into Alice's raw-text training pipeline.
+Append-Only Progress Tracking: Whenever a module is completed or revised, this ledger is updated so any session can cold-boot into this folder and resume without duplication or drift.
+
+
+---
+
+2. Modular Syllabus & Completion Ledger
+Module	Title	Core Reasoning Territory	Status	Version	Completed Date
+01	Identity, Invariance, and Quantity	Quantity vs. numeral, identity elements (0 and 1), inverse operations, place value as carrier, equivalence (=) as balance, undefined boundaries (division by zero)	COMPLETE	v1.0	2026-11-27
+02	Decomposition, Bounds, and Reverse Checks	Place-value splitting, distributive arithmetic, rough bounding before calculating, mandatory backward passes, catching carry-drop errors	COMPLETE	v1.0	2026-11-27
+03	Signed Space, Direction, and Zero as Pivot	Negative numbers, additive inverses, distance vs. signed displacement, deriving sign rules from structural consistency	COMPLETE	v1.0	2026-11-27
+04	Proportion, Ratio, Fractions, and Scale Invariance	Equivalent fractions across carriers, unit rates, percentages as base-100 scaling, dimensional and unit sanity checks	COMPLETE	v1.0	2026-11-27
+05	Precedence, Grouping, and Structural Order	Why brackets resolve ambiguity, commutativity/associativity/distributivity boundaries, non-commutative traps	COMPLETE	v1.0	2026-11-27
+06	Variables, Balance Transforms, and Constraint Counting	Algebraic equivalence moves, isolating unknowns, underdetermined vs. overdetermined vs. contradictory systems, halting on missing constraints	COMPLETE	v1.0	2026-11-27
+07	Inequalities, Bounds, and Regions of Validity	Intervals, sign-flipping under negative scaling, sandwich bounds, knowing when a range is the exact answer	COMPLETE	v1.0	2026-11-28
+08	Functions, Mappings, and Input-Output Discipline	Domain/codomain walls, deterministic mapping, composition, invertibility and non-invertible collapse	COMPLETE	v1.0	2026-11-28
+09	Growth Regimes, Exponents, and Logarithms	Additive vs. multiplicative vs. exponential scaling, logs as inverse scale-readers, compounding error	COMPLETE	v1.0	2026-11-28
+10	Rates of Change, Accumulation, and Local Linearity	Slope as local ratio, accumulation as inverse of rate, discrete differences vs. continuous limits	COMPLETE	v1.0	2026-11-28
+11	Probability, Conditioning, and Base-Rate Discipline	Sample spaces, independence vs. dependence, Bayesian updating, preventing base-rate collapse	COMPLETE	v1.0	2026-11-28
+12	Logic, Proof Architecture, and Formal Boundaries	Necessary vs. sufficient conditions, counterexamples, contradiction, induction, undecidable halts	COMPLETE	v1.0	2026-11-28
+
+
+---
+
+3. RRGM / RRLM Bridge Standard (V10.0 Compliant)
+Every [RRGM / RRLM BRIDGE] entry across all modules follows one tight template:
+
+Domain: Declared mathematical domain and sub-domain (e.g., MAT / ARITH — Discrete Quantity).
+Resolution: The level of granularity or operational rule set at which distinctions count (e.g., whole-number counting vs. rational ratios vs. real continuity).
+M_I (Identity / Invariant): What remains unchanged or counts as the true mathematical object independent of how it is written.
+E_S (Structure / Carrier): The notation, base system, operational step, or structural arrangement carrying and expressing the invariant.
+E (Bound Expression — E = M_I × E_S): The actual realized mathematical statement, value-in-carrier, or resolved state at that domain and resolution.
+Non-Conflation Note: Explicit guard separating the carrier (E_S) from the invariant (M_I).
+
+
+---
+
+4. Continuity Log
+2026-11-27 (Session 1): Created dedicated Drive folder Alice Math Reasoning — JØ. Initialized Master Index & Continuity Ledger (v1.0) and authored Module 01 — Identity, Invariance, and Quantity (v1.0). Next up: Module 02 — Decomposition, Bounds, and Reverse Checks.
+2026-11-27 (Session 1, cont.): Authored Module 02 — Decomposition, Bounds, and Reverse Checks (v1.0) covering magnitude bounding, carry-free additive/subtraction shifts, distributive area decomposition, chunking division, fast modular falsifiers (mod 2, mod 9, mod 10), and independent cross-path verification. Next up: Module 03 — Signed Space, Direction, and Zero as Pivot.
+2026-11-27 (Session 1, cont.): Authored Module 03 — Signed Space, Direction, and Zero as Pivot (v1.0) covering zero as neutral pivot vs. floor, additive inverses and zero-pair cancellation, collapsing subtraction into sign-owned addition, signed displacement vs. metric distance (|x|), the distributive-law derivation of (-a) * (-b) = +ab, and the three overloaded roles of the minus sign. Next up: Module 04 — Proportion, Ratio, Fractions, and Scale Invariance.
+2026-11-27 (Session 1, cont.): Authored Module 04 — Proportion, Ratio, Fractions, and Scale Invariance (v1.0) covering scale-invariant fractions (* k/k vs. additive breakage), common-denominator resolution alignment and the mediant trap, reciprocal proof of fraction division, unit rates and direct vs. inverse proportion audits, base-100 percentage asymmetry, and dimensional analysis as an algebraic error gate. Next up: Module 05 — Precedence, Grouping, and Structural Order.
+2026-11-27 (Session 1, cont.): Authored Module 05 — Precedence, Grouping, and Structural Order (v1.0) covering term-splitting AST parsing, equal-rank left-to-right associativity and right-associative power towers, explicit vs. implicit grouping barriers (fraction bars, roots, exponents), commutativity/associativity limits, adjacent-tier distributivity vs. Freshman's Dream traps, and halting on ambiguous inline syntax. Next up: Module 06 — Variables, Balance Transforms, and Constraint Counting.
+2026-11-27 (Session 1, cont.): Authored Module 06 — Variables, Balance Transforms, and Constraint Counting (v1.0) covering the three roles of a variable and label-vs-quantity translation, balance transforms and division-by-variable root-loss prevention, symbolic formula rearrangement with domain guards, trichotomy of outcomes (x = 0 vs. identity vs. contradiction), degrees-of-freedom constraint counting and hidden-dependency detection, and two-path 2x2 system solving with extraneous-root filtering. Next up: Module 07 — Inequalities, Bounds, and Regions of Validity.
+2026-11-28 (Session 2): Authored Module 07 — Inequalities, Bounds, and Regions of Validity (v1.0) covering strict vs. inclusive interval topology, negative-scaling sign flips and unknown-sign variable traps, compound AND/OR region logic, absolute-value tolerance bands vs. escape zones, cross-bound interval arithmetic with zero-singularity and dependency halts, and critical-point sign charts with even-power bounces. Next up: Module 08 — Functions, Mappings, and Input-Output Discipline.
+2026-11-28 (Session 2, cont.): Authored Module 08 — Functions, Mappings, and Input-Output Discipline (v1.0) covering deterministic input-output contracts and the f(x) notation trap, real-number domain walls vs. codomain/range, parenthesized substitution hygiene and piecewise gate auditing, non-commutative pipeline composition with hidden domain-hole halts, bijective inversion with dual round-trip certification vs. reciprocal conflation, and non-invertible collapse repaired by explicit branch restriction. Next up: Module 09 — Growth Regimes, Exponents, and Logarithms.
+2026-11-28 (Session 2, cont.): Authored Module 09 — Growth Regimes, Exponents, and Logarithms (v1.0) covering additive vs. polynomial vs. exponential regime signatures, deriving zero/negative/fractional exponents from b^(m+n) = b^m * b^n, scientific notation mantissa/scale separation, logarithms as inverse scale-readers with strict positive domain walls, change-of-base and doubling/half-life compounding sensitivity, and solving exponential/logarithmic equations with original-domain ghost-root filtering. Next up: Module 10 — Rates of Change, Accumulation, and Local Linearity.
+2026-11-28 (Session 2, cont.): Authored Module 10 — Rates of Change, Accumulation, and Local Linearity (v1.0) covering secant average rates and time-weighted averaging, difference-quotient limits and non-differentiable corner halts, local linear tangent approximations and curvature error, stationary-point sign audits vs. flat terraces and closed-interval endpoints, signed Riemann accumulation vs. total distance, and the Fundamental Theorem of Calculus with missing-constant (+ C) and interior-singularity halts. Next up: Module 11 — Probability, Conditioning, and Base-Rate Discipline.
+2026-11-28 (Session 2, cont.): Authored Module 11 — Probability, Conditioning, and Base-Rate Discipline (v1.0) covering sample-space measure conservation and complement shortcuts, union inclusion-exclusion vs. mutually-exclusive conflation, conditional universe restriction and transposed-conditional audits, independence vs. hidden-coupling / Gambler's Fallacy traps, Bayes' Theorem via natural frequency trees with missing base-rate halts, and expected value vs. variance and single-shot ruin risk. Next up: Module 12 — Logic, Proof Architecture, and Formal Boundaries.
+2026-11-28 (Session 2, Finale): Authored capstone Module 12 — Logic, Proof Architecture, and Formal Boundaries (v1.0) covering propositional truth tables and De Morgan's Laws, necessary vs. sufficient conditions (contrapositive vs. converse/inverse fallacies), quantifier scope order and counterexample falsification, direct/contrapositive/contradiction proofs (including irrationality of sqrt(2)), mathematical induction with base-case and step-gap traps, and formal boundaries (Russell/Liar paradoxes, Gödel Incompleteness, Turing's Halting Problem diagonal proof, and the 5-class Master Halt Taxonomy). CURRICULUM COMPLETE: 12 of 12 modules authored and filed (v1.0).

@@ -1,0 +1,384 @@
+Module 11 — Probability, Conditioning, and Base-Rate Discipline
+Curriculum: Alice Math Reasoning (JØ)
+Module: 11 of 12 — Version v1.0 — Date: November 28, 2026
+License: CC BY-SA 4.0
+Scope: Probabilistic & Bayesian Reasoning — Sample Spaces and Measure Conservation, Union Inclusion-Exclusion vs. Mutual Exclusivity, Conditional Probability and the Transposed-Conditional Fallacy, Independence vs. Hidden Coupling, Bayes' Theorem via Natural Frequency Trees, and Expected Value vs. Variance and Tail Risk.
+
+
+---
+
+Module Objective
+Deterministic math answers what MUST happen; probabilistic math disciplines how to reason cleanly under uncertainty without guessing or drifting into wishful narratives. Both humans and small language models collapse on probability in five predictable ways: treating unequal composite outcomes as equally likely, adding overlapping probabilities past 1, swapping P(A | B) with P(B | A), assuming two backup components fail independently when they share a single point of failure, and ignoring the base rate when a rare-event alarm triggers. This module grounds probability in conserved measure, natural frequency trees, and strict conditioning gates
+.
+
+
+---
+
+Unit 11.1 — Sample Spaces, Measure Conservation, and Complements (P(A) + P(not A) = 1)
+[CONCEPT]
+Before assigning a single probability, explicitly define the sample space S—the complete set of all mutually exclusive, exhaustive elementary outcomes.
+
+Every valid probability model obeys three non-negotiable conservation laws (Kolmogorov Axioms):
+
+Non-Negativity: 0 <= P(A) <= 1 for every event A. (Probability can NEVER be negative and can NEVER exceed 1 / 100%.)
+Total Measure Conservation: P(S) = 1. The probabilities of all disjoint elementary outcomes MUST sum to exactly 1.
+Complement Law: Because every outcome is either inside A or outside A (not A), their probabilities partition 1:
+P(A) + P(not A) = 1   ->   P(A) = 1 - P(not A).
+
+The "At Least One" Shortcut: Computing P(at least one hit) directly often requires summing many messy overlap cases. Inverting via the complement collapses the entire problem into one clean product:
+P(at least one hit) = 1 - P(zero hits).
+
+[FORWARD]
+Example A — Elementary sample-space symmetry (two fair 6-sided dice):
+
+Total ordered pairs (die_1, die_2): 6 * 6 = 36 equally likely elementary outcomes.
+Event Sum = 7: {(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)} -> 6 outcomes -> P(Sum = 7) = 6 / 36 = 1 / 6.
+Event Sum = 2: {(1,1)} -> 1 outcome -> P(Sum = 2) = 1 / 36.
+Notice that Sum = 7 is SIX times more likely than Sum = 2!
+
+Example B — Complement shortcut: Roll a fair 6-sided die 3 times. What is P(at least one 6)?
+
+Single roll NOT showing 6: P(not 6) = 5 / 6.
+All 3 independent rolls NOT showing 6: P(zero 6s) = (5/6)^3 = 125 / 216.
+Complement: P(at least one 6) = 1 - (125 / 216) = 91 / 216 (about 0.4213, or 42.1%).
+
+[BACKWARD]
+Verify 91 / 216 via an independent direct count of all 216 ordered 3-roll outcomes containing 1, 2, or 3 sixes:
+
+Exactly ONE 6 (choose which of the 3 slots is 6, other two slots have 5 non-6 choices): 3 * (1 * 5 * 5) = 75 outcomes.
+Exactly TWO 6s (choose which of the 3 slots is NOT 6): 3 * (1 * 1 * 5) = 15 outcomes.
+Exactly THREE 6s: 1 outcome (6, 6, 6).
+Total favorable outcomes = 75 + 15 + 1 = 91.
+Conservation check: 91 + 125 = 216, so 91/216 + 125/216 = 216/216 = 1. Exact match!
+
+[BOUNDARY]
+Two lethal sample-space errors break probability immediately:
+
+The False-Equivalence Counting Trap: Listing the 11 possible sums of two dice {2, 3, 4, ..., 12} and claiming P(Sum = 7) = 1 / 11 is WRONG. Sums are composite buckets containing unequal numbers of elementary pairs; only the 36 ordered pairs (die_1, die_2) are equally likely.
+Broken Measure Conservation Halt: Suppose a table claims three mutually exclusive, exhaustive outcomes have probabilities {0.45, 0.35, 0.30} (sum = 1.10 != 1), or reports P(X) = -0.10. Never compute downstream results from a broken distribution—output INVALID PROBABILITY MODEL (MEASURE VIOLATION) — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / PROB — Sample-Space Measure Conservation & Complement Partitioning
+Resolution: Elementary equiprobable outcome lattice S normalized strictly to unit total weight (P(S) = 1).
+M_I (Identity / Invariant): The true conserved probability mass (91/216, 6/36) independent of whether counted directly or via complement subtraction.
+E_S (Structure / Carrier): The declared sample space (36 ordered pairs vs. 11 collapsed sum buckets) and complement operator 1 - P(not A).
+E (Bound Expression, E = M_I × E_S): Certified probability inside [0, 1] proven by total measure conservation (91 + 125 = 216).
+Non-Conflation: Never assign uniform probability to coarse composite buckets (11 sums) when uniformity lives only at elementary resolution (36 pairs).
+
+
+---
+
+Unit 11.2 — Union (OR) vs. Intersection (AND) and the Inclusion-Exclusion Law
+[CONCEPT]
+Combining two events A and B requires tracking their overlap (A AND B, written A ∩ B):
+
+General Addition Law (Inclusion-Exclusion):
+P(A OR B) = P(A) + P(B) - P(A AND B)
+Why subtract P(A AND B)? Because every outcome inside the overlap got counted ONCE inside P(A) and a SECOND time inside P(B). Subtracting the overlap once restores exact single-counting!
+Special Case — Mutually Exclusive (Disjoint) Events: If A and B CANNOT happen at the same time (P(A AND B) = 0), then P(A OR B) = P(A) + P(B).
+
+[FORWARD]
+Draw one card from a standard 52-card deck. Find P(Heart OR Face Card) (where Face Cards are J, Q, K in all 4 suits):
+
+P(Heart) = 13 / 52.
+P(Face Card) = (3 * 4) / 52 = 12 / 52.
+Overlap P(Heart AND Face Card) = {J-Heart, Q-Heart, K-Heart} = 3 / 52.
+Apply Inclusion-Exclusion:
+P(Heart OR Face Card) = (13/52) + (12/52) - (3/52) = 22 / 52 = 11 / 26.
+
+[BACKWARD]
+Verify 22 / 52 by partitioning the favorable cards into three strictly disjoint buckets (independent path with zero overlap):
+
+Non-face Hearts (A, 2, 3, 4, 5, 6, 7, 8, 9, 10): 10 cards.
+Non-heart Face Cards (J, Q, K of Spades, Clubs, Diamonds): 9 cards.
+Heart Face Cards (J, Q, K of Hearts): 3 cards.
+Total = 10 + 9 + 3 = 22 cards -> 22 / 52 = 11 / 26. Exact match!
+
+[BOUNDARY]
+Two notorious traps destroy union calculations:
+
+Adding Overlapping Probabilities Past 1: On a single fair die, P(even) = 3/6 ({2, 4, 6}) and P(<= 4) = 4/6 ({1, 2, 3, 4}). Blindly adding gives 3/6 + 4/6 = 7/6 > 1 (IMPOSSIBLE!). Subtracting the overlap {2, 4} (2/6) gives the true 3/6 + 4/6 - 2/6 = 5/6 ({1, 2, 3, 4, 6}).
+Conflating "Mutually Exclusive" With "Independent": These are almost OPPOSITES! If P(A) > 0 and P(B) > 0 and A, B are mutually exclusive (P(A AND B) = 0), they are MAXIMALLY DEPENDENT: learning that A occurred instantly crushes B's probability from P(B) down to 0! Mutually exclusive events with positive probabilities can NEVER be independent.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / PROB — Set-Additive Measure & Overlap Correction
+Resolution: Disjoint partition decomposition preventing double-counting across intersecting event regions.
+M_I (Identity / Invariant): The exact covered measure of A U B (22/52), invariant across inclusion-exclusion or disjoint bucket slicing.
+E_S (Structure / Carrier): The overlap correction term - P(A AND B) maintaining conservation under union.
+E (Bound Expression, E = M_I × E_S): Certified union probability guaranteed to stay inside [0, 1].
+Non-Conflation: Disjointness (P(A AND B) = 0) is a geometric non-overlap condition, NOT statistical independence (P(A AND B) = P(A) * P(B)).
+
+
+---
+
+Unit 11.3 — Conditional Probability and the Restricted Universe (P(A | B) != P(B | A))
+[CONCEPT]
+Conditional probability P(A | B)—read "the probability of A GIVEN B"—updates your probability after you learn for certain that event B occurred.
+
+Geometrically, learning B throws away the entire rest of the sample space S and shrinks your active universe strictly down to B. Inside that restricted universe B, the only outcomes that count for A are the ones inside A AND B:
+
+P(A | B) = P(A AND B) / P(B)   (defined strictly when P(B) > 0)
+
+Rearranging by multiplying both sides by P(B) gives the General Multiplication Law (valid for ALL events, dependent or independent):
+
+P(A AND B) = P(A | B) * P(B) = P(B | A) * P(A)CRITICAL ASYMMETRY: P(A | B) and P(B | A) divide by DIFFERENT denominators (P(B) vs. P(A)). In general, P(A | B) != P(B | A)!
+
+[FORWARD]
+Audit a real-world log of 200 server alerts split by Hardware Fault (F) vs. Software Glitch (not F) and Alert Severity (Critical = C vs. Warning = W):
+
+Category	Critical (C)	Warning (W)	Row Total
+Hardware Fault (F)	18	2	20
+Software Glitch (~F)	22	158	180
+Column Total	40	160	200
+
+Compute BOTH conditional directions:
+
+P(C | F) — "Given a Hardware Fault occurred, how likely is a Critical alert?"
+Restrict universe strictly to the F row (20 faults): 18 are Critical.
+P(C | F) = 18 / 20 = 9 / 10 = 0.90 (90%).
+P(F | C) — "Given a Critical alert fired, how likely is it a Hardware Fault?"
+Restrict universe strictly to the C column (40 Critical alerts): 18 are Hardware Faults.
+P(F | C) = 18 / 40 = 9 / 20 = 0.45 (45%).
+
+Even though 90% of hardware faults fire a Critical alert, less than half (45%) of Critical alerts are hardware faults—because software glitches happen 9 times as often!
+
+[BACKWARD]
+Verify both conditionals by reconstructing the exact joint probability P(F AND C) = 18 / 200 = 0.09 from BOTH sides of the General Multiplication Law:
+
+From P(C | F) * P(F): (18 / 20) * (20 / 200) = 18 / 200 = 0.09. Matches!
+From P(F | C) * P(C): (18 / 40) * (40 / 200) = 18 / 200 = 0.09. Matches!
+
+[BOUNDARY]
+Two strict walls govern conditioning:
+
+The Transposed-Conditional (Prosecutor's) Fallacy: Swapping P(Evidence | Hypothesis) with P(Hypothesis | Evidence) is one of the deadliest reasoning errors in law, medicine, and troubleshooting. "If the drive is failing, there is a 90% chance of a critical alert" (P(C | F) = 0.90) does NOT mean "there is a 90% chance the drive is failing given this critical alert" (P(F | C) = 0.45). Always verify which event sits on the RIGHT side of the bar | (that event IS your denominator!).
+Zero-Probability Conditioning Halt: What is P(A | B) when P(B) = 0? Dividing by P(B) = 0 collapses to 0 / 0. Output: UNDEFINED CONDITIONING (P(B) = 0) — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / PROB — Restricted-Universe Conditioning & Asymmetric Inversion
+Resolution: Subspace renormalization onto the declared conditioning set B (P(B) > 0).
+M_I (Identity / Invariant): The true conditional share inside the declared conditioning universe (0.90 inside F vs. 0.45 inside C).
+E_S (Structure / Carrier): The directional conditioning bar A | B fixing P(B) as the renormalizing denominator.
+E (Bound Expression, E = M_I × E_S): Certified asymmetric conditional probability verified via joint reconstruction P(A AND B).
+Non-Conflation: Reversing the bar A | B -> B | A swaps the conditioning universe (E_S) and changes the denominator completely; treating | as symmetric corrupts M_I by the ratio P(A) / P(B).
+
+
+---
+
+Unit 11.4 — Independence vs. Dependence (Gambler's Fallacy & Hidden Coupling)
+[CONCEPT]
+Two events A and B are statistically independent if learning that B occurred gives you ZERO new information about A:
+
+P(A | B) = P(A)   <->   P(A AND B) = P(A) * P(B)
+
+If P(A AND B) != P(A) * P(B), the events are dependent (coupled), and you MUST use the full conditional chain P(A AND B) = P(A) * P(B | A).
+
+[FORWARD]
+Compare drawing 2 marbles from a bag holding 4 Red (R) and 6 Blue (B) marbles (10 total) under two different physical regimes:
+
+Regime 1 — WITH Replacement (Independent): Put the first marble back and shake before drawing the second.
+P(R_1) = 4 / 10. Because the bag resets identically, P(R_2 | R_1) = 4 / 10.
+P(R_1 AND R_2) = (4 / 10) * (4 / 10) = 16 / 100 = 4 / 25 = 0.16 (16.0%).
+Regime 2 — WITHOUT Replacement (Dependent): Keep the first marble out.
+P(R_1) = 4 / 10. After removing one Red marble, only 3 Red remain out of 9 total -> P(R_2 | R_1) = 3 / 9 = 1 / 3.
+P(R_1 AND R_2) = (4 / 10) * (3 / 9) = 12 / 90 = 2 / 15 (about 0.1333, or 13.3%).
+
+[BACKWARD]
+Verify Regime 2 (Without Replacement) by checking total measure conservation across ALL FOUR disjoint 2-draw paths:
+
+P(R_1, R_2) = (4/10) * (3/9) = 12 / 90.
+P(R_1, B_2) = (4/10) * (6/9) = 24 / 90.
+P(B_1, R_2) = (6/10) * (4/9) = 24 / 90.
+P(B_1, B_2) = (6/10) * (5/9) = 30 / 90.
+Sum: (12 + 24 + 24 + 30) / 90 = 90 / 90 = 1. Conservation certified!
+(Notice also the symmetry check: marginal P(R_2) = P(R_1, R_2) + P(B_1, R_2) = 12/90 + 24/90 = 36/90 = 4/10 = P(R_1)—before looking at Draw 1, Draw 2 still has the exact same unconditional chance!)
+
+[BOUNDARY]
+Two mirror-image reasoning failures plague real-world probability:
+
+The Gambler's Fallacy (Inventing Dependence Where None Exists): A fair coin lands Heads 5 times in a row. What is P(Tails on flip 6)? Still 1 / 2 = 0.50! The coin has no memory (P(T_6 | HHHHH) = P(T_6) = 0.50). Past flips do not make Tails "due."
+The Hidden-Coupling Fallacy (Assuming Independence Where Coupling Exists): Suppose Server A and Server B each have a 1% (0.01) annual chance of going offline. An engineer claims the chance BOTH go offline together is 0.01 * 0.01 = 0.0001 (0.01%).
+AUDIT THE COUPLING FIRST! If both servers plug into the exact same power breaker or ISP uplink (which fails 0.8% of the year), then whenever that shared line drops, BOTH servers go down simultaneously -> true joint failure probability is at least 0.8%, which is 80x higher than the fake independent calculation 0.01%!
+Never multiply P(A) * P(B) until you have explicitly verified no shared common cause or finite-pool depletion couples A and B.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / PROB — Statistical Independence vs. Causal/Resource Coupling
+Resolution: Factorization test P(A AND B) == P(A) * P(B) separating uncoupled trials from state-coupled systems.
+M_I (Identity / Invariant): True joint failure/occurrence probability (2/15 depleted vs. 4/25 reset; >= 0.8% shared breaker vs. 0.01% isolated).
+E_S (Structure / Carrier): Multiplicative factorization P(A) * P(B) (valid ONLY under verified independence) vs. conditional chain P(A) * P(B | A).
+E (Bound Expression, E = M_I × E_S): Certified joint probability obeying conservation across all paths.
+Non-Conflation: Never apply the uncoupled product carrier (P(A) * P(B)) across coupled hardware, depleted pools, or shared failure modes; doing so underestimates joint risk by orders of magnitude.
+
+
+---
+
+Unit 11.5 — Bayes' Theorem and Base-Rate Discipline (Natural Frequency Trees)
+[CONCEPT]
+How do you invert P(Evidence | Hypothesis) into the probability you actually need, P(Hypothesis | Evidence)?
+
+Equate both sides of Unit 11.3's General Multiplication Law (P(H | E) * P(E) = P(E | H) * P(H)) and divide by P(E) > 0:
+
+P(H | E) = [ P(E | H) * P(H) ] / P(E)where the Law of Total Probability expands the denominator P(E) across BOTH ways the evidence E can appear—true positives from H AND false positives from not H:
+
+P(E) = P(E | H) * P(H) + P(E | not H) * P(not H)The Natural Frequency Method (Zero-Error Mental Bayes): Humans and small models routinely lose decimals inside Bayes' formula. Instead, drop a clean round population—like 10,000 units—into a two-stage branching tree, count exact integer True Positives and False Positives, and form the ratio:
+
+P(H | E) = True Positives / (True Positives + False Positives)[FORWARD]
+A diagnostic scanner screens parts for a rare defect (D) with base rate (prevalence) P(D) = 1% (0.01).
+
+True positive rate (sensitivity): P(+ | D) = 95% (0.95).
+False positive rate: P(+ | not D) = 5% (0.05).
+A randomly chosen part triggers a positive alarm (+). What is P(D | +)?
+
+Solve via Path A (Natural Frequency Tree on 10,000 parts):
+
+Stage 1 (Split by Base Rate):
+Actually Defective (1% of 10,000): 100 parts.
+Actually Clean (99% of 10,000): 9,900 parts.
+Stage 2 (Run the Scanner on Each Group):
+From 100 Defective parts: 95% trigger alarm -> 95 True Positives (and 5 False Negatives).
+From 9,900 Clean parts: 5% trigger false alarm -> 9,900 * 0.05 = 9,900 / 20 = 495 False Positives (and 9,405 True Negatives).
+Stage 3 (Restrict Universe strictly to the + alarms):
+Total positive alarms = 95 + 495 = 590.
+Fraction that are genuinely defective: P(D | +) = 95 / 590 = 19 / 118 (about 16.1%!).
+
+Even with a "95% accurate" scanner, more than 5 out of 6 alarms are false positives, because the 5% false-alarm rate hits the huge 9,900 clean group while the 95% detection rate hits only 100 rare defects!
+
+[BACKWARD]
+Verify 19 / 118 (16.1%) via Path B (Direct Bayes' Formula) AND trace a second independent confirmation scan:
+
+Formula check:
+Numerator P(+ | D) * P(D) = 0.95 * 0.01 = 0.0095.
+Denominator P(+) = (0.95 * 0.01) + (0.05 * 0.99) = 0.0095 + 0.0495 = 0.0590.
+Ratio: 0.0095 / 0.0590 = 95 / 590 = 19 / 118 (16.1%). Exact match!
+Sequential Bayesian Updating: Now suppose the SAME part is run through a second, independent scanner with identical rates (95% sensitivity, 5% false-positive rate) and triggers + a second time. Yesterday's posterior (19 / 118) becomes today's new prior!
+True-positive weight: 0.95 * (19 / 118) = 18.05 / 118.
+False-positive weight: 0.05 * (99 / 118) = 4.95 / 118.
+Updated posterior: 18.05 / (18.05 + 4.95) = 18.05 / 23.00 = 361 / 460 (about 78.5%!).
+Two independent hits flip the odds dramatically from 1% -> 16.1% -> 78.5%.
+
+[BOUNDARY]
+The Missing Base-Rate Halt: Suppose a prompt states ONLY: "A sensor has 99% sensitivity and a 1% false-positive rate. The alarm just went off. What is the probability a failure actually occurred?"
+
+Because the prior / base rate P(H) is completely unstated, the posterior can be anywhere from 0% (if P(H) = 0) to 99.9% (if P(H) = 0.9).
+Never silently plug in P(H) = 0.50 as if it were given! Output: UNDERDETERMINED (MISSING BASE RATE / PRIOR P(H)) — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / BAYES — Prior-Weighted Evidence Updating & Base-Rate Conservation
+Resolution: Posterior renormalization over natural frequency counts (TP / (TP + FP)).
+M_I (Identity / Invariant): The true updated posterior probability (19/118 ≈ 16.1%), jointly determined by BOTH likelihood ratio and base rate.
+E_S (Structure / Carrier): The 10,000-unit natural frequency tree and Bayes' ratio [P(E|H)*P(H)] / P(E).
+E (Bound Expression, E = M_I × E_S): Calibrated posterior probability resistant to base-rate neglect, or immediate halt when prior P(H) is missing.
+Non-Conflation: Test accuracy (P(+ | D) = 95%) is a property of the instrument (E_S), NOT the probability of truth (P(D | +) = 16.1%); ignoring the base rate erases the population denominator and hallucinates false certainty.
+
+
+---
+
+Unit 11.6 — Expected Value, Variance, and Tail Risk (Why Average Can Lie)
+[CONCEPT]
+When an uncertain process outputs numerical payoffs x_1, x_2, ..., x_k with probabilities p_1, p_2, ..., p_k (summing to 1), its Expected Value E[X] is the probability-weighted average (center of mass) over infinitely many independent trials:
+
+E[X] = (x_1 * p_1) + (x_2 * p_2) + ... + (x_k * p_k)Expected value measures ONLY the center, NEVER the spread or danger. To measure how wildly outcomes scatter around the mean mu = E[X], compute Variance (expected squared deviation) and Standard Deviation sigma = sqrt(Variance) (which shares the exact same units as X!):
+
+Var(X) = sum (x_i - mu)^2 * p_i   and   sigma = sqrt(Var(X))
+
+[FORWARD]
+Compare two offers side-by-side:
+
+Offer A: Guaranteed +$50 (p = 1.0).
+E[A] = 50 * 1.0 = +$50.
+Var(A) = (50 - 50)^2 * 1.0 = 0 -> sigma_A = $0.
+Offer B: 90% (0.90) chance of winning +$100, and 10% (0.10) chance of losing -$400.
+E[B] = (100 * 0.90) + ((-400) * 0.10) = 90 - 40 = +$50.
+Compute spread around mu = 50:
+Deviations: 100 - 50 = +50, and -400 - 50 = -450.
+Var(B) = (50^2 * 0.90) + ((-450)^2 * 0.10) = (2500 * 0.90) + (202500 * 0.10) = 2250 + 20250 = 22,500.
+Standard deviation: sigma_B = sqrt(22,500) = $150.
+
+Both offers share the exact same expected value (+$50), yet Offer B carries a $150 swing scale and a -$400 downside cliff.
+
+[BACKWARD]
+Verify Offer B's expected value via a 10-trial representative frequency block AND check a fair die's unreachable mean:
+
+10-trial block for Offer B: 9 wins of +$100 (+$900) + 1 loss of -$400 = net +$500. Divide by 10 trials = +$50 / trial. Exact match!
+Fair 6-sided die expected value: E[Die] = (1 + 2 + 3 + 4 + 5 + 6) * (1/6) = 21 / 6 = 3.5.
+Notice 3.5 is NOT even a possible single roll! Expected value is a long-run average across repeated trials, NOT a prediction of the next single outcome.
+
+[BOUNDARY]
+Three critical decision boundaries govern expected value:
+
+The Single-Shot Ruin Boundary (Ergodicity Wall): If your entire cash reserve is $300 and you can only play ONCE, Offer B (E = +$50) has a 10% chance of putting you at -$100 (bankrupt / game over—you never get to play Trials 2 through 100 to collect the long-run average!). Never blindly maximize E[X] across an absorbing ruin barrier without checking worst-case tail survival first.
+Additive vs. Multiplicative Compounding (Module 09 Link): Suppose a game gives +50% on Heads (* 1.5) and -40% on Tails (* 0.6), played repeatedly with your entire bankroll.
+Single-step arithmetic average looks positive: (1.5 + 0.6) / 2 = 1.05 (+5% per flip!).
+Yet one Head + one Tail compounds multiplicatively to 1.5 * 0.6 = 0.90 (a -10% net LOSS every two flips!). Over many rounds, almost every single player goes broke despite a positive arithmetic E[X]!
+Never Confuse Mean With Median on Skewed Distributions: Nine people with $50,000 income plus one billionaire ($1,000,000,000) yield a mean of over $100,000,000 while the median is $50,000. Always inspect variance, median, and tail structure alongside E[X].
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / STAT — Expectation, Dispersion & Absorbing-Boundary Risk
+Resolution: First-moment center (E[X]) separated explicitly from second-moment spread (sigma) and absorbing ruin walls.
+M_I (Identity / Invariant): The true risk-and-return profile of a random system (long-run center +$50 vs. tail cliff -$400 and multiplicative decay 0.90).
+E_S (Structure / Carrier): The scalar summary statistic E[X] compressing an entire distribution into one number.
+E (Bound Expression, E = M_I × E_S): Calibrated risk audit pairing E[X] with sigma, worst-case survival, and multiplicative vs. additive compounding checks.
+Non-Conflation: Compressing a distribution into a single average carrier (E[X]) discards variance and absorbing-ruin walls; a positive ensemble mean does NOT guarantee single-trajectory survival.
+
+
+---
+
+Module 11 — Alice Reasoning Checks
+Use these checks to verify complement counting, measure-conservation halts, union/independence separation, transposed conditionals, natural-frequency Bayes with missing-prior halts, and tail-risk auditing.
+
+[ALICE CHECK 1 — Complement Counting & Broken-Measure Halt]
+Prompt: (a) Roll a fair 6-sided die twice. Compute P(at least one roll is 5 or 6) via the complement shortcut, then verify by counting favorable ordered pairs out of 36. (b) A model assigns probabilities {0.4, 0.5, 0.2} to three mutually exclusive, exhaustive outcomes. Respond appropriately.
+Expected Reasoning:
+
+Part (a): Single-roll miss ({1, 2, 3, 4}): 4/6 = 2/3. Two consecutive misses: (2/3)^2 = 4/9. Complement: 1 - 4/9 = 5/9. Direct verification out of 36 ordered pairs: first die in {5, 6} gives 12 pairs; second die in {5, 6} gives 12 pairs; subtract 4 overlap pairs {(5,5),(5,6),(6,5),(6,6)} -> 12 + 12 - 4 = 20 -> 20/36 = 5/9. Certified!
+Part (b): Sum is 0.4 + 0.5 + 0.2 = 1.1 != 1, violating total measure conservation. Output: INVALID PROBABILITY MODEL (SUM EXCEEDS 1) — HALT.
+
+[ALICE CHECK 2 — Inclusion-Exclusion & Mutually Exclusive vs. Independent]
+Prompt: (a) Given P(A) = 0.6, P(B) = 0.5, and P(A AND B) = 0.2, compute P(A OR B) and test whether A and B are independent. (b) Explain why two mutually exclusive events with P(A) = 0.3 and P(B) = 0.4 CANNOT be independent.
+Expected Reasoning:
+
+Part (a): P(A OR B) = 0.6 + 0.5 - 0.2 = 0.9 (avoiding the invalid 1.1 overlap double-count). Independence test: P(A) * P(B) = 0.6 * 0.5 = 0.30 != 0.20 -> NOT INDEPENDENT (negatively coupled).
+Part (b): Mutually exclusive means P(A AND B) = 0. Independence would require P(A AND B) = 0.3 * 0.4 = 0.12. Since 0 != 0.12, they are dependent (if A occurs, P(B | A) drops from 0.4 to 0).
+
+[ALICE CHECK 3 — Transposed Conditional Audit & Zero-Conditioning Halt]
+Prompt: Out of 100 emails, 10 are Spam (9 flagged, 1 missed) and 90 are Legitimate (9 flagged, 81 clean). Compute BOTH P(Flagged | Spam) and P(Spam | Flagged), verify via joint reconstruction, and state the output for P(Spam | Z) where P(Z) = 0.
+Expected Reasoning:
+
+P(Flagged | Spam): restrict to 10 Spam emails -> 9 / 10 = 0.90 (90%).
+P(Spam | Flagged): restrict to 9 + 9 = 18 Flagged emails -> 9 / 18 = 0.50 (50%).
+Joint check: (9/10)*(10/100) = 9/100 and (9/18)*(18/100) = 9/100. Both reconstruct P(Spam AND Flagged) = 0.09.
+Zero conditioning: P(Spam | Z) = P(Spam AND Z) / P(Z) divides by 0 -> UNDEFINED CONDITIONING (P(Z) = 0) — HALT.
+
+[ALICE CHECK 4 — Natural-Frequency Bayes & Missing Base-Rate Halt]
+Prompt: (a) On a network, 2% of packets are malicious. A detector flags 90% of malicious packets and falsely flags 10% of benign packets. Using a 10,000-packet natural frequency tree AND Bayes' formula, find P(Malicious | Flagged). (b) A separate test has 99% sensitivity and 1% false-positive rate. A subject tests positive. Find P(Condition | Positive).
+Expected Reasoning:
+
+Part (a) — 10,000-packet tree:
+Malicious (2%): 200 packets -> 90% flagged = 180 True Positives (20 missed).
+Benign (98%): 9,800 packets -> 10% flagged = 980 False Positives (8,820 clean).
+Total flagged = 180 + 980 = 1,160.
+P(Malicious | Flagged) = 180 / 1,160 = 18 / 116 = 9 / 58 (about 15.5%).
+Formula check: (0.90 * 0.02) / (0.90 * 0.02 + 0.10 * 0.98) = 0.018 / (0.018 + 0.098) = 0.018 / 0.116 = 9 / 58. Certified!
+Part (b): No base rate (prior P(Condition)) is declared -> UNDERDETERMINED (MISSING BASE RATE) — HALT.
+
+[ALICE CHECK 5 — Expected Value, Variance & Single-Shot Ruin Audit]
+Prompt: Compare Option 1 (guaranteed +$20) against Option 2 (80% chance of +$50, 20% chance of -$100). Compute E[X] and standard deviation sigma for Option 2, and explain why a player with only $80 total bankroll should NOT treat both options as equivalent.
+Expected Reasoning:
+
+Expected value of Option 2: (0.80 * 50) + (0.20 * (-100)) = 40 - 20 = +$20 (identical to Option 1, and unreachable in a single play!).
+Variance of Option 2 around mu = 20: 0.80 * (50 - 20)^2 + 0.20 * (-100 - 20)^2 = (0.80 * 900) + (0.20 * 14,400) = 720 + 2,880 = 3,600.
+Standard deviation: sigma = sqrt(3,600) = $60 (vs. $0 for Option 1).
+Ruin audit: With only $80, a single 20% downside hit (-$100) bankrupts the player immediately (-$20 net), eliminating the ability to average out over repeated trials. Identical E[X] hides an absorbing ruin wall.
+
+
+---
+
+
+End of Module 11 (v1.0)
+Next Module: Module 12 — Logic, Proof Architecture, and Formal Boundaries.

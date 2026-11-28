@@ -1,0 +1,324 @@
+Module 04 — Proportion, Ratio, Fractions, and Scale Invariance
+Curriculum: Alice Math Reasoning (JØ)
+Module: 04 of 12 — Version v1.0 — Date: November 27, 2026
+License: CC BY-SA 4.0
+Scope: Rational & Proportional Reasoning — Fractions as Scale-Invariant Ratios, Common Resolution Before Combining, Deriving Fraction Multiplication and Division, Unit Rates and Direct vs. Inverse Proportion, Percentages as Base-100 Operators and Asymmetry, and Dimensional Analysis as an Error Gate.
+Module Objective
+Fractions, ratios, rates, percentages, and unit conversions are not five separate chapters of school math—they are five carriers for one single structural idea: multiplicative scaling and invariant proportion. Both humans and small language models break on rational math when they treat a fraction as two unrelated whole numbers stacked over a bar, add numerators and denominators blindly, forget which base a percentage acts on, or drop units during conversion. This module unifies all five under scale invariance and dimensional conservation.
+Unit 4.1 — Fractions as Scale-Invariant Ratios (Why 3/4 = 6/8 = 75/100)
+[CONCEPT]
+A fraction a / b (with b != 0) is NOT two independent integers glued together—it is a single relational scale comparing part a to reference unit b (equivalently, a copies of size 1/b, or the exact quotient a ÷ b).
+
+Because multiplying any number by 1 leaves its value unchanged (Unit 1.3), multiplying both numerator and denominator by the same non-zero factor k multiplies the fraction by a disguised 1 (k / k = 1):
+
+(a / b) * (k / k) = (a * k) / (b * k)This changes the resolution (slicing each unit into k finer pieces and counting k times as many pieces) while keeping the underlying ratio strictly invariant:
+3/4 = 6/8 = 9/12 = 75/100 = 0.75.
+
+Two fractions a/b and c/d (with b != 0, d != 0) represent the exact same ratio if and only if they reduce to the same simplest form—or equivalently, if their cross-products match: a * d = b * c.
+
+[FORWARD]
+Test whether 18/24 and 21/28 name the exact same ratio:
+
+Reduce 18/24 by pulling out common factor 6: (3 * 6) / (4 * 6) = 3/4.
+Reduce 21/28 by pulling out common factor 7: (3 * 7) / (4 * 7) = 3/4.
+Both collapse to 3/4. Same underlying ratio carried at two different resolutions (24-grid vs. 28-grid).
+
+[BACKWARD]
+Verify equivalence using the cross-product test a * d = b * c (independent path):
+
+Left product 18 * 28: split 28 = 30 - 2 -> (18 * 30) - (18 * 2) = 540 - 36 = 504.
+Right product 24 * 21: split 21 = 20 + 1 -> (24 * 20) + (24 * 1) = 480 + 24 = 504.
+504 = 504. Equivalence certified.
+
+[BOUNDARY]
+The Additive Scaling Trap: You can scale a fraction's numerator and denominator multiplicatively (* k / k), NEVER additively (+ k to top and bottom).
+
+Start with 3/4 = 0.75.
+Add +1 to both top and bottom: (3 + 1) / (4 + 1) = 4/5 = 0.80 != 0.75.
+Adding the same constant to both terms always pulls a positive fraction closer to 1 (unless it already equals 1).
+Also, k MUST be non-zero: multiplying top and bottom by 0 produces 0/0, which destroys all ratio information and forces an INDETERMINATE — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / RAT — Rational Equivalence & Multiplicative Scale Invariance
+Resolution: Partition fineness specified by denominator b (with b != 0).
+M_I (Identity / Invariant): The true rational ratio (3/4) conserved across all non-zero scale resamplings.
+E_S (Structure / Carrier): The chosen numerator-denominator grid (18/24, 21/28, 75/100) and scaling identity k/k.
+E (Bound Expression, E = M_I × E_S): Equivalent rational representations pointing to the exact same value at different slice granularities.
+Non-Conflation: Changing denominator resolution (E_S) via * k/k preserves M_I; applying additive shifts (+k / +k) mutates M_I silently.
+Unit 4.2 — Common Resolution Before Combining (Adding and Subtracting Fractions)
+[CONCEPT]
+Addition and subtraction require a shared unit. You cannot add 3 meters + 2 feet and call the result 5 without first converting both into a common unit. Fractions obey the exact same law: the denominator IS the unit size (1/4 = quarters, 1/6 = sixths), and the numerator IS the count of those units.
+
+To compute a/b + c/d:
+
+Find a common denominator (a shared resolution grid that both b and d divide evenly into).
+Convert each fraction onto that shared grid using disguised 1s (k/k).
+Add or subtract ONLY the numerators (counts) while keeping the shared denominator (unit size) fixed.
+Reduce the final fraction if top and bottom share a common factor.
+
+[FORWARD]
+Compute 3/4 + 5/6:
+
+Rough bound first: 3/4 = 0.75, and 5/6 is just over 0.8 (0.833...). The sum MUST sit near 1.58, strictly between 1.5 and 2.
+Choose shared resolution grid: smallest common multiple of 4 and 6 is 12.
+Convert both onto twelfths:
+3/4 = (3 * 3) / (4 * 3) = 9/12.
+5/6 = (5 * 2) / (6 * 2) = 10/12.
+Combine counts on the shared grid: 9/12 + 10/12 = (9 + 10) / 12 = 19/12 (or mixed form 1 + 7/12).
+Fence check: 1 + 7/12 is slightly above 1 + 6/12 = 1.5. Matches the 1.58 bound.
+
+[BACKWARD]
+Verify by reversing addition into subtraction:
+
+Compute 19/12 - 5/6 = 19/12 - 10/12 = 9/12.
+Reduce 9/12 by dividing top and bottom by 3: 3/4. Exact starting operand reconstructed.
+
+[BOUNDARY]
+The Mediant Fallacy (Adding Straight Across): A notorious shortcut error computes 3/4 + 5/6 as (3 + 5) / (4 + 6) = 8/10 = 4/5 = 0.80.
+Look at why your magnitude bound catches this instantly: 5/6 ALONE is 0.833..., so adding positive 3/4 to 5/6 CANNOT possibly shrink the total down to 0.80!
+Structurally, for any positive fractions a/b < c/d, the straight-across expression (a + c) / (b + d) (called the mediant) ALWAYS falls strictly between a/b and c/d—it acts like a weighted average, never a sum.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / RAT — Resolution Alignment for Additive Combination
+Resolution: Common-denominator unit grid (least common multiple lcm(b, d)).
+M_I (Identity / Invariant): The exact combined rational value (19/12) conserved across grid alignment.
+E_S (Structure / Carrier): The aligned unit denominator (12) converting heterogeneous slice sizes (1/4 and 1/6) into commensurable counts.
+E (Bound Expression, E = M_I × E_S): The valid sum (9 + 10)/12 = 19/12.
+Non-Conflation: Numerators are counts and denominators are unit scales; combining counts before aligning unit scales (E_S) produces a broken average instead of a sum.
+Unit 4.3 — Multiplying and Dividing Fractions (Scaling a Scale & Proving "Invert and Multiply")
+[CONCEPT]
+Unlike addition, multiplication does NOT need a common denominator, because multiplication is scaling a scale: taking a/b of c/d multiplies the counts together and multiplies the subdivisions together:
+
+(a / b) * (c / d) = (a * c) / (b * d)Smart simplification: factor and cancel common factors between any numerator and any denominator BEFORE multiplying, so the numbers stay small and carry-free.
+
+Now derive fraction division without memorizing "keep-change-flip" on blind faith:
+What is (a / b) / (c / d) (where b, c, d != 0)?
+
+Multiply the entire compound fraction by a disguised 1: ((d / c) / (d / c)) = 1.
+Denominator collapses to (c / d) * (d / c) = (c * d) / (d * c) = 1.
+Numerator becomes (a / b) * (d / c).
+Dividing by 1 leaves (a / b) * (d / c).
+
+Thus dividing by a non-zero fraction c/d is forced to equal multiplying by its multiplicative inverse (reciprocal) d/c.
+
+[FORWARD]
+Example A — Multiply (14 / 15) * (5 / 21) with pre-cancellation:
+
+Factor visibly: 14 = 2 * 7, 21 = 3 * 7, 5 = 1 * 5, 15 = 3 * 5.
+Cancel 7/7 = 1 and 5/5 = 1: leaves (2 / 3) * (1 / 3) = 2 / 9.
+
+Example B — Divide (3 / 4) / (2 / 5):
+
+Rough bound: 2/5 = 0.4, and 3/4 = 0.75. How many 0.4s fit inside 0.75? Almost 2 (just under 2).
+Apply reciprocal identity: (3 / 4) * (5 / 2) = (3 * 5) / (4 * 2) = 15 / 8 = 1 + 7/8 (1.875).
+Fence check: 1.875 sits right below 2.
+
+[BACKWARD]
+Verify both examples independently:
+
+Check Example A without pre-canceling: (14 * 5) / (15 * 21) = 70 / 315. Divide both by 35: 70 / 35 = 2, 315 / 35 = 9 -> 2/9. Matches.
+Check Example B by reversing division into multiplication: (15 / 8) * (2 / 5). Cancel 5 (15/5 = 3) and 2 (2/8 = 1/4) -> 3/4. Reconstructs exact starting dividend.
+
+[BOUNDARY]
+Three critical boundaries apply to fraction scaling:
+
+"Multiplication Always Makes Bigger / Division Always Makes Smaller" is FALSE. Multiplying a positive number by a fraction in (0, 1) shrinks it (10 * (1/2) = 5). Dividing a positive number by a fraction in (0, 1) enlarges it (6 / (1/2) = 12, because twelve halves fit inside 6).
+Never Cross-Cancel Across Addition or Subtraction: You can cancel common factors in (14/15) * (5/21) because multiplication is associative and commutative. You can NEVER cancel across (14/15) + (5/21) or (a + b) / a ((6 + 4) / 6 = 10/6 = 5/3, NOT 4!).
+Zero Numerator in Divisor Halts: Evaluating (3/4) / (0/5) fails because 0/5 = 0 has no reciprocal (5/0 is undefined). Output: UNDEFINED — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / RAT — Multiplicative Group Structure & Reciprocal Inversion
+Resolution: Rational field operations over non-zero divisors (Q \ {0}).
+M_I (Identity / Invariant): The exact scaled ratio or quotient (2/9, 15/8) preserved across factorization and reciprocal inversion.
+E_S (Structure / Carrier): Factor cancellation (k/k = 1) and reciprocal scaling ((d/c) / (d/c) = 1).
+E (Bound Expression, E = M_I × E_S): Simplified rational output resolved without inflated intermediate products.
+Non-Conflation: Factor cancellation belongs strictly to multiplicative structure (E_S), never additive terms; zero lacks a multiplicative inverse and forces a domain halt.
+Unit 4.4 — Unit Rates and Direct vs. Inverse Proportion
+[CONCEPT]
+A ratio compares two quantities (3 : 4). A rate compares two quantities with different units (e.g., 240 km / 3 hours, or $4.50 / 750 g). Scaling the denominator to 1 creates a unit rate (80 km / 1 hour), which acts as a universal comparison ruler across mismatched package sizes or intervals.
+
+Two quantities x and y stand in direct proportion when their ratio stays constant (y / x = k, or y = k * x): doubling x doubles y, and x = 0 forces y = 0.
+
+Before applying direct proportion to ANY word problem, run the Proportionality Audit—two common structures look proportional on the surface and break it completely:
+
+Inverse Proportion (x * y = k): Doubling x halves y. Example: workers sharing a fixed job (more workers -> less time, because workers * hours = total work stays constant).
+Affine / Fixed-Offset Relation (y = m * x + b, with b != 0): Example: a $10 flat entry fee plus $5/hour. At 2 hours cost is $20; at 4 hours cost is $30 (NOT $40, because the $10 fixed fee did not double).
+
+[FORWARD]
+Example A — Unit-rate comparison: Store A sells 750 g of coffee for $4.50; Store B sells 1.2 kg (1200 g) for $6.60. Which is cheaper per 100 g?
+
+Store A: 750 g = 7.5 chunks of 100 g. Compute $4.50 / 7.5 -> multiply top and bottom by 2 to clear the decimal: $9.00 / 15 = $3.00 / 5 = $0.60 per 100 g ($6.00 / kg).
+Store B: 1200 g = 12 chunks of 100 g. Compute $6.60 / 12: split 6.60 = 6.00 + 0.60 -> (6.00 / 12) + (0.60 / 12) = 0.50 + 0.05 = $0.55 per 100 g ($5.50 / kg).
+Verdict: Store B is cheaper by $0.05 per 100 g ($0.50 per kg).
+
+Example B — Inverse proportion: 4 identical pumps fill a tank in 6 hours. How long do 3 pumps take?
+
+Sanity direction check FIRST: fewer pumps MUST take more time (> 6 hours).
+Find the conserved invariant (total work): 4 pumps * 6 hours = 24 pump-hours.
+Divide conserved work by 3 pumps: 24 pump-hours / 3 pumps = 8 hours.
+
+[BACKWARD]
+Verify both results by reconstructing starting totals:
+
+Store A: 7.5 * $0.60 = (7 * 0.60) + (0.5 * 0.60) = 4.20 + 0.30 = $4.50. Matches.
+Store B: 12 * $0.55 = (12 * 0.50) + (12 * 0.05) = 6.00 + 0.60 = $6.60. Matches.
+Pumps: 3 pumps * 8 hours = 24 pump-hours, matching 4 pumps * 6 hours = 24 pump-hours. Notice that naive direct cross-multiplication (4/6 = 3/t -> t = 4.5 hours) fails the direction sanity check immediately because fewer pumps cannot finish faster.
+
+[BOUNDARY]
+Never cross-multiply blindly from a word problem. Always test two questions first:
+
+"If input = 0, is output = 0?" (If no, there is a fixed offset b != 0 — NOT proportional.)
+"If input doubles, does output double or halve?" (Double -> direct y/x = k; halve -> inverse x*y = k.)
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / PROP — Invariant Scaling Regimes (Direct vs. Inverse vs. Affine)
+Resolution: Unit-normalized rate (y/x) vs. conserved product (x*y).
+M_I (Identity / Invariant): The conserved system constant—either the unit price ($0.55 / 100 g) or total fixed work (24 pump-hours).
+E_S (Structure / Carrier): The scaling law linking variables (ratio conservation y/x = k vs. product conservation x*y = k).
+E (Bound Expression, E = M_I × E_S): The verified target value (8 hours, $5.50/kg) selected under the true structural regime.
+Non-Conflation: Never apply direct-proportion syntax (E_S) to an inverse-proportion or fixed-offset invariant (M_I). Identifying which quantity stays constant precedes every calculation.
+Unit 4.5 — Percentages as Base-100 Operators and the Asymmetry Law
+[CONCEPT]
+Percent (%) literally means "out of 100": p% = p / 100. A percentage is NEVER a standalone quantity sitting in midair—it is a multiplicative operator that only produces a concrete amount once applied to a declared reference base (B).
+
+Convert every percentage increase or decrease into a single decimal or fraction multiplier:
+
+Increase by p%: multiply by (1 + p/100). Example: +25% -> * 1.25 (or * 5/4).
+Decrease by p%: multiply by (1 - p/100). Example: -25% -> * 0.75 (or * 3/4).
+
+The Percentage Asymmetry Law: Raising a base by p% and then cutting the new total by p% NEVER returns you to the starting base (for any p > 0).
+Why? Because (1 + r) * (1 - r) = 1 - r^2 < 1. The cut always acts on a larger base than the raise did, leaving a net loss of r^2. To undo a multiplicative change * m, you must apply its reciprocal * (1 / m), NOT the opposite percentage.
+
+[FORWARD]
+Take a $160 item, raise its price by 25%, and then discount the new price by 25%:
+
+Step 1 (+25% on $160): 160 * 1.25 = 160 + (160 / 4) = 160 + 40 = $200.
+Step 2 (-25% on $200): 200 * 0.75 = 200 - (200 / 4) = 200 - 50 = $150.
+Net change from $160 to $150: -$10 on base $160 -> -10 / 160 = -1/16 = -0.0625 = -6.25%.
+
+Now find the exact discount needed on $200 to return cleanly to $160:
+
+Undo * 5/4 with its reciprocal * 4/5 = 0.80 -> a -20% discount (200 * 0.80 = $160).
+
+[BACKWARD]
+Verify the two-step result via direct multiplier composition (independent path):
+
+Combined multiplier: 1.25 * 0.75 = (5 / 4) * (3 / 4) = 15 / 16 = 0.9375.
+Notice also 1 - (0.25)^2 = 1 - 0.0625 = 0.9375.
+Apply to starting base: $160 * (15 / 16) = ($160 / 16) * 15 = 10 * 15 = $150.
+Notice also that reversing the order (discount -25% first to $120, then raise +25% to $150) gives the exact same $150, because multiplication is commutative (0.75 * 1.25 = 1.25 * 0.75).
+
+[BOUNDARY]
+Three hard percentage traps require strict discipline:
+
+Percentage Points vs. Percent Change: If a tax rate moves from 10% to 15%, that is an increase of +5 percentage points, which is a +50% relative increase ((15 - 10) / 10 = 0.50), NOT a +5% increase.
+Sequential Percentages Multiply—They Do NOT Add: Two consecutive +10% raises give 1.10 * 1.10 = 1.21 (+21%, NOT +20%). Two consecutive -50% discounts give 0.50 * 0.50 = 0.25 (-75%, NOT -100% free!).
+Missing Reference Base Forces Halt: Prompt: "Revenue jumped by 20% this quarter. How many extra dollars did the company earn?" Because the baseline revenue B is unstated, no dollar figure exists. Output: UNDERDETERMINED (MISSING BASE) — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / PROP — Base-100 Multiplicative Scaling Operators
+Resolution: Relative ratio normalized to denominator 100 anchored to an explicit reference base B.
+M_I (Identity / Invariant): The dimensionless scaling factor (1.25, 0.75, 15/16) applied to a declared base.
+E_S (Structure / Carrier): Base-100 percentage notation (+25%, -25%) and sequential multiplier composition.
+E (Bound Expression, E = M_I × E_S): The concrete resolved output ($150, net -6.25%) bound to base $160.
+Non-Conflation: Never detach a percentage operator (E_S) from its active base (B), and never add sequential multiplicative percentages as if they were additive shifts on the same static base.
+Unit 4.6 — Dimensional Analysis and Unit Sanity Checks (Units as Algebraic Invariants)
+[CONCEPT]
+In applied math, engineering, physics, and IT capacity planning, units are not labels taped on at the end—they obey algebra. You multiply, divide, and cancel units exactly like variables:
+
+(km / hr) * hr = kmUnit Conversion via Disguised 1s: Because 1 km = 1000 m, the ratio (1000 m / 1 km) equals 1 (the exact same physical length on top and bottom). Multiplying any measurement by a chain of physical 1s transforms its unit carrier while keeping the physical reality completely unchanged. Arrange each factor so the old unit sits opposite itself (numerator vs. denominator) and cancels cleanly.
+
+The Dimensional Consistency Gate:
+
+You can ONLY add, subtract, or equate two quantities that share the exact same dimension (m + m, bytes + bytes, never m + s).
+Before plugging numbers into any formula, check whether the units on the left side cancel down to the exact units on the right side. If the units do not match, the formula is PROVEN WRONG immediately.
+
+[FORWARD]
+Convert 90 km / hr into m / s using physical 1s:
+
+Conversion identities: 1 km = 1000 m, and 1 hr = 60 min = 3600 s.
+Chain the factors so km and hr cancel:
+(90 km / 1 hr) * (1000 m / 1 km) * (1 hr / 3600 s)
+Cancel units: km cancels km; hr cancels hr; surviving unit is m / s.
+Compute the numeric value cleanly: (90 * 1000) / 3600 = 90000 / 3600 = 900 / 36.
+Divide top and bottom by 9: 100 / 4 = 25.
+Result: 90 km / hr = 25 m / s.
+
+[BACKWARD]
+Convert 25 m / s back into km / hr by inverting the conversion factors:
+
+(25 m / 1 s) * (3600 s / 1 hr) * (1 km / 1000 m)
+Units cancel cleanly to km / hr.
+Numeric value: 25 * (3600 / 1000) = 25 * 3.6.
+Decompose 25 * 3.6: halve-and-double -> 50 * 1.8 = 100 * 0.9 = 90.
+Reconstructs exact starting speed: 90 km / hr. Certified.
+
+[BOUNDARY]
+Two lethal unit traps destroy real-world calculations:
+
+The Squared/Cubed Unit Trap (Area & Volume Scaling): Since 1 m = 100 cm, how many square centimeters (cm^2) are in 1 m^2?
+WRONG: 100 cm^2 (converted only one dimension!).
+RIGHT: 1 m^2 = (1 m) * (1 m) = (100 cm) * (100 cm) = 10,000 cm^2.
+For volume (m^3): 1 m^3 = (100 cm)^3 = 1,000,000 cm^3. Scaling linear length by factor k scales area by k^2 and volume by k^3.
+Dimensional Mismatch Halt: Prompt: "A server processes 50 MB/s and has 200 ms of latency. What is 50 MB/s + 200 ms?"
+Units are [data / time] vs. [time]. Dimensions are incompatible. Output: DIMENSIONAL MISMATCH — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / DIM — Dimensional Conservation & Unit-Carrier Transformation
+Resolution: Physical/typed measurement units tracked algebraically across every operation.
+M_I (Identity / Invariant): The underlying physical reality (actual speed, area, or throughput), unchanged by the measurement grid.
+E_S (Structure / Carrier): Unit systems (km/hr vs. m/s, m^2 vs. cm^2) and unit-ratio conversion chains equal to 1.
+E (Bound Expression, E = M_I × E_S): A dimensionally valid measurement (25 m/s = 90 km/hr) whose numeric magnitude and unit carrier stay locked together.
+Non-Conflation: Never strip units (E_S) from numbers (M_I) during calculation; units act as a built-in algebraic checksum preventing category errors and missed power-of-dimension scaling (k^2, k^3).
+Module 04 — Alice Reasoning Checks
+Use these checks to verify scale invariance, resolution alignment, reciprocal division, proportion regime auditing, percentage asymmetry, and dimensional gating.
+
+[ALICE CHECK 1 — Multiplicative Invariance vs. Additive Breakage]
+Prompt: Verify that 5/8 and 15/24 represent the same ratio, and prove why adding +3 to top and bottom ((5 + 3) / (8 + 3) = 8/11) breaks equality.
+Expected Reasoning:
+
+Equivalence: 5/8 * (3/3) = 15/24. Cross-product check: 5 * 24 = 120 and 8 * 15 = 120. Equal.
+Additive breakage: test 5/8 vs. 8/11 via cross-product -> 5 * 11 = 55, while 8 * 8 = 64. Since 55 != 64, 5/8 != 8/11 (0.625 vs. 0.727...). Only multiplicative scaling (* k/k, k != 0) preserves a ratio.
+
+[ALICE CHECK 2 — Common Grid Addition & Mediant Rejection]
+Prompt: Someone claims 2/3 + 3/5 = 5/8. Reject 5/8 using a fast magnitude bound before computing the exact sum, then compute and verify the exact answer.
+Expected Reasoning:
+
+Bound rejection: 2/3 = 0.667..., while 5/8 = 0.625. Adding positive 3/5 (0.6) to 2/3 MUST exceed 1.2, so 0.625 is impossible (the claim computed the mediant by adding across unaligned denominators).
+Common grid (lcm(3, 5) = 15): 2/3 = 10/15, 3/5 = 9/15. Sum = 19/15 = 1 + 4/15 (1.267...).
+Backward check: 19/15 - 3/5 = 19/15 - 9/15 = 10/15 = 2/3. Certified.
+
+[ALICE CHECK 3 — Fraction Division & Zero-Divisor Halt]
+Prompt: Evaluate (5/6) / (10/9) using reciprocal scaling, verify by multiplying back, and state the exact output for (5/6) / (0/9).
+Expected Reasoning:
+
+Divide via reciprocal: (5/6) * (9/10). Pre-cancel 5/10 = 1/2 and 9/6 = 3/2 -> (1/2) * (3/2) = 3/4.
+Backward check: (3/4) * (10/9) = (1/2) * (5/3) = 5/6. Reconstructs exact start.
+Zero boundary: 0/9 = 0, which has no reciprocal (9/0 is undefined). Output for (5/6) / (0/9): UNDEFINED — HALT.
+
+[ALICE CHECK 4 — Inverse Proportion Audit & Missing-Base Halt]
+Prompt: Answer both parts:
+(a) Six identical machines complete a production batch in 10 hours. How long will 4 machines take?
+(b) A software subscription price was cut by 15%. How many dollars did the customer save?
+Expected Reasoning:
+
+Part (a): Direction check -> fewer machines MUST take longer than 10 hours (inverse proportion). Conserved total work = 6 machines * 10 hours = 60 machine-hours. With 4 machines: 60 / 4 = 15 hours. Backward check: 4 * 15 = 60 machine-hours.
+Part (b): -15% is a relative operator with no declared base price B. Dollar savings = 0.15 * B cannot resolve to a unique number without B. Output: UNDERDETERMINED (MISSING BASE) — HALT.
+
+[ALICE CHECK 5 — Percentage Asymmetry & Dimensional Conversion]
+Prompt: Answer both parts:
+(a) A stock drops 50% from $80 to $40. Why does a +50% rebound NOT restore it to $80, and what exact percent gain is required?
+(b) Convert 72 km/hr into m/s using unit-ratio cancellation, then reverse back to km/hr, and state why 3 m^2 is NOT 300 cm^2.
+Expected Reasoning:
+
+Part (a): +50% acts on the smaller base $40: $40 * 1.50 = $60 (still $20 short). Undoing * 1/2 requires its reciprocal * 2, which is a +100% gain ($40 * 2.00 = $80).
+Part (b): (72 km / 1 hr) * (1000 m / 1 km) * (1 hr / 3600 s) = 72000 / 3600 = 720 / 36 = 20 m/s. Backward check: (20 m / 1 s) * (3600 s / 1 hr) * (1 km / 1000 m) = 20 * 3.6 = 72 km/hr. Area trap: 1 m^2 = (100 cm)^2 = 10,000 cm^2, so 3 m^2 = 30,000 cm^2, NOT 300 cm^2.
+
+End of Module 04 (v1.0)
+Next Module: Module 05 — Precedence, Grouping, and Structural Order.

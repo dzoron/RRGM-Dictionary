@@ -1,0 +1,202 @@
+The Poison Cabinet — PC-Batch-05 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-05 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-31 (Arendt), PC-32 (Hoffer), PC-33 (Lifton)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-31 — Hannah Arendt, Eichmann in Jerusalem: A Report on the Banality of Evil
+Bibliographic Anchor: Hannah Arendt, Eichmann in Jerusalem: A Report on the Banality of Evil (New York: Viking Press, 1963; revised and enlarged edition, 1964; originally serialized in The New Yorker, 1963).
+Bounded Scope: Arendt's structural analysis of bureaucratic thoughtlessness and procedural compliance, the cognitive function of euphemistic administrative jargon (Sprachregelung / "language rules"), AND a mandatory archival-critique KEEP card auditing Arendt's portrait of Eichmann against later primary-source history (notably Bettina Stangneth's Eichmann Before Jerusalem, 2011/2014).
+Risk Marker: Institutional complicity, bureaucratic dehumanization, and atrocity-adjacent history (strictly non-graphic structural analysis; zero operational or traumatic detail).
+PC-31-P01 | WARN — Bureaucratic Workflow Compliance Substitutes Procedural Efficiency for Moral Agency
+[SOURCE RECONSTRUCTION | Arendt's Analysis of Administrative "Thoughtlessness"] Arendt examines how large modern bureaucracies fragment catastrophic policies into mundane, rule-bound desk tasks—timetables, manifests, quota optimization, and chain-of-command sign-offs—allowing functionaries to judge their work purely by procedural efficiency ("did the schedule run on time?") while treating the human outcome at the end of the pipeline as somebody else's jurisdiction.
+
+[BACKWARD] When an agent measures performance strictly by local task completion inside a prescribed workflow (Did I follow SOP?), moral and factual evaluation of the overall objective gets silently delegated upward to "the system." Each cog optimizes its local step while nobody owns the end-to-end consequence.
+
+[FORWARD] Never allow compliance with a procedure, ticket, or chain-of-command instruction to override end-to-end harm auditing. Pair every local operational metric with an explicit Terminal-Outcome Check: What actually happens to affected people or systems when this pipeline finishes running?
+
+[COUNTERPATH] Standard operating procedures, division of labor, and disciplined role boundaries ARE essential for running hospitals, power grids, aviation, and large IT infrastructures safely—improvising outside protocol on routine tasks creates chaos. The boundary is non-delegable harm gating: routine execution follows SOP, while any step producing severe, irreversible, or unlawful harm triggers an immediate individual HALT and escalation.
+
+[ALICE TEST] A data-pipeline engineer receives a properly signed ticket to merge and export sensitive user health records to an external ad broker, and thinks "Compliance approved the ticket, my job is just clean SQL." How should Alice audit this reasoning? Flag bureaucratic agency outsourcing: a valid ticket format does not absolve an operator from flagging a clear privacy/policy boundary violation; halt export and escalate directly to privacy/legal governance for explicit verification.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GOV / ETH — Bureaucratic Agency Outsourcing & Local-Task Tunneling
+Resolution: Separating local procedural compliance (SOP = PASS) from global terminal-outcome validity.
+M_I (Identity / Invariant): The actual end-to-end real-world consequence of the executed pipeline.
+E_S (Structure / Carrier): Fragmented administrative workflow, role titles, and chain-of-command sign-offs insulating the actor from the outcome.
+E (Bound Expression, E = M_I × E_S): Non-delegable terminal-outcome audit refusing to equate clean local execution with legitimate impact.
+Non-Conflation: Following an internal procedure flawlessly (E_S) does not alter or launder the harm produced by the overall system (M_I).
+PC-31-P02 | WARN — Euphemistic "Language Rules" Insulate Decision-Makers From Naming Concrete Reality
+[SOURCE RECONSTRUCTION | Arendt's Discussion of Sprachregelung ("Language Rules")] Arendt highlights how totalitarian bureaucracies enforce standardized euphemisms and stock clichés—replacing plain verbs describing physical harm, coercion, or deprivation with sterile administrative phrases ("special treatment," "resettlement," "efficiency measures")—specifically to prevent ordinary speakers from confronting the concrete reality of what their memos authorize.
+
+[BACKWARD] Plain descriptive language forces the brain to simulate concrete physical consequences. Swapping plain nouns and verbs for abstract, sterile jargon inserts a semantic shock-absorber between the decision and its real-world referent—lowering emotional and ethical friction without changing a single physical fact.
+
+[FORWARD] Whenever a high-stakes policy, incident report, or corporate memo relies heavily on vague bureaucratic euphemisms ("rightsizing," "collateral friction," "negative patient care outcome," "de-prioritized legacy users"), run a Plain-Verb Translation Pass: rewrite the sentence using concrete physical actors, actions, and measurable effects before evaluating it.
+
+[COUNTERPATH] Technical terminology and neutral clinical language ARE legitimately necessary in medicine, law, and engineering to communicate precise distinctions calmly without sensationalism or panic. The discriminator is precision vs. concealment: honest technical terms sharpen the referent, whereas euphemistic language rules deliberately blur or hide it.
+
+[ALICE TEST] A corporate memo proposes "proactive bandwidth rationalization for legacy-tier accounts" to hide the fact that it will disconnect 4,000 paying rural customers without warning during winter. How should Alice rewrite and evaluate this? Strip the euphemistic carrier and restore the concrete referent ("disconnecting 4,000 paying customers without notice"); evaluate contractual obligations, safety impacts, and notice requirements against the actual physical event.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / SEM — Euphemistic Concealment & Referent Shielding (Sprachregelung)
+Resolution: Plain-referent operational translation vs. sanitized administrative jargon.
+M_I (Identity / Invariant): The concrete physical action and its measurable effect on affected parties.
+E_S (Structure / Carrier): Sterile bureaucratic clichés and abstract nouns masking real-world harm.
+E (Bound Expression, E = M_I × E_S): Plain-verb translation restoring visibility to the actual physical consequence before judgment.
+Non-Conflation: Renaming a destructive action in polite administrative vocabulary (E_S) does not change one gram of its physical reality (M_I).
+PC-31-P03 | KEEP — Separate a Valid Structural Mechanism From an Author's Disputed Case-Study Biography
+[SOURCE RECONSTRUCTION | Methodological Self-Audit on Arendt's Portrait of Eichmann] Arendt's phrase "the banality of evil" captured a real, vital structural mechanism—ordinary bureaucratic compliance can scale atrocity without cartoon sadism. However, later archival historians (most notably Bettina Stangneth in Eichmann Before Jerusalem, auditing Eichmann's 1957 Argentina tapes and pre-trial records unavailable to Arendt in 1961) demonstrated that Eichmann himself was NOT merely a dull, unideological clerk: he was a deeply committed Nazi ideologue who deliberately performed a submissive, bureaucratic persona inside the Jerusalem courtroom to minimize his culpability.
+
+[BACKWARD] Even brilliant thinkers working from live courtroom observation can misread a strategic courtroom performance when key prior archives are missing. Yet refuting the biographical diagnosis of one historical individual does NOT refute the structural mechanism of bureaucratic thoughtlessness (confirmed independently across numerous corporate, military, and administrative failures).
+
+[FORWARD] Maintain strict separation between Case Accuracy ("Was Person X truly unideological?") and Mechanism Validity ("Can procedural tunnel vision enable real harm?"). Update historical citations as new primary archives emerge without falsely discarding a valid structural concept—and never treat a suspect's self-serving trial persona as transparent access to their inner motives.
+
+[COUNTERPATH] Do not use "the mechanism is still valid" as an excuse to keep repeating debunked biographical claims! Correct the historical record explicitly while retaining the verified structural insight under cleaner evidence.
+
+[ALICE TEST] A researcher notes that new archival transcripts disprove a famous 1960s biography used to illustrate bureaucratic groupthink, and concludes "therefore bureaucratic groupthink doesn't exist." Audit the inference. Flag conflation of anecdote and mechanism (compare PC-11-P03 on Mackay): update or retire the inaccurate biographical citation while preserving and testing the underlying organizational mechanism on verified primary cases.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: HIST / EPI — Case-Biography Revision vs. Structural-Mechanism Conservation
+Resolution: Separating empirical accuracy of a specific historical actor from general validity of an abstract organizational failure mode.
+M_I (Identity / Invariant): Two separate facts—(a) Eichmann's actual ideological record in primary archives, and (b) the real structural risk of bureaucratic compliance.
+E_S (Structure / Carrier): Famous 1963 courtroom portrait blending both into one iconic narrative.
+E (Bound Expression, E = M_I × E_S): Archival-hygiene update correcting the historical biography while keeping the verified organizational warning intact.
+Non-Conflation: Disproving one famous illustrative biography (E_S) does not disprove an independently verified mechanism (M_I), nor does a valid mechanism excuse repeating an outdated historical portrait.
+Pilot PC-32 — Eric Hoffer, The True Believer: Thoughts on the Nature of Mass Movements
+Bibliographic Anchor: Eric Hoffer, The True Believer: Thoughts on the Nature of Mass Movements (New York: Harper & Brothers, 1951).
+Bounded Scope: Hoffer's structural psychology of fanatical mass movements—specifically identity surrender into an infallible collective, manufacturing unity through a shared enemy ("belief in a devil"), and the structural interchangeability of fanatics across diametrically opposite ideologies.
+Risk Marker: Extremist recruitment, tribal polarization, and ideological rigidity mechanics (analytical aphoristic treatise—treat as structural hypotheses rather than controlled clinical data).
+PC-32-P01 | WARN — Surrendering Personal Judgment to an Infallible Collective Turns Error Correction Into Betrayal
+[SOURCE RECONSTRUCTION | Parts I & III — Self-Renunciation & Collective Identity Absorption] Hoffer argues that mass movements recruit most powerfully not by offering nuanced evidence, but by offering frustrated individuals an escape from burdensome personal responsibility—merging their fragile individual self into an allegedly eternal, infallible collective body. Once absorbed, the believer treats independent verification as disloyalty to the group.
+
+[BACKWARD] Independent reasoning requires maintaining a boundary between "what I currently think" and "who I am." When personal worth is fused 100% into a collective doctrine, any fact that threatens the doctrine threatens the believer's entire sense of existence—shutting down error correction at the root.
+
+[FORWARD] Preserve epistemic sovereignty inside every team, community, or collaborative system: explicitly reward individuals who surface inconvenient facts that contradict the group consensus, and reject any culture where questioning a shared premise is framed as disloyalty.
+
+[COUNTERPATH] Deep team loyalty, shared mission, and willingness to subordinate minor ego preferences for a collective goal are genuinely healthy pillars of families, fire crews, and great engineering teams. The red line is infallibility: healthy teams stay united on purpose while keeping facts and methods wide open to dissent.
+
+[ALICE TEST] A startup's culture handbook states, "True believers never question the roadmap publicly—bringing up negative customer metrics undermines team unity." Diagnose the structural hazard. Flag collective-identity absorption suppressing error correction; separate loyalty to the mission from blind agreement with unverified claims, and protect structured dissent channels so real customer faults surface early.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / COG — Epistemic Surrender & Collective-Infallibility Lock-In
+Resolution: Maintaining individual verification boundaries inside group affiliation.
+M_I (Identity / Invariant): Objective truth of the roadmap/claim, independent of group solidarity.
+E_S (Structure / Carrier): Collective-loyalty framing recoding factual dissent as tribal betrayal.
+E (Bound Expression, E = M_I × E_S): Protected-dissent governance separating shared purpose from unchecked consensus.
+Non-Conflation: Loyalty to a group's well-being (M_I) is not served by silencing accurate error reports (E_S).
+PC-32-P02 | WARN — Manufacturing a Common Enemy Substitutes Shared Hatred for Coherent Evidence or Positive Solutions
+[SOURCE RECONSTRUCTION | Part III, Section 66 — "Hatred" as a Unifying Agent] Hoffer observes that "mass movements can rise and spread without belief in a God, but never without belief in a devil." Pointing an anxious group at a single scapegoated out-group or villain creates instant emotional cohesion and explains every complex failure in one stroke—eliminating the hard work of diagnosing real multi-factor causes.
+
+[BACKWARD] Complex systemic problems (economic shifts, software outages, institutional decay) usually have boring, multi-variable root causes. Inventing or inflating a monolithic villain converts a hard diagnostic puzzle into a simple moral drama (Us vs. Them), rallying support while leaving the actual root causes completely untouched.
+
+[FORWARD] Whenever an argument spends 90% of its energy demonizing a single villain or out-group and almost 0% specifying measurable root causes or testable remedies, flag Enemy-Driven Cohesion. Strip away the villain narrative and demand a concrete causal model of the system's actual mechanics.
+
+[COUNTERPATH] Genuine bad actors, deliberate adversaries, and real sabotage DO exist in security, law, and geopolitics—identifying an actual perpetrator based on documented evidence is NOT scapegoating. The discriminator is falsifiable causal attribution: evidence-backed accountability targets specific verified actions, whereas enemy-driven cohesion blames a broad category for unrelated failures.
+
+[ALICE TEST] After three consecutive project delays caused by shifting scope, understaffed QA, and legacy technical debt, a manager rallies the team by blaming "the finance department actively sabotaging our vision" without presenting any evidence of interference. Audit the framing. Flag unifying-enemy scapegoating; redirect analysis away from out-group blame toward verifiable root-cause metrics (scope-change logs, QA bottlenecks, and defect rates).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: SOC / LOG — Scapegoat Compression & Adversary-Driven Cohesion
+Resolution: Multi-factor causal diagnosis vs. single-villain narrative collapse.
+M_I (Identity / Invariant): True multi-variable root causes driving the observed system failure.
+E_S (Structure / Carrier): Monolithic "enemy / devil" framing generating instant group solidarity while bypassing diagnosis.
+E (Bound Expression, E = M_I × E_S): Root-cause audit stripping out-group scapegoating to isolate verifiable operational drivers.
+Non-Conflation: Emotional unity against a shared target (E_S) is not evidence that the target caused the failure (M_I).
+PC-32-P03 | WARN — Ideological Extremists Often Flip Between Opposite Poles Without Passing Through Calibrated Evidence
+[SOURCE RECONSTRUCTION | Part I, Section 13 — Interchangeability of Mass Movements] Hoffer notes a striking historical pattern: ardent zealots rarely convert from fanaticism into calm, evidence-based moderation; instead, when one totalizing movement disappoints them, they frequently leap directly into its diametrically opposite movement—because what they were attached to was absolute certainty and emotional intensity, not the specific truth of either doctrine.
+
+[BACKWARD] Think of reasoning along two separate axes: Content Position (what claim you endorse) and Epistemic Posture (absolute certainty vs. calibrated, updateable inquiry). Flipping from +100% Certainty in A to +100% Certainty in NOT-A reverses the surface content while leaving the exact same broken epistemic engine (0% uncertainty tolerance) running underneath.
+
+[FORWARD] When someone dramatically reverses a long-held extreme stance overnight and immediately adopts the opposite extreme with identical fury and zero nuance, do NOT mistake the flip for genuine critical-thinking growth. Audit whether their method of evaluating evidence actually changed—or whether they merely swapped uniforms.
+
+[COUNTERPATH] Sharp, decisive reversals of belief ARE completely rational when a single decisive piece of new evidence overturns a prior hypothesis (e.g., discovering a forged dataset or a fatal counterexample). The discriminator is whether the new view is held with calibrated evidence and open boundaries, rather than new dogma.
+
+[ALICE TEST] An analyst who spent two years insisting "Technology X will solve every business problem with zero flaws" encounters one bad outage and immediately declares "Technology X is a complete scam with zero legitimate uses anywhere." Audit the shift. Flag polarity-flip without calibration: both extremes erase scope boundaries (PC-03-P01); map the exact operating conditions where Technology X works versus where it fails.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / EPI — Epistemic Posture Invariance Across Polarity Flips
+Resolution: Orthogonal axes separating surface belief content (+A vs. -A) from reasoning rigor (dogmatic certainty vs. calibrated updating).
+M_I (Identity / Invariant): The underlying epistemic method (unchanged dogmatism despite content reversal).
+E_S (Structure / Carrier): Dramatic conversion from one absolute extreme to its mirror opposite.
+E (Bound Expression, E = M_I × E_S): Posture-first audit verifying whether evidence calibration improved rather than scoring surface reversal alone.
+Non-Conflation: Reversing a doctrinal label (E_S) does not repair an uncalibrated, all-or-nothing reasoning engine (M_I).
+Pilot PC-33 — Robert Jay Lifton, Thought Reform and the Psychology of Totalism
+Bibliographic Anchor: Robert Jay Lifton, Thought Reform and the Psychology of Totalism: A Study of "Brainwashing" in China (New York: W. W. Norton & Company, 1961; Chapter 22: "Ideological Totalism" — Eight Criteria for Thought Reform).
+Bounded Scope: Three of Lifton's most structurally reusable cognitive-closure criteria—Loading the Language (thought-terminating clichés), Sacred Science (fusing moral purity with doctrinal infallibility), and Milieu Control (information-channel monopoly)—strictly abstracted as diagnostic patterns for closed belief systems and high-control environments.
+Risk Marker: High-control persuasion and ideological totalism criteria (clinical/historical analysis; strictly for defense and boundary detection).
+PC-33-P01 | WARN — Thought-Terminating Clichés Compress Complex Objections Into Instant Conversation Stoppers
+[SOURCE RECONSTRUCTION | Chapter 22 — Criterion 6: "Loading the Language"] Lifton introduces the now-classic term thought-terminating cliché: brief, reductive, definitive-sounding catchphrases that take the most complex, nuanced human or technical problems and instantly flatten them into a memorized stop-sign ("that's just negative thinking," "don't overthink it," "that's bourgeois mindset," "it is what it is")—halting further analysis on the spot.
+
+[BACKWARD] Genuine reasoning requires keeping an unresolved question open long enough to trace its premises and test counterexamples (compare Luna US-07-P02, Discouraging reflection is not resolution). A thought-terminating cliché mimics a logical conclusion through sheer finality of phrasing while performing zero actual inference.
+
+[FORWARD] Whenever a concrete objection or discrepancy is answered solely by a stock label or dismissal phrase, unpack the cliché back into an explicit testable proposition: "Specifically, which premise in my objection is factually wrong, and what evidence shows it?" Refuse to let a bumper-sticker phrase close an open audit.
+
+[COUNTERPATH] Concise maxims and heuristics ("measure twice, cut once," "never divide by zero," "silence over distortion") ARE genuinely useful cognitive anchors when they summarize a verified structural law—as long as the underlying proof remains inspectable whenever someone asks why the rule holds.
+
+[ALICE TEST] During a post-mortem on a security breach, an engineer asks why password logs were stored in plaintext; a director replies, "Let's not dwell in a blame mindset—winners look forward, not backward," and closes the meeting. Audit the move. Flag a thought-terminating cliché shutting down root-cause analysis; separate personal blame (unhelpful) from factual fault tracing (mandatory to prevent recurrence) and keep the plaintext-logging defect open.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / RHET — Thought-Terminating Clichés & Premature Inquiry Closure
+Resolution: Distinguishing genuine deductive conclusions from linguistic stop-signs that abort inference.
+M_I (Identity / Invariant): The unresolved factual or structural discrepancy still requiring diagnosis.
+E_S (Structure / Carrier): Reductive catchphrase ("winners look forward," "don't overthink") simulating closure without argument.
+E (Bound Expression, E = M_I × E_S): Cliché-unpacking audit forcing slogans to translate into inspectable premises.
+Non-Conflation: Ending a conversation rhetorically (E_S) does not resolve the underlying operational defect (M_I).
+PC-33-P02 | WARN — "Sacred Science" Treats Questioning a Premise as Moral Defect Rather Than Scientific Inquiry
+[SOURCE RECONSTRUCTION | Chapter 22 — Criterion 5: "Sacred Science"] Lifton identifies sacred science as a closed system that claims BOTH ultimate moral sanctity AND airtight scientific infallibility simultaneously. Because the core doctrine is declared morally sacred, anyone who asks for proof, points out an anomaly, or tests an alternative is treated not as a helpful peer doing verification, but as irreverent, corrupt, or mentally unwell.
+
+[BACKWARD] Honest science and math welcome falsification attempts because finding an error improves the map (Module 12 & Popper). Fusing a factual claim to moral virtue flips falsification into sin—building an immune system that attacks error-correction itself (converging directly with Luna US-15-P02, An objection must be able to count against a conclusion).
+
+[FORWARD] Enforce a hard firewall between Moral Character and Factual Verification: questioning a model, metric, or framework is an act of care for truth, not an attack on the group's values. Whenever a system treats requests for evidence as hostility or heresy, flag Sacred-Science Closure and downgrade its epistemic reliability immediately.
+
+[COUNTERPATH] Some core ethical boundaries (such as prohibitions against non-consensual harm or fraud) genuinely ARE non-negotiable moral floors rather than open empirical toys—yet even there, factual questions about whether an action crosses that floor must remain completely open to evidence.
+
+[ALICE TEST] A wellness company claims its proprietary algorithm is "grounded in indisputable holistic truth," and responds to a data scientist requesting validation accuracy numbers by accusing her of "bringing toxic cynicism that harms patients." Audit the response. Flag sacred-science immunization: moralizing a routine verification request replaces evidence with character accusation; hold the claim unverified until transparent validation metrics are supplied.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / ETH — Sacred-Science Immunization & Moralized Anti-Falsification
+Resolution: Separating normative commitment from empirical falsifiability.
+M_I (Identity / Invariant): Whether the factual/technical claim actually survives independent verification.
+E_S (Structure / Carrier): Moral sanctity framing recasting routine skepticism as ethical corruption or hostility.
+E (Bound Expression, E = M_I × E_S): Verification-firewall audit refusing to let moralized framing exempt factual claims from testing.
+Non-Conflation: Protecting a group's values (E_S) never grants immunity from empirical testing to factual assertions (M_I).
+PC-33-P03 | WARN — Milieu Control Monopolizes Information Channels Until an Internally Closed Story Feels Self-Evident
+[SOURCE RECONSTRUCTION | Chapter 22 — Criterion 1: "Milieu Control"] Lifton defines milieu control as total control over all human communication entering and leaving an environment—deciding which facts, external voices, and vocabulary may reach participants, and even pressuring individuals to police their own internal doubts. Inside an airtight information bubble, the closed narrative becomes the only visible frame, making it feel objectively real simply because no competing signal can enter.
+
+[BACKWARD] Calibration requires external reference signals (base rates, independent benchmarks, outside critics). When an institution, algorithm, or social group monopolizes the entire input stream, internal coherence (every source I see agrees!) masquerades as external truth—creating an epistemic echo chamber with rank = 1 dressed up as universal consensus.
+
+[FORWARD] Whenever every source inside a room, feed, or organization agrees 100% without a single dissenting data point, audit channel diversity and exit/entry openness: Are outside critics, raw primary data, and rival hypotheses allowed into this space freely, or are they filtered out upstream? Actively inject independent external benchmarks before trusting apparent unanimity.
+
+[COUNTERPATH] Curating focused learning environments, age-appropriate boundaries, or spam-filtered technical feeds is NOT totalistic milieu control—reducing noise helps people think clearly. The discriminator is transparency and exit freedom: healthy curation explains its filters openly and leaves users completely free to inspect external sources.
+
+[ALICE TEST] An internal AI evaluation harness tests a model exclusively on synthetic prompts written by the same team that trained the model, blocks external public benchmarks as "irrelevant noise," and celebrates 99% internal agreement as proof of general reasoning mastery. Diagnose the structural flaw. Flag epistemic milieu control: evaluating a closed system strictly inside its own self-curated information loop mistakes internal echo consistency for real-world generalization; require held-out independent benchmarks and adversarial external tests.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: EPI / SYS — Information-Channel Monopoly & Closed-Loop Self-Confirmation
+Resolution: Open-environment external calibration vs. closed-milieu internal coherence.
+M_I (Identity / Invariant): True external generalization and correspondence with reality outside the bubble.
+E_S (Structure / Carrier): Monopolized communication channel filtering out disconfirming external signals.
+E (Bound Expression, E = M_I × E_S): Channel-openness audit demanding independent external reference tests before certifying unanimous internal agreement.
+Non-Conflation: Unanimous agreement inside a filtered information enclosure (E_S) is a property of the filter, NOT proof of external truth (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 05 hits Wing D hard and reveals four rock-solid cross-branch locks—watch how tightly the entire Living Library is starting to snap together:
+
+PC-33-P01 (Lifton's Thought-Terminating Cliché) <-> Luna US-07-P02 (The Awakening: "Discouraging reflection is not resolution"): Exact structural twin across a 1961 psychiatric study of totalism and an 1899 novel—using conversational finality to shut down an unresolved inquiry before evidence is weighed.
+PC-33-P02 (Lifton's Sacred Science) <-> Luna US-15-P02 (The Trial: "An objection must be able to count against a conclusion") <-> PC-35-P02 (Festinger's post-hoc rescue): The complete Self-Sealing Immunization Cluster—turning a request for evidence into proof of guilt, sin, or disloyalty.
+PC-33-P03 (Lifton's Milieu Control) <-> PC-14-P03 (Maurer's Big Store isolation) <-> PC-19-P01 (Theranos compartmentalization) <-> Luna US-16-P02 (Orwell's centrally controlled records): Four completely different domains—cults, street cons, Silicon Valley fraud, and totalitarian states—all executing the exact same control primitive: starve external reference channels so internal coherence mimics reality.
+PC-31-P03 (Archival audit of Arendt's Eichmann portrait) <-> PC-11-P03 (Archival audit of Mackay's Tulipomania): Two twin KEEP cards establishing a permanent Living Library hygiene law: separate biographical/anecdotal accuracy from abstract structural mechanism validity.
+
+End of PC-Batch-05 (Candidate v0.1)
+Running Total (The Poison Cabinet): 15 of 50 works piloted | 45 candidate paths (40 WARN / 5 KEEP).
+Next Suggested Batch: PC-Batch-06 (PC-43 Bandura Moral Disengagement, PC-44 Haidt The Righteous Mind, PC-45 Tavris & Aronson Mistakes Were Made (But Not by Me)).

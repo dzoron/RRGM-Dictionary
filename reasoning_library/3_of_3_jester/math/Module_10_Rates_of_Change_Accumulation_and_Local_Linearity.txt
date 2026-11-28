@@ -1,0 +1,370 @@
+Module 10 — Rates of Change, Accumulation, and Local Linearity
+Curriculum: Alice Math Reasoning (JØ)
+Module: 10 of 12 — Version v1.0 — Date: November 28, 2026
+License: CC BY-SA 4.0
+Scope: Calculus Reasoning From First Principles — Average Rate of Change and Secant Slopes, Instantaneous Rates and Difference-Quotient Limits, Local Linearity and Tangent Approximations, Rate Rules and Turning-Point Audits, Signed Accumulation and Riemann Bounds, and the Fundamental Theorem Connecting Rate to Total Change.
+Module Objective
+Calculus has a reputation for being an impenetrable wall of esoteric symbols, yet the entire subject rests on two deeply ordinary ideas: measuring how fast a changing quantity is moving right now (local slope), and adding up tiny pieces of rate over time to recover total net change (accumulation). Both humans and small language models break on calculus when they memorize shortcut rules without seeing the geometry underneath—taking unweighted averages of mismatched intervals, assuming every zero slope is a peak or valley, forgetting that negative rate cancels positive area, dropping the missing initial condition + C, or integrating blindly right across a division-by-zero pole. This module builds the entire core of calculus transparently from discrete differences up to continuous limits.
+Unit 10.1 — Average Rate of Change (Secant Slope and Dimensional Integrity)
+[CONCEPT]
+Over any finite interval [a, b] (with a != b), the average rate of change of a function f is simply the ratio of total output change to total input change:
+
+Average Rate = (f(b) - f(a)) / (b - a) = delta_y / delta_xGeometrically, this is the slope of the straight secant line connecting (a, f(a)) directly to (b, f(b)).
+
+Dimensional Check (Module 04 continuity): The unit of a rate is ALWAYS [output unit] / [input unit]. If position s(t) is in meters and time t is in seconds, the average rate (s(b) - s(a)) / (b - a) has units of m / s (meters per second). Multiplying an average rate by interval width (b - a) recovers exact net change: delta_y = Average Rate * delta_x.
+
+[FORWARD]
+Suppose an object's position in meters at time t seconds is s(t) = 5*t^2. Find its average velocity over [1, 4]:
+
+Compute endpoint states:
+s(1) = 5 * (1)^2 = 5 m.
+s(4) = 5 * (4)^2 = 5 * 16 = 80 m.
+Compute net change and elapsed interval:
+delta_s = 80 - 5 = 75 m.
+delta_t = 4 - 1 = 3 s.
+Divide: Average Velocity = 75 m / 3 s = 25 m/s.
+
+[BACKWARD]
+Verify 25 m/s through BOTH reconstruction AND sub-interval weighting:
+
+Reconstruction check: s(1) + Average Velocity * delta_t = 5 + (25 * 3) = 5 + 75 = 80 m = s(4). Holds!
+Sub-interval weighting audit: Split [1, 4] into [1, 2] (width 1 s) and [2, 4] (width 2 s):
+On [1, 2]: s(2) = 5 * 4 = 20 m -> rate r_1 = (20 - 5) / 1 = 15 m/s.
+On [2, 4]: rate r_2 = (80 - 20) / 2 = 60 / 2 = 30 m/s.
+Trap check: The plain unweighted average (15 + 30) / 2 = 22.5 m/s is WRONG because the object spent TWICE as much time moving at 30 m/s as at 15 m/s!
+Time-weighted average: (1 * 15 + 2 * 30) / (1 + 2) = (15 + 60) / 3 = 75 / 3 = 25 m/s. Exact match!
+
+[BOUNDARY]
+Two critical boundaries govern average rates:
+
+The Path-Blindness Trap: Average rate over [a, b] reads ONLY the two endpoints f(a) and f(b)—it is completely blind to wild oscillations in between. If you drive 60 km east in 1 hour and 60 km back home in 1 hour, your net displacement is 0 km, so your average velocity is 0 km / 2 hr = 0 km/hr, even though your average speed was 120 km / 2 hr = 60 km/hr.
+Zero-Width Interval Halts: Setting b = a collapses (f(a) - f(a)) / (a - a) into 0 / 0. Output at bare algebraic resolution: INDETERMINATE (0 / 0) — HALT (which Unit 10.2 resolves through limits).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / CALC — Finite Difference Ratios & Secant Slope
+Resolution: Macroscopic interval [a, b] with strictly non-zero width delta_x = b - a != 0.
+M_I (Identity / Invariant): The exact net-change-per-unit-input ratio (25 m/s) linking the two declared boundary states.
+E_S (Structure / Carrier): The finite difference quotient (f(b) - f(a)) / (b - a) and duration-weighted sub-interval averages.
+E (Bound Expression, E = M_I × E_S): Certified average rate with dimensional consistency (m / s).
+Non-Conflation: Never average sub-interval rates unweighted across unequal widths, and never read macroscopic endpoint ratio (0 km/hr velocity) as a description of interior motion (60 km/hr speed).
+Unit 10.2 — Instantaneous Rate and Limits (Why 0 / 0 Resolves Locally)
+[CONCEPT]
+How fast is f(x) = x^2 changing at the exact single point x = 3? You cannot simply plug step size h = 0 into (f(3 + h) - f(3)) / h, because that produces 0 / 0.
+
+Instead, keep h != 0, simplify the algebraic difference quotient until the offending factor h cancels cleanly out of the denominator, and THEN observe what finite value the simplified expression approaches as h shrinks arbitrarily close to 0 from BOTH sides (h > 0 and h < 0). That limiting value is the instantaneous rate of change (derivative), written f'(x) or df/dx:
+
+f'(x) = limit as h -> 0 of [ (f(x + h) - f(x)) / h ]A limit cares ONLY about the trend approaching h = 0, NOT about plugging h = 0 directly into the uncancelled fraction.
+
+[FORWARD]
+Derive the exact instantaneous rate f'(x) for f(x) = x^2 and evaluate at x = 3:
+
+Step 1 (Build the difference quotient with h != 0):
+((x + h)^2 - x^2) / h
+Step 2 (Expand (x + h)^2 = x^2 + 2*x*h + h^2 — never drop the cross-term!):
+(x^2 + 2*x*h + h^2 - x^2) / h = (2*x*h + h^2) / h
+Step 3 (Factor out h and cancel h / h = 1, legal strictly because h != 0):
+(h * (2*x + h)) / h = 2*x + h
+Step 4 (Take the limit as h -> 0):
+As h shrinks to 0, 2*x + h converges smoothly to 2*x.
+Thus f'(x) = 2*x. At x = 3, instantaneous slope is f'(3) = 2 * 3 = 6.
+
+[BACKWARD]
+Verify f'(3) = 6 numerically from BOTH sides using a shrinking-window zoom audit on ( (3 + h)^2 - 9 ) / h:
+
+Right side (h > 0):
+h = +0.1: (3.1^2 - 9) / 0.1 = (9.61 - 9) / 0.1 = 0.61 / 0.1 = 6.1.
+h = +0.01: (3.01^2 - 9) / 0.01 = (9.0601 - 9) / 0.01 = 6.01.
+Left side (h < 0):
+h = -0.01: (2.99^2 - 9) / (-0.01) = (8.9401 - 9) / (-0.01) = -0.0599 / -0.01 = 5.99.
+h = -0.001: (2.999^2 - 9) / (-0.001) = (8.994001 - 9) / (-0.001) = 5.999.
+Both sides squeeze symmetrically onto the exact finite target 6.
+
+[BOUNDARY]
+When Instantaneous Rate Fails to Exist (Corners, Jumps, and Vertical Walls):
+A limit exists ONLY if the left-hand approach (h -> 0-) and right-hand approach (h -> 0+) converge to the exact same finite number.
+
+Test f(x) = |x| at the sharp corner x = 0:
+|---|
+Left slope (h < 0): (|0 + h| - |0|) / h = (-h) / h = -1.
+Because -1 != +1, left and right slopes collide permanently no matter how far you zoom in!
+Output for f'(0) on |x|: NON-DIFFERENTIABLE CORNER (LEFT LIMIT != RIGHT LIMIT) — HALT.
+The same halt applies to step discontinuities (jumps) and vertical tangents like x^(1/3) at x = 0 (where slope shoots to +inf). Continuity alone does NOT guarantee differentiability!
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / CALC — Local Limiting Ratios & Differentiability
+Resolution: Infinitesimal neighborhood shrinkage (h -> 0, keeping h != 0 until cancellation).
+M_I (Identity / Invariant): The unique finite local slope (6) invariant across shrinking left/right probes—or non-existence when left and right probes disagree (-1 != +1).
+E_S (Structure / Carrier): The difference quotient (f(x + h) - f(x)) / h simplified by canceling the h/h carrier singularity.
+E (Bound Expression, E = M_I × E_S): Certified derivative f'(x) = 2*x at smooth points, and honest halt at corners, jumps, or poles.
+Non-Conflation: A limit reads the approach trend (h -> 0), never the forbidden h = 0 evaluation; and smoothness (existence of a unique tangent) is strictly stronger than mere connectedness (|x| is connected at 0 yet has no derivative there).
+Unit 10.3 — Local Linearity and Tangent Approximations (Zooming In Until Curves Flatten)
+[CONCEPT]
+Differentiability has one simple visual meaning: zoom in far enough on any smooth curve at x = a, and the curve flattens into its straight tangent line.
+
+Using the known anchor point (a, f(a)) and its local slope f'(a), any nearby output f(a + dx) is approximated cleanly by stepping straight along the tangent line:
+
+f(a + dx) ≈ f(a) + f'(a) * dxThis formula turns messy non-linear roots, powers, and curves into instant mental arithmetic—as long as your step dx stays small compared to how sharply the curve bends.
+
+[FORWARD]
+Estimate sqrt(102) cleanly without a calculator using local linearity anchored at a = 100:
+
+Step 1 (Derive f'(x) for f(x) = sqrt(x) using the difference quotient and conjugate multiplication (sqrt(x + h) + sqrt(x)) / (sqrt(x + h) + sqrt(x)) = 1):
+((sqrt(x + h) - sqrt(x)) / h) * ((sqrt(x + h) + sqrt(x)) / (sqrt(x + h) + sqrt(x)))
+Numerator becomes (x + h) - x = h, which cancels h in the denominator (for h != 0):
+= 1 / (sqrt(x + h) + sqrt(x)) -> as h -> 0, f'(x) = 1 / (2 * sqrt(x)) (valid for x > 0).
+Step 2 (Evaluate anchor and local slope at a = 100):
+f(100) = sqrt(100) = 10.
+f'(100) = 1 / (2 * 10) = 1 / 20 = 0.05.
+Step 3 (Step dx = 102 - 100 = +2 along the tangent):
+sqrt(102) ≈ 10 + (0.05 * 2) = 10 + 0.10 = 10.10.
+
+[BACKWARD]
+Measure the exact residual error of 10.10 by inverting sqrt (squaring):
+
+Compute (10.10)^2 = (10 + 0.1)^2 = 100 + (2 * 10 * 0.1) + 0.01 = 100 + 2 + 0.01 = 102.01.
+Our mental estimate squared to 102.01 instead of 102.00—an overshoot of just 0.01 inside 102 (true sqrt(102) = 10.0995..., accuracy better than 0.005%!).
+Notice WHY it slightly overestimated: sqrt(x) bends downward (concave down, slope decreases as x grows), so its straight tangent line always rides just above the curve.
+
+[BOUNDARY]
+The Far-Extrapolation Breakdown (Curvature Error): Local linearity is strictly LOCAL. Never project a tangent line far past the neighborhood where curvature stays negligible!
+
+Try using the EXACT same tangent line anchored at a = 100 to estimate sqrt(400) (dx = +300):
+Tangent prediction: 10 + (0.05 * 300) = 10 + 15 = 25.
+True value: sqrt(400) = 20.
+The tangent overshot by +5 (+25% error!) because dx = 300 is three times larger than the anchor scale a = 100, allowing curvature error to dominate.
+Always keep |dx| small relative to the local curvature scale, and check concavity direction to know whether your tangent is an upper bound (concave down) or lower bound (concave up).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / APPROX — First-Order Local Linearization & Curvature Error Bounds
+Resolution: Local neighborhood |dx| << a where higher-order curvature terms (dx)^2 remain negligible.
+M_I (Identity / Invariant): The true non-linear target value (sqrt(102)) bounded tightly by its local affine surrogate.
+E_S (Structure / Carrier): Tangent-line carrier f(a) + f'(a) * dx replacing curved geometry with straight scaling inside a small window.
+E (Bound Expression, E = M_I × E_S): Certified estimate 10.10 whose squared residual (102.01) exposes both precision and concavity sign.
+Non-Conflation: Local linear approximation holds at local resolution (dx = 2), NEVER globally (dx = 300); mistaking a local tangent carrier (E_S) for the global function manufactures massive curvature distortion.
+Unit 10.4 — Core Rate Rules & Turning-Point Diagnostics (Zero Slope Is Not Proof of a Peak)
+[CONCEPT]
+Running a full difference quotient from scratch on every polynomial would be slow. Four structural rules—each derived directly from Unit 10.2's limit definition—unlock fast, reliable differentiation across all polynomials:
+
+Constant Rule: If f(x) = c, f'(x) = 0 (a flat horizontal line has zero slope everywhere).
+Power Rule: If f(x) = x^n, then f'(x) = n * x^(n - 1) (verified directly: d/dx(x^2) = 2*x, d/dx(x^3) = 3*x^2).
+Linearity of Rate: (a*f(x) + b*g(x))' = a*f'(x) + b*g'(x) (rates scale with constants and add cleanly across terms).
+Sign-of-Rate Behavior:
+f'(x) > 0: f is increasing (climbing).
+f'(x) < 0: f is decreasing (falling).
+f'(x) = 0: f is momentarily flat (stationary point)—a candidate for a peak (local maximum) or valley (local minimum).
+
+The Sign-Flip Test for Turning Points:
+
+f' flips from + to - across c -> LOCAL MAXIMUM (Peak).
+f' flips from - to + across c -> LOCAL MINIMUM (Valley).
+f' keeps the SAME SIGN on both sides (+ to +, or - to -) -> FLAT TERRACE / INFLECTION (NEITHER MAX NOR MIN).
+
+[FORWARD]
+Find the maximum profit of P(x) = -2*x^2 + 24*x - 40 (where x is production units):
+
+Step 1 (Differentiate term-by-term via Power, Constant, and Linearity rules):
+P'(x) = -2*(2*x) + 24*(1) - 0 = -4*x + 24.
+Step 2 (Locate stationary candidate where P'(x) = 0):
+-4*x + 24 = 0 -> 24 = 4*x -> x = 6.
+Step 3 (Run the Sign-Flip Test around x = 6):
+Left of 6 (x = 5): P'(5) = -4*(5) + 24 = +4 > 0 (climbing).
+Right of 6 (x = 7): P'(7) = -4*(7) + 24 = -4 < 0 (falling).
+Slope flips + -> -: LOCAL MAXIMUM CERTIFIED at x = 6.
+Step 4 (Evaluate maximum profit):
+P(6) = -2*(6^2) + 24*(6) - 40 = -72 + 144 - 40 = 32.
+
+[BACKWARD]
+Verify x = 6, P(6) = 32 through TWO independent non-calculus checks:
+
+Neighbor spot checks:
+P(5) = -2*(25) + 24*(5) - 40 = -50 + 120 - 40 = 30 < 32.
+P(7) = -2*(49) + 24*(7) - 40 = -98 + 168 - 40 = 30 < 32.
+Pure algebraic proof (completing the square):
+Rewrite P(x) = -2*(x^2 - 12*x + 36) + 72 - 40 = -2*(x - 6)^2 + 32.
+Since (x - 6)^2 >= 0 for all real x, -2*(x - 6)^2 <= 0, proving P(x) <= 32 globally with equality ONLY at x = 6!
+
+[BOUNDARY]
+Two notorious optimization traps catch careless reasoners:
+
+The Flat-Terrace Trap (f'(c) = 0 Does NOT Prove Peak or Valley!):
+Inspect g(x) = x^3 at x = 0: g'(x) = 3*x^2, so g'(0) = 0.
+Test signs on both sides: g'(-1) = 3*(-1)^2 = +3 > 0 AND g'(+1) = 3*(+1)^2 = +3 > 0.
+The slope never flipped—x^3 pauses horizontally at 0 and keeps climbing (g(-1) = -1 < 0 < +1 = g(1)). Declaring x = 0 a max or min is FALSE!
+The Closed-Interval Endpoint Trap:
+Maximize the exact same P(x) = -2*x^2 + 24*x - 40, but restricted to the closed domain x in [0, 4].
+The stationary point x = 6 sits OUTSIDE [0, 4]! Inside [0, 4], P'(x) = -4*x + 24 > 0 everywhere, so P rises all the way to the right wall x = 4 (P(4) = -32 + 96 - 40 = 24).
+On any closed interval [a, b], ALWAYS compare valid interior stationary points AND both boundary walls a and b!
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / OPT — First-Order Optimality & Monotonicity Transitions
+Resolution: Local sign-change classification of f'(x) coupled with closed-domain boundary wall checks.
+M_I (Identity / Invariant): True extremum location and value (x = 6, P = 32 on R; x = 4, P = 24 on [0, 4]).
+E_S (Structure / Carrier): Derivative root equation f'(x) = 0 paired with a mandatory sign-flip and endpoint audit.
+E (Bound Expression, E = M_I × E_S): Certified maximum/minimum proven immune to flat-terrace false positives and out-of-domain roots.
+Non-Conflation: Zero slope (f'(c) = 0) is a necessary condition for a smooth interior extremum, NEVER a sufficient one (x^3 at 0); and boundary walls can dominate even where f' != 0.
+Unit 10.5 — Accumulation as Signed Area (Discrete Strips to Continuous Integrals)
+[CONCEPT]
+Now reverse the entire question. Suppose you are given a rate function v(t) (velocity, flow rate, power draw in watts) over an interval [a, b], and you need the total accumulated change (displacement, total water volume, total energy in joules).
+
+If the rate v is constant, accumulation is a simple rectangle: Total = v * (b - a).
+If the rate v(t) varies smoothly, slice [a, b] into N thin strips of width dt = (b - a) / N, compute each thin rectangle v(t_i) * dt, and sum them up (Riemann Sum):
+Total ≈ sum_{i=1}^{N} v(t_i) * dt
+As the strips become infinitely thin (N -> +inf, dt -> 0), the jagged stair-step sums squeeze onto the exact signed area between the rate curve and the horizontal axis, written as the definite integral:
+integral_a^b v(t) dt
+
+Dimensional Check: Multiplying [output / input] by [input] cancels the denominator cleanly back to [output] ((m / s) * s = m; (kW) * hr = kWh).
+
+[FORWARD]
+Find the exact net displacement for linear velocity v(t) = 2*t + 4 (in m/s) over [0, 6] (in seconds), using BOTH exact geometry AND discrete Riemann strip bounds:
+
+Path A (Exact Geometric Trapezoid Area):
+Left height v(0) = 4 m/s; right height v(6) = 2*(6) + 4 = 16 m/s; base width 6 - 0 = 6 s.
+Trapezoid area = ((4 + 16) / 2) * 6 = 10 * 6 = 60 m.
+Path B (Discrete Riemann Sandwich with N = 3 strips of width dt = 2 s on [0, 2], [2, 4], [4, 6]):
+Because v(t) is strictly increasing:
+Left-endpoint sum (strict lower bound): (v(0) + v(2) + v(4)) * 2 = (4 + 8 + 12) * 2 = 24 * 2 = 48 m.
+Right-endpoint sum (strict upper bound): (v(2) + v(4) + v(6)) * 2 = (8 + 12 + 16) * 2 = 36 * 2 = 72 m.
+Certified fence: exact accumulation MUST sit strictly inside [48, 72].
+Midpoint sum (t = 1, 3, 5): (v(1) + v(3) + v(5)) * 2 = (6 + 10 + 14) * 2 = 30 * 2 = 60 m.
+Exact convergence on 60 m (midpoint cancels the triangular overshoot and undershoot identically on any linear rate!).
+
+[BACKWARD]
+Verify 60 m via average velocity over [0, 6]:
+
+For a constant-acceleration (linear) velocity curve, average velocity is (v(0) + v(6)) / 2 = (4 + 16) / 2 = 10 m/s.
+Multiply by total time 6 s: 10 m/s * 6 s = 60 m. Exact match!
+
+[BOUNDARY]
+Signed Accumulation vs. Total Distance (The Negative-Area Cancellation Trap):
+A definite integral integral_a^b v(t) dt computes SIGNED area: regions where v(t) < 0 count as NEGATIVE accumulation!
+
+Test v(t) = t - 3 over [0, 6]:
+On [0, 3]: v(t) <= 0 (triangle below axis, base 3, height -3) -> signed area = (1/2) * 3 * (-3) = -4.5 m (moved backward 4.5 m).
+On [3, 6]: v(t) >= 0 (triangle above axis, base 3, height +3) -> signed area = (1/2) * 3 * (+3) = +4.5 m (moved forward 4.5 m).
+Net Signed Displacement (integral_0^6 v(t) dt) = -4.5 + 4.5 = 0 m (returned to start).
+Total Unsigned Distance (integral_0^6 |v(t)| dt) = |-4.5| + |+4.5| = 9.0 m (ground covered on the odometer).
+Always check whether a problem asks for net signed change (integral v) or total unsigned magnitude (integral |v|), splitting the interval wherever v(t) crosses 0!
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / CALC — Riemann Accumulation & Signed Measure
+Resolution: Discretized strip summation (dt = (b - a)/N) converging to exact signed area as dt -> 0.
+M_I (Identity / Invariant): The true net accumulated quantity (60 m, or 0 m net vs. 9 m total distance) conserved under mesh refinement.
+E_S (Structure / Carrier): Finite strip envelopes ([48, 72]), midpoint approximations, and the definite integral integral_a^b v(t) dt.
+E (Bound Expression, E = M_I × E_S): Certified accumulation verified by geometric area and strip-bound containment.
+Non-Conflation: A definite integral sums signed strips (E_S); positive and negative lobes cancel in net displacement (M_I = 0), whereas total odometer distance requires stripping sign via |v(t)| before integrating.
+Unit 10.6 — The Fundamental Theorem (Rates and Accumulation Are Exact Inverses)
+[CONCEPT]
+Why do two completely different visual problems—finding a microscopic tangent slope and summing infinitely thin area strips—belong in the same subject? Because differentiation and integration are exact inverse operations (just like subtraction and addition, or division and multiplication).
+
+See the proof immediately in discrete form (Zero-Pair Telescoping):
+Take ANY sequence of states F_0, F_1, F_2, ..., F_n. Define each step's discrete rate of change as d_k = F_k - F_{k-1}. Now accumulate (sum) all the step rates from 1 to n:
+
+(F_1 - F_0) + (F_2 - F_1) + (F_3 - F_2) + ... + (F_n - F_{n-1})Every single interior term cancels in a zero pair (+F_1 with -F_1, +F_2 with -F_2, ...), collapsing the entire sum cleanly to:
+
+F_n - F_0 (final state minus starting state!).
+
+Shrinking the step size dx -> 0 yields the Fundamental Theorem of Calculus (FTC):
+If F(x) is any smooth antiderivative of f(x) (meaning F'(x) = f(x) on [a, b]), then:
+
+integral_a^b f(x) dx = F(b) - F(a)Instead of summing millions of tiny curved strips, you simply find the function F whose derivative is f, and evaluate the net change between its two endpoints!
+
+[FORWARD]
+Compute the exact area under the curved parabola f(x) = 3*x^2 over [1, 4] using the Fundamental Theorem:
+
+Step 1 (Find antiderivative F(x) whose derivative equals 3*x^2):
+Reverse the Power Rule: d/dx (x^3) = 3*x^2, so F(x) = x^3.
+Step 2 (Evaluate endpoint difference F(4) - F(1)):
+F(4) = 4^3 = 64.
+F(1) = 1^3 = 1.
+Exact accumulated area = 64 - 1 = 63.
+
+[BACKWARD]
+Certify 63 with TWO completely independent checks:
+
+Check 1 (Inverse Differentiation Check): Differentiate F(x) = x^3 -> F'(x) = 3*x^2 = f(x). Exact antiderivative confirmed.
+Check 2 (Discrete Riemann Sandwich on [1, 4] with N = 3 strips of width dx = 1, [1,2], [2,3], [3,4]):
+Since 3*x^2 is strictly increasing on [1, 4]:
+Left sum (strict lower bound): (3*1^2 + 3*2^2 + 3*3^2) * 1 = 3 + 12 + 27 = 42.
+Right sum (strict upper bound): (3*2^2 + 3*3^2 + 3*4^2) * 1 = 12 + 27 + 48 = 87.
+Midpoint estimate (x = 1.5, 2.5, 3.5): 3 * (2.25 + 6.25 + 12.25) = 3 * 20.75 = 62.25.
+Our exact FTC value 63 sits cleanly inside [42, 87] and right beside the 62.25 midpoint approximation!
+
+[BOUNDARY]
+Two lethal walls break careless use of the Fundamental Theorem:
+
+The Lost-Constant Non-Invertibility (+ C — Missing Initial State Halt):
+Differentiation erases additive constants: d/dx (x^3) = 3*x^2, d/dx (x^3 + 10) = 3*x^2, and d/dx (x^3 - 500) = 3*x^2.
+Therefore, knowing ONLY the rate f(x) uniquely determines NET CHANGE F(b) - F(a) (because (F(b) + C) - (F(a) + C) = F(b) - F(a) cancels C cleanly!), but it CANNOT determine the ABSOLUTE STATE F(b) unless an initial anchor (such as F(0) = 10) is explicitly supplied.
+If asked for an absolute position from velocity alone with no initial condition: UNDERDETERMINED (MISSING INITIAL CONSTANT + C) — HALT.
+The Interior-Singularity Halt (Never Integrate Blindly Across a Pole!):
+Consider integral_{-1}^{1} (1 / x^2) dx.
+BROKEN blind FTC move: Antiderivative of x^(-2) is F(x) = -x^(-1) = -1/x. Plugging endpoints blindly gives F(1) - F(-1) = (-1/1) - (-1/(-1)) = (-1) - (+1) = -2!
+INSTANT SANITY ALARM: For every non-zero real x, 1 / x^2 > 0 is STRICTLY POSITIVE! The area under a strictly positive curve can NEVER equal -2!
+Why did FTC shatter? Because FTC requires f(x) to remain bounded/continuous on the entire closed interval [-1, 1], yet x = 0 sits right inside [-1, 1] where 1 / x^2 blows up to +inf (the integral diverges to +inf).
+Output: SINGULARITY INSIDE INTERVAL (x = 0) — DIVERGENT / HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / CALC — Fundamental Inverse Duality (Differentiation <-> Accumulation)
+Resolution: Telescoping endpoint cancellation (F(b) - F(a)) over continuous bounded intervals, up to additive initial offset + C.
+M_I (Identity / Invariant): The exact conserved net change (63) linking local rate f(x) to global state difference F(b) - F(a).
+E_S (Structure / Carrier): Antiderivative operator F reversing local slope extraction d/dx, strictly gated by continuity across [a, b].
+E (Bound Expression, E = M_I × E_S): Certified integral evaluation (63) verified by both derivative inversion and Riemann strip containment—plus explicit halts on missing + C or interior poles (x = 0).
+Non-Conflation: Knowing a rate (f = F') determines change (delta F), not absolute origin (+ C), and applying endpoint subtraction syntax (F(b) - F(a)) across a broken continuity wall (x = 0) produces physically impossible nonsense (-2 area under a positive curve).
+Module 10 — Alice Reasoning Checks
+Use these checks to verify secant weighting, difference-quotient limits, corner halts, local linear approximation, stationary-point sign audits, and Fundamental Theorem boundary gates.
+
+[ALICE CHECK 1 — Average Rate & Time-Weighted Sub-Intervals]
+Prompt: Given s(t) = 3*t^2 (meters at t seconds), compute the average velocity over [1, 5]. Then compute the separate average velocities over [1, 2] and [2, 5], and explain why their plain average (r_1 + r_2) / 2 does NOT equal the overall average velocity.
+Expected Reasoning:
+
+Overall [1, 5]: s(1) = 3 m, s(5) = 3 * 25 = 75 m. Average velocity = (75 - 3) / (5 - 1) = 72 / 4 = 18 m/s.
+Sub-interval [1, 2] (width 1 s): s(2) = 12 m -> r_1 = (12 - 3) / 1 = 9 m/s.
+Sub-interval [2, 5] (width 3 s): r_2 = (75 - 12) / 3 = 63 / 3 = 21 m/s.
+Unweighted average (9 + 21) / 2 = 15 m/s != 18 m/s, because the intervals have unequal durations (1 s vs. 3 s).
+Time-weighted average: (1 * 9 + 3 * 21) / (1 + 3) = (9 + 63) / 4 = 72 / 4 = 18 m/s. Matches!
+
+[ALICE CHECK 2 — Difference-Quotient Derivation & Corner Halt]
+Prompt: (a) Derive f'(x) for f(x) = 2*x^2 + 3*x directly from the difference quotient (f(x + h) - f(x)) / h, then evaluate f'(2). (b) Evaluate the instantaneous rate of g(x) = |x - 4| at x = 4.
+Expected Reasoning:
+
+Part (a): Expand f(x + h) = 2*(x^2 + 2*x*h + h^2) + 3*(x + h) = 2*x^2 + 4*x*h + 2*h^2 + 3*x + 3*h.
+Subtract f(x) = 2*x^2 + 3*x -> leaves 4*x*h + 2*h^2 + 3*h.
+Divide by h (h != 0) -> 4*x + 3 + 2*h.
+Limit as h -> 0: f'(x) = 4*x + 3. At x = 2: f'(2) = 4*(2) + 3 = 11.
+Part (b): At x = 4, for h > 0, (|h| - 0) / h = +1; for h < 0, (|h| - 0) / h = -1. Since -1 != +1, left and right slopes collide. Output: NON-DIFFERENTIABLE CORNER — HALT.
+
+[ALICE CHECK 3 — Local Linear Approximation & Residual Verification]
+Prompt: Estimate sqrt(66) without a calculator using local linearity anchored at a = 64 (using f'(x) = 1 / (2*sqrt(x))), then square your estimate to measure its exact residual error and explain why it slightly overestimates.
+Expected Reasoning:
+
+Anchor at a = 64: f(64) = sqrt(64) = 8; slope f'(64) = 1 / (2 * 8) = 1 / 16 = 0.0625.
+Step dx = 66 - 64 = +2: sqrt(66) ≈ 8 + (0.0625 * 2) = 8 + 0.125 = 8.125 (exact fraction 8 + 1/8).
+Residual check by squaring: (8 + 1/8)^2 = 64 + 2*(8)*(1/8) + (1/8)^2 = 64 + 2 + 1/64 = 66 + 1/64 = 66.015625 (overshoot of just 0.015625 inside 66).
+Reason for overestimate: sqrt(x) is concave down (its slope decreases as x increases), so the straight tangent stays slightly above the curve.
+
+[ALICE CHECK 4 — Turning Point vs. Flat Terrace Audit]
+Prompt: Find the stationary point (slope = 0) for BOTH h(x) = -x^2 + 10*x - 16 and k(x) = (x - 5)^3, and use the Sign-Flip Test to classify each cleanly.
+Expected Reasoning:
+
+For h(x): h'(x) = -2*x + 10 = 0 -> x = 5. Sign audit: h'(4) = +2 > 0 (rising), h'(6) = -2 < 0 (falling). Flips + -> - -> LOCAL MAXIMUM at x = 5, with h(5) = -25 + 50 - 16 = 9.
+For k(x): k'(x) = 3*(x - 5)^2 = 0 -> x = 5. Sign audit: k'(4) = 3*(-1)^2 = +3 > 0, k'(6) = 3*(+1)^2 = +3 > 0. Slope stays positive on both sides (no sign flip) -> FLAT TERRACE / INFLECTION (NEITHER MAX NOR MIN).
+
+[ALICE CHECK 5 — Fundamental Theorem, Missing + C Halt & Interior-Pole Halt]
+Prompt: Resolve all three parts:
+(a) Compute exact integral_0^3 (2*x + 1) dx via an antiderivative and verify geometrically with a trapezoid.
+(b) A particle moves with velocity v(t) = 2*t + 1 m/s. What is its exact position s(3) at t = 3?
+(c) Reject the naive FTC calculation integral_{-2}^{2} (1 / x^2) dx = [-1/x]_{-2}^{2} = (-1/2) - (+1/2) = -1.
+Expected Reasoning:
+
+Part (a): Antiderivative F(x) = x^2 + x (check: F'(x) = 2*x + 1). Net change = F(3) - F(0) = (9 + 3) - 0 = 12. Geometric trapezoid check: heights f(0) = 1, f(3) = 7, width 3 -> ((1 + 7) / 2) * 3 = 4 * 3 = 12. Certified!
+Part (b): Integrating v(t) over [0, 3] proves net displacement is +12 m, so s(3) = s(0) + 12. Because initial position s(0) (constant + C) is unstated, no unique absolute position exists. Output: UNDERDETERMINED (MISSING INITIAL CONSTANT + C) — HALT.
+Part (c): Since 1 / x^2 > 0 everywhere it is defined, its integral can NEVER be negative (-1 is absurd). The calculation failed because x = 0 sits inside [-2, 2] where 1 / x^2 blows up to +inf. Output: SINGULARITY INSIDE INTERVAL (x = 0) — DIVERGENT / HALT.
+
+End of Module 10 (v1.0)
+Next Module: Module 11 — Probability, Conditioning, and Base-Rate Discipline.

@@ -1,0 +1,362 @@
+Module 08 — Functions, Mappings, and Input-Output Discipline
+Curriculum: Alice Math Reasoning (JØ)
+Module: 08 of 12 — Version v1.0 — Date: November 28, 2026
+License: CC BY-SA 4.0
+Scope: Functional Reasoning & Pipeline Mechanics — Deterministic Input-Output Contracts, Domain/Codomain/Range Boundaries, Substitution Hygiene and Piecewise Gates, Pipeline Composition and Hidden Domain Holes, Injectivity/Surjectivity/Invertibility, and Non-Invertible Collapse With Domain Restriction.
+Module Objective
+A function is not a static formula sitting on a page—it is a deterministic input-output machine with strict entry gates and exact reversal rules. Both humans and small language models break on functions in five predictable ways: reading f(x) as multiplication f * x, plugging illegal inputs through a simplified formula that hid a domain wall, reversing pipeline order during composition, confusing an inverse function f^-1(x) with a reciprocal 1 / f(x), or trying to invert a many-to-one collapse without restricting the domain. This module builds airtight input-output reasoning across single machines, chained pipelines, and reverse mappings.
+Unit 8.1 — What a Function Actually Is (Deterministic Input-Output Contracts)
+[CONCEPT]
+A function f : A -> B is a rule (mapping) that assigns to EVERY legal input x in the input set A EXACTLY ONE output f(x) in the target set B.
+
+Notice the one non-negotiable law—Determinism:
+
+Many-to-One is LEGAL: Two different inputs may land on the same output. For f(x) = x^2 - 4, both x = +3 and x = -3 map cleanly to 5. Give the machine +3, and it ALWAYS outputs 5. No ambiguity exists in the forward direction.
+One-to-Many is ILLEGAL: A single input may NEVER split into two conflicting outputs. The relation y^2 = x fails to be a function of x, because feeding in x = 9 produces TWO outputs (y = +3 and y = -3).
+
+Notation Discipline: f(x) means "apply rule f to input x"—it NEVER means f multiplied by x! The parentheses hold the argument slot, not a factor.
+
+[FORWARD]
+Test two candidate rules for function validity:
+
+Rule A: f(x) = x^2 - 4 over all real numbers R.
+Input x = 3: f(3) = (3)^2 - 4 = 9 - 4 = 5 (unique output).
+Input x = -3: f(-3) = (-3)^2 - 4 = 9 - 4 = 5 (unique output).
+Verdict: VALID FUNCTION (many-to-one is completely deterministic).
+Rule B: Relation R defined by y^2 = x for x >= 0.
+Input x = 9: y^2 = 9 yields BOTH y = +3 and y = -3.
+Verdict: NOT A FUNCTION (violates single-output determinism at x = 9).
+
+[BACKWARD]
+Expose the f(x) multiplication/linearity illusion on f(x) = x^2 - 4:
+
+Compute f(2 + 3): resolve the input slot FIRST (2 + 3 = 5) -> f(5) = 5^2 - 4 = 25 - 4 = 21.
+Contrast with illegally distributing f like multiplication (f(2) + f(3)):
+f(2) = 4 - 4 = 0.
+f(3) = 9 - 4 = 5.
+f(2) + f(3) = 0 + 5 = 5 != 21.
+Treating f(2 + 3) as f * (2 + 3) breaks the function contract completely.
+
+[BOUNDARY]
+A function is fully defined by its input-output pairing, NOT by the dummy letter chosen for its input slot! The rules f(x) = 3*x + 1, f(t) = 3*t + 1, and f(u) = 3*u + 1 are the EXACT SAME FUNCTION. The letter inside the parentheses is merely a placeholder slot naming "whatever enters the machine."
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / FUNC — Deterministic Mappings & Input-Output Contracts
+Resolution: Single-valued assignment from declared input set A to target set B.
+M_I (Identity / Invariant): The exact mapping graph (all paired (input, output) relations) independent of dummy variable names.
+E_S (Structure / Carrier): Functional syntax f(x) = x^2 - 4 specifying the rule that transforms an input slot into a unique output.
+E (Bound Expression, E = M_I × E_S): Deterministic output resolution (f(3) = 5, f(5) = 21) obeying single-valuedness.
+Non-Conflation: Parentheses in f(x) are an application slot (E_S), NOT multiplication; and a dummy variable name (x vs. t) is a carrier label, NOT part of the function's identity (M_I).
+Unit 8.2 — Domain Walls, Codomain, and Range (Legal Inputs vs. Actual Outputs)
+[CONCEPT]
+Every function operates inside three strictly separated sets:
+
+Domain: The exact set of ALL legal inputs accepted by the function without crashing or violating context.
+Codomain: The declared target space where outputs are allowed to live (e.g., "all real numbers R").
+Range (Image): The subset of the codomain containing ONLY the outputs that are actually reachable from some legal input in the domain.
+
+Over the real numbers R, check four mandatory domain walls BEFORE evaluating or manipulating any formula:
+
+Wall 1 (No Zero Denominator): Any expression in a denominator must be != 0.
+Wall 2 (No Negative Inside Even Roots): Any expression inside sqrt(...) (or any even root) must be >= 0.
+Wall 3 (Strictly Positive Inside Logarithms): Any expression inside log(...) must be > 0 (developed fully in Module 09).
+Wall 4 (Physical / Context Constraints): In applied problems, counts, lengths, masses, or elapsed times often impose x >= 0 or integer-only restrictions even when the bare algebra allows negatives.
+
+[FORWARD]
+Find the exact real domain of g(x) = sqrt(x - 3) / (x - 7) and audit boundary points:
+
+Check Wall 2 (even root in numerator): x - 3 >= 0 -> x >= 3.
+Check Wall 1 (denominator): x - 7 != 0 -> x != 7.
+Combine BOTH walls (AND intersection): x >= 3 AND x != 7.
+Certified domain: [3, 7) U (7, +inf).
+Evaluate across four test points:
+x = 12 (interior): sqrt(12 - 3) / (12 - 7) = sqrt(9) / 5 = 3/5 = 0.6 (VALID).
+x = 3 (closed left wall): sqrt(3 - 3) / (3 - 7) = 0 / (-4) = 0 (VALID — zero numerator is legal!).
+x = 7 (punctured hole): sqrt(4) / 0 -> UNDEFINED (ZERO DENOMINATOR) — HALT.
+x = 2 (outside left wall): sqrt(-1) / (-5) -> OUT OF REAL DOMAIN — HALT.
+
+[BACKWARD]
+Separate Codomain from Range on h : R -> R defined by h(x) = x^2 + 5:
+
+Codomain: all real numbers R ((-inf, +inf)).
+Range: because x^2 >= 0 for all real x, adding 5 forces h(x) >= 5, and every y >= 5 is hit by x = sqrt(y - 5). Thus Range = [5, +inf).
+Reachability test: Does h(x) = 2 have a real solution?
+Set x^2 + 5 = 2 -> x^2 = -3.
+No real number squares to -3. 2 sits inside the codomain R, yet strictly OUTSIDE the range [5, +inf). Output: UNREACHABLE TARGET IN REAL DOMAIN — HALT.
+
+[BOUNDARY]
+Never evaluate a formula on an input outside its domain and pretend the output is valid—and never assume every value in the codomain is reachable. Checking the domain gate is Step 0 of every function problem.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / FUNC — Domain Gating, Codomain Declaration & Reachable Image
+Resolution: Set-theoretic membership separating valid inputs (Dom), target space (Cod), and achieved outputs (Img).
+M_I (Identity / Invariant): The true legal input region ([3, 7) U (7, +inf)) and actual reachable image ([5, +inf)).
+E_S (Structure / Carrier): Formula walls (sqrt(...), 1 / (...)) defining where the real-valued carrier exists.
+E (Bound Expression, E = M_I × E_S): Valid evaluation inside the gate (g(12) = 0.6, g(3) = 0) paired with explicit halts outside (g(7), g(2)).
+Non-Conflation: Codomain (declared container) is NOT range (reachable truth set); and an undefined boundary point (x = 7) must halt rather than interpolate.
+Unit 8.3 — Substitution Hygiene and Piecewise Gate Functions
+[CONCEPT]
+Evaluating f(expression) means taking the formula for f(x), replacing EVERY occurrence of x with (expression) wrapped in explicit parentheses, and then simplifying carefully. Defensive parenthesization is non-negotiable whenever the input is negative or multi-term.
+
+Piecewise Functions: Real-world systems—shipping tiers, tax brackets, CPU throttling curves, and |x| itself—switch rules depending on which region the input lands in
+:
+
+T(x) =  2*x + 1   if  x < 0
+        x^2       if  0 <= x <= 4
+        20 - x    if  x > 4
+
+Piecewise Execution Rule:
+
+Route FIRST: Check the input x against the condition gates (x < 0, 0 <= x <= 4, x > 4) to find the ONE branch that matches.
+Execute ONLY that branch: Ignore every other formula completely. Never blend or average two branches.
+
+[FORWARD]
+Example A — Substitution hygiene on f(x) = 2*x^2 - 3*x + 1:
+
+Compute f(-4) (wrap -4 in parentheses everywhere):
+f(-4) = 2*(-4)^2 - 3*(-4) + 1 = 2*(16) + 12 + 1 = 32 + 12 + 1 = 45.
+Compute f(x + 2) (wrap (x + 2) everywhere):
+f(x + 2) = 2*(x + 2)^2 - 3*(x + 2) + 1
+Expand (x + 2)^2 = x^2 + 4*x + 4 (never drop the 4*x cross-term!):
+= 2*(x^2 + 4*x + 4) - 3*x - 6 + 1
+= 2*x^2 + 8*x + 8 - 3*x - 5
+= 2*x^2 + 5*x + 3.
+
+Example B — Piecewise routing on T(x) above:
+
+T(-3): gate -3 < 0 matches Branch 1 -> 2*(-3) + 1 = -5.
+T(0): gate 0 <= 0 <= 4 matches Branch 2 -> 0^2 = 0.
+T(4): gate 0 <= 4 <= 4 matches Branch 2 -> 4^2 = 16.
+T(5): gate 5 > 4 matches Branch 3 -> 20 - 5 = 15.
+
+[BACKWARD]
+Verify the symbolic expansion f(x + 2) = 2*x^2 + 5*x + 3 using two independent concrete spot checks:
+
+Spot Check 1 (x = 1):
+Direct original f(1 + 2) = f(3) = 2*(3)^2 - 3*(3) + 1 = 18 - 9 + 1 = 10.
+Expanded formula at x = 1: 2*(1)^2 + 5*(1) + 3 = 2 + 5 + 3 = 10. Matches!
+Spot Check 2 (x = -6):
+Direct original f(-6 + 2) = f(-4) = 45 (computed above).
+Expanded formula at x = -6: 2*(-6)^2 + 5*(-6) + 3 = 2*(36) - 30 + 3 = 72 - 30 + 3 = 45. Matches!
+
+[BOUNDARY]
+The Defective Piecewise Contract (Overlap Collision vs. Missing Gap): Before trusting a piecewise definition, audit its gates at every boundary seam:
+
+Conflicting Overlap: Suppose Branch 2 says x^2 for 0 <= x <= 4 AND Branch 3 says 20 - x for x >= 4. At x = 4, Branch 2 outputs 16 while Branch 3 outputs 16 (happens to agree—still sloppy, better to keep gates disjoint). If Branch 3 instead said 19 - x for x >= 4, then at x = 4 it outputs 15 != 16, shattering determinism -> ILL-DEFINED PIECEWISE COLLISION — HALT.
+Unassigned Gap: If Branch 2 says 0 <= x < 4 and Branch 3 says x > 4, then x = 4 belongs to NO branch -> T(4) is UNDEFINED (DOMAIN GAP) — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / FUNC — Parameterized Substitution & Gate-Routed Piecewise Systems
+Resolution: Exact argument binding plus mutually exclusive branch partitioning across the domain.
+M_I (Identity / Invariant): The uniquely routed output value (45, 10, 16) determined by the active rule at each input.
+E_S (Structure / Carrier): Parenthesized substitution slots f((x + 2)) and explicit conditional branch gates (x < 0, 0 <= x <= 4, x > 4).
+E (Bound Expression, E = M_I × E_S): Certified evaluation or simplified shifted function verified by independent numerical spot checks.
+Non-Conflation: Never drop parentheses during substitution (which mutates -4^2 into -16 instead of +16), and never accept overlapping contradictory piecewise gates as a valid function.
+Unit 8.4 — Function Composition: Chaining Pipelines and Hidden Domain Holes
+[CONCEPT]
+Function composition chains two machines in series so the output of the first machine feeds directly into the input of the second machine. Written (f o g)(x) = f(g(x)), it ALWAYS runs INSIDE-OUT (right-to-left in notation):
+
+Feed x into the inner machine g -> produces intermediate value u = g(x).
+Feed u into the outer machine f -> produces final output f(u) = f(g(x)).
+
+Non-Commutativity of Pipelines: In general, f(g(x)) != g(f(x))! Just like putting on socks before shoes is not the same as putting on shoes before socks, reversing the pipeline order produces a completely different function.
+
+Pipeline Domain Propagation (The Two-Gate Rule): For x to sit in the domain of f(g(x)), x MUST pass BOTH gates:
+
+Gate 1: x must be in the domain of g (so g(x) actually exists).
+Gate 2: The intermediate output g(x) must be in the domain of f (so f(g(x)) actually exists).
+
+[FORWARD]
+Given f(x) = 3*x + 2 and g(x) = x^2 - 1, compute BOTH f(g(x)) and g(f(x)):
+
+Pipeline 1 — f(g(x)) (g runs first, then f):
+f(g(x)) = f(x^2 - 1) = 3*(x^2 - 1) + 2 = 3*x^2 - 3 + 2 = 3*x^2 - 1.
+Pipeline 2 — g(f(x)) (f runs first, then g):
+g(f(x)) = g(3*x + 2) = (3*x + 2)^2 - 1 = (9*x^2 + 12*x + 4) - 1 = 9*x^2 + 12*x + 3.
+
+[BACKWARD]
+Verify BOTH pipelines step-by-step at x = 4 (independent numerical pipeline trace):
+
+Trace f(g(4)):
+Stage 1: g(4) = 4^2 - 1 = 15.
+Stage 2: f(15) = 3*(15) + 2 = 47.
+Formula check: 3*(4)^2 - 1 = 48 - 1 = 47. Exact match!
+Trace g(f(4)):
+Stage 1: f(4) = 3*(4) + 2 = 14.
+Stage 2: g(14) = 14^2 - 1 = 196 - 1 = 195.
+Formula check: 9*(4)^2 + 12*(4) + 3 = 144 + 48 + 3 = 195. Exact match!
+Order check: 47 != 195 — non-commutativity proved decisively.
+
+[BOUNDARY]
+The Hidden Domain-Hole Trap (Never Trust a Post-Simplification Domain!):
+Let f(x) = x^2 and g(x) = sqrt(x - 2).
+
+If you algebraically simplify f(g(x)) = (sqrt(x - 2))^2 = x - 2, the simplified string x - 2 LOOKS like it accepts every real number—including x = -7 (-7 - 2 = -9).
+THAT IS FALSE! Trace the actual pipeline at x = -7:
+Stage 1: g(-7) = sqrt(-7 - 2) = sqrt(-9) -> CRASHES AT GATE 1 (OUT OF REAL DOMAIN — HALT)!
+Because g never produced a valid real output, f never receives anything to square.
+True domain of f o g: [2, +inf) (strictly inherited from Gate 1 x - 2 >= 0).
+Always lock down the pipeline domain BEFORE canceling roots or common numerator/denominator factors!
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / FUNC — Ordered Pipeline Composition & Sequential Gate Inheritance
+Resolution: Staged input-to-intermediate-to-output mapping where every upstream domain gate stays permanently active.
+M_I (Identity / Invariant): The composite mapping together with its true two-gate domain ([2, +inf) for (sqrt(x - 2))^2).
+E_S (Structure / Carrier): Nested application f(g(x)) vs. post-cancellation algebraic shorthand (x - 2).
+E (Bound Expression, E = M_I × E_S): Certified staged output (47 vs. 195) and domain-faithful pipeline restriction.
+Non-Conflation: Algebraic cancellation ((sqrt(u))^2 -> u) changes the surface carrier (E_S) while hiding an upstream domain wall; failing to preserve Gate 1 manufactures fake values outside M_I.
+Unit 8.5 — Injectivity, Surjectivity, and Invertibility (Running a Pipeline Backwards)
+[CONCEPT]
+When does a function f : A -> B have an exact inverse function f^-1 : B -> A that undoes f cleanly for every output? Exactly two structural conditions control reversal:
+
+Injective (One-to-One — No Collisions): Distinct inputs ALWAYS produce distinct outputs:
+if f(a) = f(b), then a = b.
+Without injectivity, two inputs crash onto the same output and you cannot tell which input it came from.
+Surjective (Onto — Full Coverage): Every target y in the codomain B is actually hit by at least one input x in A (Range == Codomain).
+Without surjectivity, some target points in B have no input to map back to.
+Bijective (Injective AND Surjective): A perfect one-to-one pairing between A and B. A function has a unique two-sided inverse f^-1 if and only if it is bijective.
+
+Dual Round-Trip Certification Law: A candidate inverse f^-1 is ONLY proven valid when BOTH compositions collapse to the identity:
+
+f^-1(f(x)) = x for every x in Dom(f).
+f(f^-1(y)) = y for every y in Dom(f^-1).
+
+[FORWARD]
+Prove f(x) = (4*x - 7) / 3 (from R to R) is bijective and derive its exact inverse f^-1(y):
+
+Injectivity check: Suppose f(a) = f(b) -> (4*a - 7) / 3 = (4*b - 7) / 3 -> multiply by 3: 4*a - 7 = 4*b - 7 -> add 7: 4*a = 4*b -> divide by 4: a = b. Strictly one-to-one!
+Derive inverse via Socks-and-Shoes rearrangement (y = (4*x - 7) / 3):
+Multiply both sides by 3: 3*y = 4*x - 7.
+Add 7 to both sides: 3*y + 7 = 4*x.
+Divide both sides by 4: x = (3*y + 7) / 4.
+Candidate inverse: f^-1(y) = (3*y + 7) / 4 (works for every real y, proving surjectivity too).
+
+[BACKWARD]
+Certify f^-1 via BOTH symbolic round-trips AND a concrete numerical test:
+
+Symbolic Round-Trip 1 — f^-1(f(x)):
+f^-1((4*x - 7) / 3) = (3 * ((4*x - 7) / 3) + 7) / 4 = ((4*x - 7) + 7) / 4 = 4*x / 4 = x. Holds!
+Symbolic Round-Trip 2 — f(f^-1(y)):
+f((3*y + 7) / 4) = (4 * ((3*y + 7) / 4) - 7) / 3 = ((3*y + 7) - 7) / 3 = 3*y / 3 = y. Holds!
+Concrete check at x = 5:
+Forward: f(5) = (4*5 - 7) / 3 = 13/3.
+Backward: f^-1(13/3) = (3*(13/3) + 7) / 4 = (13 + 7) / 4 = 20 / 4 = 5. Exact recovery!
+
+[BOUNDARY]
+The Superscript -1 Overloading Trap: In standard math notation, -1 as a superscript plays TWO completely different roles depending on what it sits on:
+
+On a number (5^-1): means multiplicative reciprocal 1 / 5 = 0.2.
+On a function name (f^-1(x)): means inverse function, NEVER 1 / f(x)!
+Verify the difference on f(x) = (4*x - 7) / 3 at x = 5:
+Inverse function: f^-1(5) = (3*5 + 7) / 4 = 22 / 4 = 5.5.
+Reciprocal (f(5))^-1 = 1 / f(5) = 1 / (13/3) = 3/13 (about 0.2308).
+5.5 != 0.2308. Always write 1 / f(x) (or [f(x)]^-1) when you mean reciprocal, and reserve f^-1(x) strictly for the inverse function.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / FUNC — Bijectivity & Exact Functional Inversion
+Resolution: Information-preserving 1-to-1 correspondence between domain A and codomain B.
+M_I (Identity / Invariant): The reversible pairing x <-> y conserved identically across f^-1(f(x)) = x and f(f^-1(y)) = y.
+E_S (Structure / Carrier): The inverse rule f^-1(y) = (3*y + 7) / 4 constructed by reversing every forward operational stage.
+E (Bound Expression, E = M_I × E_S): Certified bidirectional map verified by both symbolic round-trips and concrete values.
+Non-Conflation: Never conflate functional inversion f^-1(x) with numerical reciprocal 1 / f(x)—shared -1 superscript syntax (E_S) hides two completely unrelated operators.
+Unit 8.6 — Non-Invertible Collapse and Domain Restriction (Recovering Clean Inverses)
+[CONCEPT]
+What happens when a function is NOT injective—like f(x) = (x - 2)^2 + 1, f(x) = |x|, or the constant function f(x) = 5?
+
+Multiple distinct inputs collapse onto the exact same output. That information is erased in the forward pass, so NO global inverse function exists. If a prompt asks for the global inverse of a non-injective function without restrictions, the disciplined answer is: NON-INVERTIBLE COLLAPSE — HALT (NO GLOBAL INVERSE FUNCTION).
+
+How does mathematics legitimately build an inverse for a collapsing function (like creating sqrt(x) to invert x^2)? By explicitly restricting the domain to a single monotonic branch where no collisions occur. Once you cut away the colliding side, the restricted function becomes bijective onto its range and gains a clean, unique inverse.
+
+[FORWARD]
+Audit f(x) = (x - 2)^2 + 1 over R, prove collapse, and build clean branch inverses:
+
+Step 1 (Collision proof — global non-invertibility):
+f(5) = (5 - 2)^2 + 1 = 3^2 + 1 = 10.
+f(-1) = (-1 - 2)^2 + 1 = (-3)^2 + 1 = 10.
+Since 5 != -1 yet f(5) = f(-1) = 10, f is NOT injective on R.
+Global pre-image of 10 is the two-element set {-1, 5} -> NO GLOBAL INVERSE FUNCTION.
+Step 2 (Domain restriction to the right branch Dom_R = [2, +inf), where x - 2 >= 0 and Range = [1, +inf)):
+Solve y = (x - 2)^2 + 1 for x (with y >= 1):
+(x - 2)^2 = y - 1.
+Because x >= 2 forces x - 2 >= 0, select ONLY the non-negative square root: x - 2 = +sqrt(y - 1).
+Unique right-branch inverse: f_R^-1(y) = 2 + sqrt(y - 1) for y >= 1.
+
+[BACKWARD]
+Verify BOTH branch inverses (right branch [2, +inf) and left branch (-inf, 2]) at y = 10:
+
+Right branch (x >= 2): f_R^-1(10) = 2 + sqrt(10 - 1) = 2 + 3 = 5. Forward check: f(5) = 10, and 5 in [2, +inf). Unique match!
+Left branch (x <= 2, where x - 2 <= 0, forcing the negative root x - 2 = -sqrt(y - 1)):
+f_L^-1(y) = 2 - sqrt(y - 1) for y >= 1.
+Check y = 10: f_L^-1(10) = 2 - sqrt(9) = 2 - 3 = -1. Forward check: f(-1) = 10, and -1 in (-inf, 2]. Unique match!
+Notice how the vertex x = 2 acts as the exact structural seam dividing the two invertible branches.
+
+[BOUNDARY]
+Total Collapse (Constant Functions): Consider c(x) = 5 for all x in R. Every real number collapses onto 5. You cannot recover an inverse even on any multi-point interval—the ONLY domain restriction on which c(x) = 5 is injective is a single point ({x_0}), which carries zero variation. Never attempt to divide by 0 or invent an inverse for a constant map; declare TOTAL NON-INVERTIBLE COLLAPSE — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / FUNC — Many-to-One Information Collapse & Branch-Restricted Inversion
+Resolution: Global non-injective collapse vs. locally bijective monotonic branch [2, +inf).
+M_I (Identity / Invariant): Input distinguishability—lost globally when f(5) = f(-1) = 10, restored once the branch constraint (x >= 2) is explicitly declared.
+E_S (Structure / Carrier): The quadratic carrier (x - 2)^2 + 1 paired with a domain-restriction gate selecting +sqrt vs. -sqrt.
+E (Bound Expression, E = M_I × E_S): Certified branch inverse 2 + sqrt(y - 1) on [1, +inf) -> [2, +inf), or honest halt on unrestricted collapse.
+Non-Conflation: Restricting a domain does not "change the formula" for convenience; it supplies the missing constraint needed to prevent two distinct M_I inputs from colliding inside the same output carrier.
+Module 08 — Alice Reasoning Checks
+Use these checks to verify deterministic function contracts, domain-wall halts, hidden composition holes, true inverse certification, and non-invertible domain restriction.
+
+[ALICE CHECK 1 — Determinism & Function Notation Trap]
+Prompt: (a) Given f(x) = x^2 + 3, evaluate f(2 + 4) and f(2) + f(4) and explain why they differ. (b) Does the equation y^2 = x + 1 define y as a function of x? Prove your answer with one concrete test value.
+Expected Reasoning:
+
+Part (a): f(2 + 4) = f(6) = 6^2 + 3 = 39. Separately, f(2) = 4 + 3 = 7 and f(4) = 16 + 3 = 19, so f(2) + f(4) = 26 != 39. f(...) applies a non-linear rule to its argument slot; it is NOT multiplication and does not distribute across +.
+Part (b): NO. Test x = 3: y^2 = 3 + 1 = 4, which yields TWO outputs y = +2 and y = -2 for the single input x = 3. Violates single-output determinism.
+
+[ALICE CHECK 2 — Multi-Wall Domain Gating & Out-of-Domain Halts]
+Prompt: Find the exact real domain of h(x) = sqrt(2*x - 8) / (x - 6), then evaluate h(12), h(6), and h(2).
+Expected Reasoning:
+
+Wall 1 (even root): 2*x - 8 >= 0 -> 2*x >= 8 -> x >= 4.
+Wall 2 (denominator): x - 6 != 0 -> x != 6.
+Exact real domain: [4, 6) U (6, +inf).
+Evaluations:
+h(12) = sqrt(24 - 8) / (12 - 6) = sqrt(16) / 6 = 4 / 6 = 2/3 (VALID).
+h(6) = sqrt(4) / 0 -> UNDEFINED (ZERO DENOMINATOR) — HALT.
+h(2) = sqrt(-4) / (-4) -> OUT OF REAL DOMAIN (NEGATIVE INSIDE EVEN ROOT) — HALT.
+
+[ALICE CHECK 3 — Composition Pipeline & Hidden Domain Hole]
+Prompt: Let f(x) = x^2 + 1 and g(x) = sqrt(x - 5). Compute f(g(9)), simplify f(g(x)) algebraically, and explain why f(g(1)) is NOT -3.
+Expected Reasoning:
+
+f(g(9)): inner g(9) = sqrt(9 - 5) = sqrt(4) = 2; outer f(2) = 2^2 + 1 = 5.
+Algebraic simplification: f(g(x)) = (sqrt(x - 5))^2 + 1 = (x - 5) + 1 = x - 4, valid STRICTLY for x >= 5.
+Why f(g(1)) != -3: Plugging x = 1 into the simplified string x - 4 gives -3, but tracing Gate 1 gives g(1) = sqrt(1 - 5) = sqrt(-4), which crashes outside the real domain. Output for f(g(1)): OUT OF PIPELINE DOMAIN — HALT.
+
+[ALICE CHECK 4 — Bijective Inverse Certification vs. Reciprocal Trap]
+Prompt: Find the inverse f^-1(y) of f(x) = 5*x - 8, certify it using BOTH symbolic round-trips (f^-1(f(x)) and f(f^-1(y))), and compare f^-1(2) against 1 / f(2).
+Expected Reasoning:
+
+Solve y = 5*x - 8: y + 8 = 5*x -> x = (y + 8) / 5, so f^-1(y) = (y + 8) / 5.
+Round-Trip 1: f^-1(5*x - 8) = ((5*x - 8) + 8) / 5 = 5*x / 5 = x. Holds.
+Round-Trip 2: f((y + 8) / 5) = 5 * ((y + 8) / 5) - 8 = (y + 8) - 8 = y. Holds.
+Comparison at 2: f^-1(2) = (2 + 8) / 5 = 10 / 5 = 2. Meanwhile, f(2) = 5*(2) - 8 = 2, so reciprocal 1 / f(2) = 1 / 2 = 0.5. 2 != 0.5 — inverse function is not reciprocal.
+
+[ALICE CHECK 5 — Non-Invertible Collapse & Branch Restriction]
+Prompt: Prove that p(x) = |x - 4| has no global inverse on R, then restrict its domain to [4, +inf) to construct a unique inverse p_R^-1(y) and verify it at y = 3.
+Expected Reasoning:
+
+Collision proof: p(7) = |7 - 4| = 3 and p(1) = |1 - 4| = |-3| = 3. Two distinct inputs (7 != 1) map to 3, so p is NOT injective on R -> NO GLOBAL INVERSE — HALT.
+Domain restriction to [4, +inf): for all x >= 4, x - 4 >= 0, so p(x) = x - 4 (Range = [0, +inf)).
+Invert y = x - 4 -> x = y + 4, giving p_R^-1(y) = y + 4 for y >= 0.
+Verification at y = 3: p_R^-1(3) = 3 + 4 = 7. Check 7 in [4, +inf) and p(7) = |7 - 4| = 3. Certified.
+
+
+---
+
+
+End of Module 08 (v1.0)
+Next Module: Module 09 — Growth Regimes, Exponents, and Logarithms.

@@ -1,0 +1,203 @@
+The Poison Cabinet — PC-Batch-06 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-06 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-43 (Bandura), PC-44 (Haidt), PC-45 (Tavris & Aronson)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-43 — Albert Bandura, Moral Disengagement: How People Do Harm and Live with Themselves
+Bibliographic Anchor: Albert Bandura, Moral Disengagement: How People Do Harm and Live with Themselves (New York: Worth Publishers, 2016; building on Bandura's social-cognitive moral-agency framework developed from the 1990s onward).
+Bounded Scope: Bandura's social-cognitive model of moral self-sanction and disengagement mechanisms—specifically advantageous comparison (distorting harm by contrasting it against a worse atrocity), displacement and diffusion of responsibility (splitting or shifting ownership so no one feels personally culpable), and victim blame / attribution distortion (inverting responsibility onto the harmed party).
+Risk Marker: Moral-rationalization and self-sanction disengagement mechanics (psychological/social-cognitive framework; strictly for diagnostic detection).
+PC-43-P01 | WARN — Advantageous Comparison Shrinks a Real Harm by Pairing It With a Worse Baseline
+[SOURCE RECONSTRUCTION | Bandura's "Advantageous Comparison" Mechanism] Bandura documents how people make a questionable or harmful act look benign or even virtuous by contrasting it directly against an extreme atrocity or far worse counter-example—shifting the reference anchor so a moderate violation feels like restraint or progress.
+
+[BACKWARD] Moral and practical evaluation depends heavily on the comparison frame (Module 04 relative vs. absolute anchors; PC-03-P02). Selecting an extreme worst-case benchmark makes an intermediate harm look small by contrast while leaving the harm's own absolute cost unchanged (M_I untouched).
+
+[FORWARD] Whenever a justification argues "At least we didn't do X", immediately detach the act from the extreme comparison baseline and evaluate it on its own merits, rules, and concrete consequences. Never let a worse comparison normalize a preventable defect.
+
+[COUNTERPATH] Comparing relative severity across genuinely distinct options IS necessary during triage (e.g., choosing between two imperfect containment plans during an active outage). The error is using a worse comparison to excuse or ignore a fixable violation that isn't forced by the situation.
+
+[ALICE TEST] A team leaves critical access tokens hardcoded in a public repo and defends the decision by saying, "At least we didn't leak the raw production database dump!" How should Alice respond? Separate the extreme hypothetical (full DB dump) from the actual defect (hardcoded live access tokens); the absence of a catastrophic breach does not make a clear security vulnerability safe or acceptable.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / ETH — Contrast-Anchor Distortion & Advantageous Comparison
+Resolution: Absolute defect severity vs. extreme-benchmark relative contrast.
+M_I (Identity / Invariant): Actual risk and rule compliance of the specific action taken.
+E_S (Structure / Carrier): Extreme worst-case comparison benchmark making a real flaw look minor.
+E (Bound Expression, E = M_I × E_S): Baseline-stripped audit scoring the action against its own standards rather than a worse contrast.
+Non-Conflation: Looking better than a disaster (E_S) does not make a real vulnerability harmless (M_I).
+PC-43-P02 | WARN — Diffusing or Displacing Responsibility Breaks the Link Between Action and Consequence
+[SOURCE RECONSTRUCTION | Bandura's "Displacement & Diffusion of Responsibility" Mechanisms] Bandura analyzes how individuals bypass internal moral self-sanction either by displacing responsibility onto a superior or authority ("I was just following orders") or diffusing it across a group, committee, or automated pipeline ("everyone signed off / the script ran it") so no single person feels ownership of the resulting harm.
+
+[BACKWARD] Internal accountability weakens when causal credit or blame is split (1/N across many hands) or routed upward to an authority figure (PC-31-P01, PC-06-P03). Diffused ownership creates a vacuum where nobody checks the downstream effect before execution.
+
+[FORWARD] Audit every multi-step or multi-person workflow for ownership clarity: require explicit identification of who owns each risk gate, ensure authority instructions do not erase basic safety/policy checks, and trace end-to-end accountability across handoffs.
+
+[COUNTERPATH] Collaborative team execution and legitimate delegation ARE essential for complex engineering and organizational scale; shared work only becomes a failure mode when accountability dissolves into "nobody checked the final impact."
+
+[ALICE TEST] A deployment goes wrong because three teams each assumed another team verified the rollback plan before hitting go. How should Alice diagnose and fix this? Flag diffused responsibility across handoffs; assign an explicit pre-flight owner with a clear sign-off checklist rather than relying on shared assumption.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: GOV / ETH — Responsibility Diffusion & Authority Displacement
+Resolution: Explicit single-point gate accountability vs. split/upward blame dispersal.
+M_I (Identity / Invariant): Actual causal responsibility and verifiable safety of the executed action.
+E_S (Structure / Carrier): Group diffusion or superior-order framing obscuring personal ownership.
+E (Bound Expression, E = M_I × E_S): Accountability-mapping rule restoring explicit verification ownership before action.
+Non-Conflation: Splitting credit or blame across many actors (E_S) does not reduce actual system impact (M_I).
+PC-43-P03 | WARN — Victim-Blaming Rewrites External Harm as the Target's Own Fault
+[SOURCE RECONSTRUCTION | Bandura's "Attribution of Blame" Mechanism] Bandura highlights how perpetrators or systems preserve their self-image by casting the victim as provoking the harm, ignoring warnings, or deserving the outcome—inverting causal and ethical responsibility so the instigator feels justified or aggrieved instead of accountable.
+
+[BACKWARD] Blame inversion flips the causal arrow (actor's choice -> harm to target becomes target's trait/action -> justified harm). Once the harmed party is framed as the cause, the system loses incentive to fix its own failures or protect vulnerable users.
+
+[FORWARD] Separate causal contribution / risk exposure from ethical/legal responsibility and systemic defect. When a user, customer, or subordinate hits a trap or suffers harm, audit both the design of the trap/system AND any genuine actor choices without rewriting abuse or neglect as self-inflicted merit.
+
+[COUNTERPATH] Genuine user error, reckless rule-breaking, or bad-faith behavior by another party DOES sometimes cause real problems—acknowledging real actor fault where evidence supports it is honest accountability, not victim-blaming.
+
+[ALICE TEST] A poorly designed password-reset flow locks out legitimate users after one harmless typo and exposes account hints, and a support lead says, "Users just shouldn't make typos." Audit the reasoning. Flag attribution inversion: users making occasional typos is a known human baseline (Module 02/11), not a justification for an insecure or brittle reset design; fix the system flaw while noting genuine user steps accurately.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / LOG — Causal & Moral Attribution Inversion (Victim-Blaming)
+Resolution: Distinguishing human baseline variance/error from systemic fault and ethical culpability.
+M_I (Identity / Invariant): True causal chain and duty/accountability allocation.
+E_S (Structure / Carrier): Narrative inversion casting the harmed party as the true cause of the outcome.
+E (Bound Expression, E = M_I × E_S): Attribution-separation audit keeping human error rates and system defects distinct.
+Non-Conflation: Blaming the affected party (E_S) does not invert actual causal or ethical responsibility (M_I).
+Pilot PC-44 — Jonathan Haidt, The Righteous Mind: Why Good People Are Divided by Politics and Religion
+Bibliographic Anchor: Jonathan Haidt, The Righteous Mind: Why Good People Are Divided by Politics and Religion (New York: Pantheon Books, 2012).
+Bounded Scope: Haidt's social-intuitionist model of moral judgment—specifically post-hoc rationalization ("the emotional dog and its rational tail" / "the press secretary"), confirmation/motivated search (hunting reasons that support a pre-formed intuition rather than testing hypotheses fairly), and moral matrix blindness (failing to see that opponents may weight different legitimate moral foundations).
+Risk Marker: Moral-psychology and cognitive-bias mechanics (interpretive psychology framework; treat as heuristic models rather than deterministic laws).
+PC-44-P01 | WARN — Post-Hoc Rationalization Invents Reasons After the Verdict Is Already Chosen
+[SOURCE RECONSTRUCTION | Haidt's "Intuitive Dog and Rational Tail" / "Press Secretary" Model] Haidt argues that in everyday moral and value disputes, a rapid gut intuition or allegiance often fires first, and conscious reasoning acts like a skilled press secretary—working backward to construct plausible-sounding justifications for the pre-selected verdict while ignoring evidence that points the other way.
+
+[BACKWARD] When reasoning starts from a locked conclusion (Target = YES) and searches only for supporting arguments, the resulting explanation looks coherent on paper (E_S) while failing basic hypothesis testing (M_I is uncalibrated because disconfirming evidence was never weighed fairly).
+
+[FORWARD] Before trusting an elaborate argument, ask: Did this conclusion come from weighing evidence symmetrically, or is the argument rationalizing a pre-decided stance? Test the strongest counter-argument first ("steelman" before "refute") to check whether the reasoning survives pressure.
+
+[COUNTERPATH] Fast gut intuitions and domain-honed pattern recognition (System 1 / expert feel) ARE often genuinely sharp and valuable—especially for experienced practitioners in regular environments. The error is treating an initial gut hunch as infallible and cherry-picking evidence to defend it.
+
+[ALICE TEST] An architect already wants to pick a favorite database engine and spends three hours collecting benchmarks that favor it while ignoring two public failure reports on that exact engine. Diagnose the reasoning pattern. Flag post-hoc / motivated rationalization; require symmetrical evaluation of both candidate architectures against identical workload and failure criteria before deciding.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / EPI — Motivated Reasoning & Post-Hoc Justification
+Resolution: Direction of inference (evidence -> conclusion vs. pre-set conclusion -> cherry-picked reasons).
+M_I (Identity / Invariant): Objective balance of supporting and disconfirming evidence.
+E_S (Structure / Carrier): Coherent, persuasive "press secretary" argument defending a pre-selected verdict.
+E (Bound Expression, E = M_I × E_S): Symmetrical evidence audit testing counter-arguments before locking a choice.
+Non-Conflation: Having a clever post-hoc reason (E_S) does not mean the conclusion was reached by unbiased inquiry (M_I).
+PC-44-P02 | WARN — Moral-Matrix Blindness Mistakes a Different Value Priority for Pure Malice
+[SOURCE RECONSTRUCTION | Moral Foundations & Value-Tradeoff Blindness] Haidt observes that people often disagree not because one side is a cartoon villain, but because different individuals or groups weight competing moral concerns (such as harm/care, fairness/reciprocity, loyalty/in-group, authority/order, or sanctity/purity) differently—and then misread a rival's different priority as sheer bad faith or malice.
+
+[BACKWARD] When two parties optimize over different weights or objectives, an action that looks optimal or principled under Objective A can look harmful or absurd under Objective B (PC-07-P01 objective-function divergence). Assuming malice by default misdiagnoses value/objective conflict as evil intent.
+
+[FORWARD] When encountering a fierce disagreement over policy, design, or norms, map the competing underlying values or objectives explicitly before attributing bad faith. Distinguish honest value/priority clash (which requires explicit trade-off negotiation or boundary rules) from demonstrated bad faith or deception (which requires evidence of intentional misrepresentation).
+
+[COUNTERPATH] Bad faith, hypocrisy, and deliberate harm DO genuinely occur—refusing to attribute malice by default does NOT mean ignoring real violations or pretending harmful actions have noble motives when evidence shows otherwise.
+
+[ALICE TEST] One team prioritizes maximum speed and minimal process friction while another prioritizes strict change-freeze stability before a major release, and each accuses the other of "not caring about the company." How should Alice frame this? Flag objective/priority clash; surface both explicit trade-offs (delivery velocity vs. release stability) and set concrete risk gates rather than trading motive accusations.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: ETH / LOG — Value-Weight Asymmetry vs. Malice Attribution
+Resolution: Distinguishing competing optimization priorities from intentional bad faith.
+M_I (Identity / Invariant): True underlying objective weights and actual observed conduct.
+E_S (Structure / Carrier): Motive accusation ("they don't care / act in malice") collapsing a trade-off conflict into villainy.
+E (Bound Expression, E = M_I × E_S): Explicit value-tradeoff mapping separating priority clashes from verified bad faith.
+Non-Conflation: Holding a different priority weight (E_S) is not proof of malicious intent (M_I).
+PC-44-P03 | KEEP — Steelmanning Rival Premises Before Refuting Them Sharpens Actual Truth
+[SOURCE RECONSTRUCTION | Constructive Counter-Mapping & Intellectual Humility] A core positive takeaway from Haidt's work on moral and ideological divides is that understanding why a coherent argument feels compelling to a thoughtful opponent—stating their strongest version of the case accurately before testing its limits—prevents straw-man distortion and reveals real edge cases your own view might miss.
+
+[BACKWARD] Attacking a weak or caricatured version of an opponent's claim (PC-03-P01 straw target) wastes energy and leaves genuine counter-evidence unexamined. Articulating the strongest version first tests your own model against its hardest real challenge.
+
+[FORWARD] Before rejecting an opposing view or alternative design, state its strongest plausible rationale in neutral terms and check whether your critique still holds against that stronger version. Keep your own assumptions open to revision when the counter-case exposes a real blind spot.
+
+[COUNTERPATH] Steelmanning does NOT mean inventing merits that aren't there or conceding bad-faith sophistry (PC-03)—if the strongest version of an argument still fails a hard invariant or empirical test, state clearly why it fails even at its best.
+
+[ALICE TEST] A developer proposes dropping automated regression tests on a minor module to ship faster; instead of dismissing the idea with a cliché, how should Alice apply constructive steelmanning? Acknowledge the strongest rationale (faster release cycle when test maintenance is slow), then test it against failure cost (a regression in a shared helper can break downstream callers) and propose a targeted fast-test subset instead.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / EPI — Strong-Form Counter-Testing (Steelmanning) & Blind-Spot Discovery
+Resolution: Evaluating an opposing claim at its strongest coherent formulation prior to critique.
+M_I (Identity / Invariant): True strength and failure boundary of the rival position.
+E_S (Structure / Carrier): Neutral, accurate strong-form restatement prior to critical testing.
+E (Bound Expression, E = M_I × E_S): High-rigor critique that either survives strong-form challenge or updates the map cleanly.
+Non-Conflation: Giving a rival view a fair, strong formulation (E_S) does not mean endorsing a false or unsafe conclusion (M_I).
+Pilot PC-45 — Carol Tavris & Elliot Aronson, Mistakes Were Made (But Not by Me)
+Bibliographic Anchor: Carol Tavris and Elliot Aronson, Mistakes Were Made (But Not by Me): Why We Justify Foolish Beliefs, Bad Decisions, and Hurtful Acts (Orlando, FL: Harcourt, 2007; revised edition, 2015 / 2020).
+Bounded Scope: Self-justification mechanics following cognitive dissonance—specifically the pyramid of choice (gradual escalating commitment after a small initial compromise), selective memory / retrospective rewriting (adjusting recollections of past choices to match current self-image), and spotting self-justification in oneself vs. others.
+Risk Marker: Self-deception and escalating-commitment mechanics (social-psychology framework; strictly for self-audit and error correction).
+PC-45-P01 | WARN — The "Pyramid of Choice" Turns One Small Compromise Into Escalating Self-Justification
+[SOURCE RECONSTRUCTION | The "Pyramid of Choice" & Escalating Commitment] Tavris and Aronson describe how people rarely leap straight into a massive error; instead, they take a small, seemingly minor compromise or questionable step first, then rationalize that step to protect their self-image—which makes the next, slightly larger compromise feel necessary to stay consistent with the story they just told themselves.
+
+[BACKWARD] Each rationalization step shifts the baseline of what feels "normal" (Module 09 incremental drift / PC-35-P01 sunk commitment). Once ego is invested in defending Step 1, Step 2 and Step 3 climb higher up the pyramid without an explicit reset point.
+
+[FORWARD] Watch for early small compromises ("just a tiny shortcut once") as the base of a larger justification pyramid. Establish explicit pre-committed tripwires where a small deviation triggers an immediate stop-and-review rather than a quiet rationalization spiral.
+
+[COUNTERPATH] Iterative prototyping, incremental rollouts, and stepping up investment gradually as evidence confirms viability ARE smart engineering and decision practices—the pyramid trap happens when investment escalates to justify a past mistake despite worsening evidence.
+
+[ALICE TEST] An engineer skips a unit test once to meet a Friday deadline, justifies skipping a second test Monday to "stay consistent with the fast pace," and by Wednesday pushes unverified code straight to production while brushing off warnings. Diagnose the pattern. Flag pyramid-of-choice escalation: each shortcut rationalized the next; halt unverified pushes and restore mandatory test gates immediately.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / DEC — Escalating Justification & Incremental Compromise Spirals
+Resolution: Separating evidence-driven step-ups from mistake-justifying escalation.
+M_I (Identity / Invariant): True forward risk and validity of the current action, independent of past shortcuts.
+E_S (Structure / Carrier): Stepwise self-justification chain climbing from minor compromise to larger rationalized risk.
+E (Bound Expression, E = M_I × E_S): Early-tripwire audit interrupting compromise spirals before scale amplifies the error.
+Non-Conflation: Past commitment to an earlier shortcut (E_S) never converts an unsafe next step into sound judgment (M_I).
+PC-45-P02 | WARN — Retrospective Memory Drift Silently Rewrites Past Intentions to Match Present Outcomes
+[SOURCE RECONSTRUCTION | Retrospective Reconstruction & Hindsight Self-Protection] Tavris and Aronson highlight how human memory is reconstructive rather than a static video recording: after an outcome becomes clear, people frequently misremember what they predicted, intended, or knew beforehand—making past guesses look wiser or more cautious in hindsight than they actually were (PC-16-P01 / US-16-P01 temporal distortion at the individual memory level).
+
+[BACKWARD] Evaluating decision quality requires knowing the information state available BEFORE the outcome (ex ante), not the filtered memory reconstructed after the outcome (ex post). Retroactive memory smoothing erases real forecasting and risk-calibration lessons.
+
+[FORWARD] Log predictions, assumptions, risks, and decision rationales in writing at the moment a choice is made (timestamped ledger), before outcomes arrive. Compare actual results against the original written record rather than post-outcome memory.
+
+[COUNTERPATH] Reinterpreting new facts in light of subsequent discoveries IS legitimate scientific and forensic updating—as long as you explicitly mark it as new hindsight analysis rather than claiming "I knew that all along."
+
+[ALICE TEST] After a vendor outage, a team member recalls "I always told everyone that vendor's failover was fragile," though meeting notes from last month show they voted enthusiastically to approve it without raising failover concerns. How should Alice handle this? Flag hindsight/memory drift against the timestamped record; use the actual written decision log to improve future risk reviews rather than rewriting past history.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / EPI — Hindsight Memory Reconstruction & Ex-Ante vs. Ex-Post Drift
+Resolution: Preserving timestamped pre-outcome records separate from post-outcome memory reconstruction.
+M_I (Identity / Invariant): True prior knowledge and risk calibration at the time of decision.
+E_S (Structure / Carrier): Reconstructive hindsight memory smoothing past misjudgments to fit present self-image.
+E (Bound Expression, E = M_I × E_S): Timestamped pre-decision logging enforcing honest calibration tracking.
+Non-Conflation: Post-outcome recollection (E_S) is a biased reconstruction, NOT a reliable record of ex-ante belief (M_I).
+PC-45-P03 | WARN — Self-Justification Blindness Is Asymmetrical: Easy to Spot in Others, Hard to Catch in Oneself
+[SOURCE RECONSTRUCTION | The Actor-Observer Asymmetry in Self-Justification] Tavris and Aronson emphasize that cognitive dissonance and self-justification operate largely below conscious awareness: people readily see rationalization, defensiveness, and excuse-making in rival groups or coworkers, yet experience their own rationalizations as calm, objective, common-sense logic.
+
+[BACKWARD] Because our own self-justification feels like "pure reason" from the inside, introspection alone is a weak detector of your own bias (Module 11 / PC-35-P03 observer/self-measurement limit). External checklists, pre-committed falsification rules, and trusted outside pushback are required to catch blind spots from the inside.
+
+[FORWARD] Apply the Mirror Check deliberately: whenever you feel a sharp spike of defensiveness or certainty about being "obviously right," pause and ask: If a colleague or rival presented this exact argument with this exact tone, would I call it rationalization or proof? Treat heightened defensiveness as a cue to check assumptions, not a cue to double down.
+
+[COUNTERPATH] Feeling confident or defensive does NOT automatically mean you are wrong—sometimes you genuinely are right and pushing back against a bad critique (PC-03-P01). The cue triggers a verification check, not automatic surrender.
+
+[ALICE TEST] You feel irritated when a peer questions a shortcut you took in a configuration script, and your first instinct is to list five reasons why the peer is missing the big picture. What is the disciplined move? Notice the defensiveness spike via the Mirror Check; verify whether the shortcut actually has an edge case or side effect before defending it, and concede cleanly if a real flaw shows up.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / META — Introspective Asymmetry & Defensiveness-Triggered Audit
+Resolution: Asymmetric bias visibility (external visibility vs. internal rationalization immersion).
+M_I (Identity / Invariant): Objective truth/validity of one's own position under scrutiny.
+E_S (Structure / Carrier): First-person feeling of "obvious reasonableness" masking self-protective rationalization.
+E (Bound Expression, E = M_I × E_S): Deliberate Mirror Check using heightened defensiveness as an external-audit trigger.
+Non-Conflation: Subjective certainty or defensiveness (E_S) is an internal state, NEVER independent proof of truth (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+Batch 06 wraps up Bandura, Haidt, and Tavris & Aronson—and reveals heavy compression right inside Wing E (just as we saw in Wing B):
+
+PC-43-P01 (Bandura's advantageous comparison) <-> PC-03-P02 (Schopenhauer's relative-to-absolute shift) <-> JØ Math Module 04 Unit 4.5 (Base-shifting comparison traps): Comparing an act against a monstrous extreme shifts the apparent scale without changing its actual invariant impact.
+PC-43-P02 (Bandura's responsibility diffusion/displacement) <-> PC-31-P01 (Arendt's bureaucratic agency outsourcing) <-> PC-06-P03 (Le Bon's 1/N anonymity): Three independent frameworks converging on Agency Fragmentation—when workflow structure or group size detaches individual ownership from terminal outcome.
+PC-44-P01 (Haidt's press-secretary rationalization) <-> PC-45-P01 (Tavris & Aronson's pyramid of choice) <-> PC-35-P01 (Festinger's dissonance defense): A tight Self-Justification Triad: intuition/compromise sets a direction (E_S), dissonance creates pressure, and motivated reasoning manufactures coherent cover stories.
+PC-45-P02 (Retrospective memory drift) <-> PC-26-P02 (Babbage's cooking) <-> Luna US-16-P01 (Orwell's retroactive revision): Looking back at the past through the lens of a known present outcome distorts ex-ante calibration unless timestamped records are locked in advance.
+PC-44-P03 (Steelmanning before critique) <-> PC-27-P03 & PC-19-P03 (Verification discipline): Pairing WARN traps with disciplined KEEP counter-moves keeps Alice's reasoning sharp without turning into blind skepticism.
+
+End of PC-Batch-06 (Candidate v0.1)
+Running Total (The Poison Cabinet): 18 of 50 works piloted | 54 candidate paths (48 WARN / 6 KEEP).
+Next Suggested Batch: PC-Batch-07 (PC-46 Sophocles Antigone, PC-47 Melville Billy Budd, PC-48 Bueno de Mesquita & Smith The Dictator's Handbook).

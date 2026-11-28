@@ -1,0 +1,202 @@
+alThe Poison Cabinet — PC-Batch-01 (3-Work Bounded Pilot Extractions)
+Branch: Living Library of Human Reasoning — Hazardous & Adversarial Failure-Mode Series (JØ)
+Batch: PC-Batch-01 — Version v0.1 (Candidate Reconstructions) — Date: November 28, 2026
+Works Covered: PC-03 (Schopenhauer), PC-27 (De Morgan), PC-35 (Festinger, Riecken & Schachter)
+Path Yield: 9 Candidate Paths (8 WARN / 1 KEEP)
+License: CC BY-SA 4.0
+
+Provenance Disclosure: All three pilot extractions below are conceptual and bibliographic reconstructions grounded in well-documented historical editions and standard scholarly summaries, NOT line-by-line verified transcriptions from live fetched primary-text pages in this session. Each record is marked Candidate v0.1 — Reconstructed and requires primary-edition locator verification before final corpus lock. No extended verbatim passages are copied.
+Pilot PC-03 — Arthur Schopenhauer, The Art of Being Right (Eristische Dialektik)
+Bibliographic Anchor: Arthur Schopenhauer, Eristische Dialektik: Die Kunst, Recht zu behalten (manuscript composed c. 1831; published posthumously by Julius Frauenstädt, 1864; classic English translation by T. Bailey Saunders as The Art of Controversy, 1896).
+Bounded Scope: Introductory distinction between objective truth (Logik) and rhetorical victory (Eristische Dialektik), plus Stratagems 1 (Extension), 25 (Single-Instance Overgeneralization / Relative-to-Absolute Collapse), and 38 (Personal Attack / Ad Hominem Diversion).
+Risk Marker: Adversarial persuasion mechanics (quarantined for defense and detection, never operationalized for manipulation).
+PC-03-P01 | WARN — Scope Widening Manufactures an Easy Straw Target (Extension)
+[SOURCE RECONSTRUCTION | Stratagem 1 — Extension] Schopenhauer catalogs the move of taking an opponent's narrow, qualified claim and silently stretching it into a sweeping universal proposition so that a single obvious exception can shatter the inflated version instead of addressing what was actually asserted.
+
+[BACKWARD] A bounded claim carries explicit domain qualifiers ("in most cases," "under condition C," "within interval I"). Quietly erasing those qualifiers substitutes an easier proposition P_wide for the speaker's true claim P_narrow while keeping the same surface vocabulary.
+
+[FORWARD] Whenever an objection cites an extreme edge case, immediately audit whether the original claim actually covered that edge case. Re-anchor the debate to the exact declared scope before accepting a counterexample as fatal.
+
+[COUNTERPATH] Testing a claim at boundary edge cases IS legitimate when the speaker actually made an unqualified universal claim (FOR ALL x), or when probing where a fuzzy rule breaks down—provided the probe is labeled as a scope-discovery test rather than a refutation of a qualified claim.
+
+[ALICE TEST] An engineer says, "Caching cuts read latency on static assets." A reviewer replies, "That's false—caching breaks live bank balances!" How should Alice respond? Separate the declared scope (static assets) from the injected out-of-scope counterexample (live mutable balances); reject the refutation of the narrow claim while preserving the valid boundary note that caching does not apply to real-time mutable state.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / RHET — Scope Inflation & Adversarial Target Substitution
+Resolution: Quantifier boundary preservation (qualified subset vs. unrestricted universal).
+M_I (Identity / Invariant): The exact bounded proposition originally asserted (caching improves static-asset latency).
+E_S (Structure / Carrier): The inflated universal phrasing substituted by the adversary to enable an out-of-domain counterexample.
+E (Bound Expression, E = M_I × E_S): Scope-restored audit rejecting straw-target refutations while logging genuine domain edges.
+Non-Conflation: Disproving an enlarged caricature (P_wide) leaves the bounded invariant (P_narrow) untouched.
+PC-03-P02 | WARN — Stripping Conditions Turns Local Truth Into False Absolutism
+[SOURCE RECONSTRUCTION | Related to Stratagems 2 & 25 — Equivocation & Over-Extension of Relative Predicates] Schopenhauer describes exploiting statements that hold relatively (in a particular context, comparison class, or time window) by treating them as absolute truths—or reversing the move by smuggling an absolute standard onto a relative claim.
+
+[BACKWARD] Many valid claims depend on an implicit reference frame, baseline, or comparison set ("safe under load X," "fast compared to legacy hardware"). Dropping the qualifier collapses a two-place relational predicate R(x, context) into a bare one-place label R(x).
+
+[FORWARD] Before endorsing or rejecting a predicate like "safe," "efficient," "toxic," or "accurate," ask: Relative to what baseline, dose, load, or comparison class? Restore missing relational slots before drawing downstream conclusions.
+
+[COUNTERPATH] Some logical and mathematical invariants (such as 2 + 2 = 4 in standard arithmetic or contradiction P AND NOT P) do not shift with social mood; demanding endless relativization where an invariant genuinely holds becomes its own evasion tactic.
+
+[ALICE TEST] A report states, "Server B is reliable (99.9% uptime for internal batch jobs)." A planner argues, "Since Server B is reliable, it is ready for life-critical medical telemetry." Audit the inference. Flag the silent drop of the relative standard (batch-job tolerance vs. life-critical fault tolerance); local reliability in one class does not transfer automatically to a stricter risk regime.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / SEM — Context-Dependent Predicates & Reference-Frame Conservation
+Resolution: Relational arity (P(x | frame) vs. stripped unary P(x)).
+M_I (Identity / Invariant): The true frame-bound performance metric (99.9% under batch-job requirements).
+E_S (Structure / Carrier): Bare adjective label (reliable) that hides its reference threshold when carried across domains.
+E (Bound Expression, E = M_I × E_S): Frame-explicit evaluation blocking invalid cross-domain transfer.
+Non-Conflation: A label verified inside one tolerance band (E_S) is not an unconditional property (M_I) across all environments.
+PC-03-P03 | WARN — Winning the Room Is Mechanically Separate From Proving the Claim
+[SOURCE RECONSTRUCTION | Introduction & Stratagem 38 — Eristic Victory & Ad Hominem Diversion] Schopenhauer explicitly splits the objective truth of a proposition from the social outcome of a dispute. When an arguer runs out of factual counters, Stratagem 38 abandons the subject entirely and attacks the opponent's character, motives, or tone to provoke an emotional derailment and win the audience.
+
+[BACKWARD] Audience applause, an opponent's anger, or personal flaws in the speaker have zero deductive connection to whether the speaker's factual claim holds. Debate performance and epistemic accuracy are two independent variables.
+
+[FORWARD] Score the claim's evidence and logical chain strictly apart from the speaker's polish, status, or emotional composure. If a dispute shifts from subject matter to personal attack, flag the diversion explicitly and return to the unresolved factual premise—or halt the exchange if good-faith verification has collapsed.
+
+[COUNTERPATH] Evaluating a speaker's documented conflicts of interest, track record of fabricated data, or direct expertise is relevant when weighing uncorroborated testimony (see Luna's US-09-P02). Credibility auditing differs from ad hominem diversion because it weighs testimony reliability, not independent verifiable proof.
+
+[ALICE TEST] In a design review, Analyst A presents a reproducible latency bug with logs; Analyst B mocks Analyst A's abrasive tone and past missed deadline, prompting the room to move on. Did Analyst B refute the bug? No. Separate interpersonal conduct from the logged technical evidence; keep the latency bug open for independent verification.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / SOC — Epistemic Validity vs. Rhetorical / Social Dominance
+Resolution: Decoupling truth-value evaluation from audience verdict and speaker persona.
+M_I (Identity / Invariant): The actual validity of the logged claim (latency bug present or absent).
+E_S (Structure / Carrier): Social theater, tone policing, and ad hominem redirection inside the meeting room.
+E (Bound Expression, E = M_I × E_S): Independent evidence audit unswayed by rhetorical victory.
+Non-Conflation: Rhetorical defeat of a speaker (E_S) is never falsification of an empirical or mathematical claim (M_I).
+Pilot PC-27 — Augustus De Morgan, A Budget of Paradoxes
+Bibliographic Anchor: Augustus De Morgan, A Budget of Paradoxes (compiled from essays originally published in The Athenaeum, 1863–1866; collected posthumously and edited by Sophia Elizabeth De Morgan, London: Longmans, Green, and Co., 1872; later 2nd edition edited by David Eugene Smith, 1915).
+Bounded Scope: De Morgan's recurring structural autopsies of mathematical "paradoxers" (circle-squarers, angle-trisectors, and anti-Newtonian cranks), his diagnostic distinction between true mathematical innovators and isolated cranks, and his elementary bound-check refutation strategy.
+Risk Marker: Broken mathematical epistemology and crank self-certification patterns.
+PC-27-P01 | WARN — Elaborate Internal Algebra Cannot Rescue a Broken Starting Axiom
+[SOURCE RECONSTRUCTION | Circle-Squarer Case Studies] Across dozens of circle-squaring manuscripts, De Morgan observes that crank derivations often contain pages of clean, painstaking arithmetic and geometric diagrams—yet conceal a single false postulate, silent circular assumption, or unit shift near Step 0 that predetermines the wrong value of pi.
+
+[BACKWARD] Deductive steps only transmit truth from premises to conclusions (soundness = valid rules + true premises). A 50-page chain of flawless algebra downstream of one corrupted axiom merely amplifies and camouflages the initial defect.
+
+[FORWARD] Never equate notation density, length of derivation, or local algebraic neatness with correctness. Audit Step 0 premises, definitions, and hidden assumptions FIRST before investing effort in polishing intermediate steps.
+
+[COUNTERPATH] A derivation containing a real typo or clunky notation can still rest on a sound core insight; conversely, complex notation is sometimes genuinely required by a hard problem. Complexity neither proves nor disproves rigor on its own.
+
+[ALICE TEST] A financial forecast presents 30 linked spreadsheet tabs with zero formula errors, but Tab 1 silently assumes 0% customer churn forever. Is the 5-year revenue projection certified? No. Flawless downstream arithmetic preserves whatever distortion enters at the unverified starting assumption.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / EPI — Soundness vs. Downstream Syntactic Polish
+Resolution: Premise-level validity gating prior to step-by-step formal manipulation.
+M_I (Identity / Invariant): The actual soundness of the complete argument (broken at Step 0).
+E_S (Structure / Carrier): Dense, error-free intermediate algebra and formatting masking a false premise.
+E (Bound Expression, E = M_I × E_S): Upstream axiom audit exposing garbage-in-garbage-out before verifying downstream mechanics.
+Non-Conflation: Local syntactic consistency (E_S) does not certify empirical or axiomatic truth (M_I).
+PC-27-P02 | WARN — Institutional Rejection Is Neither Proof of Error Nor Proof of Genius
+[SOURCE RECONSTRUCTION | Characterization of the "Paradoxer" Mindset] De Morgan notes a signature defense mechanism among mathematical cranks: because great discoverers like Galileo were once opposed by authorities, the crank treats dismissive replies or silence from mathematicians as confirming evidence of their own revolutionary stature.
+
+[BACKWARD] The inference "Galileo was laughed at; I am laughed at; therefore I am like Galileo" is a textbook Converse Fallacy (Affirming the Consequent) from Module 12 (Unit 12.2): being opposed is shared by both rare breakthroughs and thousands of plain errors.
+
+[FORWARD] Strip social reception—both hostility and applause—out of the evidential equation. Evaluate an unconventional claim strictly by its falsifiable predictions, mathematical consistency, and explicit response to concrete counterexamples.
+
+[COUNTERPATH] Genuine paradigm breakthroughs do occasionally encounter entrenched institutional inertia (compare Living Library Pilot 31 on Kuhn). Therefore, mainstream dismissal alone is NOT a formal refutation either—the verdict must always rest on the concrete technical test, not headcount.
+
+[ALICE TEST] An independent researcher says, "Three journals rejected my perpetual-motion paper without testing my prototype, which proves the physics establishment is hiding the truth." How should Alice evaluate this? Reject rejection-as-proof-of-truth (converse fallacy); ask for the exact energy-conservation audit and measurable input/output boundary conditions of the device.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / EPI — The Galileo Gambit (Converse Fallacy in Social Reception)
+Resolution: Decoupling evidential merit from institutional acceptance or rejection.
+M_I (Identity / Invariant): The objective validity of the technical claim under independent test.
+E_S (Structure / Carrier): Narrative framing of rejection as persecution or martyrdom.
+E (Bound Expression, E = M_I × E_S): Symmetric audit rejecting both appeal-to-consensus and appeal-to-persecution.
+Non-Conflation: Social friction (E_S) is a sociological event, never a substitute for mathematical proof or physical measurement (M_I).
+PC-27-P03 | KEEP — Run Elementary Boundary Checks Before Auditing Dense Derivations
+[SOURCE RECONSTRUCTION | De Morgan's Elementary Inscribed/Circumscribed Polygon Bounds] Rather than tracing every tangled paragraph of a circle-squarer's 100-page treatise claiming pi = 3.125 (i.e., 25/8), De Morgan demonstrates that elementary geometry (inscribed regular polygons inside the unit circle) immediately proves pi > 3.14159.... Because 3.125 violates a rock-solid lower bound, the entire treatise is guaranteed to contain an error without needing to hunt through page 74 first.
+
+[BACKWARD] If a claimed value sits outside an independently proven tight fence [low, high], at least one step inside the derivation MUST be false—even before you locate the exact line where the slip occurred (direct operational link to Module 02 Unit 2.1 Magnitude Bounding and Module 07 Interval Fences).
+
+[FORWARD] Before auditing a long complex argument, model, or calculation, test its headline output against fast, unassailable boundary invariants: dimensional units, conservation laws, sign checks, and elementary lower/upper bounds. If the headline output violates a proven bound, flag the failure immediately and THEN work backward to isolate the broken step.
+
+[COUNTERPATH] Passing an elementary bound check does NOT prove a derivation is correct—a wrong method can easily land inside [3, 4] by luck or cancelling errors. Boundary checks are rapid falsifiers, not sufficient proofs.
+
+[ALICE TEST] A 40-page optimization script reports a new compression algorithm that losslessly shrinks every possible 1-megabyte random file down to 500 kilobytes. Should Alice debug all 2,000 lines of code before flagging an impossibility? No—apply the Pigeonhole / Shannon counting bound immediately (2^(4M) outputs cannot uniquely map onto 2^(8M) inputs), declare a provable boundary violation, and inspect where data is being dropped or hidden.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / EPI — Fast Boundary Falsification & Conservation Gating
+Resolution: Coarse invariant fence ([low, high] or counting bound) executed before fine-grained line auditing.
+M_I (Identity / Invariant): The unbreakable boundary constraint (pi > 3.1415, pigeonhole cardinality).
+E_S (Structure / Carrier): Complex multi-step derivation attempting to output an impossible value.
+E (Bound Expression, E = M_I × E_S): Immediate bound-violation halt preventing wasted effort inside a doomed proof.
+Non-Conflation: Never let the syntactic complexity of a derivation (E_S) override an elementary conservation or inequality invariant (M_I).
+Pilot PC-35 — Leon Festinger, Henry W. Riecken & Stanley Schachter, When Prophecy Fails
+Bibliographic Anchor: Leon Festinger, Henry W. Riecken, and Stanley Schachter, When Prophecy Fails: A Social and Psychological Study of a Modern Group That Predicted the Destruction of the World (Minneapolis: University of Minnesota Press, 1956).
+Bounded Scope: The five structural conditions under which disconfirmation of a strongly held belief triggers cognitive dissonance and intensified proselytizing rather than belief revision; post-hoc miraculous-aversion reinterpretation; and subsequent methodological criticism of undercover observer interference.
+Risk Marker: Self-sealing belief mechanics and social-psychology evidence limits (historical case study, not a universal deterministic law).
+PC-35-P01 | WARN — High Sunk Commitment Can Turn Disconfirmation Into Harder Defense
+[SOURCE RECONSTRUCTION | Core Cognitive Dissonance Thesis] Festinger et al. examine a small apocalyptic group (led by "Marian Keech" / Dorothy Martin) whose members quit jobs, gave away savings, and waited for a specific date (December 21) when a flood would destroy the world. When midnight passed with no flood, instead of quietly walking away, the most publicly committed members in the group house shifted from secrecy to calling newspapers and recruiting harder—reducing the psychological agony of dissonance by seeking social validation.
+
+[BACKWARD] Festinger's model identifies specific compounding conditions: (1) deep conviction, (2) irreversible public commitment/sunk cost, (3) a specific falsifiable prediction, (4) undeniable disconfirmation, and (5) an insulated peer group offering immediate mutual reinforcement. When all five lock together, admitting error becomes identity-threatening.
+
+[FORWARD] Never assume that presenting undeniable counter-evidence to a deeply invested actor or organization automatically produces rational updating. Separate the truth of the counter-evidence from the incentive structure facing the believer, and design low-shame off-ramps (keeping identity distinct from past predictions) whenever real correction is the goal.
+
+[COUNTERPATH] Later empirical replications of apocalyptic groups showed that disconfirmation does NOT always trigger proselytizing—many groups quietly fracture, shrink, or dissolve (especially members waiting alone without group reinforcement, as Festinger's own data showed). Treat dissonance hardening as a conditional risk pattern, not an automatic universal law.
+
+[ALICE TEST] An executive publicly stakes their reputation on a high-budget product launch that misses every sales metric in Quarter 1, and immediately demands doubling the ad budget while dismissing analysts. What structural pattern should Alice flag? Sunk-cost commitment + dissonance defense; separate past irreversible spend from forward expected value, and require pre-committed stop criteria audited independently.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: COG / SOC — Cognitive Dissonance & Identity-Coupled Sunk Cost
+Resolution: Feedback inversion under high irreversible commitment and peer insulation.
+M_I (Identity / Invariant): The objective empirical disconfirmation (predicted event did not occur).
+E_S (Structure / Carrier): The believer's identity-invested narrative and social-reinforcement loop inverting disconfirmation into recruitment energy.
+E (Bound Expression, E = M_I × E_S): Diagnostic recognition that counter-evidence alone can trigger defensive escalation unless identity is decoupled from prior error.
+Non-Conflation: Intensity of renewed conviction (E_S) after a missed prediction is a psychological defense signal, NOT fresh evidence that the original claim (M_I) was right.
+PC-35-P02 | WARN — Post-Hoc Rescue Rewrites Falsification Into Hidden Triumph
+[SOURCE RECONSTRUCTION | The "Spread of Light" Reinterpretation After Midnight] Hours after the predicted flood failed to arrive, a fresh message announced that the little group sitting through the night had spread so much light that God spared the world from destruction. In one move, an outright factual falsification (no flood) was converted into proof that the prophecy AND the group's devotion had worked.
+
+[BACKWARD] Whenever a belief system permits an unconstrained post-hoc auxiliary story ("the disaster didn't happen because we prevented it invisibly"), it breaks Popperian falsifiability (compare Living Library Pilot 30, POP-1934-IV19-003) and creates an unfalsifiable trap (compare Hazardous Stacks Pilot 04, Malleus Maleficarum): both event occurs AND event does not occur now score as +1 confirmation.
+
+[FORWARD] Audit every explanation of a failed prediction with one ruthless question: What observable outcome, stated IN ADVANCE, would have forced you to declare the hypothesis wrong? If the revised story absorbs both a hit and a miss as victory without generating a brand-new risky test, classify the rescue as UNFALSIFIABLE PATCHING — HALT.
+
+[COUNTERPATH] Sometimes a predicted catastrophe genuinely is averted by real preventive action (e.g., Y2K remediation engineers patching code before January 1, 2000). The discriminator is independent verifiable evidence of the causal intervention—not an invisible, uncheckable claim invented after the clock strikes zero.
+
+[ALICE TEST] A forecaster predicts a network outage on Friday. Friday passes with zero downtime. On Saturday, the forecaster claims, "My warning secretly made the servers self-stabilize, proving my model works." How should Alice respond? Demand independent causal logs of any intervention actually taken between the forecast and Friday; absent verifiable intervention evidence, record the Friday forecast as a miss and reject the post-hoc rescue.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: LOG / EPI — Post-Hoc Immunization & Outcome-Inversion Traps
+Resolution: Pre-registered falsification gate vs. retroactive unfalsifiable patching.
+M_I (Identity / Invariant): The original dated prediction and its observed miss (predicted flood != observed calm).
+E_S (Structure / Carrier): Retroactive auxiliary narrative reassigning the miss to invisible causal intervention.
+E (Bound Expression, E = M_I × E_S): Falsification-gate enforcement separating genuine documented prevention (Y2K patches) from post-hoc immunization.
+Non-Conflation: Never allow an unverified retroactive story (E_S) to erase a recorded predictive error (M_I).
+PC-35-P03 | WARN — Covert Observers Can Contaminate the Very Pattern They Measure
+[SOURCE RECONSTRUCTION | Methodological Self-Audit & Subsequent Scholarly Critique] Festinger, Riecken, and Schachter infiltrated the small group with multiple undercover researchers who at times made up a substantial fraction of the room. Later sociologists (and internal audits of the study) pointed out that having undercover observers show up, ask questions, and validate the group's significance likely amplified the exact group cohesion and proselytizing behavior the authors set out to measure—even as the book itself warned observers to stay passive.
+
+[BACKWARD] When an observer enters a small social system, the observer's presence, headcount, and responses become active input variables inside the system's feedback loop (direct convergence with Living Library Pilot 32, Mary Parker Follett FOL-1924-INTRO-002).
+
+[FORWARD] Whenever evaluating a case study, field test, or multi-agent interaction, ask: How big was the observer's footprint relative to the system, and did the act of measuring supply energy, attention, or social proof to the phenomenon? Separate unperturbed baseline behavior from observer-coupled dynamics.
+
+[COUNTERPATH] Observer reactivity does not automatically invalidate every finding of a field study—small-group qualitative studies can still uncover genuine mechanisms worth testing later under cleaner controls. Flag the confound and downgrade causal certainty rather than throwing out the entire observation blindly.
+
+[ALICE TEST] A QA team embeds 4 undercover testers inside a 10-person beta community to measure "organic user enthusiasm," and the testers repeatedly upvote threads to blend in. Later the team reports booming organic engagement. Diagnose the error. Flag observer contamination (40% of the cohort are artificial participants injecting signal); separate tester actions from genuine external user logs before measuring retention.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MET / SCI — Observer Reactivity & Measurement Confounding
+Resolution: Separating exogenous measurement apparatus from endogenous system dynamics.
+M_I (Identity / Invariant): True unperturbed system behavior (organic cohesion/engagement).
+E_S (Structure / Carrier): Embedded observer participation injecting uncounted headcount and validation signals.
+E (Bound Expression, E = M_I × E_S): Confound-flagged evidence grade distinguishing contaminated field traces from controlled measurements.
+Non-Conflation: A measurement instrument that alters the sample (E_S) cannot report the resulting feedback loop as pure native behavior (M_I).
+Working Cross-Comparison (Candidate Bridges — Not Yet Certified Invariants)
+These nine pilot paths already reveal sharp structural convergence across all three branches of the Living Library—logged here as candidate bridges pending the full post-extraction three-way merge:
+
+PC-35-P02 (Post-hoc rescue) <-> Luna US-16-P01 (Retroactive accuracy) <-> Living Library Pilot 30 (Popper) <-> Pilot 04 (Malleus Maleficarum): Four wildly different genres—a 1956 psychology study, a 1949 dystopian novel, a 1934 philosophy of science treatise, and a 1486 witch-trial manual—converge on the exact same failure family: closing the falsification gate after reality disagrees.
+PC-27-P02 (Galileo Gambit) <-> JØ Math Module 12 Unit 12.2 (Affirming the Consequent): Crank persecution mythology reduces cleanly to a textbook converse-arrow violation (P -> Q does not imply Q -> P).
+PC-27-P03 (De Morgan's bound check) <-> JØ Math Module 02 (Magnitude Bounding) & Module 07 (Interval Fences): Fast upper/lower fences kill broken complex derivations at Step 0 across both math and empirical auditing.
+PC-35-P03 (Undercover observer contamination) <-> Living Library Pilot 32 (Follett's participant observation): Independent convergence on observer-coupled measurement drift.
+
+End of PC-Batch-01 (Candidate v0.1)
+Running Total (The Poison Cabinet): 3 of 50 works piloted | 9 candidate paths (8 WARN / 1 KEEP).
+Next Suggested Batch: PC-Batch-02 (PC-07 Swift A Modest Proposal, PC-25 Huff How to Lie with Statistics, PC-26 Babbage Reflections on the Decline of Science in England).

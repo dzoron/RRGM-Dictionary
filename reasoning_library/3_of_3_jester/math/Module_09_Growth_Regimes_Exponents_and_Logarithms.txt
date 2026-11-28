@@ -1,0 +1,407 @@
+Module 09 — Growth Regimes, Exponents, and Logarithms
+Curriculum: Alice Math Reasoning (JØ)
+Module: 09 of 12 — Version v1.0 — Date: November 28, 2026
+License: CC BY-SA 4.0
+Scope: Scaling Regimes & Logarithmic Inversion — Additive vs. Polynomial vs. Exponential Signatures, Deriving All Exponent Laws From One Homomorphism, Scientific Notation and Scale Alignment, Logarithms as Inverse Scale-Readers, Change of Base and Doubling/Compounding Sensitivity, and Exponential/Logarithmic Equations With Extraneous-Root Filtering.
+Module Objective
+Human intuition evolved in a mostly linear world: twice the effort gives twice the distance. Exponential systems—compound interest, radioactive decay, viral spread, algorithmic blowup, and decibel/pH scales—violate linear intuition violently. Both humans and small language models stumble on exponents and logarithms because they memorize disconnected power rules as magic tricks, forget that logarithms are simply the exact inverse of exponentiation, add exponents when multiplying unlike bases, or keep ghost roots that violate a logarithm's strict positive domain wall. This module unifies all scaling regimes under one structure: turning multiplicative compounding into additive reading and back again.
+Unit 9.1 — Three Growth Regimes: Additive vs. Polynomial vs. Exponential
+[CONCEPT]
+When a quantity changes across discrete steps n = 0, 1, 2, 3, ..., always diagnose which growth regime is driving it before extrapolating. Each regime has an unmistakable structural fingerprint:
+
+Linear / Additive Regime (L(n) = a + d*n):
+Signature: Constant first difference: L(n + 1) - L(n) = d. Every step adds the same fixed chunk d.
+Polynomial / Power Regime (P(n) = c * n^k, fixed exponent k >= 2):
+Signature: Variable n sits in the base; exponent k is fixed. Scaling n by 2 multiplies P by 2^k (e.g., quadratic k = 2 quadruples when n doubles). For quadratics, the second difference (difference of differences) is constant.
+Exponential Regime (E(n) = A * r^n, base r > 0, r != 1):
+Signature: Variable n sits in the exponent. Constant step ratio: E(n + 1) / E(n) = r. Every step multiplies the entire current total by r (r > 1 = exponential growth; 0 < r < 1 = exponential decay).
+
+The Dominance Law: For ANY base r > 1 and ANY fixed polynomial power k, exponential growth r^n eventually overtakes and crushes c * n^k—even if the linear or polynomial function starts orders of magnitude larger.
+
+[FORWARD]
+Compare three functions side-by-side at n = 1, 2, 3, 10, 20:
+
+Linear: L(n) = 10 + 100*n
+Quadratic: P(n) = 10 * n^2
+Exponential: E(n) = 2^n
+
+Evaluate cleanly:
+
+At n = 1: L = 110, P = 10, E = 2 (exponential looks tiny!).
+At n = 2: L = 210, P = 40, E = 4.
+At n = 3: L = 310, P = 90, E = 8.
+At n = 10: L = 1,010, P = 1,000, E = 2^10 = 1,024 (exponential just passed BOTH!).
+At n = 20: L = 2,010, P = 4,000, E = 2^20 = 1024 * 1024 = 1,048,576.
+
+In just 10 more steps from n = 10 to n = 20, L barely doubled, P quadrupled, and E exploded past P by a factor of over 262x.
+
+[BACKWARD]
+Diagnose an unlabeled data table { (0, 5), (1, 15), (2, 45), (3, 135) } using the Difference vs. Ratio Audit:
+
+Check first differences: 15 - 5 = 10, 45 - 15 = 30, 135 - 45 = 90 (NOT constant -> NOT linear).
+Check step ratios: 15 / 5 = 3, 45 / 15 = 3, 135 / 45 = 3 (CONSTANT ratio r = 3!).
+Reconstruct formula: E(n) = 5 * 3^n.
+Verify all four points: n = 0 -> 5*1 = 5; n = 1 -> 5*3 = 15; n = 2 -> 5*9 = 45; n = 3 -> 5*27 = 135. Certified.
+
+[BOUNDARY]
+The Early-Window Linear Illusion: Over a very short early window (like n = 1 to n = 3 above, where 2^n only steps from 2 to 4 to 8), an exponential curve looks harmless and almost flat compared to 10 + 100*n. Never project a linear tangent out across decades or large scales inside a multiplicative system—check whether the step increment is constant (+d) or proportional to the current total (*r).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / DYN — Discrete Scaling Regimes (Additive vs. Power vs. Multiplicative)
+Resolution: Step-to-step transition invariant (constant difference d vs. constant ratio r).
+M_I (Identity / Invariant): The governing transition law (constant increment +100 vs. constant factor *3 per step).
+E_S (Structure / Carrier): The functional form placing n as a linear multiplier (100*n), polynomial base (n^2), or exponential counter (2^n).
+E (Bound Expression, E = M_I × E_S): Accurate regime classification and long-horizon trajectory (2^20 = 1,048,576).
+Non-Conflation: Never judge a regime by its starting size at small n; small initial output (E(1) = 2) hides an explosive structural carrier (2^n) that inevitably dominates M_I at scale.
+Unit 9.2 — Deriving Every Exponent Law From One Identity (b^(m+n) = b^m * b^n)
+[CONCEPT]
+For positive integers, b^n means multiplying n copies of b together. That counting definition immediately produces one master homomorphism:
+
+b^m * b^n = b^(m + n)  (adding in the exponent = multiplying in the value)
+
+Every other exponent rule—zero exponents, negative exponents, and fractional roots—is NOT an arbitrary rule to memorize. Each one is forced as the ONLY definition that keeps b^m * b^n = b^(m + n) true without breaking consistency:
+
+Zero Exponent (b^0 = 1, for b != 0):
+Require b^m * b^0 = b^(m + 0) = b^m.
+Since b != 0, divide both sides by b^m: b^0 = 1. (Multiplying zero copies of b leaves the multiplicative identity 1, NOT 0!)
+Negative Exponent (b^(-n) = 1 / b^n, for b != 0):
+Require b^n * b^(-n) = b^(n + (-n)) = b^0 = 1.
+Divide both sides by b^n: b^(-n) = 1 / b^n. A negative exponent means reciprocal (dividing n times), NEVER a negative sign on the output!
+Fractional Exponent (b^(1/n) = nth_root(b), for b >= 0 when n is even):
+Require (b^(1/2)) * (b^(1/2)) = b^(1/2 + 1/2) = b^1 = b.
+Thus b^(1/2) = sqrt(b), and in general b^(p/q) = (qth_root(b))^p = qth_root(b^p).
+Power of a Power ((b^m)^n = b^(m * n)):
+Multiplying n copies of b^m adds m to itself n times -> m * n.
+
+[FORWARD]
+Evaluate 8^(2/3) and 27^(-2/3) cleanly (root FIRST to keep numbers tiny):
+
+For 8^(2/3):
+Take the cube root first: 8^(1/3) = 2 (since 2^3 = 8).
+Raise to power 2: 2^2 = 4.
+For 27^(-2/3):
+Negative exponent -> reciprocal: 1 / (27^(2/3)).
+Cube root first: 27^(1/3) = 3 (since 3^3 = 27).
+Square 3: 3^2 = 9.
+Final exact value: 1 / 9.
+
+[BACKWARD]
+Verify both via independent paths:
+
+Check 8^(2/3) = 4 by squaring FIRST, then taking cube root: 8^2 = 64; 64^(1/3) = 4 (since 4 * 4 * 4 = 64). Matches!
+Check 27^(-2/3) = 1/9 via the master homomorphism 27^(-2/3) * 27^(2/3) = 27^0 = 1:
+(1/9) * 9 = 1. Exact match!
+
+[BOUNDARY]
+Four hard boundaries govern exponents:
+
+Negative Exponent Is NOT a Negative Number: 2^(-3) = 1 / 8 = +0.125 (STRICTLY POSITIVE!), NOT -8 and NOT -6.
+Zero to a Negative Power Halts: 0^(-3) = 1 / 0^3 = 1 / 0 -> UNDEFINED (DIVISION BY ZERO) — HALT.
+The 0^0 Boundary: In real analysis/limits, 0^0 is an indeterminate form (approaching 0^x gives 0 while approaching x^0 gives 1); in discrete combinatorics/polynomials, 0^0 = 1 by convention. Never evaluate 0^0 silently—declare the active context or halt as INDETERMINATE.
+Negative Base With Even Fractional Root Halts Over R: (-4)^(1/2) = sqrt(-4) -> OUT OF REAL DOMAIN — HALT. (Meanwhile, odd roots like (-8)^(1/3) = -2 ARE completely valid over R, because (-2)^3 = -8!)
+Same-Base Requirement: You can add exponents ONLY when the bases match (2^3 * 2^4 = 2^7 = 128). Never add exponents across mismatched bases (2^3 * 3^4 != 6^7; compute 8 * 81 = 648).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Additive-to-Multiplicative Homomorphism (b^(m+n) = b^m * b^n)
+Resolution: Extension of integer powers to 0, negative, and rational exponents over valid real bases (b > 0 generally).
+M_I (Identity / Invariant): The conserved homomorphism law forcing b^0 = 1, b^(-n) = 1/b^n, and b^(1/q) = qth_root(b).
+E_S (Structure / Carrier): Exponent slot arithmetic (+ in exponent carrying * in base; - in exponent carrying reciprocal 1/).
+E (Bound Expression, E = M_I × E_S): Consistent exact evaluations (8^(2/3) = 4, 27^(-2/3) = 1/9) and honest halts at 0^(-n) or (-4)^(1/2).
+Non-Conflation: A minus sign in the exponent slot (E_S) commands inversion (1/), NEVER sign negation (-); confusing the two flips a positive fraction into a negative integer.
+Unit 9.3 — Scientific Notation and Order-of-Magnitude Reasoning
+[CONCEPT]
+Real-world science, astronomy, and computing span dozens of orders of magnitude—from nanoseconds (10^(-9) s) to terabytes (10^12 bytes). Raw strings of zeros (0.0000000045 or 45000000000) invite immediate digit-counting errors.
+
+Scientific notation splits every positive number cleanly into TWO separated channels:
+
+m * 10^k, where 1 <= m < 10 (mantissa / precision) and k is an integer (exponent / scale).
+
+Operational Rules:
+
+Multiplication & Division (Scale-Free — Combine Channels Directly):
+(m_1 * 10^a) * (m_2 * 10^b) = (m_1 * m_2) * 10^(a + b).
+(m_1 * 10^a) / (m_2 * 10^b) = (m_1 / m_2) * 10^(a - b).
+Re-normalize at the end if the resulting mantissa leaves [1, 10) (e.g., 12 * 10^4 = 1.2 * 10^5).
+Addition & Subtraction (MUST Align Scale First):
+Just like fractions need a common denominator (Unit 4.2), you can ONLY add or subtract mantissas once BOTH numbers sit on the exact same power of 10 (10^k)!
+
+[FORWARD]
+Example A — Multiply (4.5 * 10^7) * (2.0 * 10^(-3)):
+
+Multiply mantissas: 4.5 * 2.0 = 9.0 (already inside [1, 10)).
+Add exponents: 7 + (-3) = 4.
+Result: 9.0 * 10^4 (90,000).
+
+Example B — Add (3.2 * 10^5) + (4.0 * 10^3):
+
+Notice mismatched scales (10^5 vs. 10^3 — a factor of 100 apart!).
+Align 4.0 * 10^3 onto the 10^5 grid: shifting exponent UP by +2 shifts mantissa LEFT by 2 decimal places -> 0.04 * 10^5.
+Add aligned mantissas: (3.2 + 0.04) * 10^5 = 3.24 * 10^5 (324,000).
+
+[BACKWARD]
+Verify BOTH examples in plain expanded form (independent path):
+
+Example A: 45,000,000 * 0.002 = 45,000 * 2 = 90,000 = 9.0 * 10^4. Matches!
+Example B: 320,000 + 4,000 = 324,000 = 3.24 * 10^5. Matches!
+Reverse Example C: Divide (6.0 * 10^8) / (1.5 * 10^3) = (6.0 / 1.5) * 10^(8 - 3) = 4.0 * 10^5. Backward check: (4.0 * 10^5) * (1.5 * 10^3) = 6.0 * 10^8. Certified.
+
+[BOUNDARY]
+Two lethal order-of-magnitude traps catch humans and models constantly:
+
+Adding Exponents During Addition: Never compute (3.2 * 10^5) + (4.0 * 10^3) as 7.2 * 10^8! That mistake adds mantissas across unaligned scales AND invents a fake product of scales—producing 720,000,000 (over 2,200x too large!).
+Reading Exponent Differences Additively: Comparing 10^9 (one billion) and 10^6 (one million) and casually feeling they are "3 steps apart" hides the true ratio: 10^9 / 10^6 = 10^(9 - 6) = 10^3 = 1,000x. Every +1 in the base-10 exponent multiplies the actual quantity by ten.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SCALE — Factorized Precision-Scale Representation (m * 10^k)
+Resolution: Normalized leading-digit precision (m in [1, 10)) paired with base-10 order-of-magnitude index k.
+M_I (Identity / Invariant): The exact real quantity (90,000, 324,000) independent of zero-string expansion.
+E_S (Structure / Carrier): Dual-channel scientific carrier separating mantissa m from logarithmic scale slot 10^k.
+E (Bound Expression, E = M_I × E_S): Clean, re-normalized scientific output immune to dropped-zero errors.
+Non-Conflation: Mantissa (m) and exponent (k) live on different operational tiers; additive combination requires aligning 10^k first, whereas multiplicative combination adds k directly.
+Unit 9.4 — Logarithms as Inverse Scale-Readers (log_b(y) = x <-> b^x = y)
+[CONCEPT]
+A logarithm is NOT an obscure new invention—it is simply the exact inverse function of exponentiation (applying Unit 8.5 directly to f(x) = b^x!).
+
+For any valid base b > 0 with b != 1, and any strictly positive output y > 0:
+
+log_b(y) = x IF AND ONLY IF b^x = y
+
+Read log_b(y) in plain English as one single question:
+"What exponent do I put on base b to get y?"
+
+Because log_b is the exact inverse of b^x, two dual round-trip identities hold automatically:
+
+log_b(b^x) = x (for all real x)
+b^(log_b(y)) = y (for all y > 0)
+
+And because b^x turns addition into multiplication, its inverse log_b runs that exact machinery in reverse—turning multiplication into addition, division into subtraction, and exponents into front multipliers:
+
+Product Rule: log_b(u * v) = log_b(u) + log_b(v)
+Quotient Rule: log_b(u / v) = log_b(u) - log_b(v)
+Power Rule: log_b(u^k) = k * log_b(u)
+Universal Anchors: log_b(1) = 0 (since b^0 = 1) and log_b(b) = 1 (since b^1 = b).
+
+(Standard shorthand: log(y) usually means base 10 in engineering/calculators; ln(y) always means natural logarithm base e = 2.71828...; log_2(y) means binary logarithm in computing/information theory.)
+
+[FORWARD]
+Evaluate four clean logarithms straight from the inverse definition:
+
+log_2(32): what power of 2 gives 32? 2^5 = 32 -> 5.
+log_10(0.001): 0.001 = 1 / 1000 = 10^(-3) -> -3.
+log_5(1): 5^0 = 1 -> 0.
+log_2(8 * 16) via the Product Rule: log_2(8) + log_2(16) = 3 + 4 = 7.
+
+[BACKWARD]
+Certify every evaluation by exponentiating back into the original base:
+
+2^5 = 32. Holds.
+10^(-3) = 1 / 1000 = 0.001. Holds.
+5^0 = 1. Holds.
+Direct check on log_2(8 * 16): 8 * 16 = 128, and 2^7 = 128, so log_2(128) = 7. Matches 3 + 4 = 7!
+
+[BOUNDARY]
+Four strict boundary walls govern logarithms over the real numbers:
+
+Zero & Negative Arguments Halt: Because b^x > 0 for EVERY real exponent x (when b > 0), b^x can NEVER equal 0 and can NEVER be negative!
+log_2(0) -> UNDEFINED (NO REAL EXPONENT PRODUCES 0) — HALT.
+log_2(-8) -> OUT OF REAL DOMAIN (NEGATIVE ARGUMENT) — HALT.
+Strict real domain of log_b(y): (0, +inf).
+Forbidden Bases (b <= 0 or b = 1) Halt:
+Base b = 1 fails because 1^x = 1 for every x (total non-invertible collapse — log_1(5) has no solution and log_1(1) is indeterminate!).
+Negative bases fail because (-2)^x oscillates wildly and crashes on fractional x.
+Legal real base condition: b > 0 AND b != 1.
+Logs Do NOT Distribute Over Addition: Test u = 8, v = 8 in base 2:
+log_2(8 + 8) = log_2(16) = 4.
+log_2(8) + log_2(8) = 3 + 3 = 6.
+4 != 6 -> log_b(u + v) != log_b(u) + log_b(v)!
+Quotient Inside vs. Quotient Outside: log_b(u / v) = log_b(u) - log_b(v), which is COMPLETELY different from log_b(u) / log_b(v)! Test u = 16, v = 4 in base 2: log_2(16 / 4) = log_2(4) = 2, which equals log_2(16) - log_2(4) = 4 - 2 = 2; meanwhile log_2(16) / log_2(4) = 4 / 2 = 2—wait, test u = 32, v = 4 (avoiding a 2-coincidence!): log_2(32 / 4) = log_2(8) = 3, whereas log_2(32) / log_2(4) = 5 / 2 = 2.5 != 3!
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / FUNC — Logarithmic Inversion & Multiplicative-to-Additive Compression
+Resolution: Bijective inverse mapping (0, +inf) -> (-inf, +inf) for legal base b > 0, b != 1.
+M_I (Identity / Invariant): The exact exponent count x linking base b to positive magnitude y (b^x = y).
+E_S (Structure / Carrier): The inverse scale-reader log_b(y) compressing multiplicative products into additive sums.
+E (Bound Expression, E = M_I × E_S): Certified exponent extraction (log_2(32) = 5, log_10(0.001) = -3) and immediate domain halts at y <= 0 or b = 1.
+Non-Conflation: A logarithm reads an exponent (M_I), not a linear ratio; it converts products into sums inside its argument and NEVER distributes linearly across +.
+Unit 9.5 — Change of Base, Logarithmic Rulers, and Doubling/Compounding Sensitivity
+[CONCEPT]
+Any logarithm in base b can be converted cleanly into ANY other legal base k (such as base 2, base 10, or base e) via the Change-of-Base Identity—derived in three lines with zero memorization:
+
+Let x = log_b(y), meaning b^x = y.
+Take log_k of both sides: log_k(b^x) = log_k(y).
+Pull x down via the Power Rule: x * log_k(b) = log_k(y) -> divide by log_k(b) (non-zero since b != 1):
+
+log_b(y) = log_k(y) / log_k(b)This proves something deep: all logarithms are simply constant-rescaled copies of one another! Switching bases only multiplies the entire scale by the constant 1 / log_k(b).
+
+Doubling & Half-Life Architecture:
+Whenever a system doubles every T_d units of time (or halves every half-life T_h), write the model directly in base 2 so the timescale stays visible:
+
+Doubling: N(t) = N_0 * 2^(t / T_d) -> invert for time: t = T_d * log_2(N / N_0).
+Half-life decay: N(t) = N_0 * (1/2)^(t / T_h) = N_0 * 2^(-t / T_h).
+
+Logarithmic Rulers in Real Systems:
+
+Information (Bits): Distinguishing M equally likely states requires log_2(M) bits (1024 states = 10 bits; adding just +1 bit DOUBLES capacity to 2048).
+Decibels (Power Ratio): dB = 10 * log_10(P / P_0). Adding +10 dB multiplies power by 10x; adding +30 dB multiplies power by 10^3 = 1,000x (NOT 30x!).
+
+[FORWARD]
+Example A — Change of base without a calculator: Compute log_8(32):
+
+Both 8 and 32 are clean powers of 2, so switch to base k = 2:
+log_8(32) = log_2(32) / log_2(8) = 5 / 3.
+
+Example B — Doubling time solve: A colony starts at N_0 = 500 cells and doubles every T_d = 3 hours. How many hours until it reaches N = 16,000 cells?
+
+Set up model: 500 * 2^(t / 3) = 16,000.
+Divide both sides by 500: 2^(t / 3) = 16,000 / 500 = 32.
+Take log_2 of both sides: t / 3 = log_2(32) = 5.
+Multiply by 3: t = 15 hours.
+
+[BACKWARD]
+Verify both examples independently:
+
+Check Example A (log_8(32) = 5/3): raise base 8 to power 5/3: 8^(5/3) = (8^(1/3))^5 = 2^5 = 32. Exact match!
+Check Example B (t = 15 hours) by stepping manually through 15 / 3 = 5 discrete doublings from 500:
+t = 0: 500 -> t = 3: 1,000 -> t = 6: 2,000 -> t = 9: 4,000 -> t = 12: 8,000 -> t = 15: 16,000. Certified!
+
+[BOUNDARY]
+The Compounding Error Amplification Trap: In an additive system, a 2x error in your rate estimate produces a 2x error in the final total. In an exponential system, a 2x error in your exponent rate produces a SQUARING blowup ((r^t)^2)!
+
+Example: Compare doubling every 2 steps (2^(n/2)) vs. doubling every 1 step (2^n) after n = 10 steps:
+Slow rate: 2^(10 / 2) = 2^5 = 32.
+Double the rate: 2^10 = 1,024.
+A mere 2x difference in growth rate created a 32x divergence in output (1024 / 32 = 32)!
+Never treat rate-parameter uncertainty lightly inside an exponent: tiny drift in the exponent magnifies exponentially over long horizons.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SCALE — Base-Change Equivalence & Exponential Rate Sensitivity
+Resolution: Multiplicative scale-conversion across bases (1 / log_k(b)) and discrete doubling/half-life intervals.
+M_I (Identity / Invariant): The true elapsed count of doubling intervals (5 doublings = 15 hours) or invariant scale ratio (5/3), independent of which log base measures it.
+E_S (Structure / Carrier): Chosen logarithmic ruler (log_2, log_10, ln, decibels) and change-of-base ratio log_k(y) / log_k(b).
+E (Bound Expression, E = M_I × E_S): Exact converted value (5/3, 15 hours) and calibrated sensitivity awareness against exponent-rate error.
+Non-Conflation: Changing logarithmic base rescales the ruler (E_S) by a constant factor without changing the physical scaling law (M_I); conversely, doubling a rate inside an exponent does NOT double the outcome—it squares the growth factor.
+Unit 9.6 — Solving Exponential & Logarithmic Equations (and Extraneous Domain Filtering)
+[CONCEPT]
+Because b^x and log_b(y) are strictly one-to-one (injective) functions on their domains, two clean strategies solve almost every exponential or logarithmic equation:
+
+Exponential Equations:
+Path A (Common Base Matching): Rewrite both sides as powers of the same base b (b^u = b^v), then drop the bases via injectivity: u = v.
+Path B (Log Extraction): Isolate b^(expr) = c. Check first that c > 0 (if c <= 0, HALT — NO REAL SOLUTION!). Then take log of both sides to pull expr down out of the exponent.
+Logarithmic Equations:
+Step 0 (Lock Original Domain Walls FIRST): Write down argument > 0 for EVERY logarithm appearing in the ORIGINAL equation before combining anything!
+Combine logs using product/quotient/power rules, then unwrap log_b(expr) = k into expr = b^k (or equate arguments if log_b(A) = log_b(B)).
+Mandatory Original-Equation Filter: Test every candidate solution against Step 0's original domain walls to kill any extraneous ghost roots manufactured during log merging.
+
+[FORWARD]
+Example A — Exponential equation 4^(x + 1) = 8^(x - 1):
+
+Both 4 = 2^2 and 8 = 2^3 share base 2:
+(2^2)^(x + 1) = (2^3)^(x - 1)
+2^(2*x + 2) = 2^(3*x - 3)
+By injectivity of 2^u, equate exponents:
+2*x + 2 = 3*x - 3 -> 5 = x -> x = 5.
+
+Example B — Logarithmic equation log_10(x) + log_10(x - 3) = 1:
+
+Step 0 (Original Domain Walls): Need x > 0 AND x - 3 > 0 -> combined legal domain: x > 3.
+Step 1 (Merge logs via Product Rule): log_10(x * (x - 3)) = 1.
+Step 2 (Unwrap base-10 log): x * (x - 3) = 10^1 = 10 -> x^2 - 3*x - 10 = 0.
+Step 3 (Factor): (x - 5) * (x + 2) = 0 -> candidates x = 5 and x = -2.
+Step 4 (Filter against Original Domain x > 3):
+x = 5: satisfies 5 > 3 -> KEEP.
+x = -2: FAILS x > 3 (crashes log_10(-2) and log_10(-5)) -> EXTRANEOUS GHOST ROOT — REJECT!
+Certified unique solution: x = 5.
+
+[BACKWARD]
+Verify BOTH solutions directly inside the ORIGINAL unedited equations:
+
+Check Example A (x = 5) in 4^(x + 1) = 8^(x - 1):
+LHS: 4^(5 + 1) = 4^6 = (2^2)^6 = 2^12 = 4,096.
+RHS: 8^(5 - 1) = 8^4 = (2^3)^4 = 2^12 = 4,096.
+4,096 = 4,096. Certified!
+Check Example B (x = 5) in log_10(x) + log_10(x - 3) = 1:
+LHS: log_10(5) + log_10(5 - 3) = log_10(5) + log_10(2) = log_10(5 * 2) = log_10(10) = 1.
+RHS: 1. Certified!
+Why did x = -2 sneak in? Because merging log(x) + log(x - 3) into log(x*(x - 3)) widened the domain: at x = -2, the product (-2)*(-5) = +10 > 0 looks legally positive inside the merged formula even though BOTH original logs received illegal negative inputs!
+
+[BOUNDARY]
+The Negative Exponential Halt: Solve 3^x = -9 (or 3^x = 0) over the real numbers.
+
+Do NOT blindly write x = log_3(-9) and stop as if that were a real number!
+Because 3^x > 0 for EVERY real x, neither 3^x = -9 nor 3^x = 0 has any real solution.
+Output: NO REAL SOLUTION (RANGE VIOLATION) — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Exponential/Logarithmic Equation Solving & Domain-Widening Audits
+Resolution: Injective base-unwrapping constrained strictly by the original unmerged domain walls (arg > 0).
+M_I (Identity / Invariant): The true real solution set ({5} for both examples; {} for 3^x = -9).
+E_S (Structure / Carrier): Base-matching (2^u = 2^v) and log-merging (log(u) + log(v) -> log(u*v)), where merging is a one-way domain-widening carrier move.
+E (Bound Expression, E = M_I × E_S): Certified solution verified inside the original unmerged equation after rejecting ghost roots (x = -2).
+Non-Conflation: Merging two logs (E_S) allows two negative arguments to multiply into a positive product ((-2)*(-5) = +10), manufacturing a fake candidate outside the original equation's true domain (M_I).
+Module 09 — Alice Reasoning Checks
+Use these checks to verify growth-regime classification, derived exponent laws, scientific-notation alignment, logarithmic inversion/boundaries, and extraneous ghost-root filtering.
+
+[ALICE CHECK 1 — Growth Regime Diagnosis & Crossover]
+Prompt: Compare linear A(n) = 50*n against exponential B(n) = 3^n for n = 1, 2, 3, 4, 5, 6. Identify each regime's step invariant (difference vs. ratio) and pinpoint the exact integer step where B(n) overtakes A(n).
+Expected Reasoning:
+
+Step invariants: A(n) has constant first difference +50 (linear); B(n) has constant step ratio *3 (exponential).
+Values:
+n = 1: A = 50, B = 3
+n = 2: A = 100, B = 9
+n = 3: A = 150, B = 27
+n = 4: A = 200, B = 81
+n = 5: A = 250, B = 243 (exponential nearly catches up)
+n = 6: A = 300, B = 729 (exponential overtakes decisively at n = 6, more than double A).
+
+[ALICE CHECK 2 — Derived Exponents & Real-Domain Halts]
+Prompt: Evaluate 16^(-3/4), prove your answer via the master homomorphism 16^(-3/4) * 16^(3/4) = 16^0, and state the exact output for both 0^(-4) and (-16)^(1/4) over the real numbers.
+Expected Reasoning:
+
+16^(-3/4): fourth root first -> 16^(1/4) = 2 (since 2^4 = 16); cube it -> 2^3 = 8; apply negative exponent (reciprocal) -> 1 / 8.
+Homomorphism check: (1/8) * 16^(3/4) = (1/8) * 8 = 1 = 16^0. Certified.
+0^(-4) = 1 / 0^4 = 1 / 0 -> UNDEFINED (DIVISION BY ZERO) — HALT.
+(-16)^(1/4) -> even root of a negative number -> OUT OF REAL DOMAIN — HALT.
+
+[ALICE CHECK 3 — Scientific Notation Re-Normalization & Scale Alignment]
+Prompt: Compute both in normalized scientific notation (m * 10^k, 1 <= m < 10) and verify in standard expanded form:
+(a) (2.5 * 10^6) * (4.0 * 10^(-2))
+(b) (5.4 * 10^4) + (6.0 * 10^2)
+Expected Reasoning:
+
+Part (a): Mantissas 2.5 * 4.0 = 10.0; exponents 6 + (-2) = 4 -> 10.0 * 10^4. Re-normalize mantissa into [1, 10): 1.0 * 10^5. Expanded check: 2,500,000 * 0.04 = 100,000 = 1.0 * 10^5. Certified.
+Part (b): Align onto 10^4 -> 6.0 * 10^2 = 0.06 * 10^4. Add aligned mantissas: (5.4 + 0.06) * 10^4 = 5.46 * 10^4. Expanded check: 54,000 + 600 = 54,600 = 5.46 * 10^4. Certified.
+
+[ALICE CHECK 4 — Change of Base, Non-Linearity Counterexample & Log Halts]
+Prompt: (a) Compute log_9(27) using change of base and verify by exponentiation. (b) Disprove log_2(u + v) = log_2(u) + log_2(v) using u = 4, v = 4. (c) Evaluate log_3(0) and log_1(5).
+Expected Reasoning:
+
+Part (a): Switch to base 3: log_9(27) = log_3(27) / log_3(9) = 3 / 2. Verification: 9^(3/2) = (9^(1/2))^3 = 3^3 = 27. Certified.
+Part (b): LHS log_2(4 + 4) = log_2(8) = 3. RHS log_2(4) + log_2(4) = 2 + 2 = 4. 3 != 4 -> disproved.
+Part (c): log_3(0) asks 3^x = 0 (impossible) -> UNDEFINED — HALT. log_1(5) asks 1^x = 5 (impossible, base 1 collapses) -> UNDEFINED (ILLEGAL BASE b = 1) — HALT.
+
+[ALICE CHECK 5 — Logarithmic Equation & Extraneous Ghost-Root Rejection]
+Prompt: Solve log_2(x) + log_2(x - 6) = 4 over the real numbers, explicitly auditing the original domain walls and verifying the final solution set.
+Expected Reasoning:
+
+Step 0 (Original domain walls): x > 0 AND x - 6 > 0 -> combined domain x > 6.
+Merge logs: log_2(x * (x - 6)) = 4.
+Unwrap base 2: x * (x - 6) = 2^4 = 16 -> x^2 - 6*x - 16 = 0.
+Factor: (x - 8) * (x + 2) = 0 -> candidates x = 8 and x = -2.
+Original-domain filter (x > 6):
+x = 8: passes 8 > 6. Plug into original: log_2(8) + log_2(8 - 6) = log_2(8) + log_2(2) = 3 + 1 = 4. VALID!
+x = -2: fails x > 6 (log_2(-2) and log_2(-8) are undefined). EXTRANEOUS GHOST ROOT — REJECT!
+Unique certified solution: x = 8.
+
+
+---
+
+
+End of Module 09 (v1.0)
+Next Module: Module 10 — Rates of Change, Accumulation, and Local Linearity.

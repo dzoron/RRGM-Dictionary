@@ -1,0 +1,351 @@
+Module 07 — Inequalities, Bounds, and Regions of Validity
+Curriculum: Alice Math Reasoning (JØ)
+Module: 07 of 12 — Version v1.0 — Date: November 28, 2026
+License: CC BY-SA 4.0
+Scope: Order Relations & Feasible Regions — Strict vs. Inclusive Interval Boundaries, Negative-Scaling Sign Flips and Variable-Sign Traps, Compound AND/OR Regions, Absolute-Value Tolerance Bands vs. Escape Zones, Interval Arithmetic and Bound Propagation, and Sign Charts for Non-Linear Regions.
+Module Objective
+Equations lock an unknown down to a single point (or discrete set of points). Real-world constraints—budgets, latency ceilings, thermal limits, safety margins, and measurement error bars—rarely pin down a single exact number; they define regions of validity (intervals). Both humans and small language models stumble on inequalities because they treat < like a sloppy =, forget why negative scaling reverses order, multiply across an unknown whose sign isn't fixed, or subtract intervals endpoint-by-endpoint. This module teaches how to reason over ordered regions with the same rigor as exact equations—and to recognize when an interval itself IS the exact answer.
+Unit 7.1 — Strict vs. Inclusive Boundaries and Interval Notation (Regions, Not Points)
+[CONCEPT]
+An inequality compares two positions on the oriented number line (Unit 3.1) rather than asserting they occupy the same point. Four relational operators partition the line cleanly:
+
+Strict (<, >): The boundary wall is EXCLUDED. Written in interval notation with round parentheses ( ).
+Inclusive (<=, >=): The boundary wall is INCLUDED. Written in interval notation with square brackets [ ].
+
+Every valid interval is written strictly left-to-right ([low, high], never [high, low]):
+
+x > 5 -> (5, +inf) (all real numbers strictly to the right of 5).
+x <= -2 -> (-inf, -2] (all real numbers at or to the left of -2).
+-1 <= x < 4 -> [-1, 4) (includes -1, excludes 4).
+
+Infinity Rule: -inf and +inf ALWAYS take round parentheses ( ), never square brackets [ ], because infinity is an unbounded direction, not a finite real number you can stand on.
+
+[FORWARD]
+Solve 2*x + 3 > 13 and express the valid region in interval notation:
+
+Step 1 (Subtract 3 from both sides — translation shifts both points equally, preserving left-to-right order):
+2*x > 10
+Step 2 (Divide both sides by positive 2 — positive scaling stretches distances without reversing direction):
+x > 5
+Interval form: (5, +inf).
+
+[BACKWARD]
+Verify an inequality using the Three-Point Boundary Audit (test the boundary wall, one point inside, and one point outside in the ORIGINAL statement 2*x + 3 > 13):
+
+Boundary wall x = 5: 2*(5) + 3 = 13. Is 13 > 13? FALSE -> confirms open boundary ( excluding 5.
+Inside x = 5.1: 2*(5.1) + 3 = 10.2 + 3 = 13.2. Is 13.2 > 13? TRUE -> confirms interior region.
+Outside x = 4: 2*(4) + 3 = 11. Is 11 > 13? FALSE -> confirms exterior rejection.
+
+[BOUNDARY]
+The Discrete-vs.-Continuous Wall Trap: Never rewrite x > 5 as x >= 6 unless the problem explicitly restricts x to integers! Over the real numbers, infinitely many valid values (5.0001, 5.1, 5.5, 5.999) satisfy x > 5 while failing x >= 6. Always check the declared domain resolution (integers Z vs. real continuum R) before replacing a strict wall with an inclusive step.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ORD — Linear Order Relations & Interval Topology
+Resolution: Continuous real line R (open vs. closed boundary walls) vs. discrete integer lattice Z.
+M_I (Identity / Invariant): The exact truth region (all valid values satisfying 2*x + 3 > 13, excluding the boundary 5).
+E_S (Structure / Carrier): Inequality symbols (<, <=, >, >=) and interval delimiters (( ) vs. [ ]).
+E (Bound Expression, E = M_I × E_S): The certified half-open region (5, +inf) verified at wall, interior, and exterior test points.
+Non-Conflation: A strict wall (x > 5) in R has no "smallest valid number" next to 5; importing integer step-size intuition (x >= 6) silently chops out (5, 6) from M_I.
+Unit 7.2 — Why Negative Scaling Flips the Inequality (and the Variable-Sign Trap)
+[CONCEPT]
+Adding or subtracting any real number k slides both points along the number line by the exact same shift, so whichever point started on the left stays on the left:
+
+If a < b, then a + k < b + k for ALL real k (positive, zero, or negative).
+
+Multiplying or dividing by a positive constant p > 0 scales both positions outward or inward on the same side of zero, preserving order:
+
+If a < b and p > 0, then p*a < p*b.
+
+Multiplying or dividing by a negative constant n < 0 flips the entire number line 180 degrees across the zero pivot (Unit 3.5). Every point on the right mirrors to the left, and every point on the left mirrors to the right—forcing the inequality direction to REVERSE:
+
+Proof via addition alone: Start from 2 < 5. Subtract 2 and 5 from both sides: 2 - 2 - 5 < 5 - 2 - 5 -> -5 < -2, which is identically -2 > -5.
+Therefore: if a < b and n < 0, then n*a > n*b (and a / n > b / n).
+
+[FORWARD]
+Solve -3*x + 4 <= 19:
+
+Step 1 (Subtract 4 from both sides — order unchanged):
+-3*x <= 15
+Step 2 (Divide both sides by negative -3 — FLIP <= to >=):
+(-3*x) / (-3) >= 15 / (-3)
+x >= -5
+Interval form: [-5, +inf).
+
+[BACKWARD]
+Run the Three-Point Boundary Audit inside the ORIGINAL inequality -3*x + 4 <= 19:
+
+Boundary wall x = -5: -3*(-5) + 4 = 15 + 4 = 19. Is 19 <= 19? TRUE -> closed wall [ certified.
+Inside x = 0: -3*(0) + 4 = 4. Is 4 <= 19? TRUE -> region direction certified.
+Outside x = -6: -3*(-6) + 4 = 18 + 4 = 22. Is 22 <= 19? FALSE -> cleanly rejected.
+(Notice that forgetting to flip gives x <= -5, which immediately crashes on the x = -6 and x = 0 spot checks!)
+
+[BOUNDARY]
+Two lethal scaling traps govern inequalities:
+
+The Unknown-Sign Variable Trap: NEVER multiply or divide both sides of an inequality by an unknown variable x unless you ALREADY know whether x > 0 or x < 0!
+Consider 12 / x > 3.
+BROKEN shortcut: Multiply by x -> 12 > 3*x -> x < 4. Test x = -2 (which satisfies x < 4): 12 / (-2) = -6 > 3 is FALSE! And x = 0 is UNDEFINED!
+SAFE split by sign of x (noting x != 0):
+Case 1 (x > 0): multiplying by positive x keeps the sign -> 12 > 3*x -> x < 4. Combined with x > 0: 0 < x < 4.
+Case 2 (x < 0): multiplying by negative x FLIPS the sign -> 12 < 3*x -> x > 4. Impossible for negative x (no point satisfies both x < 0 and x > 4) -> empty.
+True solution region: (0, 4).
+Zero Scaling Destroys Strict Order: Never multiply both sides of a < b by 0: 2 < 5 becomes 0 < 0 (FALSE).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ORD — Orientation-Preserving vs. Orientation-Reversing Linear Maps
+Resolution: Signed multiplicative scaling over ordered real field (R, <).
+M_I (Identity / Invariant): The true feasible half-line ([-5, +inf) or (0, 4)) surviving legal transforms.
+E_S (Structure / Carrier): The inequality operator (<= flipped to >= under negative scaling; case-split guards on variable denominators).
+E (Bound Expression, E = M_I × E_S): An orientation-faithful inequality certified by original-expression spot checks.
+Non-Conflation: Multiplication by -1 is a geometric reflection (E_S), not a passive move; multiplying by an unsigned variable x smuggles an unverified reflection into the derivation and corrupts M_I.
+Unit 7.3 — Compound Inequalities: Intersection (AND) vs. Union (OR)
+[CONCEPT]
+Real systems almost always impose multiple constraints at once. Two logical connectors combine regions in completely opposite ways:
+
+Intersection (AND, written A ∩ B): A value must satisfy BOTH constraints simultaneously. Chained sandwich inequalities like a <= expr < b are always compact AND statements (a <= expr  AND  expr < b). Any legal transform applied to a three-part chain must hit all three slots identically (and negative scaling flips both inequality signs!).
+Union (OR, written A U B): A value is valid if it satisfies AT LEAST ONE of the constraints. Used for disjoint tails like x < -2 OR x > 8.
+
+[FORWARD]
+Solve the three-part compound inequality -3 <= 2*x - 5 < 9:
+
+Step 1 (Add 5 to ALL three slots):
+-3 + 5 <= 2*x - 5 + 5 < 9 + 5
+2 <= 2*x < 14
+Step 2 (Divide ALL three slots by positive 2):
+1 <= x < 7
+Interval form: [1, 7) (closed at 1, open at 7).
+
+[BACKWARD]
+Verify [1, 7) by checking both walls, an interior point, and both exteriors in the ORIGINAL chain -3 <= 2*x - 5 < 9:
+
+Left exterior x = 0: 2*(0) - 5 = -5 (fails -3 <= -5). Rejected.
+Left wall x = 1: 2*(1) - 5 = -3 (-3 <= -3 < 9 holds). Included.
+Interior x = 4: 2*(4) - 5 = 3 (-3 <= 3 < 9 holds). Included.
+Right wall x = 7: 2*(7) - 5 = 9 (9 < 9 fails). Excluded.
+Right exterior x = 8: 2*(8) - 5 = 11 (fails 11 < 9). Rejected.
+All five zones check out cleanly.
+
+[BOUNDARY]
+Watch three classic compound-region edge cases:
+
+Empty Intersection (Contradiction Halt): x > 10 AND x < 4. No real number can sit simultaneously right of 10 and left of 4. Output: EMPTY SET {} (CONTRADICTION) — HALT.
+Illegal Reversed Chain: Never write 10 < x < 4—since 10 < 4 is false, that chain is empty. Likewise, never combine two opposite-pointing tails (x < -2 OR x > 8) into a false chain like -2 > x > 8 (which secretly implies -2 > 8!). Keep disjoint OR tails separated by OR / U.
+Universal Union: x < 10 OR x > 4. Every real number is either less than 10, greater than 4, or both -> covers the entire real line (-inf, +inf).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / SET — Set Intersection (AND) vs. Set Union (OR) on Ordered Continua
+Resolution: Multi-constraint region combination (∩ narrows; U widens).
+M_I (Identity / Invariant): The exact combined feasible set ([1, 7), {}, or (-inf, +inf)).
+E_S (Structure / Carrier): Chained three-part syntax (a <= expr < b) and explicit AND / OR logical connectors.
+E (Bound Expression, E = M_I × E_S): Certified multi-wall region free of reversed-chain contradictions.
+Non-Conflation: Never glue an OR union into a chained inequality (E_S); chaining always encodes simultaneous AND containment and silently destroys disjoint tails (M_I).
+Unit 7.4 — Absolute-Value Inequalities (Neighborhoods vs. Escape Zones)
+[CONCEPT]
+
+Remember from Unit 3.4 that |x - c| is simply the distance between x and center c on the number line. That single geometric meaning eliminates every memorized absolute-value trick
+:
+
+Bounded Neighborhood / Tolerance Band (|x - c| <= r, for r >= 0):
+"All points whose distance from c is at most r."
+This locks x inside a single AND sandwich centered at c:
+-r <= x - c <= r  ->  c - r <= x <= c + r  ->  [c - r, c + r].
+Unbounded Escape Zone (|x - c| > r, for r >= 0):
+"All points strictly farther than r away from c."
+This splits x into two disjoint OR tails outside the fence:
+x - c < -r  OR  x - c > r  ->  x < c - r  OR  x > c + r  ->  (-inf, c - r) U (c + r, +inf).
+
+[FORWARD]
+Example A — Tolerance Band: Solve |2*x - 6| <= 8:
+
+Unwrap into an AND sandwich: -8 <= 2*x - 6 <= 8.
+Add 6 to all three slots: -2 <= 2*x <= 14.
+Divide all three slots by positive 2: -1 <= x <= 7.
+Interval form: [-1, 7].
+
+Example B — Escape Zone: Solve |x - 3| > 5:
+
+Split into two disjoint OR tails:
+Left tail: x - 3 < -5 -> x < -2.
+Right tail: x - 3 > 5 -> x > 8.
+Interval form: (-inf, -2) U (8, +inf).
+
+[BACKWARD]
+Verify Example A via an independent geometric center-radius path:
+
+Factor 2 out of |2*x - 6| <= 8: 2 * |x - 3| <= 8 -> |x - 3| <= 4.
+Center c = 3, tolerance radius r = 4: [3 - 4, 3 + 4] = [-1, 7]. Exact match!
+Verify Example B with three spot checks in |x - 3| > 5:
+Left tail x = -3: |-3 - 3| = |-6| = 6 > 5 (TRUE).
+Center gap x = 3: |3 - 3| = 0 > 5 (FALSE — cleanly excluded).
+Right tail x = 9: |9 - 3| = 6 > 5 (TRUE).
+
+[BOUNDARY]
+The Zero and Negative Radius Walls: Before unwrapping |expr| op r, ALWAYS inspect the sign of r first!
+
+|x - 3| < -2 (or <= -2): Distance is NEVER negative (|expr| >= 0). Output: NO SOLUTION (CONTRADICTION) — HALT.
+|x - 3| > -2 (or >= -2): Because EVERY real number gives |x - 3| >= 0 > -2, EVERY real number satisfies this. Output: ALL REAL NUMBERS (-inf, +inf).
+|x - 3| <= 0: Distance cannot be < 0, so only = 0 survives -> collapses from an interval to the single point x = 3.
+|x - 3| < 0: Strictly negative distance is impossible -> NO SOLUTION (CONTRADICTION) — HALT.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / METRIC — Tolerance Neighborhoods & Complement Regions
+Resolution: Metric distance radius r anchored to center c (R >= 0).
+M_I (Identity / Invariant): Proximity membership (inside tolerance ball [c - r, c + r] vs. outside in disjoint tails).
+E_S (Structure / Carrier): Absolute-value distance barrier |x - c| <= r or > r unpacked into AND vs. OR intervals.
+E (Bound Expression, E = M_I × E_S): Certified tolerance band [-1, 7] or escape zone (-inf, -2) U (8, +inf), or immediate halt on r < 0.
+Non-Conflation: Do not blindly unwrap |expr| < -2 into 2 < expr < -2 without checking the non-negative metric invariant (|expr| >= 0) first.
+Unit 7.5 — Bound Propagation and Interval Arithmetic (When a Range IS the Exact Answer)
+[CONCEPT]
+In engineering, finance, and real-world estimation, you often do not know exact inputs—you know guaranteed bounds: x in [a, b] and y in [c, d]. Interval arithmetic computes the tightest guaranteed output bounds without inventing fake precision.
+
+Assume x and y vary independently inside [a, b] and [c, d]:
+
+Addition (x + y): Minimum is min + min; maximum is max + max:
+[a, b] + [c, d] = [a + c, b + d].
+Subtraction (x - y — THE CROSS-BOUND RULE): To make x - y as SMALL as possible, pick the smallest x and subtract the LARGEST y. To make x - y as LARGE as possible, pick the largest x and subtract the SMALLEST y:
+[a, b] - [c, d] = [a - d, b - c].
+Notice that uncertainty WIDENS under subtraction just as it does under addition—error bars add, they never cancel!
+Multiplication (x * y): For positive intervals (a >= 0, c >= 0), [a*c, b*d]. When signs may be negative or mixed, compute all FOUR corner products {a*c, a*d, b*c, b*d} and take [min, max].
+
+[FORWARD]
+Given independent bounds x in [10, 12] and y in [3, 5]:
+
+Bound x + y: [10 + 3, 12 + 5] = [13, 17]. (Width grew from 2 and 2 to 4.)
+Bound x - y:
+Minimum = min(x) - max(y) = 10 - 5 = 5.
+Maximum = max(x) - min(y) = 12 - 3 = 9.
+Exact forced range: [5, 9]. (Width is STILL 4!)
+Bound u * v with mixed signs u in [-2, 4] and v in [3, 5]:
+Four corner products: (-2)*3 = -6, (-2)*5 = -10, 4*3 = 12, 4*5 = 20.
+[min, max] = [-10, 20].
+
+[BACKWARD]
+Falsify the classic endpoint-by-endpoint subtraction error on x - y:
+
+Broken move: [10 - 3, 12 - 5] = [7, 7] (falsely claims x - y is always 7!).
+Counterexamples using legal inputs:
+Pick x = 12, y = 3 -> x - y = 9 (outside [7, 7], hits our certified upper wall 9).
+Pick x = 10, y = 5 -> x - y = 5 (outside [7, 7], hits our certified lower wall 5).
+Pick x = 11, y = 4 -> x - y = 7 (interior point).
+The entire interval [5, 9] is reachable, and no value outside [5, 9] is possible. The interval [5, 9] IS the exact answer—do NOT collapse it to a single guessed midpoint.
+
+[BOUNDARY]
+Two hard walls govern interval propagation:
+
+Division Across Zero Halts: Compute 1 / z where z in [-2, 3]. Because 0 lies inside [-2, 3], as z approaches 0 from the right 1/z shoots to +inf, from the left 1/z shoots to -inf, and at z = 0 it is undefined. You CANNOT output [1/3, -1/2]! Output: INTERVAL CROSSES ZERO SINGULARITY (UNBOUNDED / UNDEFINED AT z = 0) — HALT.
+The Variable-Dependency Trap: Interval rules above assume x and y are independent. If the SAME variable appears twice—say x - x with x in [2, 5]—treating the two copies as independent gives [2 - 5, 5 - 2] = [-3, 3], which is wildly over-broad because x - x is identically 0 ([0, 0]). Always simplify coupled occurrences of the same variable algebraically BEFORE plugging in interval bounds.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / BND — Interval Arithmetic & Worst-Case Bound Propagation
+Resolution: Closed-interval envelope [low, high] tracking worst-case uncertainty without inventing precision.
+M_I (Identity / Invariant): The exact reachable output range ([5, 9], [-10, 20]) determined by all legal input combinations.
+E_S (Structure / Carrier): Cross-endpoint subtraction [a - d, b - c] and four-corner product testing {ac, ad, bc, bd}.
+E (Bound Expression, E = M_I × E_S): Certified uncertainty envelope where an interval—not a point—is the truthful complete answer.
+Non-Conflation: Subtracting independent uncertainty carriers (E_S) widens error bars rather than canceling them; conversely, forgetting shared variable identity (x - x) inflates false uncertainty around an exact invariant (0).
+Unit 7.6 — Sign Charts and Non-Linear Regions (Factoring Before Deciding)
+[CONCEPT]
+Non-linear inequalities such as x^2 < 9 or (x - 3)*(x + 2) <= 0 break naive linear instincts. Taking a square root blindly on x^2 < 9 yields x < 3, which is WRONG—because x = -10 satisfies x < 3, yet (-10)^2 = 100 is NOT less than 9!
+
+Every polynomial or rational inequality yields cleanly to the Critical-Point Sign Chart Method:
+
+Zero One Side: Move all terms to one side so you are comparing an expression purely against 0 (expr op 0).
+Factor Completely: Find every critical point—every value of x where a numerator factor equals 0 OR a denominator factor equals 0. These are the ONLY places on the real line where the expression's sign can flip between + and -.
+Partition & Test: Plot the critical points in order from left to right to slice the number line into open zones. Pick one easy test point inside each zone and check ONLY the sign (+ or -) of each factor, then multiply the signs.
+Check Every Wall Separately:
+Numerator roots (expr = 0): INCLUDED for <= / >=; EXCLUDED for < / >.
+Denominator roots (expr undefined): ALWAYS EXCLUDED, even under <= or >=!
+
+[FORWARD]
+Solve x^2 - x <= 6:
+
+Step 1 (Zero the right side): x^2 - x - 6 <= 0.
+Step 2 (Factor): find two numbers multiplying to -6 and adding to -1 -> -3 and +2.
+(x - 3) * (x + 2) <= 0. (Quick expand check: x^2 + 2*x - 3*x - 6 = x^2 - x - 6. Matches.)
+Critical points: x = -2 and x = 3.
+Step 3 (Test the three zones (-inf, -2), (-2, 3), (3, +inf)):
+Zone 1 (x = -3): (-3 - 3) * (-3 + 2) = (-6) * (-1) = +6 (+ -> fails <= 0).
+Zone 2 (x = 0): (0 - 3) * (0 + 2) = (-3) * (+2) = -6 (- -> PASSES <= 0!).
+Zone 3 (x = 4): (4 - 3) * (4 + 2) = (+1) * (+6) = +6 (+ -> fails <= 0).
+Step 4 (Boundary walls): inequality is <= (inclusive) and both -2 and 3 are numerator roots (0 <= 0 holds) -> INCLUDED.
+Certified region: [-2, 3].
+
+[BACKWARD]
+Check a rational inequality with a forbidden denominator wall: (x - 1) / (x - 5) >= 0:
+
+Critical points: x = 1 (numerator root -> 0 / (-4) = 0 >= 0, INCLUDED) and x = 5 (denominator root -> 4 / 0 UNDEFINED, ALWAYS EXCLUDED).
+Test three zones:
+Zone 1 (x = 0): (-1) / (-5) = +1/5 >= 0 (PASSES).
+Zone 2 (x = 3): (+2) / (-2) = -1 >= 0 (FAILS).
+Zone 3 (x = 6): (+5) / (+1) = +5 >= 0 (PASSES).
+Certified region: (-inf, 1] U (5, +inf). (Notice the mixed bracket: closed ] at 1, strictly open ( at 5!)
+
+[BOUNDARY]
+The Even-Power Bounce Trap: Never assume signs automatically alternate (+, -, +) across every critical point! An even power like (x - 4)^2 is NEVER negative—it touches 0 at x = 4 and bounces right back into positive territory:
+
+(x - 4)^2 > 0: holds everywhere EXCEPT x = 4 -> (-inf, 4) U (4, +inf).
+(x - 4)^2 >= 0: holds for ALL real numbers (-inf, +inf).
+(x - 4)^2 <= 0: collapses to the single point x = 4 ({4}).
+(x - 4)^2 < 0: NO REAL SOLUTION (CONTRADICTION) — HALT.
+Testing one concrete point inside EVERY zone prevents the alternating-sign assumption from ever tricking you.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Sign-Partition Topology & Rational Domain Exclusion
+Resolution: Critical-point decomposition of real space into sign-constant open cells plus individually audited boundary walls.
+M_I (Identity / Invariant): The exact sign-verified solution region ([-2, 3], (-inf, 1] U (5, +inf), or empty set).
+E_S (Structure / Carrier): Factored sign-chart zero-comparisons ((x - 3)*(x + 2) <= 0) with explicit exclusion of zero-denominator walls.
+E (Bound Expression, E = M_I × E_S): Certified region proven by sampling every cell and auditing every wall independently.
+Non-Conflation: Never assume alternating signs across roots (even powers bounce) and never treat an undefined denominator pole (x = 5) as an includable boundary wall (M_I does not exist there).
+Module 07 — Alice Reasoning Checks
+Use these checks to verify negative-scaling flips, variable-sign safety, compound contradictions, interval subtraction cross-bounds, and non-linear sign charts.
+
+[ALICE CHECK 1 — Negative Scaling Flip & Original-Inequality Spot Audit]
+Prompt: Solve -4*x + 7 < 23, write the answer in interval notation, and verify it using the Three-Point Boundary Audit inside the original inequality.
+Expected Reasoning:
+
+Subtract 7: -4*x < 16.
+Divide by negative -4 (FLIP < to >): x > -4, i.e., (-4, +inf).
+Three-Point Audit in -4*x + 7 < 23:
+Wall x = -4: -4*(-4) + 7 = 23 (23 < 23 FALSE -> open ( confirmed).
+Inside x = 0: -4*(0) + 7 = 7 < 23 (TRUE -> interior confirmed).
+Outside x = -5: -4*(-5) + 7 = 27 < 23 (FALSE -> exterior rejected).
+
+[ALICE CHECK 2 — Unknown-Sign Variable Trap]
+Prompt: Someone solves 10 / x >= 2 by multiplying both sides by x to get 10 >= 2*x, concluding x <= 5. Expose why x <= 5 fails using concrete counterexamples, then find the true solution region.
+Expected Reasoning:
+
+Counterexamples: x = -1 satisfies x <= 5, yet 10 / (-1) = -10 >= 2 is FALSE. Also x = 0 gives 10 / 0 (UNDEFINED). Multiplying by x assumed x > 0 without checking.
+Safe split (x != 0):
+Case 1 (x > 0): multiply by positive x -> 10 >= 2*x -> x <= 5. Combined with x > 0: (0, 5].
+Case 2 (x < 0): multiply by negative x (FLIP sign) -> 10 <= 2*x -> x >= 5. Impossible with x < 0 -> empty.
+True solution region: (0, 5].
+
+[ALICE CHECK 3 — Compound Halts & Absolute-Value Regions]
+Prompt: Resolve all three: (a) x > 8 AND x < 3, (b) |x - 5| <= 3, (c) |x - 5| < -1.
+Expected Reasoning:
+
+(a) No real number is simultaneously greater than 8 and less than 3. Output: EMPTY SET {} (CONTRADICTION) — HALT.
+(b) Tolerance band centered at 5 with radius 3: -3 <= x - 5 <= 3 -> 2 <= x <= 8, i.e., [2, 8]. Spot checks: x = 2 (|-3| = 3 <= 3), x = 5 (0 <= 3), x = 8 (3 <= 3), x = 9 (4 <= 3 false). Certified.
+(c) Absolute value distance is always >= 0, never < -1. Output: NO SOLUTION (CONTRADICTION) — HALT.
+
+[ALICE CHECK 4 — Interval Subtraction Cross-Bound & Zero-Singularity Halt]
+Prompt: (a) Given independent measurements A in [20, 25] and B in [6, 10], find the exact guaranteed range of A - B and falsify [14, 15]. (b) Evaluate the guaranteed finite interval of 10 / C given C in [-2, 5].
+Expected Reasoning:
+
+Part (a): Cross-bound subtraction -> min(A) - max(B) = 20 - 10 = 10, max(A) - min(B) = 25 - 6 = 19. Exact forced range: [10, 19]. Falsifying [14, 15]: legal inputs A = 25, B = 6 yield 19 (outside [14, 15]), and A = 20, B = 10 yield 10.
+Part (b): The interval [-2, 5] contains C = 0, where 10 / 0 is undefined and nearby values explode to -inf and +inf. Output: INTERVAL CROSSES ZERO SINGULARITY (UNBOUNDED / UNDEFINED) — HALT.
+
+[ALICE CHECK 5 — Quadratic Sign Chart & Even-Power Collapse]
+Prompt: (a) Solve x^2 - 9 < 0 using a critical-point sign chart and explain why x < 3 is wrong. (b) Solve (x + 2)^2 <= 0.
+Expected Reasoning:
+
+Part (a): Factor (x - 3)*(x + 3) < 0. Critical points: -3 and 3. Test zones: x = -4 -> (-7)*(-1) = +7 (fail); x = 0 -> (-3)*(+3) = -9 < 0 (pass); x = 4 -> (+1)*(+7) = +7 (fail). Strict < excludes walls -3 and 3. Solution: (-3, 3). Why x < 3 fails: x = -5 < 3, yet (-5)^2 - 9 = 16 is NOT < 0.
+Part (b): A real square is always >= 0, so (x + 2)^2 < 0 has no solutions, leaving only (x + 2)^2 = 0 -> x = -2. The region collapses to the single point {-2}.
+
+End of Module 07 (v1.0)
+Next Module: Module 08 — Functions, Mappings, and Input-Output Discipline.

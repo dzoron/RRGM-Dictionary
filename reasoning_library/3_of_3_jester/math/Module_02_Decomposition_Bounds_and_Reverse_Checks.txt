@@ -1,0 +1,360 @@
+Module 02 — Decomposition, Bounds, and Reverse Checks
+Curriculum: Alice Math Reasoning (JØ)
+
+Module: 02 of 12 | Version: v1.0 | Date: November 27, 202
+6
+Scope: Arithmetic Reasoning Mechanics — Magnitude Bounding Before Calculation, Carry-Free Additive Decomposition, Multiplicative Area Decomposition, Chunking Division, Fast Modular Error Detectors, and Independent Cross-Path Verification.
+
+
+---
+
+Module Objective
+Accurate calculation is not a memory contest. Both human brains under load and small language models fail at multi-step arithmetic for the exact same reason: hidden intermediate state. Standard column procedures hide carries and borrows inside working memory where they quietly drop out of sight. This module replaces opaque digit-by-digit guessing with six transparent reasoning habits: bounding the answer before touching exact digits, breaking operations into carry-free chunks, detecting slips with fast modular checks, and proving results through independent reverse or cross-path checks.
+
+
+---
+
+Unit 2.1 — Magnitude Bounding First (Building the Sanity Fence Before Calculating)
+[CONCEPT]
+Never start an exact calculation blind. Before manipulating individual digits, round the inputs to friendly nearby anchors to construct a low bound, a high bound, and a rough center estimate.
+
+Why this comes first: when a carry drops or a zero goes missing, the error is often off by a factor of 10 or off by hundreds. If you built a fence around the answer before you started, an out-of-bounds hallucination trips an alarm the instant it appears.
+
+[FORWARD]
+Bound and compute 68 * 43:
+
+Low bound (round both down): 60 * 40 = 2400.
+High bound (round both up): 70 * 50 = 3500.
+Sanity fence: the true answer MUST sit strictly inside [2400, 3500].
+Tighter rough center: 68 is just below 70, and 43 is just above 40. Since 70 * 40 = 2800, and raising 40 to 43 adds roughly 3 * 70 = 210 while lowering 70 to 68 removes roughly 2 * 40 = 80, the true answer should sit near 2800 + 210 - 80 = 2930.
+Exact calculation (split 43 into 40 + 3):
+68 * 40 = (60 * 40) + (8 * 40) = 2400 + 320 = 2720.
+68 * 3 = (60 * 3) + (8 * 3) = 180 + 24 = 204.
+Combine: 2720 + 204 = 2924.
+Fence check: 2924 sits cleanly inside [2400, 3500] and right beside the 2930 center estimate.
+
+[BACKWARD]
+Test two common failure outputs against the fence without redoing exact digits:
+
+Candidate A: 294. Fails immediately because 294 < 2400 (a place-value slot collapsed).
+Candidate B: 29240. Fails immediately because 29240 > 3500 (shifted one place slot too far left).
+Exact cross-check on 2924 using (70 - 2) * 43:
+70 * 43 = (70 * 40) + (70 * 3) = 2800 + 210 = 3010.
+2 * 43 = 86.
+3010 - 86 = 3010 - 10 - 76 = 3000 - 76 = 2924. Matches.
+
+[BOUNDARY]
+A magnitude bound is a coarse filter, NOT a complete proof. An incorrect answer like 2914 still sits comfortably inside [2400, 3500] and near 2930. Bounds catch gross magnitude collapse and dropped zeros; exact verification still requires an inverse or modular check.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ARITH — Order-of-Magnitude Bounding
+Resolution: Coarse interval containment [low, high] at leading place-value scale.
+M_I (Identity / Invariant): The true product's membership inside a mathematically forced interval.
+E_S (Structure / Carrier): Rounded anchor bounds (60 * 40 and 70 * 50) acting as an external containment frame.
+E (Bound Expression, E = M_I × E_S): A certified envelope [2400, 3500] that immediately falsifies out-of-scale outputs before digit-level verification begins.
+Non-Conflation: Staying inside the fence is necessary for validity, never sufficient for exactness. Coarse resolution filters gross distortion without replacing exact resolution.
+
+
+---
+
+Unit 2.2 — Additive Decomposition and Anchor Shifting (Zero Hidden Carries)
+[CONCEPT]
+Right-to-left column addition and borrowing fail because they force you to juggle invisible carry flags while reading digits backwards. Two transparent alternatives eliminate hidden carries completely:
+
+Left-to-Right Place-Value Splitting (for Addition): Add hundreds to hundreds, tens to tens, and ones to ones in the open, then combine the sub-totals.
+Same-Difference Anchor Shifting (for Subtraction): Adding the EXACT SAME amount k to both numbers leaves the distance between them untouched: (a + k) - (b + k) = a - b. Shift the subtrahend up to a clean multiple of 10 or 100 so borrowing disappears altogether.
+
+[FORWARD]
+Example A — Left-to-right addition of 478 + 365:
+
+Rough bound: near 480 + 365 = 845.
+Split by place value:
+Hundreds: 400 + 300 = 700.
+Tens: 70 + 60 = 130.
+Ones: 8 + 5 = 13.
+Combine left-to-right: 700 + 130 = 830. Then 830 + 13 = 843.
+
+Example B — Borrow-free subtraction of 503 - 187:
+
+Notice 503 has an interior zero (prime borrowing-error territory).
+How far is 187 below the friendly anchor 200? Exactly 13.
+Add 13 to BOTH numbers (distance stays invariant):
+503 + 13 = 516.
+187 + 13 = 200.
+Subtract cleanly: 516 - 200 = 316. Zero borrows required.
+
+[BACKWARD]
+Verify both results by running the inverse operation:
+
+Check 478 + 365 = 843 by computing 843 - 365 in left-to-right chunks:
+843 - 300 = 543.
+543 - 60 = 483.
+483 - 5 = 478. Reconstructs exact start.
+Check 503 - 187 = 316 by computing 316 + 187:
+(300 + 100) + (10 + 80) + (6 + 7) = 400 + 90 + 13 = 503. Reconstructs exact start.
+
+[BOUNDARY]
+Do NOT confuse the compensation direction between addition and subtraction:
+
+Addition uses OPPOSITE shifts: (a + k) + (b - k) = a + b. You move k units from one pile into the other so the total stays constant.
+Subtraction uses IDENTICAL shifts: (a + k) - (b + k) = a - b. You slide both markers along the number line by the same step so the gap between them stays constant.
+Test with a tiny anchor if you ever hesitate: 10 - 6 = 4. Identical shift (+2 to both): 12 - 8 = 4 (holds). Opposite shift (+2 and -2): 12 - 4 = 8 (broken, off by 2k = 4).
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ARITH — Additive Partition & Translation Invariance
+Resolution: Exact integer sums and differences across base-10 place slots.
+M_I (Identity / Invariant): The conserved total (in addition) or conserved distance/gap (in subtraction).
+E_S (Structure / Carrier): Place-value partitions and paired compensation shifts (+k / -k for sums; +k / +k for differences).
+E (Bound Expression, E = M_I × E_S): An equivalent, carry-free expression whose structure makes every intermediate value visible.
+Non-Conflation: The compensation rule belongs to the operation's structure (E_S), not as a universal habit. Applying an addition shift to a subtraction problem alters the invariant gap by 2k.
+
+
+---
+
+Unit 2.3 — Multiplicative Decomposition via the Distributive Law (The Area Box)
+[CONCEPT]
+Multiplication distributes over addition: a * (b + c) = (a * b) + (a * c). When both numbers have two parts, every part of the first number must multiply every part of the second number:
+
+(a + b) * (c + d) = (a * c) + (a * d) + (b * c) + (b * d)
+
+Think of this physically as a rectangle whose width is (a + b) and whose height is (c + d). Slicing the width into two pieces and the height into two pieces divides the rectangle into FOUR non-overlapping tiles. Computing all four tile areas and adding them together gives the exact product with zero hidden carries.
+
+[FORWARD]
+Compute 74 * 36:
+
+Fence: low bound 70 * 30 = 2100; high bound 80 * 40 = 3200; center estimate near 75 * 36 = 2700.
+Split 74 = 70 + 4 and 36 = 30 + 6.
+Compute all four area tiles:
+Tile 1 (tens * tens): 70 * 30 = 2100.
+Tile 2 (tens * ones): 70 * 6 = 420.
+Tile 3 (ones * tens): 4 * 30 = 120.
+Tile 4 (ones * ones): 4 * 6 = 24.
+Sum the tiles cleanly:
+2100 + 420 = 2520.
+2520 + 120 = 2640.
+2640 + 24 = 2664.
+Fence check: 2664 sits right below 2700.
+
+[BACKWARD]
+Verify 2664 through an independent anchor path using 74 = 75 - 1:
+
+Compute 75 * 36: since 75 * 4 = 300 and 36 = 4 * 9, we get 300 * 9 = 2700.
+Subtract 1 * 36 = 36: 2700 - 36 = 2664.
+Reverse via division: 2664 / 36 = (2700 - 36) / 36 = 75 - 1 = 74. Certified.
+
+[BOUNDARY]
+The Missing Cross-Terms Trap: A very common mental-math and small-model failure is multiplying only tens-by-tens and ones-by-ones:
+
+WRONG: 74 * 36 != (70 * 30) + (4 * 6) = 2100 + 24 = 2124.
+That error drops both cross-tiles (70 * 6 = 420 and 4 * 30 = 120), losing 540 units of area. Always count your tiles: a 2-part by 2-part product MUST produce 2 * 2 = 4 partial products. A 3-part by 2-part product MUST produce 3 * 2 = 6 partial products.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ALG — Bilinear Distributive Expansion
+Resolution: Exact integer area decomposition across orthogonal place-value splits.
+M_I (Identity / Invariant): The total conserved product (2664 units of area), independent of how the rectangle is sliced.
+E_S (Structure / Carrier): The orthogonal partition (70 + 4) * (30 + 6) generating four disjoint partial tiles.
+E (Bound Expression, E = M_I × E_S): The complete four-tile sum 2100 + 420 + 120 + 24 = 2664.
+Non-Conflation: Slicing a product into partial carriers requires full coverage of every cross-pair; omitting cross-terms breaks conservation of M_I.
+
+
+---
+
+Unit 2.4 — Chunking Division (Pulling Out Friendly Multiples)
+[CONCEPT]
+Traditional long division relies on guessing exact single digits one slot at a time, which is fragile when you lose track of place alignment. Chunking division uses the true meaning of division directly: repeatedly pull out large, easy multiples of the divisor from the dividend and track how many groups you pulled out, stopping only when what remains is strictly smaller than the divisor.
+
+Every whole-number division obeys the Euclidean Conservation Law:
+dividend = (divisor * quotient) + remainder, with 0 <= remainder < divisor.
+
+[FORWARD]
+Compute 857 / 7 using friendly chunks:
+
+Fence: 7 * 100 = 700 and 7 * 130 = 910. Even tighter: 7 * 120 = 840, so the quotient must sit just above 120.
+Chunk 1: Pull out 100 groups of 7 -> 700. Remaining: 857 - 700 = 157.
+Chunk 2: Pull out 20 groups of 7 -> 140. Remaining: 157 - 140 = 17.
+Chunk 3: Pull out 2 groups of 7 -> 14. Remaining: 17 - 14 = 3.
+Stop condition check: 3 < 7, so no more whole groups of 7 fit.
+Total quotient: 100 + 20 + 2 = 122, with Remainder 3 (written 122 R 3, or exact mixed form 122 + 3/7).
+
+[BACKWARD]
+Verify using the Euclidean Conservation Law (divisor * quotient + remainder = dividend):
+
+Compute 7 * 122 = (7 * 100) + (7 * 20) + (7 * 2) = 700 + 140 + 14 = 854.
+Add remainder: 854 + 3 = 857.
+Check remainder bound: 0 <= 3 < 7 holds. Exact match certified.
+
+[BOUNDARY]
+Three structural boundaries govern division decomposition:
+
+Incomplete Stop: Writing 857 / 7 = 121 R 10 is invalid as a final division answer because the remainder 10 is still >= 7 (another whole group of 7 remains inside it).
+Dropped Remainder: Checking 7 * 122 = 854 and shrugging off the missing 3 breaks conservation. The remainder is part of the conserved dividend.
+Never Split the Divisor: You may distribute division across the dividend (numerator): (700 + 140 + 14 + 3) / 7 = 100 + 20 + 2 + 3/7. You may NEVER distribute division across the divisor (denominator): 100 / (4 + 6) = 100 / 10 = 10, which is NOT equal to (100 / 4) + (100 / 6) = 25 + 16.666...
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / ARITH — Euclidean Division & Quotient-Remainder Conservation
+Resolution: Integer grouping count plus bounded residue (0 <= r < d).
+M_I (Identity / Invariant): The conserved total dividend value satisfying a = d * q + r.
+E_S (Structure / Carrier): The sequence of friendly multiple chunks subtracted down to a legal remainder.
+E (Bound Expression, E = M_I × E_S): The unique valid pair (q = 122, r = 3) resolving 857 under divisor 7.
+Non-Conflation: Linearity holds in the dividend carrier, not in the divisor carrier. Splitting a divisor breaks the inverse relationship between multiplication and division.
+
+
+---
+
+Unit 2.5 — Fast Parity, Last-Digit, and Digit-Sum Checks (Zero-Cost Error Detectors)
+[CONCEPT]
+Before trusting any arithmetic result—especially one you did quickly in your head or received from a model—you can run three lightweight invariants that catch carry-drop errors in seconds:
+
+Parity Check (mod 2 — Even vs. Odd):
+Addition/Subtraction: even + even = even; odd + odd = even; even + odd = odd.
+Multiplication: even * anything = even; odd * odd = odd.
+Last-Digit Check (mod 10):
+The ones digit of a sum or product depends ONLY on the ones digits of the inputs. For 47 * 39, 7 * 9 = 63, so the answer MUST end in 3.
+Digital-Root Check ("Casting Out Nines", mod 9):
+Repeatedly add the digits of a number until one digit remains (dropping any 9s along the way, since 9 behaves like 0 in base-10 mod 9).
+For any exact addition, subtraction, or multiplication, combining the digital roots of the inputs MUST match the digital root of the output.
+
+[FORWARD]
+Audit the suspicious claim: "347 * 28 = 9616."
+
+Fence check: 350 * 30 = 10500, and 347 * 28 sits around 9700. 9616 is close enough to sneak past a coarse bound!
+Parity check: odd (347) * even (28) = even. 9616 is even -> passes.
+Last-digit check: 7 * 8 = 56 -> must end in 6. 9616 ends in 6 -> passes.
+Digital-root (mod 9) check:
+Root of 347: 3 + 4 + 7 = 14 -> 1 + 4 = 5.
+Root of 28: 2 + 8 = 10 -> 1 + 0 = 1.
+Required root of the product: 5 * 1 = 5.
+Actual root of claimed answer 9616: 9 + 6 + 1 + 6 = 22 -> 2 + 2 = 4.
+ALARM: 4 != 5. Without doing any long multiplication, 9616 is PROVEN WRONG.
+
+[BACKWARD]
+Repair the calculation via clean decomposition and re-verify:
+
+Rewrite 28 = 30 - 2:
+347 * 30 = (300 * 30) + (40 * 30) + (7 * 30) = 9000 + 1200 + 210 = 10410.
+347 * 2 = 600 + 80 + 14 = 694.
+Subtract 10410 - 694 using same-difference shift (+6 to both): 10416 - 700 = 9716.
+Digital-root check on 9716: 9 + 7 + 1 + 6 = 23 -> 2 + 3 = 5. Matches 5!
+Independent cross-check via 347 * (20 + 8):
+347 * 20 = 6940.
+347 * 8 = (300 * 8) + (40 * 8) + (7 * 8) = 2400 + 320 + 56 = 2776.
+6940 + 2776 = (6000 + 2000) + (900 + 700) + (40 + 70) + (0 + 6) = 8000 + 1600 + 110 + 6 = 9716. Certified. (The claimed answer had dropped 100 in the hundreds slot.)
+
+[BOUNDARY]
+Understand the strict asymmetry of lightweight checks:
+
+Failure is 100% decisive: If parity, last-digit, or digital-root fails, the answer is guaranteed wrong.
+Passing is NOT a full proof: Swapping digits (writing 9176 instead of 9716) or being off by a multiple of 9 (like 9725 or 9806) still preserves the digital root 5. Fast checks are high-speed falsifiers, not replacements for inverse or cross-path verification.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / NUM — Modular Invariants (mod 2, mod 9, mod 10)
+Resolution: Coarse quotient-ring projection onto finite residue classes.
+M_I (Identity / Invariant): The conserved residue class preserved by addition and multiplication under modular projection.
+E_S (Structure / Carrier): Parity, trailing-digit, and digital-root extraction passes.
+E (Bound Expression, E = M_I × E_S): A rapid falsification gate that exposes hidden carry-drop errors before a claim is accepted.
+Non-Conflation: Agreement at coarse modular resolution does not imply exact equality at full integer resolution; a fast falsifier proves error on mismatch, never truth on match alone.
+
+
+---
+
+Unit 2.6 — Independent Cross-Path Verification (Why Redoing the Same Path Lies)
+[CONCEPT]
+Checking your work by reading down the exact same steps you just wrote is notoriously weak: the eye and the token stream glide right over the same blind spot a second time. Real reliability comes from structural independence—arriving at the answer via a second route that shares as few intermediate numbers as possible with the first route.
+
+Three reliable independent paths for multiplication:
+
+Place-value area split: (a + b) * (c + d).
+Anchor-subtraction split: rounding up and subtracting the overshoot.
+Halve-and-Double invariance: Because (a / 2) * (2 * b) = a * b, whenever one factor is even (or divisible by 4), you can divide one side by 2 and multiply the other by 2 until the product collapses into trivial zeros.
+
+[FORWARD]
+Compute 36 * 25 through two independent paths:
+
+Path A (Place-value area split: (30 + 6) * (20 + 5)):
+30 * 20 = 600.
+30 * 5 = 150.
+6 * 20 = 120.
+6 * 5 = 30.
+Sum: 600 + 150 + 120 + 30 = 900.
+Path B (Halve-and-double invariance):
+36 * 25 = 18 * 50 (halved 36, doubled 25).
+18 * 50 = 9 * 100 (halved 18, doubled 50).
+9 * 100 = 900.
+
+[BACKWARD]
+Confirm convergence with the inverse operation:
+
+Compute 900 / 25. Since 100 / 25 = 4, and 900 = 9 * 100, we get 9 * 4 = 36.
+Both forward paths and the inverse check land on 900 with completely different intermediate states.
+
+[BOUNDARY]
+If Path A and Path B return different answers (for example, Path A gives 870 and Path B gives 900), never guess between them and never average them. Disagreement is a hard error signal: hold both results suspended, run a mod-9 and last-digit check against both, and audit every step of the failing path until the exact broken link is found and corrected.
+
+[RRGM / RRLM BRIDGE]
+
+Domain: MAT / METH — Multi-Path Convergence & Error Isolation
+Resolution: Exact integer equivalence verified across distinct operational routes.
+M_I (Identity / Invariant): The unique true product (900) invariant under all legal arithmetic reformulations.
+E_S (Structure / Carrier): Distinct derivation routes (area decomposition, halve-and-double scaling, inverse division).
+E (Bound Expression, E = M_I × E_S): Convergent multi-path proof eliminating single-path blind spots.
+Non-Conflation: Re-reading one carrier (E_S) is repetition, not verification. Independence of routes is what separates genuine confirmation of M_I from repeated error.
+
+
+---
+
+Module 02 — Alice Reasoning Checks
+Use these checks to verify whether bounding, decomposition, modular falsification, and cross-path verification hold cleanly.
+
+[ALICE CHECK 1 — Bound Rejection and Repair]
+Prompt: Someone computes 82 * 59 and outputs 48380. Reject the claim using magnitude bounds, then compute and verify the exact value.
+Expected Reasoning:
+
+Fence: 80 * 50 = 4000 (low), 90 * 60 = 5400 (high); rough center 80 * 60 = 4800. 48380 is ten times above the high bound -> rejected immediately.
+Exact calculation via 59 = 60 - 1: 82 * 60 = (80 * 60) + (2 * 60) = 4800 + 120 = 4920. Subtract 82: shift both by +18 -> 4938 - 100 = 4838.
+Cross-path check: (80 * 59) + (2 * 59) = (80 * 60 - 80) + 118 = 4720 + 118 = 4838. Matches.
+
+[ALICE CHECK 2 — Subtraction Shift vs. Addition Shift]
+Prompt: Compute 604 - 289 using an anchor shift, and explain why rewriting it as (604 + 11) - (289 - 11) produces the wrong answer.
+Expected Reasoning:
+
+Subtraction preserves distance under IDENTICAL shifts (+11 to both): (604 + 11) - (289 + 11) = 615 - 300 = 315.
+Backward check: 315 + 289 = (300 + 200) + (10 + 80) + (5 + 9) = 500 + 90 + 14 = 604. Holds.
+Why opposite shifts fail: (604 + 11) - (289 - 11) = 615 - 278 = 337, which widens the gap by 22 (2 * 11) instead of keeping it constant.
+
+[ALICE CHECK 3 — Diagnosing Missing Cross-Terms]
+Prompt: A calculation states 53 * 24 = (50 * 20) + (3 * 4) = 1000 + 12 = 1012. Identify the exact structural flaw and compute the correct result with a verification check.
+Expected Reasoning:
+
+Flaw: Splitting (50 + 3) * (20 + 4) requires 2 * 2 = 4 partial products. The calculation omitted both cross-terms: 50 * 4 = 200 and 3 * 20 = 60 (dropping 260).
+Repaired sum: 1000 + 200 + 60 + 12 = 1272.
+Verification: independent path 50 * 24 + 3 * 24 = 1200 + 72 = 1272. Mod-9 check: 53 -> 8, 24 -> 6, 8 * 6 = 48 -> 3; 1272 -> 1 + 2 + 7 + 2 = 12 -> 3. Certified.
+
+[ALICE CHECK 4 — The Divisor Distribution Trap]
+Prompt: Someone tries to evaluate 120 / 15 by splitting 15 into 10 + 5 and computing (120 / 10) + (120 / 5) = 12 + 24 = 36. Identify why this fails and solve 120 / 15 properly.
+Expected Reasoning:
+
+Flaw: Division distributes over the dividend (numerator), never over the divisor (denominator). Splitting the divisor into smaller parts artificially inflates the pieces.
+Chunking solution: 15 * 4 = 60, and 120 = 60 + 60, so 15 * 8 = 120. Quotient = 8, Remainder = 0.
+Backward check: 8 * 15 = (8 * 10) + (8 * 5) = 80 + 40 = 120. Holds.
+
+[ALICE CHECK 5 — Fast Falsifier Audit]
+Prompt: Test the claim 643 * 19 = 12117 using last-digit and digital-root (mod 9) checks before doing full multiplication. If it fails, isolate and compute the true value.
+Expected Reasoning:
+
+Last-digit check: 3 * 9 = 27 -> ends in 7. Passes.
+Mod-9 check: 643 -> 6 + 4 + 3 = 13 -> 4; 19 -> 1 + 9 = 10 -> 1. Expected digital root: 4 * 1 = 4.
+Claimed 12117 -> 1 + 2 + 1 + 1 + 7 = 12 -> 3. Mismatch (3 != 4) -> GUARANTEED WRONG.
+Exact calculation via 19 = 20 - 1: (643 * 20) - 643 = 12860 - 643. Chunk subtract: 12860 - 600 = 12260; 12260 - 40 = 12220; 12220 - 3 = 12217.
+Re-check mod-9: 12217 -> 1 + 2 + 2 + 1 + 7 = 13 -> 4. Matches 4. Cross-path check: 643 * 10 + 643 * 9 = 6430 + (5400 + 360 + 27) = 6430 + 5787 = 12217. Certified.
+
+
+---
+
+
+End of Module 02 (v1.0)
+Next Module: Module 03 — Signed Space, Direction, and Zero as Pivot.
