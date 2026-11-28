@@ -1081,6 +1081,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0099 | accomplish
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To achieve or complete successfully.
+
+**Example:** We accomplished our goal.
+
+**RRGM bridge:** To accomplish is to achieve.
+
+**Invariant MI [INV]:** To achieve.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Achievement.
+
+**Count condition:** To achieve.
+
+**Specific transfer boundary:** Accomplishing is shared; name who helped.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0100 | authentic
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Genuine; also true to one's own character.
+
+**Example:** Authentic Italian food; be authentic.
+
+**RRGM bridge:** Authentic means real.
+
+**Invariant MI [INV]:** Genuine.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Authenticity can be verified.
+- [REL] Authenticity over performance.
+
+**Count condition:** Genuine.
+
+**Specific transfer boundary:** Authentic does not mean unchanging; growth can be authentic.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-A-0001 | actually
 
 Discovery route: frequency-gap (route only, not a tag)

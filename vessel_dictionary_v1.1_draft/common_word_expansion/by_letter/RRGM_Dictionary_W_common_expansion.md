@@ -372,6 +372,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0048 | warfare
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The activity of fighting a war.
+
+**Example:** Modern warfare; psychological warfare.
+
+**RRGM bridge:** Warfare is waging war.
+
+**Invariant MI [INV]:** Combat.
+
+**Active domains:** [FOR], [DIG]
+
+**Domain entries:**
+
+- [FOR] Laws of war protect civilians.
+- [DIG] Cyber warfare.
+
+**Count condition:** Combat.
+
+**Specific transfer boundary:** Warfare's costs fall on those who did not choose it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0049 | withdrawal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of taking something out or back; also the physical and mental symptoms of stopping a drug.
+
+**Example:** Cash withdrawal; troop withdrawal; caffeine withdrawal.
+
+**RRGM bridge:** Withdrawal is taking back, or stopping a drug.
+
+**Invariant MI [INV]:** Removal, or detox symptoms.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Withdrawal can be dangerous; medical help is safer.
+
+**Count condition:** Removal, or detox.
+
+**Specific transfer boundary:** Withdrawing a claim when evidence fails is a strength.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-W-0001 | woman
 
 Discovery route: frequency-gap (route only, not a tag)

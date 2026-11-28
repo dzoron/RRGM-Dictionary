@@ -1110,6 +1110,320 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0113 | deficit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The amount by which something, especially money, falls short; also a lack or impairment.
+
+**Example:** A budget deficit; attention deficit.
+
+**RRGM bridge:** A deficit is a shortfall.
+
+**Invariant MI [INV]:** A shortfall.
+
+**Active domains:** [ECO], [COG]
+
+**Domain entries:**
+
+- [ECO] Government deficits and debt.
+- [COG] Deficit models describe people by what they lack; strength models by what they have.
+
+**Count condition:** A shortfall.
+
+**Specific transfer boundary:** Describing people only by deficits misses what they bring.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0114 | demo
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Short for demonstration: a showing of how something works; also a rough recording of a song; also a protest march.
+
+**Example:** A product demo; a demo tape.
+
+**RRGM bridge:** A demo shows or previews.
+
+**Invariant MI [INV]:** A demonstration, or a rough recording.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Software demos.
+
+**Count condition:** A showing, or a preview recording.
+
+**Specific transfer boundary:** A demo shows the best path; real use finds the others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0115 | demon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An evil spirit; also a person with great energy for something; also an inner torment.
+
+**Example:** Facing his demons; a demon at chess.
+
+**RRGM bridge:** A demon is an evil spirit, or a fierce force.
+
+**Invariant MI [INV]:** An evil spirit, or a driven person.
+
+**Active domains:** [MYT], [DIG], [PHY]
+
+**Domain entries:**
+
+- [MYT] Demons across traditions. Faith claims are held in their own domain.
+- [DIG] A daemon is a background program.
+- [PHY] Maxwell's demon: a thought experiment about entropy.
+
+**Count condition:** An evil spirit, a fiend, or a background process.
+
+**Specific transfer boundary:** Calling an opponent a demon ends dialogue.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0116 | demonstration
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A showing of how something works or is done; also proof by evidence; also a public protest.
+
+**Example:** A cooking demonstration; peaceful demonstrations.
+
+**RRGM bridge:** A demonstration shows or protests.
+
+**Invariant MI [INV]:** A showing, a proof, or a protest.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Demonstration is stronger than assertion.
+- [REL] Public protest.
+
+**Count condition:** A showing, or a protest.
+
+**Specific transfer boundary:** Show, don't just tell.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0117 | detection
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of discovering or noticing something hidden.
+
+**Example:** Early detection.
+
+**RRGM bridge:** Detection finds what was hidden.
+
+**Invariant MI [INV]:** Discovery.
+
+**Active domains:** [BIO], [DIG]
+
+**Domain entries:**
+
+- [BIO] Early detection saves lives.
+- [DIG] Detection systems have false positives and false negatives.
+
+**Count condition:** Discovery.
+
+**Specific transfer boundary:** Every detector misses some and flags some wrongly; ask the rates.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0118 | doll
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small model of a human figure, especially a child's toy.
+
+**Example:** A rag doll.
+
+**RRGM bridge:** A doll is a toy figure.
+
+**Invariant MI [INV]:** A figure toy.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Play and care.
+
+**Count condition:** A toy figure.
+
+**Specific transfer boundary:** Calling a person a doll can praise looks and deny agency.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0119 | donate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To give money or goods to a charity or cause; also to give blood or organs.
+
+**Example:** Donate to the food bank.
+
+**RRGM bridge:** To donate is to give freely.
+
+**Invariant MI [INV]:** To give.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Giving.
+
+**Count condition:** To give.
+
+**Specific transfer boundary:** Giving freely is giving without strings.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0120 | diesel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A heavy oil used as fuel; also an engine that runs on it.
+
+**Example:** A diesel truck.
+
+**RRGM bridge:** Diesel is a heavy fuel.
+
+**Invariant MI [INV]:** A heavy fuel.
+
+**Active domains:** [PHY], [ECO]
+
+**Domain entries:**
+
+- [PHY] Compression ignition.
+- [ECO] Fuel markets.
+
+**Count condition:** A fuel.
+
+**Specific transfer boundary:** Diesel engines ignite fuel by compression, not spark.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0121 | dip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To put something briefly into a liquid; also to drop slightly; as a noun, a sauce for dipping, or a short swim.
+
+**Example:** Dip in the lake; a dip in sales.
+
+**RRGM bridge:** To dip is to dunk, or to drop.
+
+**Invariant MI [INV]:** To dunk, or a dip.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Market dips.
+
+**Count condition:** To dunk, or to drop.
+
+**Specific transfer boundary:** A dip is not a trend; check the longer line.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0122 | disturbing
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Causing anxiety or worry.
+
+**Example:** Disturbing news.
+
+**RRGM bridge:** Disturbing means unsettling.
+
+**Invariant MI [INV]:** Unsettling.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Unease. Provisional domain.
+
+**Count condition:** Unsettling.
+
+**Specific transfer boundary:** Disturbing facts are still facts; looking away does not change them.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0123 | dot
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small round mark or spot.
+
+**Example:** Connect the dots; dot com.
+
+**RRGM bridge:** A dot is a small spot.
+
+**Invariant MI [INV]:** A spot.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] The dot in web addresses.
+
+**Count condition:** A spot.
+
+**Specific transfer boundary:** "Connecting the dots" can find patterns or invent them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -569,6 +569,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0063 | laundry
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Clothes that need to be washed or have been washed; also a place for washing them.
+
+**Example:** Do the laundry; money laundering.
+
+**RRGM bridge:** Laundry is washing clothes.
+
+**Invariant MI [INV]:** Washing.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Money laundering hides illegal money's source.
+
+**Count condition:** Washing.
+
+**Specific transfer boundary:** "Laundry list": a long list of items.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0064 | lamp
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A device for giving light.
+
+**Example:** A desk lamp.
+
+**RRGM bridge:** A lamp gives light.
+
+**Invariant MI [INV]:** A light.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Light sources.
+
+**Count condition:** A light.
+
+**Specific transfer boundary:** A lamp shows what is near; it does not light the whole room.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0065 | limitation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A limiting rule or circumstance; also a weakness or limit on ability.
+
+**Example:** Study limitations; know your limitations.
+
+**RRGM bridge:** A limitation is a limit.
+
+**Invariant MI [INV]:** A limit.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Good papers state their limitations.
+
+**Count condition:** A limit.
+
+**Specific transfer boundary:** Stating limits is honesty; hiding them is not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

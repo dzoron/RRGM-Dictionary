@@ -485,6 +485,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0093 | fry
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To cook in hot fat or oil; as a noun, young fish.
+
+**Example:** Fry an egg; French fries; small fry.
+
+**RRGM bridge:** To fry is to cook in oil.
+
+**Invariant MI [INV]:** To cook in fat, or young fish.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] "Fried" circuits: burned out.
+
+**Count condition:** To cook in oil, or young fish.
+
+**Specific transfer boundary:** "Small fry": people of little importance; often the ones doing the work.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0094 | flee
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To run away from danger.
+
+**Example:** Flee the fire.
+
+**RRGM bridge:** To flee is to escape.
+
+**Invariant MI [INV]:** To escape.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Refugees flee war and persecution.
+
+**Count condition:** To escape.
+
+**Specific transfer boundary:** People flee when staying is worse.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0095 | foul
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Offensive to the senses; also very bad; in sport, an act against the rules.
+
+**Example:** A foul smell; foul play; a foul.
+
+**RRGM bridge:** Foul means nasty, or against rules.
+
+**Invariant MI [INV]:** Disgusting, or a rule break.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] "Foul play": crime or cheating.
+
+**Count condition:** Nasty, or a rule break.
+
+**Specific transfer boundary:** Calling foul needs the rule named.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0096 | frankly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In an open, honest and direct way.
+
+**Example:** Frankly, I disagree.
+
+**RRGM bridge:** Frankly means honestly.
+
+**Invariant MI [INV]:** Honestly.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Directness.
+
+**Count condition:** Honestly.
+
+**Specific transfer boundary:** "Frankly" signals honesty; it does not prove it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-F-0001 | fun
 
 Discovery route: frequency-gap (route only, not a tag)

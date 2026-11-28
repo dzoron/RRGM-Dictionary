@@ -999,6 +999,204 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0127 | technological
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to technology.
+
+**Example:** Technological change.
+
+**RRGM bridge:** Technological means of technology.
+
+**Invariant MI [INV]:** Of technology.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Tech progress.
+
+**Count condition:** Of technology.
+
+**Specific transfer boundary:** Technological change is shaped by choices, not only invention.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0128 | temporarily
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** For a limited time.
+
+**Example:** Temporarily closed.
+
+**RRGM bridge:** Temporarily means for now.
+
+**Invariant MI [INV]:** For a while.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Temporary measures often last.
+
+**Count condition:** For now.
+
+**Specific transfer boundary:** "Temporary" deserves an end date.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0129 | tolerance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The willingness to accept views or behavior one disagrees with; also the ability to endure; also an allowed range of variation.
+
+**Example:** Religious tolerance; drug tolerance; engineering tolerances.
+
+**RRGM bridge:** Tolerance is acceptance, endurance, or allowed range.
+
+**Invariant MI [INV]:** Acceptance, endurance, or margin.
+
+**Active domains:** [BIO], [PHY], [REL]
+
+**Domain entries:**
+
+- [BIO] Tolerance to a drug: needing more for the same effect.
+- [PHY] Manufacturing tolerances.
+- [REL] Paradox of tolerance: tolerating the intolerant may undo tolerance.
+
+**Count condition:** Acceptance, endurance, or margin.
+
+**Specific transfer boundary:** Tolerance is not agreement; it is room to disagree.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0130 | traditionally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** According to tradition; as has long been done.
+
+**Example:** Traditionally served cold.
+
+**RRGM bridge:** Traditionally means by custom.
+
+**Invariant MI [INV]:** By custom.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Custom.
+
+**Count condition:** By custom.
+
+**Specific transfer boundary:** Traditionally done is a reason to understand, not proof it is right.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0131 | tablet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small flat piece of medicine; also a flat portable computer; also a flat slab with writing.
+
+**Example:** A headache tablet; a drawing tablet; stone tablets.
+
+**RRGM bridge:** A tablet is a flat piece.
+
+**Invariant MI [INV]:** A pill, a device, or a slab.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Tablets as computers.
+
+**Count condition:** A pill, a device, or a slab.
+
+**Specific transfer boundary:** "Set in stone tablets": unchangeable, or so it is claimed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0132 | tent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A portable shelter made of cloth supported by poles.
+
+**Example:** Pitch a tent.
+
+**RRGM bridge:** A tent is a cloth shelter.
+
+**Invariant MI [INV]:** A portable shelter.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Camps and shelters.
+
+**Count condition:** A cloth shelter.
+
+**Specific transfer boundary:** "Big tent": a group open to many views.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0133 | tide
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The regular rise and fall of the sea caused by the moon's pull; also a trend.
+
+**Example:** High tide; the tide of opinion.
+
+**RRGM bridge:** A tide is the sea's rise and fall, or a trend.
+
+**Invariant MI [INV]:** Sea level change, or a trend.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Gravity of moon and sun.
+
+**Count condition:** Sea rise and fall, or a trend.
+
+**Specific transfer boundary:** "Turn the tide": reverse a trend.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

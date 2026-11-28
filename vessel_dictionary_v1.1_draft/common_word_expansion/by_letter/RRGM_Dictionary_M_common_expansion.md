@@ -937,6 +937,147 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0111 | martial
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to war or the military.
+
+**Example:** Martial arts; martial law.
+
+**RRGM bridge:** Martial means of war.
+
+**Invariant MI [INV]:** Military.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Martial law suspends ordinary law.
+
+**Count condition:** Military.
+
+**Specific transfer boundary:** Martial arts teach discipline as much as fighting.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0112 | majesty
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Impressive beauty or dignity; also royal power; also a title for a monarch.
+
+**Example:** The majesty of the mountains; Your Majesty.
+
+**RRGM bridge:** Majesty is grandeur, or royalty.
+
+**Invariant MI [INV]:** Grandeur, or a royal title.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Monarchy.
+
+**Count condition:** Grandeur, or a royal title.
+
+**Specific transfer boundary:** Majesty in nature asks nothing of us; majesty in titles often does.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0113 | median
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The middle value in a list of numbers arranged in order; also a strip between lanes of a road.
+
+**Example:** Median income.
+
+**RRGM bridge:** A median is the middle value.
+
+**Invariant MI [INV]:** The middle value.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] The median resists outliers better than the mean.
+
+**Count condition:** The middle value.
+
+**Specific transfer boundary:** Average income and median income can tell different stories; check which.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0114 | medieval
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to the Middle Ages (roughly 500 to 1500 in Europe); informally, very old-fashioned or cruel.
+
+**Example:** Medieval castles.
+
+**RRGM bridge:** Medieval means of the Middle Ages.
+
+**Invariant MI [INV]:** Of the Middle Ages.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] European history.
+
+**Count condition:** Of the Middle Ages.
+
+**Specific transfer boundary:** The "Dark Ages" were not so dark; much learning continued.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0115 | mobility
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The ability to move or be moved freely; also the ability to change social or economic position.
+
+**Example:** Social mobility; mobility aids.
+
+**RRGM bridge:** Mobility is ability to move.
+
+**Invariant MI [INV]:** Movability.
+
+**Active domains:** [ECO], [REL]
+
+**Domain entries:**
+
+- [ECO] Social mobility.
+- [REL] Mobility access.
+
+**Count condition:** Movability.
+
+**Specific transfer boundary:** Social mobility measures how much birth decides life.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

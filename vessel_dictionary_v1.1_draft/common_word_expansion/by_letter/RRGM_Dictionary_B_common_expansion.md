@@ -997,6 +997,232 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0092 | beg
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To ask for something earnestly or humbly; also to ask for money or food as charity.
+
+**Example:** I beg you; begging on the street.
+
+**RRGM bridge:** To beg is to plead.
+
+**Invariant MI [INV]:** To plead, or to ask for charity.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Poverty and begging.
+- [FOR] "Begging the question": assuming what you set out to prove.
+
+**Count condition:** To plead.
+
+**Specific transfer boundary:** "Begs the question" originally means circular reasoning, not "raises the question".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0093 | bout
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A short period of intense activity or illness; also a wrestling or boxing match.
+
+**Example:** A bout of flu.
+
+**RRGM bridge:** A bout is a spell.
+
+**Invariant MI [INV]:** A spell, or a match.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Illness episodes.
+
+**Count condition:** A spell, or a match.
+
+**Specific transfer boundary:** A bad bout passes.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0094 | brass
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A yellow alloy of copper and zinc; also brass musical instruments; informally, senior officers.
+
+**Example:** A brass band; the top brass.
+
+**RRGM bridge:** Brass is a copper alloy, or senior leaders.
+
+**Invariant MI [INV]:** An alloy, instruments, or senior officers.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Copper and zinc.
+
+**Count condition:** An alloy, or leaders.
+
+**Specific transfer boundary:** "Get down to brass tacks": deal with basics.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0095 | buzz
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A low humming sound; also excitement; informally, a light high from alcohol or drugs.
+
+**Example:** The buzz of bees; a buzz about the film.
+
+**RRGM bridge:** Buzz is a hum, or excitement.
+
+**Invariant MI [INV]:** A hum, or hype.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Buzz spreads attention.
+
+**Count condition:** A hum, or hype.
+
+**Specific transfer boundary:** Buzz measures attention; quality needs checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0096 | backwards
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Toward the back; also in reverse order; also less developed.
+
+**Example:** Walk backwards; count backwards.
+
+**RRGM bridge:** Backwards means in reverse.
+
+**Invariant MI [INV]:** Rearward, or reversed.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Reasoning backwards from a conclusion is rationalizing.
+
+**Count condition:** Reversed.
+
+**Specific transfer boundary:** Start from evidence, not from the answer you want.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0097 | blonde
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Of hair) fair or pale yellow; also a person with such hair.
+
+**Example:** Blonde hair.
+
+**RRGM bridge:** Blonde means fair-haired.
+
+**Invariant MI [INV]:** Fair-haired.
+
+**Active domains:** [BIO], [PEJ]
+
+**Domain entries:**
+
+- [BIO] Hair color.
+- [PEJ] "Dumb blonde" jokes link hair color to low intelligence; the mechanism uses appearance to dismiss women.
+
+**Count condition:** Fair-haired.
+
+**Specific transfer boundary:** Hair color says nothing about intelligence.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0098 | brook
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small stream; as a verb, to tolerate.
+
+**Example:** A babbling brook; brook no dissent.
+
+**RRGM bridge:** A brook is a stream; to brook is to tolerate.
+
+**Invariant MI [INV]:** A stream, or to allow.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Streams.
+
+**Count condition:** A stream, or to tolerate.
+
+**Specific transfer boundary:** A leader who brooks no dissent loses correction.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-B-0099 | bust
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sculpture of a person's head and shoulders; also a woman's chest; informally, a failure, or a police raid; as a verb, to break.
+
+**Example:** A marble bust; boom and bust; drug bust.
+
+**RRGM bridge:** A bust is a sculpture, a failure, or a raid.
+
+**Invariant MI [INV]:** A sculpture, a flop, or a raid.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Boom and bust cycles.
+
+**Count condition:** A sculpture, a flop, or a raid.
+
+**Specific transfer boundary:** Booms are often followed by busts.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

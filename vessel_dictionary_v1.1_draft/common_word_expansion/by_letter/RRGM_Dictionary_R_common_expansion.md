@@ -1075,6 +1075,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0139 | rational
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Based on reason or logic; also able to think clearly.
+
+**Example:** A rational decision.
+
+**RRGM bridge:** Rational means reasoned.
+
+**Invariant MI [INV]:** Logical.
+
+**Active domains:** [COG], [FOR]
+
+**Domain entries:**
+
+- [COG] People are partly rational; emotion shapes reasoning too.
+- [FOR] Rational numbers can be written as fractions.
+
+**Count condition:** Reasoned.
+
+**Specific transfer boundary:** Feeling and reason work together; neither alone decides well.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0140 | realm
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A kingdom; also a field or domain of activity or interest.
+
+**Example:** The realm of science; within the realm of possibility.
+
+**RRGM bridge:** A realm is a kingdom, or a domain.
+
+**Invariant MI [INV]:** A kingdom, or a field.
+
+**Active domains:** [MYT], [FOR]
+
+**Domain entries:**
+
+- [MYT] Spiritual realms. Faith claims are held in their own domain.
+- [FOR] Claims belong to realms with their own tests.
+
+**Count condition:** A kingdom, or a domain.
+
+**Specific transfer boundary:** Each realm has its own rules of evidence; do not mix them without saying so.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0141 | rope
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A strong thick cord made of twisted strands.
+
+**Example:** Climbing rope; learn the ropes.
+
+**RRGM bridge:** A rope is a thick cord.
+
+**Invariant MI [INV]:** A thick cord.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Tension.
+
+**Count condition:** A thick cord.
+
+**Specific transfer boundary:** "Learn the ropes": learn how things are done.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0142 | rabbit
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small burrowing mammal with long ears.
+
+**Example:** A pet rabbit.
+
+**RRGM bridge:** A rabbit is a long-eared mammal.
+
+**Invariant MI [INV]:** A burrowing mammal.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Rabbits breed quickly.
+
+**Count condition:** A long-eared mammal.
+
+**Specific transfer boundary:** "Rabbit hole": a long, absorbing search that leads far from the start.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0143 | retire
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To leave one's job and stop working, usually because of age; also to withdraw; also to go to bed.
+
+**Example:** Retire at 65; retire for the night.
+
+**RRGM bridge:** To retire is to stop working, or withdraw.
+
+**Invariant MI [INV]:** To stop working, or to withdraw.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Pensions.
+
+**Count condition:** To stop working.
+
+**Specific transfer boundary:** Retirement ends a job, not a contribution.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)

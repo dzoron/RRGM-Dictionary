@@ -513,6 +513,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0067 | halfway
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At or to a point equal distance between two others; also partly.
+
+**Example:** Halfway there; meet halfway.
+
+**RRGM bridge:** Halfway means midway.
+
+**Invariant MI [INV]:** Midway.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Meeting halfway: compromise.
+
+**Count condition:** Midway.
+
+**Specific transfer boundary:** Halfway between truth and error is still error.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0068 | heel
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The back part of the foot; also the part of a shoe under it; informally, a person who behaves badly.
+
+**Example:** High heels; Achilles' heel.
+
+**RRGM bridge:** A heel is the foot's back.
+
+**Invariant MI [INV]:** The back of the foot.
+
+**Active domains:** [MYT]
+
+**Domain entries:**
+
+- [MYT] Achilles' heel: a single weak point.
+
+**Count condition:** The back of the foot.
+
+**Specific transfer boundary:** Every system has an Achilles' heel; find yours first.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0069 | hack
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To cut with rough blows; also to gain unauthorized access to a computer; also a clever shortcut; also a writer who works for hire with little skill.
+
+**Example:** Hack through the brush; a life hack; the account was hacked.
+
+**RRGM bridge:** To hack is to cut roughly, or break into a system.
+
+**Invariant MI [INV]:** To chop, to break in, or a shortcut.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Hacking can be malicious or ethical (testing security with permission).
+
+**Count condition:** To chop, to break in, or a trick.
+
+**Specific transfer boundary:** Hacking with permission tests security; without it, it is intrusion.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0070 | hatred
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Intense dislike.
+
+**Example:** Racial hatred.
+
+**RRGM bridge:** Hatred is intense dislike.
+
+**Invariant MI [INV]:** Loathing.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Hate. Provisional domain.
+- [REL] Hate speech and hate crimes target groups.
+
+**Count condition:** Loathing.
+
+**Specific transfer boundary:** Hatred narrows sight; it rarely sees the person.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

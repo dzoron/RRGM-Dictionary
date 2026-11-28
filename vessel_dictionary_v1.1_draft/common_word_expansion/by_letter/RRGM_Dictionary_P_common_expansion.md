@@ -1952,6 +1952,230 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0240 | password
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A secret word or string of characters used to gain access.
+
+**Example:** Change your password.
+
+**RRGM bridge:** A password unlocks access.
+
+**Invariant MI [INV]:** A secret key.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Long passphrases beat short complex ones; use a manager.
+
+**Count condition:** A secret key.
+
+**Specific transfer boundary:** A shared password is a shared risk.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0241 | politically
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a way that relates to politics.
+
+**Example:** Politically active; politically correct.
+
+**RRGM bridge:** Politically means in terms of politics.
+
+**Invariant MI [INV]:** Politically.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] "Politically correct" is praise from some, a criticism from others.
+
+**Count condition:** In politics.
+
+**Specific transfer boundary:** Calling something political does not settle whether it is true.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0242 | presumably
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Used to say what is thought likely.
+
+**Example:** Presumably, he's late.
+
+**RRGM bridge:** Presumably means probably.
+
+**Invariant MI [INV]:** Probably.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Marks an assumption.
+
+**Count condition:** Probably.
+
+**Specific transfer boundary:** "Presumably" flags a guess; confirm it if it matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0243 | pronounced
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very noticeable; also (past of pronounce) spoken or declared.
+
+**Example:** A pronounced limp; pronounced dead.
+
+**RRGM bridge:** Pronounced means marked, or declared.
+
+**Invariant MI [INV]:** Distinct, or declared.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Two senses.
+
+**Count condition:** Noticeable, or declared.
+
+**Specific transfer boundary:** A pronounced effect is easy to see; a small one may matter too.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0244 | prosecution
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The bringing of criminal charges against someone; also the lawyers who do this.
+
+**Example:** The prosecution rests.
+
+**RRGM bridge:** Prosecution brings charges.
+
+**Invariant MI [INV]:** Criminal charging.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Prosecutors must prove guilt; the accused need not prove innocence.
+
+**Count condition:** Bringing charges.
+
+**Specific transfer boundary:** The burden of proof is on the prosecution.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0245 | passport
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An official document that identifies a citizen and allows travel abroad.
+
+**Example:** Renew your passport.
+
+**RRGM bridge:** A passport lets you cross borders.
+
+**Invariant MI [INV]:** A travel identity document.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Passports are issued by states.
+
+**Count condition:** A travel document.
+
+**Specific transfer boundary:** A passport's power depends on which state issued it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0246 | penis
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The male external sex organ, also used for urination.
+
+**Example:** Medical anatomy.
+
+**RRGM bridge:** The penis is a male sex organ.
+
+**Invariant MI [INV]:** The male organ.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Anatomy.
+
+**Count condition:** The male organ.
+
+**Specific transfer boundary:** Clinical words help in health conversations.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0247 | pill
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small solid piece of medicine to be swallowed; "the pill" also means oral contraception.
+
+**Example:** Take a pill.
+
+**RRGM bridge:** A pill is a tablet of medicine.
+
+**Invariant MI [INV]:** A tablet.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Medications.
+
+**Count condition:** A tablet.
+
+**Specific transfer boundary:** "Bitter pill to swallow": a hard truth to accept.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)

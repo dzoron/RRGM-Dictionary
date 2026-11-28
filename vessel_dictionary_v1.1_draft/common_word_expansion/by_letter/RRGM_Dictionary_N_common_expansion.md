@@ -370,6 +370,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0037 | northeast
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The direction or region between north and east.
+
+**Example:** Northeast winds.
+
+**RRGM bridge:** Northeast lies between north and east.
+
+**Invariant MI [INV]:** Between north and east.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Compass direction.
+
+**Count condition:** Between north and east.
+
+**Specific transfer boundary:** Direction depends on where you stand.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-N-0001 | national
 
 Discovery route: frequency-gap (route only, not a tag)

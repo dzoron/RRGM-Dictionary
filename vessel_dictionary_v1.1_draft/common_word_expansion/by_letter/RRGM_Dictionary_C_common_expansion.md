@@ -2076,6 +2076,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0244 | comeback
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A return to success after a period of failure; also a quick reply.
+
+**Example:** A great comeback.
+
+**RRGM bridge:** A comeback is a return.
+
+**Invariant MI [INV]:** A return, or a retort.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Resilience.
+
+**Count condition:** A return.
+
+**Specific transfer boundary:** Comebacks need patience, not just will.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0245 | collar
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The part of a shirt or coat around the neck; also a band around an animal's neck.
+
+**Example:** White-collar; a dog collar.
+
+**RRGM bridge:** A collar circles the neck.
+
+**Invariant MI [INV]:** A neckband.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] White-collar and blue-collar work.
+
+**Count condition:** A neckband.
+
+**Specific transfer boundary:** Collar color sorts work, and sometimes the respect given to it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0246 | comply
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To act according to a rule or request.
+
+**Example:** Comply with the law.
+
+**RRGM bridge:** To comply is to obey.
+
+**Invariant MI [INV]:** To conform.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Compliance can be checked; consent cannot be forced.
+
+**Count condition:** To obey.
+
+**Specific transfer boundary:** Compliance is not agreement; and compliance with a wrong rule is still wrong.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0247 | cope
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To deal effectively with something difficult.
+
+**Example:** Coping with stress.
+
+**RRGM bridge:** To cope is to manage hardship.
+
+**Invariant MI [INV]:** To manage.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Coping strategies.
+
+**Count condition:** To manage.
+
+**Specific transfer boundary:** Coping is not the same as being fine; support helps.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

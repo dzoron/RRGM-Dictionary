@@ -315,6 +315,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0026 | unhappy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not happy; also unfortunate.
+
+**Example:** An unhappy customer.
+
+**RRGM bridge:** Unhappy means not content.
+
+**Invariant MI [INV]:** Sad, or discontented.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Unhappiness. Provisional domain.
+
+**Count condition:** Not content.
+
+**Specific transfer boundary:** Unhappiness is information; ask what it is about.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-U-0001 | university
 
 Discovery route: frequency-gap (route only, not a tag)

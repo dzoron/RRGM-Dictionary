@@ -459,6 +459,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0044 | oven
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An enclosed compartment for cooking or heating.
+
+**Example:** Bake in the oven.
+
+**RRGM bridge:** An oven heats to cook.
+
+**Invariant MI [INV]:** A cooking box.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Heat.
+
+**Count condition:** A cooking box.
+
+**Specific transfer boundary:** Ovens vary; recipe times are guides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-O-0001 | official
 
 Discovery route: frequency-gap (route only, not a tag)

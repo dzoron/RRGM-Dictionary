@@ -2488,6 +2488,483 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0327 | shout
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To say something very loudly; as a noun, a loud cry.
+
+**Example:** Shout for help; a shout-out.
+
+**RRGM bridge:** To shout is to call loudly.
+
+**Invariant MI [INV]:** To yell.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] A "shout-out" publicly thanks someone.
+
+**Count condition:** To yell.
+
+**Specific transfer boundary:** Shouting louder does not make an argument stronger.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0328 | spectacular
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Beautiful in a dramatic and eye-catching way; also very impressive.
+
+**Example:** A spectacular view.
+
+**RRGM bridge:** Spectacular means stunning.
+
+**Invariant MI [INV]:** Stunning.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Awe. Provisional domain.
+
+**Count condition:** Stunning.
+
+**Specific transfer boundary:** A spectacular failure teaches as much as a quiet success.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0329 | streak
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A long thin line or mark; also a continuous period of success or failure; also a trace of a quality.
+
+**Example:** A winning streak; a streak of stubbornness.
+
+**RRGM bridge:** A streak is a line, or a run.
+
+**Invariant MI [INV]:** A stripe, or a run.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Streaks happen by chance more often than people expect.
+
+**Count condition:** A stripe, or a run.
+
+**Specific transfer boundary:** The "hot hand" may be real or may be chance; check the numbers.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0330 | subscription
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An arrangement to receive something regularly by paying in advance.
+
+**Example:** A magazine subscription.
+
+**RRGM bridge:** A subscription pays for ongoing access.
+
+**Invariant MI [INV]:** An ongoing payment.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Subscription models.
+
+**Count condition:** Ongoing access paid for.
+
+**Specific transfer boundary:** Subscriptions can mean you never own the thing.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0331 | savage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Fierce, violent and uncontrolled; informally, harshly critical; historically, used for people seen as uncivilized.
+
+**Example:** A savage attack; a savage review.
+
+**RRGM bridge:** Savage means fierce or brutal.
+
+**Invariant MI [INV]:** Fierce, or brutal.
+
+**Active domains:** [PEJ]
+
+**Domain entries:**
+
+- [PEJ] "Savage" for Indigenous or colonized peoples justified conquest; the mechanism ranks cultures to excuse taking.
+
+**Count condition:** Fierce, or brutal.
+
+**Specific transfer boundary:** Who called whom savage is a record of who held the pen.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0332 | shooter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who shoots a gun; also a small drink of liquor; in games, a game based on shooting.
+
+**Example:** An active shooter.
+
+**RRGM bridge:** A shooter fires a weapon.
+
+**Invariant MI [INV]:** One who shoots.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Gun violence.
+
+**Count condition:** One who shoots.
+
+**Specific transfer boundary:** Naming the victims rather than the shooter keeps focus where it belongs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0333 | sibling
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A brother or sister.
+
+**Example:** Two siblings.
+
+**RRGM bridge:** A sibling is a brother or sister.
+
+**Invariant MI [INV]:** A brother or sister.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Family bonds.
+
+**Count condition:** A brother or sister.
+
+**Specific transfer boundary:** Sibling rivalry and loyalty often live together.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0334 | slim
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Gracefully thin; also small in amount.
+
+**Example:** A slim chance.
+
+**RRGM bridge:** Slim means thin, or small.
+
+**Invariant MI [INV]:** Thin, or slight.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Body ideals vary by culture and era.
+
+**Count condition:** Thin, or slight.
+
+**Specific transfer boundary:** A slim chance is still a chance; give the number.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0335 | someday
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** At some time in the future.
+
+**Example:** Someday I'll visit.
+
+**RRGM bridge:** Someday means at a future time.
+
+**Invariant MI [INV]:** In the future.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Hope. Provisional domain.
+
+**Count condition:** Eventually.
+
+**Specific transfer boundary:** Someday needs a first step to arrive.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0336 | sophisticated
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Having worldly knowledge or experience; also complex and advanced.
+
+**Example:** A sophisticated system.
+
+**RRGM bridge:** Sophisticated means refined, or complex.
+
+**Invariant MI [INV]:** Refined, or advanced.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Sophisticated systems.
+
+**Count condition:** Refined, or complex.
+
+**Specific transfer boundary:** Sophisticated is not the same as correct; complexity can hide error.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0337 | spam
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Unwanted messages sent in large numbers, especially by email; also a brand of canned meat.
+
+**Example:** Spam filter.
+
+**RRGM bridge:** Spam is junk messages.
+
+**Invariant MI [INV]:** Junk messages.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Filters reduce spam.
+
+**Count condition:** Junk messages.
+
+**Specific transfer boundary:** Spam works because a tiny fraction responds.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0338 | stack
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A pile of things arranged one on top of another; in computing, a set of technologies used together, or a data structure where the last in is first out.
+
+**Example:** A stack of books; a tech stack.
+
+**RRGM bridge:** A stack is a pile.
+
+**Invariant MI [INV]:** A pile.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Call stacks and software stacks.
+
+**Count condition:** A pile.
+
+**Specific transfer boundary:** "Stack the deck": arrange things unfairly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0339 | stance
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A way of standing; also an attitude or position on an issue.
+
+**Example:** A firm stance.
+
+**RRGM bridge:** A stance is a position.
+
+**Invariant MI [INV]:** A posture, or a position.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Positions on issues.
+
+**Count condition:** A posture, or a view.
+
+**Specific transfer boundary:** A stance is held; it can be moved by evidence.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0340 | static
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Lacking movement or change; also electric charge building on a surface; also crackling noise on radio.
+
+**Example:** Static electricity; radio static.
+
+**RRGM bridge:** Static means still, or electric crackle.
+
+**Invariant MI [INV]:** Unchanging, or electric noise.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Static charge.
+- [DIG] Static versus dynamic.
+
+**Count condition:** Still, or noise.
+
+**Specific transfer boundary:** Signal is what rises above the static.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0341 | subway
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An underground railway; also (British) an underground walkway.
+
+**Example:** Take the subway.
+
+**RRGM bridge:** A subway is an underground train.
+
+**Invariant MI [INV]:** An underground train.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Urban transit.
+
+**Count condition:** A metro.
+
+**Specific transfer boundary:** Subway maps simplify distance to show connection.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0342 | supportive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Providing encouragement or emotional help.
+
+**Example:** A supportive friend.
+
+**RRGM bridge:** Supportive means encouraging.
+
+**Invariant MI [INV]:** Encouraging.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Support networks.
+
+**Count condition:** Encouraging.
+
+**Specific transfer boundary:** Supportive includes honest feedback.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0343 | surgical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to surgery; also very precise.
+
+**Example:** Surgical mask; surgical precision.
+
+**RRGM bridge:** Surgical means of surgery, or precise.
+
+**Invariant MI [INV]:** Of surgery, or exact.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Surgery.
+
+**Count condition:** Of surgery, or exact.
+
+**Specific transfer boundary:** "Surgical strike" claims precision; check the outcome.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

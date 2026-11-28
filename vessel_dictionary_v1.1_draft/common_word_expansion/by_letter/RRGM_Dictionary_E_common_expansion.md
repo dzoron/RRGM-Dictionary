@@ -625,6 +625,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0091 | expertise
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Expert skill or knowledge in a particular field.
+
+**Example:** Technical expertise.
+
+**RRGM bridge:** Expertise is deep skill.
+
+**Invariant MI [INV]:** Specialist knowledge.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Expertise in one field does not carry to all.
+
+**Count condition:** Specialist knowledge.
+
+**Specific transfer boundary:** Expertise is shown in the work, not the title.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-E-0092 | embarrass
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To cause someone to feel awkward, self-conscious or ashamed.
+
+**Example:** Don't embarrass me.
+
+**RRGM bridge:** To embarrass is to cause awkward shame.
+
+**Invariant MI [INV]:** To shame.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Embarrassment. Provisional domain.
+
+**Count condition:** To shame.
+
+**Specific transfer boundary:** Correcting an error in private spares embarrassment; correcting it at all spares harm.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

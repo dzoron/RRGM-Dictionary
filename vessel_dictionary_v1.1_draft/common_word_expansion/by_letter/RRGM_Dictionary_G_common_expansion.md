@@ -344,6 +344,63 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-G-0043 | grocery
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A store selling food and household goods; also (plural) the items bought.
+
+**Example:** Buy groceries.
+
+**RRGM bridge:** Groceries are food supplies.
+
+**Invariant MI [INV]:** Food shopping.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Food prices.
+
+**Count condition:** Food shopping.
+
+**Specific transfer boundary:** Grocery prices are where inflation is felt first.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-G-0044 | guinea
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A former British gold coin; also used in "guinea pig", a small rodent kept as a pet, or a person used in an experiment. (Capitalized: Guinea, a country in West Africa.)
+
+**Example:** A pet guinea pig; I'll be the guinea pig.
+
+**RRGM bridge:** Guinea is an old coin, part of "guinea pig", or a country name.
+
+**Invariant MI [INV]:** A coin, or a test subject in "guinea pig".
+
+**Active domains:** [FOR], [BIO]
+
+**Domain entries:**
+
+- [FOR] Human test subjects need informed consent.
+- [BIO] Guinea pigs are rodents from the Andes, not pigs.
+
+**Count condition:** An old coin, or a test subject.
+
+**Specific transfer boundary:** Volunteering to be the guinea pig is consent; being made one is not.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-G-0002 | generally
 
 Discovery route: frequency-gap (route only, not a tag)

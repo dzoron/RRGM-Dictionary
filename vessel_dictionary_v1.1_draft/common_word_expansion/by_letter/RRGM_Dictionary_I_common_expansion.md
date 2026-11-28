@@ -714,6 +714,176 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0079 | independently
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without outside help or control; also separately.
+
+**Example:** Independently verified.
+
+**RRGM bridge:** Independently means on one's own.
+
+**Invariant MI [INV]:** Alone, or separately.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Independent replication tests findings.
+
+**Count condition:** On one's own.
+
+**Specific transfer boundary:** Independent confirmation from different sources adds weight; three libraries agreeing is a signal.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0080 | indication
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sign or piece of information that shows something.
+
+**Example:** Early indications.
+
+**RRGM bridge:** An indication is a sign.
+
+**Invariant MI [INV]:** A sign.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] An indication is weaker than proof.
+
+**Count condition:** A sign.
+
+**Specific transfer boundary:** Indications point; they do not prove.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0081 | intensive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Concentrated on a single area or subject; also using a lot of effort or resources.
+
+**Example:** Intensive care; labor-intensive.
+
+**RRGM bridge:** Intensive means concentrated.
+
+**Invariant MI [INV]:** Concentrated.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Intensive care units.
+
+**Count condition:** Concentrated.
+
+**Specific transfer boundary:** Intensive farming raises yield and costs.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0082 | interactive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Allowing a two-way flow of information; also acting on each other.
+
+**Example:** An interactive map.
+
+**RRGM bridge:** Interactive means responsive both ways.
+
+**Invariant MI [INV]:** Two-way.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Interactive systems respond to input.
+
+**Count condition:** Two-way.
+
+**Specific transfer boundary:** Interaction changes both sides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0083 | ignorant
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Lacking knowledge or awareness; also (informal) rude.
+
+**Example:** Ignorant of the facts.
+
+**RRGM bridge:** Ignorant means not knowing.
+
+**Invariant MI [INV]:** Uninformed.
+
+**Active domains:** [FOR], [PEJ]
+
+**Domain entries:**
+
+- [FOR] Ignorance is curable; it is the starting state of all learning.
+- [PEJ] Calling people ignorant to dismiss them treats not-knowing as a fixed fault.
+
+**Count condition:** Uninformed.
+
+**Specific transfer boundary:** Everyone is ignorant of most things; the cure is asking.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0084 | interact
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To act in such a way as to affect each other.
+
+**Example:** Children interact through play.
+
+**RRGM bridge:** To interact is to act on each other.
+
+**Invariant MI [INV]:** To engage mutually.
+
+**Active domains:** [REL], [BIO]
+
+**Domain entries:**
+
+- [REL] Social interaction.
+- [BIO] Drug interactions.
+
+**Count condition:** To engage mutually.
+
+**Specific transfer boundary:** Check medicine interactions with a pharmacist.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)
