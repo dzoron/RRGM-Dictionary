@@ -3246,6 +3246,457 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-S-0354 | shelf
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A flat board fixed horizontally for holding things; also a ledge of rock or ice.
+
+**Example:** A bookshelf; continental shelf.
+
+**RRGM bridge:** A shelf holds things flat.
+
+**Invariant MI [INV]:** A ledge.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Continental and ice shelves.
+
+**Count condition:** A ledge.
+
+**Specific transfer boundary:** "Shelf life": how long something stays good.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0355 | slam
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To shut forcefully and loudly; also to criticize harshly; also a poetry competition.
+
+**Example:** Slam the door; critics slammed it; a poetry slam.
+
+**RRGM bridge:** To slam is to bang shut, or to attack.
+
+**Invariant MI [INV]:** To bang, or to criticize.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Slam poetry: performed, competitive verse.
+
+**Count condition:** To bang, or to criticize.
+
+**Specific transfer boundary:** A headline that says "slams" usually means "disagrees".
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0356 | starter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or thing that starts something; also the first course of a meal; also a player who begins a game.
+
+**Example:** A sourdough starter; a conversation starter.
+
+**RRGM bridge:** A starter begins something.
+
+**Invariant MI [INV]:** A beginning, or an appetizer.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Sourdough starters are living cultures.
+
+**Count condition:** A beginning.
+
+**Specific transfer boundary:** "Non-starter": an idea with no chance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0357 | subscribe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To pay regularly to receive something; also to agree with an opinion.
+
+**Example:** Subscribe to the channel; I subscribe to that view.
+
+**RRGM bridge:** To subscribe is to sign up, or to agree.
+
+**Invariant MI [INV]:** To sign up, or to endorse.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Subscription services.
+
+**Count condition:** To sign up, or to agree.
+
+**Specific transfer boundary:** Subscribing to a view should follow examining it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0358 | sail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A piece of fabric that catches wind to move a boat; as a verb, to travel by boat, or to move smoothly.
+
+**Example:** Set sail; sailed through the exam.
+
+**RRGM bridge:** A sail catches wind; to sail is to travel by sea.
+
+**Invariant MI [INV]:** A wind cloth, or to voyage.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Sails generate lift.
+
+**Count condition:** A wind cloth, or to voyage.
+
+**Specific transfer boundary:** You cannot change the wind; you can adjust the sail.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0359 | salmon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large fish that lives in the sea and swims up rivers to breed; also its pink flesh.
+
+**Example:** Wild salmon.
+
+**RRGM bridge:** Salmon is a migrating fish.
+
+**Invariant MI [INV]:** A migratory fish.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Salmon return to the river where they were born.
+- [REL] Central to many West Coast Indigenous cultures.
+
+**Count condition:** A migratory fish.
+
+**Specific transfer boundary:** Salmon feed forests: bears carry them inland.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0360 | secretly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Without others knowing.
+
+**Example:** Secretly recorded.
+
+**RRGM bridge:** Secretly means in secret.
+
+**Invariant MI [INV]:** Covertly.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Secret recording laws vary.
+
+**Count condition:** Covertly.
+
+**Specific transfer boundary:** What is done secretly to others is rarely done with their consent.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0361 | seller
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or business that sells something.
+
+**Example:** A best seller.
+
+**RRGM bridge:** A seller sells.
+
+**Invariant MI [INV]:** A vendor.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Markets.
+
+**Count condition:** A vendor.
+
+**Specific transfer boundary:** A seller's description is a source with an interest.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0362 | sheer
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Nothing but; complete; also very steep; also (of fabric) very thin.
+
+**Example:** Sheer luck; a sheer cliff; sheer curtains.
+
+**RRGM bridge:** Sheer means pure, steep, or thin.
+
+**Invariant MI [INV]:** Utter, steep, or see-through.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Several senses.
+
+**Count condition:** Utter, steep, or thin.
+
+**Specific transfer boundary:** "Sheer luck" admits a lot; credit it honestly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0363 | specially
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** For a particular purpose.
+
+**Example:** Specially made.
+
+**RRGM bridge:** Specially means for a special purpose.
+
+**Invariant MI [INV]:** Particularly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Often confused with "especially".
+
+**Count condition:** For a purpose.
+
+**Specific transfer boundary:** Specially made for you is still made by someone.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0364 | stark
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Severe or bare in appearance; also unpleasantly clear.
+
+**Example:** A stark contrast; stark reality.
+
+**RRGM bridge:** Stark means bare or sharply clear.
+
+**Invariant MI [INV]:** Bleak, or plain.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Emphasis.
+
+**Count condition:** Bleak, or sharp.
+
+**Specific transfer boundary:** A stark contrast makes the difference impossible to miss.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0365 | sympathy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Feelings of pity and sorrow for someone's misfortune; also agreement with an opinion.
+
+**Example:** Deepest sympathy; sympathy for the cause.
+
+**RRGM bridge:** Sympathy is feeling for another.
+
+**Invariant MI [INV]:** Compassion, or support.
+
+**Active domains:** [AFF], [REL]
+
+**Domain entries:**
+
+- [AFF] Compassion. Provisional domain.
+- [REL] Sympathy feels for; empathy feels with.
+
+**Count condition:** Compassion, or support.
+
+**Specific transfer boundary:** Sympathy says "I'm sorry"; empathy says "I understand"; both help.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0366 | silicon
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A chemical element used in electronics, especially computer chips.
+
+**Example:** Silicon chips; Silicon Valley.
+
+**RRGM bridge:** Silicon is a chip element.
+
+**Invariant MI [INV]:** A semiconductor element.
+
+**Active domains:** [PHY], [DIG]
+
+**Domain entries:**
+
+- [PHY] Second most common element in Earth's crust.
+- [DIG] Chips.
+
+**Count condition:** A semiconductor.
+
+**Specific transfer boundary:** Silicon (element) and silicone (rubbery polymer) differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0367 | slice
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thin flat piece cut from something larger; as a verb, to cut into slices.
+
+**Example:** A slice of bread; a slice of the market.
+
+**RRGM bridge:** A slice is a thin piece.
+
+**Invariant MI [INV]:** A thin piece.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Market share.
+
+**Count condition:** A thin piece.
+
+**Specific transfer boundary:** "Slice of life": an ordinary moment shown as it is.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0368 | spur
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A spiked device on a rider's heel used to urge a horse; also something that prompts action; as a verb, to urge on.
+
+**Example:** On the spur of the moment; spur growth.
+
+**RRGM bridge:** A spur prompts.
+
+**Invariant MI [INV]:** A prod, or a stimulus.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Motivation.
+
+**Count condition:** A prod.
+
+**Specific transfer boundary:** Spur-of-the-moment choices skip checking.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-S-0369 | subscriber
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who receives a service or publication regularly by paying.
+
+**Example:** Newspaper subscribers.
+
+**RRGM bridge:** A subscriber signs up.
+
+**Invariant MI [INV]:** A member.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Subscription models.
+
+**Count condition:** A member.
+
+**Specific transfer boundary:** Subscriber counts measure interest, not agreement.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-S-0001 | such
 
 Discovery route: frequency-gap (route only, not a tag)

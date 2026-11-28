@@ -1332,6 +1332,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-M-0125 | massage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The rubbing and kneading of muscles to relieve tension or pain; as a verb, to do this, or to manipulate data or facts.
+
+**Example:** A back massage; massage the numbers.
+
+**RRGM bridge:** A massage kneads muscles; to massage data is to bend it.
+
+**Invariant MI [INV]:** Kneading, or manipulating.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Muscle relief.
+- [FOR] "Massaging" numbers misleads.
+
+**Count condition:** Kneading, or manipulating.
+
+**Specific transfer boundary:** Data that has been massaged needs its raw form checked.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0126 | magnitude
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Great size or importance; also a measure of size, such as earthquake or star brightness.
+
+**Example:** A magnitude 6 quake; the magnitude of the task.
+
+**RRGM bridge:** Magnitude is size.
+
+**Invariant MI [INV]:** Size.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Magnitude scales are logarithmic.
+
+**Count condition:** Size.
+
+**Specific transfer boundary:** An order of magnitude is ten times; keep the scale in view.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-M-0127 | minus
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Less; with the subtraction of; also below zero; as a noun, a disadvantage.
+
+**Example:** Ten minus four; minus 20 degrees.
+
+**RRGM bridge:** Minus means less.
+
+**Invariant MI [INV]:** Less.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Negative numbers.
+
+**Count condition:** Less.
+
+**Specific transfer boundary:** Pluses and minuses: list both.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-M-0001 | maybe
 
 Discovery route: frequency-gap (route only, not a tag)

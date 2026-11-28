@@ -793,6 +793,34 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-E-0097 | escort
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or vehicle accompanying another for protection or as a courtesy; also a paid companion.
+
+**Example:** A police escort.
+
+**RRGM bridge:** An escort accompanies.
+
+**Invariant MI [INV]:** A companion or guard.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Protection.
+
+**Count condition:** A companion or guard.
+
+**Specific transfer boundary:** An escort's job is safe arrival.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-E-0001 | east
 
 Discovery route: frequency-gap (route only, not a tag)

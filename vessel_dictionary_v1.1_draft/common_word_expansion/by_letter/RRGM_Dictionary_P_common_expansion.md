@@ -2402,6 +2402,345 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-P-0256 | possess
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To have or own; also (of a feeling or spirit) to take control of someone.
+
+**Example:** Possess a license; what possessed you?
+
+**RRGM bridge:** To possess is to have, or to take over.
+
+**Invariant MI [INV]:** To own, or to control.
+
+**Active domains:** [MYT], [ECO]
+
+**Domain entries:**
+
+- [MYT] Spirit possession. Faith claims are held in their own domain.
+- [ECO] Ownership.
+
+**Count condition:** To own, or to seize control.
+
+**Specific transfer boundary:** Possessing information is not understanding it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0257 | pad
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A thick piece of soft material; also a set of sheets of paper; also a launch platform; informally, a home.
+
+**Example:** A knee pad; a notepad; a launch pad.
+
+**RRGM bridge:** A pad is a cushion, a notebook, or a platform.
+
+**Invariant MI [INV]:** A cushion, a notebook, or a base.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Padding in layout.
+
+**Count condition:** A cushion, a notebook, or a base.
+
+**Specific transfer boundary:** Padding a report adds length, not value.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0258 | precision
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The quality of being exact and accurate; in measurement, consistency of results.
+
+**Example:** Precision engineering.
+
+**RRGM bridge:** Precision is exactness.
+
+**Invariant MI [INV]:** Exactness.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Precision is not accuracy; you can be precisely wrong.
+
+**Count condition:** Exactness.
+
+**Specific transfer boundary:** Report precision you have, not precision you wish you had.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0259 | privately
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In private; not publicly; also by a private organization.
+
+**Example:** Speak privately; privately owned.
+
+**RRGM bridge:** Privately means in private.
+
+**Invariant MI [INV]:** In private.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Private conversations.
+
+**Count condition:** In private.
+
+**Specific transfer boundary:** Praise publicly, correct privately, is common advice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0260 | parameter
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A limit or boundary; also a variable that sets the conditions of a system.
+
+**Example:** Within the parameters.
+
+**RRGM bridge:** A parameter sets limits.
+
+**Invariant MI [INV]:** A boundary, or a setting.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Model parameters; language models have billions.
+
+**Count condition:** A limit, or a setting.
+
+**Specific transfer boundary:** Changing the parameters changes the result; report them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0261 | pledge
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A solemn promise; as a verb, to commit to.
+
+**Example:** Pledge of allegiance; pledge support.
+
+**RRGM bridge:** A pledge is a promise.
+
+**Invariant MI [INV]:** A vow.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Commitments.
+
+**Count condition:** A promise.
+
+**Specific transfer boundary:** A pledge is measured by what is done after.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0262 | portal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A doorway or gate, especially a large one; also a website giving access to services.
+
+**Example:** A customer portal.
+
+**RRGM bridge:** A portal is a gateway.
+
+**Invariant MI [INV]:** A gateway.
+
+**Active domains:** [DIG], [MYT]
+
+**Domain entries:**
+
+- [DIG] Web portals.
+- [MYT] Portals to other worlds in fiction.
+
+**Count condition:** A gateway.
+
+**Specific transfer boundary:** A portal shows what its owner lets through.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0263 | prescription
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A doctor's written instruction for medicine; also a recommended rule.
+
+**Example:** Fill a prescription.
+
+**RRGM bridge:** A prescription orders medicine.
+
+**Invariant MI [INV]:** A medical order.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Prescribed medicine.
+
+**Count condition:** A medical order.
+
+**Specific transfer boundary:** Follow the prescription label; ask the pharmacist with questions.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0264 | protester
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who publicly expresses objection to something.
+
+**Example:** Peaceful protesters.
+
+**RRGM bridge:** A protester objects publicly.
+
+**Invariant MI [INV]:** A demonstrator.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Protest is a democratic right in many countries.
+
+**Count condition:** A demonstrator.
+
+**Specific transfer boundary:** Judge a protest by its cause and its methods separately.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0265 | publicity
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Attention given by the media; also material that attracts it.
+
+**Example:** Bad publicity.
+
+**RRGM bridge:** Publicity is public attention.
+
+**Invariant MI [INV]:** Media attention.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Marketing.
+
+**Count condition:** Media attention.
+
+**Specific transfer boundary:** "No such thing as bad publicity" is false for most people.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0266 | punish
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To make someone suffer for a wrong.
+
+**Example:** Punished for lying.
+
+**RRGM bridge:** To punish is to impose a penalty.
+
+**Invariant MI [INV]:** To penalize.
+
+**Active domains:** [FOR], [COG]
+
+**Domain entries:**
+
+- [FOR] Punishment should fit the wrong.
+- [COG] Punishment teaches avoidance more than understanding.
+
+**Count condition:** To penalize.
+
+**Specific transfer boundary:** Repair teaches more than punishment.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-P-0267 | puppy
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A young dog.
+
+**Example:** A playful puppy.
+
+**RRGM bridge:** A puppy is a young dog.
+
+**Invariant MI [INV]:** A young dog.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Dogs.
+
+**Count condition:** A young dog.
+
+**Specific transfer boundary:** "Puppy love": young, intense affection.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-P-0001 | please
 
 Discovery route: frequency-gap (route only, not a tag)

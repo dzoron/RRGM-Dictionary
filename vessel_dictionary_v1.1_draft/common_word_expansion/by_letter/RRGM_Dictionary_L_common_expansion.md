@@ -765,6 +765,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-L-0071 | liquor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Alcoholic drink, especially distilled spirits.
+
+**Example:** A liquor store.
+
+**RRGM bridge:** Liquor is strong alcohol.
+
+**Invariant MI [INV]:** Spirits.
+
+**Active domains:** [BIO], [FOR]
+
+**Domain entries:**
+
+- [BIO] Alcohol effects.
+- [FOR] Liquor laws vary by province and state.
+
+**Count condition:** Spirits.
+
+**Specific transfer boundary:** Alcohol is a drug with real risks; dose matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0072 | loser
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person or thing that loses; informally, a person seen as unsuccessful.
+
+**Example:** A sore loser.
+
+**RRGM bridge:** A loser loses.
+
+**Invariant MI [INV]:** One who loses.
+
+**Active domains:** [PEJ]
+
+**Domain entries:**
+
+- [PEJ] "Loser" as an insult ranks people by status; the mechanism makes one outcome a whole identity.
+
+**Count condition:** One who loses.
+
+**Specific transfer boundary:** Losing a round is not being a loser; everyone loses most things they try.
+
+**Epistemic status:** [DEF]; [PEJ] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-L-0073 | lottery
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A game of chance in which numbered tickets are drawn for prizes; also something whose outcome is a matter of chance.
+
+**Example:** Win the lottery.
+
+**RRGM bridge:** A lottery is a prize draw.
+
+**Invariant MI [INV]:** A prize draw.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Lotteries take most from those with least.
+
+**Count condition:** A prize draw.
+
+**Specific transfer boundary:** The "birth lottery": where you are born shapes much of life.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-L-0001 | league
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -1395,6 +1395,176 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-T-0141 | tan
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A brown color in skin from sun exposure; also a light brown color; as a verb, to turn animal skin into leather.
+
+**Example:** A summer tan; tan pants.
+
+**RRGM bridge:** A tan is sun-darkened skin, or light brown.
+
+**Invariant MI [INV]:** Sun color, or light brown.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Tanning is skin responding to UV damage.
+
+**Count condition:** Sun color, or light brown.
+
+**Specific transfer boundary:** A tan is the skin's damage response; use sunscreen.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0142 | theoretical
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Concerned with theory rather than practice; also possible in theory.
+
+**Example:** Theoretical physics; a theoretical risk.
+
+**RRGM bridge:** Theoretical means of theory.
+
+**Invariant MI [INV]:** Abstract.
+
+**Active domains:** [PHY], [FOR]
+
+**Domain entries:**
+
+- [PHY] Theory guides experiment.
+- [FOR] A theoretical risk still needs its likelihood estimated.
+
+**Count condition:** Of theory.
+
+**Specific transfer boundary:** Theoretical is not useless; most practice began as theory.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0143 | thumb
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The short thick digit of the hand set apart from the others; as a verb, to turn pages quickly.
+
+**Example:** Thumbs up; rule of thumb.
+
+**RRGM bridge:** The thumb is the hand's opposable digit.
+
+**Invariant MI [INV]:** The first digit.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Opposable thumbs.
+
+**Count condition:** The first digit.
+
+**Specific transfer boundary:** A rule of thumb is a guide, not a law.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0144 | timber
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Wood prepared for building; also trees grown for wood.
+
+**Example:** Timber frame.
+
+**RRGM bridge:** Timber is building wood.
+
+**Invariant MI [INV]:** Lumber.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Forestry.
+
+**Count condition:** Lumber.
+
+**Specific transfer boundary:** "Timber!": warning of a falling tree.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0145 | transparent
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Allowing light through so objects behind can be seen; also open and honest.
+
+**Example:** Transparent glass; a transparent process.
+
+**RRGM bridge:** Transparent means see-through, or open.
+
+**Invariant MI [INV]:** Clear, or open.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Transparency lets others check.
+
+**Count condition:** Clear, or open.
+
+**Specific transfer boundary:** Showing your work is transparency; it lets others repair errors.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-T-0146 | telegraph
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A system for sending messages over wire using coded signals; as a verb, to signal in advance, often unintentionally.
+
+**Example:** Telegraph lines; he telegraphed his punch.
+
+**RRGM bridge:** A telegraph sends coded messages; to telegraph is to give away intent.
+
+**Invariant MI [INV]:** A wire message system, or to signal.
+
+**Active domains:** [DIG], [LIN]
+
+**Domain entries:**
+
+- [DIG] An early electrical network.
+- [LIN] Morse code.
+
+**Count condition:** A wire system, or to signal ahead.
+
+**Specific transfer boundary:** The telegraph shrank distance long before the internet.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-T-0001 | those
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -1025,6 +1025,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-I-0090 | indirect
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Not straight or direct; also happening as a secondary effect.
+
+**Example:** Indirect costs; an indirect answer.
+
+**RRGM bridge:** Indirect means roundabout.
+
+**Invariant MI [INV]:** Roundabout.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Indirect evidence.
+
+**Count condition:** Roundabout.
+
+**Specific transfer boundary:** Indirect effects are still effects; count them.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0091 | institutional
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Relating to an institution; also established in an organization's practices.
+
+**Example:** Institutional memory; institutional racism.
+
+**RRGM bridge:** Institutional means of institutions.
+
+**Invariant MI [INV]:** Organizational.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Institutional patterns can persist without individual intent.
+
+**Count condition:** Organizational.
+
+**Specific transfer boundary:** Institutional memory leaves when people do; write it down.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-I-0092 | interim
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The intervening time; as an adjective, temporary.
+
+**Example:** An interim report; in the interim.
+
+**RRGM bridge:** Interim means temporary, or in between.
+
+**Invariant MI [INV]:** Temporary.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Interim findings may change.
+
+**Count condition:** Temporary.
+
+**Specific transfer boundary:** Interim results are drafts; label them so.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-I-0001 | international
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -458,6 +458,147 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-W-0051 | workout
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A session of physical exercise.
+
+**Example:** A morning workout.
+
+**RRGM bridge:** A workout is an exercise session.
+
+**Invariant MI [INV]:** An exercise session.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Exercise.
+
+**Count condition:** An exercise session.
+
+**Specific transfer boundary:** A workout that fits your body beats one copied from someone else.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0052 | wheat
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A cereal plant whose grain is ground into flour.
+
+**Example:** Wheat fields.
+
+**RRGM bridge:** Wheat is a grain.
+
+**Invariant MI [INV]:** A cereal grain.
+
+**Active domains:** [BIO], [ECO]
+
+**Domain entries:**
+
+- [BIO] Staple crop.
+- [ECO] Grain trade.
+
+**Count condition:** A grain.
+
+**Specific transfer boundary:** "Separate the wheat from the chaff": keep what matters.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0053 | whip
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A strip of leather on a handle used for hitting; also an official in a parliament who keeps members voting with the party; as a verb, to beat, or to mix quickly.
+
+**Example:** Whipped cream; the party whip.
+
+**RRGM bridge:** A whip strikes, or keeps party order.
+
+**Invariant MI [INV]:** A lash, or a party enforcer.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Party whips enforce votes.
+
+**Count condition:** A lash, or a party enforcer.
+
+**Specific transfer boundary:** Whipped votes show party loyalty more than personal view.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0054 | wipe
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To clean or dry by rubbing; also to erase data.
+
+**Example:** Wipe the table; wipe the drive.
+
+**RRGM bridge:** To wipe is to clean or erase.
+
+**Invariant MI [INV]:** To clean, or to erase.
+
+**Active domains:** [DIG]
+
+**Domain entries:**
+
+- [DIG] Wiping data.
+
+**Count condition:** To clean, or erase.
+
+**Specific transfer boundary:** "Wipe the slate clean": start fresh.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-W-0055 | wrist
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The joint connecting the hand with the arm.
+
+**Example:** A sprained wrist.
+
+**RRGM bridge:** The wrist joins hand and arm.
+
+**Invariant MI [INV]:** The hand joint.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Joints.
+
+**Count condition:** The hand joint.
+
+**Specific transfer boundary:** "Slap on the wrist": a mild punishment.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-W-0001 | woman
 
 Discovery route: frequency-gap (route only, not a tag)

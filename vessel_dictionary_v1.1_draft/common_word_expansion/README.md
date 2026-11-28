@@ -1,6 +1,6 @@
 # Common-word expansion (pass 02): DRAFT
 
-**Status: in progress, unreviewed.** These are new headwords for very common English words that the baseline missed, such as woman, music, car, business and week. The gap was not intentional.
+**Status: complete as a draft (2026-11-28), unreviewed.** These are new headwords for very common English words that the baseline missed, such as woman, music, car, business and week. The gap was not intentional.
 
 **License: CC BY-SA 4.0**, the same as the rest of the repository.
 
@@ -14,8 +14,8 @@
 
 ## Progress
 
-- **Done:** 2286 headwords (2295 sense records) in 29 batches, most frequent first.
-- **Remaining:** 92 words. The queue is in `queue.json`.
+- **Done:** 2378 headwords (2387 sense records) in 30 batches, most frequent first.
+- **Remaining:** none. The full 2,379-word list is covered; `lineup` was skipped because the baseline already has `line-up`. The queue is in `queue.json`.
 
 ## Entry format
 

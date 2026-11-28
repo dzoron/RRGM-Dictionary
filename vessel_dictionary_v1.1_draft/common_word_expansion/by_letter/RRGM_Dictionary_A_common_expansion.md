@@ -1223,6 +1223,118 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-A-0104 | advisor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who gives advice in a particular field.
+
+**Example:** A financial advisor.
+
+**RRGM bridge:** An advisor advises.
+
+**Invariant MI [INV]:** A counselor.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Advice roles.
+
+**Count condition:** A counselor.
+
+**Specific transfer boundary:** Ask how an advisor is paid; it shapes the advice.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0105 | aluminum
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A light silvery-gray metal (British "aluminium").
+
+**Example:** Aluminum foil.
+
+**RRGM bridge:** Aluminum is a light metal.
+
+**Invariant MI [INV]:** A light metal.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Light and recyclable.
+
+**Count condition:** A light metal.
+
+**Specific transfer boundary:** Recycling aluminum uses a fraction of the energy of making new.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0106 | acute
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** (Of something bad) severe or intense; (of illness) coming on quickly; also sharp or perceptive; (of an angle) less than 90 degrees.
+
+**Example:** Acute pain; an acute observer.
+
+**RRGM bridge:** Acute means sharp, sudden, or severe.
+
+**Invariant MI [INV]:** Sharp, or sudden.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Acute versus chronic illness.
+
+**Count condition:** Sharp, or sudden.
+
+**Specific transfer boundary:** Acute problems demand attention now; chronic ones demand it over time.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-A-0107 | admiral
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A naval officer of the highest rank.
+
+**Example:** Admiral of the fleet.
+
+**RRGM bridge:** An admiral commands a navy.
+
+**Invariant MI [INV]:** A top naval officer.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Military rank.
+
+**Count condition:** A naval commander.
+
+**Specific transfer boundary:** From Arabic "amir": commander.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-A-0001 | actually
 
 Discovery route: frequency-gap (route only, not a tag)

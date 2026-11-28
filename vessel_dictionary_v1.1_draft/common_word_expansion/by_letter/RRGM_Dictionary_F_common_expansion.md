@@ -738,6 +738,90 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-F-0102 | formally
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In accordance with rules or convention; also officially.
+
+**Example:** Formally announced.
+
+**RRGM bridge:** Formally means officially.
+
+**Invariant MI [INV]:** Officially.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Formal processes.
+
+**Count condition:** Officially.
+
+**Specific transfer boundary:** Formally named is different from informally known.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0103 | firmly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a strong, secure or determined way.
+
+**Example:** Firmly believe.
+
+**RRGM bridge:** Firmly means steadily.
+
+**Invariant MI [INV]:** Securely.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Firm beliefs.
+
+**Count condition:** Securely.
+
+**Specific transfer boundary:** Firmly held is not firmly supported; check which.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-F-0104 | flour
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A powder made by grinding grain, used for baking.
+
+**Example:** Whole wheat flour.
+
+**RRGM bridge:** Flour is ground grain.
+
+**Invariant MI [INV]:** Milled grain.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Gluten.
+
+**Count condition:** Milled grain.
+
+**Specific transfer boundary:** Not "flower"; same sound.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-F-0001 | fun
 
 Discovery route: frequency-gap (route only, not a tag)

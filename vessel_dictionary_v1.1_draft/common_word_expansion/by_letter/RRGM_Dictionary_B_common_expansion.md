@@ -1279,6 +1279,35 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-B-0102 | bail
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Money paid to release an accused person until trial; as a verb, to release on bail, or to scoop water out of a boat, or informally to leave suddenly.
+
+**Example:** Released on bail; bail out the company.
+
+**RRGM bridge:** Bail is release money, or to scoop out.
+
+**Invariant MI [INV]:** Release money, or to empty, or to rescue.
+
+**Active domains:** [FOR], [ECO]
+
+**Domain entries:**
+
+- [FOR] Bail is not a finding of guilt.
+- [ECO] Bailouts rescue firms.
+
+**Count condition:** Release money, or a rescue.
+
+**Specific transfer boundary:** Cash bail can jail the poor and free the rich for the same charge.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-B-0001 | business | sense s1: commercial activity or firm
 
 Discovery route: frequency-gap (route only, not a tag)

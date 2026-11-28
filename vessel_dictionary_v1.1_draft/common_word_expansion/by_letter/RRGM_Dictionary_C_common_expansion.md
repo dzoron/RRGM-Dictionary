@@ -2470,6 +2470,287 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-C-0258 | characterize
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To describe the distinctive nature of; also to be typical of.
+
+**Example:** How would you characterize him?
+
+**RRGM bridge:** To characterize is to describe the nature of.
+
+**Invariant MI [INV]:** To describe, or to typify.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Mischaracterizing a view is a straw man.
+
+**Count condition:** To describe.
+
+**Specific transfer boundary:** Characterize others' views as they would.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0259 | creativity
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The use of imagination or original ideas to make something.
+
+**Example:** Artistic creativity.
+
+**RRGM bridge:** Creativity makes the new.
+
+**Invariant MI [INV]:** Inventiveness.
+
+**Active domains:** [COG], [DIG]
+
+**Domain entries:**
+
+- [COG] Combining existing ideas in new ways.
+- [DIG] Whether machine output counts as creative is contested.
+
+**Count condition:** Inventiveness.
+
+**Specific transfer boundary:** Creativity often comes from constraints.
+
+**Epistemic status:** [DEF]; [DIG] contested
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0260 | capitol
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A building where a legislature meets, especially in the US.
+
+**Example:** The Capitol in Washington.
+
+**RRGM bridge:** A capitol is a legislative building.
+
+**Invariant MI [INV]:** A legislature's building.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Seat of lawmaking.
+
+**Count condition:** A legislative building.
+
+**Specific transfer boundary:** Capitol (building) and capital (city, money) differ.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0261 | chin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The front of the lower jaw.
+
+**Example:** Keep your chin up.
+
+**RRGM bridge:** The chin is the jaw's front.
+
+**Invariant MI [INV]:** The jaw's tip.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Face.
+
+**Count condition:** The jaw's tip.
+
+**Specific transfer boundary:** "Keep your chin up": stay hopeful.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0262 | clerk
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who keeps records or does office tasks; also a shop assistant.
+
+**Example:** A court clerk.
+
+**RRGM bridge:** A clerk keeps records.
+
+**Invariant MI [INV]:** A record keeper.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Court clerks keep the official record.
+
+**Count condition:** A record keeper.
+
+**Specific transfer boundary:** Records are kept by people; errors can enter at entry.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0263 | considerably
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** By a notably large amount.
+
+**Example:** Considerably faster.
+
+**RRGM bridge:** Considerably means a lot.
+
+**Invariant MI [INV]:** Greatly.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** Greatly.
+
+**Specific transfer boundary:** "Considerably" begs a number.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0264 | cottage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A small house, typically in the country; in Ontario, a vacation home by a lake.
+
+**Example:** Up at the cottage.
+
+**RRGM bridge:** A cottage is a small country house.
+
+**Invariant MI [INV]:** A cabin.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Cottage country.
+
+**Count condition:** A small house.
+
+**Specific transfer boundary:** "Cottage industry": small home-based production.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0265 | coup
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A sudden illegal seizure of government power; also a notable success.
+
+**Example:** A military coup; a publicity coup.
+
+**RRGM bridge:** A coup seizes power, or is a big win.
+
+**Invariant MI [INV]:** A takeover, or a triumph.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Coups bypass elections and law.
+
+**Count condition:** A takeover, or a win.
+
+**Specific transfer boundary:** Whether an event is called a coup is itself often disputed; look at the process used.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0266 | criticize
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To point out faults; also to analyze and judge the merits of a work.
+
+**Example:** Criticize the plan.
+
+**RRGM bridge:** To criticize is to judge faults.
+
+**Invariant MI [INV]:** To fault, or to review.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Criticism of an output is not an attack on its maker.
+
+**Count condition:** To fault, or to assess.
+
+**Specific transfer boundary:** Criticize the work, specifically, with a way forward.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-C-0267 | crude
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** In a natural or raw state; also rough; also offensively coarse.
+
+**Example:** Crude oil; a crude drawing; a crude joke.
+
+**RRGM bridge:** Crude means raw, rough, or coarse.
+
+**Invariant MI [INV]:** Raw, rough, or vulgar.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Crude oil prices.
+
+**Count condition:** Raw, rough, or vulgar.
+
+**Specific transfer boundary:** A crude estimate is honest when labeled as crude.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-C-0001 | car
 
 Discovery route: frequency-gap (route only, not a tag)

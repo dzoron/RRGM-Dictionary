@@ -487,6 +487,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-O-0045 | orchestra
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A large group of musicians playing together under a conductor.
+
+**Example:** A symphony orchestra.
+
+**RRGM bridge:** An orchestra plays together.
+
+**Invariant MI [INV]:** A large ensemble.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Coordination.
+
+**Count condition:** An ensemble.
+
+**Specific transfer boundary:** An orchestra works because each listens to the others.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-O-0046 | outlet
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A pipe or hole through which something escapes; also an electrical socket; also a store; also a means of expressing feelings; also a media organization.
+
+**Example:** A power outlet; a creative outlet; news outlets.
+
+**RRGM bridge:** An outlet lets something out.
+
+**Invariant MI [INV]:** A vent, a socket, a store, or a channel.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Creative outlets.
+
+**Count condition:** A vent, socket, store, or channel.
+
+**Specific transfer boundary:** A healthy outlet lets feeling out without harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-O-0001 | official
 
 Discovery route: frequency-gap (route only, not a tag)

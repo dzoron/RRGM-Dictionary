@@ -511,6 +511,91 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-N-0042 | nephew
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A son of one's brother or sister.
+
+**Example:** My nephew.
+
+**RRGM bridge:** A nephew is a sibling's son.
+
+**Invariant MI [INV]:** A sibling's son.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Family.
+
+**Count condition:** A sibling's son.
+
+**Specific transfer boundary:** "Nepotism" comes from the same root: favoring relatives.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0043 | notably
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Especially; also in a way that is noticeable.
+
+**Example:** Several, notably the first.
+
+**RRGM bridge:** Notably means especially.
+
+**Invariant MI [INV]:** Especially.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Highlighter.
+
+**Count condition:** Especially.
+
+**Specific transfer boundary:** What is "notably" mentioned shows what the writer values.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-N-0044 | nude
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Wearing no clothes; also a work of art showing an unclothed figure; also a skin-toned color.
+
+**Example:** A nude painting.
+
+**RRGM bridge:** Nude means unclothed.
+
+**Invariant MI [INV]:** Naked.
+
+**Active domains:** [REL], [LIN]
+
+**Domain entries:**
+
+- [REL] Norms about nudity vary by culture.
+- [LIN] "Nude" as a color has often assumed light skin.
+
+**Count condition:** Naked.
+
+**Specific transfer boundary:** Naming a single skin tone "nude" made one shade the default.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-N-0001 | national
 
 Discovery route: frequency-gap (route only, not a tag)

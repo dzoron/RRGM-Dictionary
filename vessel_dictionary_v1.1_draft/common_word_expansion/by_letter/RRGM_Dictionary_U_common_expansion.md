@@ -343,6 +343,62 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-U-0027 | utterly
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Completely and without qualification.
+
+**Example:** Utterly wrong.
+
+**RRGM bridge:** Utterly means completely.
+
+**Invariant MI [INV]:** Totally.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] Intensifier.
+
+**Count condition:** Completely.
+
+**Specific transfer boundary:** "Utterly" leaves no room; few claims deserve it.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-U-0028 | upside
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The positive aspect of something.
+
+**Example:** The upside is more time.
+
+**RRGM bridge:** The upside is the benefit.
+
+**Invariant MI [INV]:** The advantage.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Upside risk.
+
+**Count condition:** The benefit.
+
+**Specific transfer boundary:** "Upside down": inverted; check which way is up.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-U-0001 | university
 
 Discovery route: frequency-gap (route only, not a tag)

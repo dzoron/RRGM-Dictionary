@@ -1357,6 +1357,148 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-R-0149 | resignation
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of leaving a job or office; also accepting something unpleasant that cannot be changed.
+
+**Example:** Letter of resignation; quiet resignation.
+
+**RRGM bridge:** Resignation is quitting, or acceptance.
+
+**Invariant MI [INV]:** Quitting, or acceptance.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Acceptance of loss. Provisional domain.
+
+**Count condition:** Quitting, or acceptance.
+
+**Specific transfer boundary:** Resignation can be wisdom or defeat; which one depends on whether change was possible.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0150 | rider
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A person who rides a horse, bicycle or vehicle; also an added clause to a document or law.
+
+**Example:** A horse rider; a rider attached to the bill.
+
+**RRGM bridge:** A rider rides, or is an attached clause.
+
+**Invariant MI [INV]:** One who rides, or an add-on clause.
+
+**Active domains:** [FOR]
+
+**Domain entries:**
+
+- [FOR] Riders can slip unrelated provisions into laws.
+
+**Count condition:** One who rides, or a clause.
+
+**Specific transfer boundary:** Read the riders; that is where surprises hide.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0151 | ritual
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A ceremony with a set series of actions; also any regularly repeated behavior.
+
+**Example:** Religious rituals; a morning ritual.
+
+**RRGM bridge:** A ritual is a set ceremony, or a habit.
+
+**Invariant MI [INV]:** A rite, or a routine.
+
+**Active domains:** [MYT], [COG]
+
+**Domain entries:**
+
+- [MYT] Rites across traditions. Faith claims are held in their own domain.
+- [COG] Rituals give structure and meaning.
+
+**Count condition:** A rite, or a routine.
+
+**Specific transfer boundary:** A ritual's meaning can outlast its original reason.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0152 | rumor
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A story or report passed around without confirmation.
+
+**Example:** Rumors spread fast.
+
+**RRGM bridge:** A rumor is unconfirmed talk.
+
+**Invariant MI [INV]:** Hearsay.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Rumors need sourcing.
+- [REL] Rumors can harm reputations.
+
+**Count condition:** Hearsay.
+
+**Specific transfer boundary:** A rumor repeated by many is still a rumor.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-R-0153 | recruitment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The process of finding new people to join an organization.
+
+**Example:** Recruitment drive.
+
+**RRGM bridge:** Recruitment brings in new members.
+
+**Invariant MI [INV]:** Hiring.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Hiring.
+
+**Count condition:** Hiring.
+
+**Specific transfer boundary:** Recruitment filters decide who even gets considered.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-R-0001 | red
 
 Discovery route: frequency-gap (route only, not a tag)

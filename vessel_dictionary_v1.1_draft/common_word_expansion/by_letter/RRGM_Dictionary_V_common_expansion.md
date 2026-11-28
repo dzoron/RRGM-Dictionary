@@ -348,6 +348,119 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-V-0030 | voltage
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The force that pushes an electric current, measured in volts.
+
+**Example:** High voltage.
+
+**RRGM bridge:** Voltage is electric pressure.
+
+**Invariant MI [INV]:** Electric potential.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] Potential difference.
+
+**Count condition:** Electric pressure.
+
+**Specific transfer boundary:** Voltage pushes; current flows; both matter for danger.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0031 | vitamin
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Any of a group of substances needed in small amounts for health.
+
+**Example:** Vitamin D.
+
+**RRGM bridge:** Vitamins are essential nutrients.
+
+**Invariant MI [INV]:** A micronutrient.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Deficiency and excess both harm.
+
+**Count condition:** A micronutrient.
+
+**Specific transfer boundary:** More vitamins are not always better; some build up to harm.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0032 | vaccine
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A substance that trains the immune system to fight a disease.
+
+**Example:** The measles vaccine.
+
+**RRGM bridge:** A vaccine teaches immunity.
+
+**Invariant MI [INV]:** An immunizing agent.
+
+**Active domains:** [BIO], [REL]
+
+**Domain entries:**
+
+- [BIO] Vaccines prevent many diseases; side effects are monitored and usually mild.
+- [REL] Mandates and hesitancy are debated; concerns are best met with evidence and respect.
+
+**Count condition:** An immunizer.
+
+**Specific transfer boundary:** Vaccines eradicated smallpox; keep tracking safety data openly.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-V-0033 | vinyl
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A type of strong plastic; also vinyl records.
+
+**Example:** Vinyl flooring; on vinyl.
+
+**RRGM bridge:** Vinyl is a plastic, or records.
+
+**Invariant MI [INV]:** A plastic, or records.
+
+**Active domains:** [PHY]
+
+**Domain entries:**
+
+- [PHY] PVC.
+
+**Count condition:** A plastic, or records.
+
+**Specific transfer boundary:** Vinyl records came back after being written off; old formats can return.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-V-0001 | various
 
 Discovery route: frequency-gap (route only, not a tag)

@@ -1,0 +1,44 @@
+@ C2-V-0030 | voltage
+cm: The force that pushes an electric current, measured in volts.
+ex: High voltage.
+br: Voltage is electric pressure.
+inv: Electric potential.
+[PHY] Potential difference.
+cc: Electric pressure.
+tb: Voltage pushes; current flows; both matter for danger.
+st: [DEF]
+k: discovery
+
+@ C2-V-0031 | vitamin
+cm: Any of a group of substances needed in small amounts for health.
+ex: Vitamin D.
+br: Vitamins are essential nutrients.
+inv: A micronutrient.
+[BIO] Deficiency and excess both harm.
+cc: A micronutrient.
+tb: More vitamins are not always better; some build up to harm.
+st: [DEF]
+k: discovery
+
+@ C2-V-0032 | vaccine
+cm: A substance that trains the immune system to fight a disease.
+ex: The measles vaccine.
+br: A vaccine teaches immunity.
+inv: An immunizing agent.
+[BIO] Vaccines prevent many diseases; side effects are monitored and usually mild.
+[REL] Mandates and hesitancy are debated; concerns are best met with evidence and respect.
+cc: An immunizer.
+tb: Vaccines eradicated smallpox; keep tracking safety data openly.
+st: [DEF]
+k: discovery
+
+@ C2-V-0033 | vinyl
+cm: A type of strong plastic; also vinyl records.
+ex: Vinyl flooring; on vinyl.
+br: Vinyl is a plastic, or records.
+inv: A plastic, or records.
+[PHY] PVC.
+cc: A plastic, or records.
+tb: Vinyl records came back after being written off; old formats can return.
+st: [DEF]
+k: discovery

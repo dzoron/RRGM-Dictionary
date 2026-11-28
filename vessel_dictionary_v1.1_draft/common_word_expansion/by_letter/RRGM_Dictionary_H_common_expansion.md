@@ -740,6 +740,64 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-H-0075 | harassment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Aggressive pressure or intimidation; especially repeated unwanted behavior that offends or threatens.
+
+**Example:** Workplace harassment; online harassment.
+
+**RRGM bridge:** Harassment is repeated unwanted pressure.
+
+**Invariant MI [INV]:** Intimidation.
+
+**Active domains:** [FOR], [REL]
+
+**Domain entries:**
+
+- [FOR] Many laws ban harassment at work, at school and online.
+- [REL] Harassment silences people; reporting paths matter.
+
+**Count condition:** Unwanted repeated pressure.
+
+**Specific transfer boundary:** Harassment is judged by its effect and pattern, not only the intent claimed.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-H-0076 | holding
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An area of land held; also stocks or property owned; also a legal ruling.
+
+**Example:** Land holdings; a holding company.
+
+**RRGM bridge:** A holding is something held.
+
+**Invariant MI [INV]:** A possession, or a ruling.
+
+**Active domains:** [ECO], [FOR]
+
+**Domain entries:**
+
+- [ECO] Holdings.
+- [FOR] A court's holding is its binding ruling.
+
+**Count condition:** A possession, or a ruling.
+
+**Specific transfer boundary:** In the RRGM blocked-state map, "held" means: answer given, route shown.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-H-0001 | his
 
 Discovery route: frequency-gap (route only, not a tag)

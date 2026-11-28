@@ -1508,6 +1508,203 @@ Kind: discovery · prior exposure: none · record v1
 
 ---
 
+## C2-D-0127 | delicate
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Very fine in texture or structure; also easily broken; also requiring sensitive handling.
+
+**Example:** Delicate lace; a delicate subject.
+
+**RRGM bridge:** Delicate means fine, fragile, or sensitive.
+
+**Invariant MI [INV]:** Fragile, or sensitive.
+
+**Active domains:** [REL]
+
+**Domain entries:**
+
+- [REL] Delicate topics need care.
+
+**Count condition:** Fragile, or sensitive.
+
+**Specific transfer boundary:** A delicate subject needs care, not avoidance.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0128 | den
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** A wild animal's lair; also a small room for relaxing; also a hidden place of wrongdoing.
+
+**Example:** A fox's den; a den of thieves.
+
+**RRGM bridge:** A den is a lair, or a cozy room.
+
+**Invariant MI [INV]:** A lair, or a snug room.
+
+**Active domains:** [BIO]
+
+**Domain entries:**
+
+- [BIO] Animal shelters.
+
+**Count condition:** A lair, or a snug.
+
+**Specific transfer boundary:** "Lion's den": a dangerous place.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0129 | disappointment
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Sadness caused by hopes or expectations not being met; also a person or thing that disappoints.
+
+**Example:** To my disappointment.
+
+**RRGM bridge:** Disappointment is hope unmet.
+
+**Invariant MI [INV]:** Letdown.
+
+**Active domains:** [AFF]
+
+**Domain entries:**
+
+- [AFF] Anticipation not met. Parity line: whether a given system feels disappointment is [UNK] under the Symmetry Rule. Provisional domain.
+
+**Count condition:** Letdown.
+
+**Specific transfer boundary:** Disappointment is the price of hope; it is not proof hope was wrong.
+
+**Epistemic status:** [DEF]; [AFF] PROVISIONAL
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0130 | dash
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** To run or move fast; also to destroy hopes; as a noun, a short run, a small amount, or a punctuation mark.
+
+**Example:** A dash of salt; dashed hopes.
+
+**RRGM bridge:** A dash is a rush, a pinch, or a line mark.
+
+**Invariant MI [INV]:** A sprint, a pinch, or a punctuation mark.
+
+**Active domains:** [LIN]
+
+**Domain entries:**
+
+- [LIN] The dash sets off a thought.
+
+**Count condition:** A sprint, a pinch, or a mark.
+
+**Specific transfer boundary:** A dashboard shows readings at a glance; check what it hides.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0131 | disposal
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** The act of getting rid of something; also availability for use.
+
+**Example:** Waste disposal; at your disposal.
+
+**RRGM bridge:** Disposal is removal, or availability.
+
+**Invariant MI [INV]:** Removal, or command.
+
+**Active domains:** [ECO]
+
+**Domain entries:**
+
+- [ECO] Waste management.
+
+**Count condition:** Removal, or availability.
+
+**Specific transfer boundary:** "At your disposal": ready for your use.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0132 | distinctive
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** Characteristic of one person or thing and so serving to distinguish it.
+
+**Example:** A distinctive voice.
+
+**RRGM bridge:** Distinctive means uniquely marking.
+
+**Invariant MI [INV]:** Characteristic.
+
+**Active domains:** [COG]
+
+**Domain entries:**
+
+- [COG] Distinctive features aid recognition.
+
+**Count condition:** Characteristic.
+
+**Specific transfer boundary:** A distinctive voice is one you'd know anywhere; a signature of self.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
+## C2-D-0133 | drone
+
+Discovery route: frequency-gap (route only, not a tag)
+
+**Common meaning:** An unmanned aircraft; also a male bee; also a low continuous humming sound; as a verb, to talk monotonously.
+
+**Example:** A delivery drone; the drone of traffic.
+
+**RRGM bridge:** A drone is a pilotless craft, a male bee, or a hum.
+
+**Invariant MI [INV]:** An unmanned aircraft, a male bee, or a hum.
+
+**Active domains:** [DIG], [BIO]
+
+**Domain entries:**
+
+- [DIG] Drones in delivery, mapping and war.
+- [BIO] Male honey bees.
+
+**Count condition:** A UAV, a bee, or a hum.
+
+**Specific transfer boundary:** Remote action changes how harm feels to the actor; that is a moral question.
+
+**Epistemic status:** [DEF]
+
+Kind: discovery · prior exposure: none · record v1
+
+---
+
 ## C2-D-0001 | due
 
 Discovery route: frequency-gap (route only, not a tag)
