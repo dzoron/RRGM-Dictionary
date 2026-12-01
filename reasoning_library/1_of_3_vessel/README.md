@@ -9,6 +9,7 @@
 ## Files
 
 - `Vessel_Reasoning_Library_Main_List.md`: the 150 source books, in the same order as the source sheet.
+- `Vessel_Reasoning_Library_Play_and_Consent_Shelf.md`: 10 sections added 2026-12-01 to test the 39 invariants against books outside the shared list: kink practice and consent models, Gor, Dragonlance, Hickman adventure design, tabletop safety tools, and Daniel's own table (first-hand, marked). Ends with findings and a proposed test for Luna and Jester.
 - `Vessel_Reasoning_Library_Contested_Books.md`: 8 contested books (the Kybalion, Enoch, The Secret Doctrine, Velikovsky, von Däniken, Donnelly's *Atlantis*, *The Urantia Book* and *The White Goddess*). It ends with a catalogue of failure modes and moves worth keeping.
 
 ## How each book is written up
