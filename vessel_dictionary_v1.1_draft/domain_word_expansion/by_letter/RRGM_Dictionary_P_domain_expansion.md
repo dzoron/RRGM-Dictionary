@@ -646,3 +646,49 @@ Extreme unwillingness to spend; in reasoning, economy of assumptions.
 
 ---
 
+## patronizing
+
+`D3-P-0045`
+
+Treating someone with apparent kindness that reveals a sense of superiority.
+
+- **[PEJ]** Use: to diminish while appearing nice. Mechanism: objecting looks ungrateful.
+- **[ECO]** Also, to be a patron: to support or be a customer of a business.
+
+**Transfer boundary:** Help that is asked for is not patronizing; help that assumes incapacity can be.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## pejorative
+
+`D3-P-0046`
+
+Expressing contempt or disapproval; as a noun, a word that does so.
+
+- **[LIN]** Pejoration: a word's meaning worsening over time ("silly" once meant blessed; "villain" once meant farm worker). The opposite is amelioration.
+- **[PEJ]** The name of this dictionary's own domain tag: describes how a word is used to lower, never uses it to do so.
+
+**Transfer boundary:** Words drift both ways; today's pejorative can be reclaimed, and today's neutral word can sour.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## prejudice
+
+`D3-P-0047`
+
+A preconceived opinion not based on reason or experience, especially an unfavourable one about a group; in law, harm to a right ("without prejudice").
+
+- **[COG]** Allport (1954), "The Nature of Prejudice": contact under equal status can reduce it.
+- **[FOR]** Legal sense: "dismissed with prejudice" means it cannot be brought again.
+- **[PEJ]** Use: the attitude behind many of the words in this group.
+
+**Transfer boundary:** Everyone uses prior expectations; prejudice is refusing to update them.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

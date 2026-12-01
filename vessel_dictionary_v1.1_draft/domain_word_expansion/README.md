@@ -1,13 +1,14 @@
 # Domain-word pass (pass 03, DRAFT)
 
-**Status: in progress, unreviewed.** CC BY-SA 4.0, like the rest of this repository.
+**Status: complete, unreviewed.** CC BY-SA 4.0, like the rest of this repository.
 
 The baseline and the common-word expansion cover everyday English. This pass adds domain-specific words for the dictionary's eleven domains: physics (PHY), biology (BIO), cognition (COG), language (LIN), relation (REL), digital (DIG), myth and faith (MYT), economics (ECO), affect (AFF), form and reasoning (FOR) and pejorative use (PEJ).
 
 ## Progress
 
-- **Done:** 447 headwords (447 sense records) in 5 batches.
-- **Remaining:** 45 candidates. The queue is in `queue.json`.
+- **Done:** 492 headwords (492 sense records) in 6 batches.
+- **Complete (2026-12-01):** every candidate across all eleven domains is done.
+- **Remaining:** 0 candidates. The queue is in `queue.json`.
 - **Already present:** 46 candidates were already headwords and are listed in `queue.json`.
 
 ## How the list was made

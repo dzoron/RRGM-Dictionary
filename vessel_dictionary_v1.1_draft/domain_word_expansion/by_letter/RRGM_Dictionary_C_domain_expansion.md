@@ -553,3 +553,93 @@ The release of strong emotions, especially through art, bringing relief.
 
 ---
 
+## concern trolling
+
+`D3-C-0039`
+
+Posing as a sympathizer while raising "concerns" meant to undermine a group, cause or person.
+
+- **[DIG]** A term from online forums.
+- **[PEJ]** Use: to discourage or divide while appearing supportive. Mechanism: the disguise makes the attack hard to answer without seeming ungrateful.
+
+**Transfer boundary:** Sincere concern exists too; the accusation itself can be used to silence honest internal criticism.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## condescension
+
+`D3-C-0040`
+
+An attitude of superiority shown in how one treats or speaks to others.
+
+- **[PEJ]** Use: to place the listener below the speaker. Mechanism: often in tone rather than words, so it is hard to point to.
+- **[REL]** Older sense: a superior graciously lowering themselves; now mostly negative.
+
+**Transfer boundary:** Explaining simply is not condescension; assuming someone cannot understand is.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## character assassination
+
+`D3-C-0041`
+
+A deliberate attempt to destroy someone's reputation, often by exaggeration or falsehood.
+
+- **[PEJ]** Use: to remove a person from consideration by ruining how others see them. Mechanism: once the person is discredited, their arguments no longer need answering.
+- **[FOR]** Related to ad hominem: attacking the person instead of the claim.
+
+**Transfer boundary:** The phrase is also used to deflect fair scrutiny; the evidence decides which it is.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## classism
+
+`D3-C-0042`
+
+Prejudice or discrimination based on social or economic class.
+
+- **[ECO]** Can operate through access to education, networks and housing.
+- **[PEJ]** Use: to look down on, or exclude, people of another class; aimed downward most often, sometimes upward.
+
+**Transfer boundary:** Class differences in resources are facts; classism is treating them as differences in worth.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## chauvinism
+
+`D3-C-0043`
+
+Excessive or prejudiced loyalty to one's own group, originally nation; now often short for male chauvinism.
+
+- **[MYT]** Named after Nicolas Chauvin, a possibly legendary Napoleonic soldier.
+- **[PEJ]** Use: to place one's own group above others. Mechanism: loyalty turns into contempt for outsiders.
+
+**Transfer boundary:** Loyalty is not chauvinism; the claim of superiority is.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## caricature
+
+`D3-C-0044`
+
+A depiction that exaggerates certain features for comic or critical effect; as a verb, to depict that way.
+
+- **[REL]** A long tradition in political satire.
+- **[PEJ]** Use: racial and ethnic caricatures have been used to dehumanize. Mechanism: exaggeration fixes a stereotype in an image.
+
+**Transfer boundary:** Caricature of a powerful person's actions differs from caricature of a group's bodies or identity.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

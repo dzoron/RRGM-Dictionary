@@ -263,3 +263,18 @@ In mathematics, a smaller proven result used as a step toward a larger theorem.
 
 ---
 
+## loaded language
+
+`D3-L-0019`
+
+Wording chosen to carry strong emotional associations and influence the listener beyond the literal meaning.
+
+- **[FOR]** Can smuggle a conclusion into a premise (begging the question).
+- **[REL]** All political sides choose terms to frame issues.
+
+**Transfer boundary:** All language has some colour; the question is whether the colour does the arguing.
+
+**Status:** [DEF]
+
+---
+

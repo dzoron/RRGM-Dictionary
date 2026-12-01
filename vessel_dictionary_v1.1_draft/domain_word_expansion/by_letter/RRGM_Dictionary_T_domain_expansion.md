@@ -267,3 +267,63 @@ A sudden feeling of excitement and pleasure; as a verb, to excite greatly.
 
 ---
 
+## tokenism
+
+`D3-T-0019`
+
+Making a small or symbolic effort to include members of an under-represented group, mainly to appear fair.
+
+- **[ECO]** Kanter (1977) found that "tokens" in a skewed group are more visible, more scrutinized and more stereotyped.
+- **[PEJ]** Use: of an institution, it charges insincerity; of a person ("a token hire"), it can undermine someone who earned their place.
+
+**Transfer boundary:** Calling a person a token says nothing about their merit; calling a policy tokenism is a claim about intent that needs evidence.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## tone policing
+
+`D3-T-0020`
+
+Responding to the emotional tone of what someone says rather than to its content, especially to dismiss a complaint.
+
+- **[COG]** Shifts the subject from the claim to the speaker's manner.
+- **[PEJ]** Use: to discredit a complaint by its delivery. Target: usually someone with less power raising a grievance. Mechanism: anger becomes the topic, so the grievance never gets addressed.
+
+**Transfer boundary:** Tone can matter to whether people can work together; the policing is when tone is used to avoid the content altogether.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## trolling
+
+`D3-T-0021`
+
+Deliberately posting provocative or offensive messages to upset people or start arguments; also fishing with a trailing line.
+
+- **[DIG]** Online term from early forums and Usenet.
+- **[PEJ]** Use: to provoke, derail or harass. Mechanism: the reaction is the reward, so engaging can feed it.
+
+**Transfer boundary:** Calling someone a troll can also be used to avoid a hard question.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## transphobia
+
+`D3-T-0022`
+
+Prejudice against, hostility toward or fear of transgender people.
+
+- **[REL]** Supporters use it for hostility and discrimination against trans people. Critics say it is sometimes applied to disagreement on policy questions (sport, single-sex spaces, youth medicine) that they hold is not hostility. Both positions are live.
+- **[PEJ]** Use: harassment, exclusion or violence directed at trans people.
+
+**Transfer boundary:** Whether a given policy view is prejudice or disagreement is the contested part; hostility toward people is not.
+
+**Status:** [DEF]; [REL] contested; [PEJ] PROVISIONAL
+
+---
+

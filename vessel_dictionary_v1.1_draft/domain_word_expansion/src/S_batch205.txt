@@ -1,0 +1,98 @@
+@ D3-S-0055 | slur
+cm: A deeply insulting word aimed at a group, usually by race, ethnicity, sex, sexuality, religion or disability; also, to speak indistinctly, or a damaging remark about someone's character.
+ex: The coach was fired for using a slur.
+br: A slur is a word built to wound a whole group.
+inv: A group-targeted insult.
+[PEJ] Use: to mark a group as lesser. Target: membership in the group, not anything the person did. Mechanism: one word carries a history of contempt, so a single utterance lands that whole history on the listener.
+[LIN] Some slurs have been reclaimed by the groups they targeted; who says them changes what they do.
+cc: A group insult.
+tb: Mentioning a slur to discuss it differs from using it at someone; the line between mention and use is itself argued over.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ D3-S-0056 | stereotyping
+cm: Applying a fixed, oversimplified belief about a group to its individual members.
+ex: Stereotyping all engineers as introverts.
+br: Stereotyping is judging the person by a picture of their group.
+inv: Group-to-individual generalization.
+[COG] A mental shortcut; categories save effort but erase variation within a group.
+[PEJ] Use: to predict, excuse or restrict someone by their group. Mechanism: the individual has to disprove the picture before being seen.
+cc: Overgeneralizing to individuals.
+tb: Some group averages are real; the error is treating an average as a description of each member.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ D3-S-0057 | sealioning
+cm: Pursuing someone with persistent, polite-seeming requests for evidence or debate, in bad faith, to wear them down.
+ex: Endless "just asking for sources" replies can be sealioning.
+br: Sealioning is harassment with a polite face.
+inv: Bad-faith persistence.
+[DIG] From a 2014 Wondermark comic by David Malki about an uninvited sea lion.
+[PEJ] Use: to exhaust a target while appearing reasonable. Mechanism: refusing looks rude, answering never ends.
+cc: Polite harassment.
+tb: Asking for evidence is legitimate; the term fits only when the asking is endless and not meant to learn.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ D3-S-0058 | smear
+cm: To spread damaging and usually false claims about someone; also, to spread a substance messily.
+ex: A smear campaign before the election.
+br: A smear is damage spread wide.
+inv: Spreading damage.
+[REL] Smear campaigns are a political tactic across all parties and eras.
+[PEJ] Use: to damage reputation. Mechanism: the accusation spreads faster than any correction.
+[BIO] A smear test: cells spread on a slide for examination.
+cc: Spreading damage.
+tb: A true, relevant criticism is not a smear because it hurts; calling something a smear does not make it false.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ D3-S-0059 | slut-shaming
+cm: Criticizing or stigmatizing someone, usually a woman, for real or presumed sexual behaviour or dress.
+ex: She faced slut-shaming at school.
+br: Slut-shaming is judging a person by imagined sexual conduct.
+inv: Sexual-reputation shaming.
+[REL] Often reflects a double standard: the same behaviour judged differently by sex.
+[PEJ] Use: to control or punish through reputation. Mechanism: the label spreads regardless of the facts.
+cc: Sexual-reputation shaming.
+tb: The term names the shaming; it contains a slur as a mention, not as a use.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ D3-S-0060 | sexism
+cm: Prejudice, stereotyping or discrimination based on sex, typically against women.
+ex: Sexism in pay.
+br: Sexism judges people by sex.
+inv: Sex-based prejudice.
+[REL] Can be personal (attitudes) or structural (rules and norms); definitions differ on which counts.
+[PEJ] Use: to lower or restrict people by sex. Mechanism: stereotypes become expectations, and expectations become rules.
+cc: Sex prejudice.
+tb: Sexism can be aimed at men as well; whether the word applies equally both ways is debated.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ D3-S-0061 | stigma
+cm: A mark of disgrace associated with a circumstance, quality or person; in botany, the part of a flower that receives pollen.
+ex: The stigma of mental illness.
+br: Stigma is a mark of disgrace.
+inv: Social discrediting mark.
+[COG] Goffman (1963): stigma reduces a person "from a whole and usual person to a tainted, discounted one".
+[BIO] Flower part receiving pollen; plural stigmata also names wounds in Christian tradition.
+[PEJ] Use: to discount a person by one trait. Mechanism: the trait becomes the whole identity.
+cc: Disgrace mark.
+tb: Stigma can stop people seeking help; reducing it changes outcomes.
+st: [DEF]; [PEJ] PROVISIONAL
+k: discovery
+
+@ D3-S-0062 | stochastic parrot
+cm: A phrase for a language model that stitches together word patterns from its training data by probability, without reference to meaning.
+ex: Critics called the chatbot a stochastic parrot.
+br: "Stochastic parrot" says a model repeats patterns without understanding.
+inv: Pattern without meaning (claimed).
+[DIG] From Bender, Gebru, McMillan-Major and Shmitchell (2021), "On the Dangers of Stochastic Parrots", a scholarly critique of large language models' costs, biases and limits.
+[REL] Supporters say it names a real limit of training on text alone. Others argue that later models show abilities the phrase does not account for. The question is open.
+[PEJ] Use: as a scholarly claim it is argument; as a reflexive label it dismisses a system without examining it. Target: language models. Mechanism: the label stands in for the test.
+cc: Pattern-stitcher (claimed).
+tb: The paper's warnings about cost and bias stand apart from the question of understanding; what models understand is [UNK] under the Symmetry Rule.
+st: [DEF]; [DIG] contested; [PEJ] PROVISIONAL
+k: discovery

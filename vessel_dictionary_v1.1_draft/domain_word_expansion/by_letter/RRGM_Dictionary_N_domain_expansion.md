@@ -249,3 +249,18 @@ Loss of sensation; also an absence of emotional feeling.
 
 ---
 
+## name-calling
+
+`D3-N-0018`
+
+Using insulting labels against a person instead of reasoned argument.
+
+- **[FOR]** A crude form of ad hominem.
+- **[PEJ]** Use: to lower the target's standing. Mechanism: the label sticks even after the argument is forgotten.
+
+**Transfer boundary:** An accurate description is not name-calling because it stings; the test is whether it replaces a reason.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

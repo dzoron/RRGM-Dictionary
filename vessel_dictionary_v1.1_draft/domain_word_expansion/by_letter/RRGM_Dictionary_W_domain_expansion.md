@@ -87,3 +87,18 @@ A large, uncontrolled fire in wild land.
 
 ---
 
+## whataboutism
+
+`D3-W-0007`
+
+Answering a criticism by pointing to a different wrong committed by the critic or someone else, instead of answering it.
+
+- **[FOR]** A form of tu quoque: a fallacy when used to dismiss the original claim.
+- **[REL]** Associated with Cold War propaganda replies, but used across all political sides.
+
+**Transfer boundary:** Pointing out a double standard can be a fair consistency check; it fails when it replaces an answer.
+
+**Status:** [DEF]
+
+---
+

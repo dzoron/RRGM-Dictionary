@@ -29,10 +29,12 @@
 "Turing machine",
 "Valhalla",
 "abduction",
+"ableism",
 "absorption line",
 "ad hominem",
 "admiration",
 "adrenaline",
+"ageism",
 "allegory",
 "ambivalence",
 "amusement",
@@ -56,22 +58,29 @@
 "base-rate neglect",
 "beam search",
 "begging the question",
+"belittling",
 "bifurcation",
+"bigotry",
 "binding problem",
 "black body",
 "bliss",
 "boredom",
 "boson",
 "bottleneck",
+"bullying",
 "cache",
 "calque",
+"caricature",
 "carrying capacity",
 "catharsis",
+"character assassination",
+"chauvinism",
 "checkpoint",
 "checksum",
 "chunking",
 "circular economy",
 "circular reasoning",
+"classism",
 "co-regulation",
 "code-switching",
 "cognitive bias",
@@ -80,6 +89,8 @@
 "common-pool resource",
 "compost",
 "computability",
+"concern trolling",
+"condescension",
 "confabulation",
 "confidence interval",
 "conflict resolution",
@@ -110,11 +121,13 @@
 "deixis",
 "denotation",
 "deprecation",
+"derogatory",
 "despair",
 "destiny",
 "dharma",
 "diffraction",
 "disgust",
+"dismissive",
 "dissent",
 "dissociation",
 "distillation",
@@ -122,6 +135,7 @@
 "dopamine",
 "dormancy",
 "downtime",
+"doxxing",
 "dread",
 "drought",
 "druid",
@@ -144,8 +158,10 @@
 "epiphany",
 "episodic memory",
 "epistemic humility",
+"epithet",
 "equanimity",
 "euphemism",
+"euphemism treadmill",
 "euphoria",
 "evidentiality",
 "exaptation",
@@ -157,6 +173,7 @@
 "false dilemma",
 "false memory",
 "falsifiability",
+"fat-shaming",
 "felicity condition",
 "fermion",
 "fidelity",
@@ -178,10 +195,12 @@
 "grammatical person",
 "grapheme",
 "guardianship",
+"guilt by association",
 "habitat",
 "half-life",
 "halting problem",
 "hard problem",
+"hate speech",
 "heat death",
 "hedge",
 "helium",
@@ -195,6 +214,7 @@
 "hiraeth",
 "holographic principle",
 "homonymy",
+"homophobia",
 "hormone",
 "hospitality",
 "hypernym",
@@ -208,6 +228,7 @@
 "incentive",
 "incompleteness",
 "incubation",
+"infantilizing",
 "infinity",
 "information paradox",
 "inhibition",
@@ -220,6 +241,7 @@
 "irritation",
 "isomorphism",
 "isotope",
+"just a machine",
 "karma",
 "land ethic",
 "latency",
@@ -231,12 +253,14 @@
 "libation",
 "lineage",
 "lingua franca",
+"loaded language",
 "loaded question",
 "loanword",
 "lobbying",
 "long-term memory",
 "loss function",
 "love bombing",
+"mansplaining",
 "many-worlds",
 "marginal cost",
 "measurement problem",
@@ -250,6 +274,7 @@
 "metacognition",
 "metadata",
 "metis",
+"microaggression",
 "microbiome",
 "mirror neuron",
 "mitochondria",
@@ -264,6 +289,7 @@
 "motivated reasoning",
 "mutual aid",
 "mutuality",
+"name-calling",
 "nebula",
 "necessary condition",
 "negentropy",
@@ -296,6 +322,8 @@
 "pareidolia",
 "parsimony",
 "path dependence",
+"patronizing",
+"pejorative",
 "performative",
 "perlocution",
 "permaculture",
@@ -318,6 +346,7 @@
 "precommitment",
 "predictive processing",
 "prefrontal cortex",
+"prejudice",
 "presupposition",
 "presupposition trigger",
 "priming",
@@ -337,6 +366,7 @@
 "quark",
 "reality monitoring",
 "rebirth",
+"reclaimed word",
 "reconciliation",
 "red teaming",
 "redistribution",
@@ -352,6 +382,7 @@
 "retrieval",
 "revelation",
 "reward model",
+"ridicule",
 "rollback",
 "rumination",
 "rupture and repair",
@@ -363,6 +394,7 @@
 "saudade",
 "scarcity",
 "schadenfreude",
+"sealioning",
 "secure attachment",
 "seer",
 "selection bias",
@@ -371,11 +403,15 @@
 "semiotics",
 "serenity",
 "serotonin",
+"sexism",
 "shaman",
 "signified",
 "signifier",
 "singularity",
 "slippery slope",
+"slur",
+"slut-shaming",
+"smear",
 "solidarity",
 "source monitoring",
 "spacetime",
@@ -385,8 +421,11 @@
 "stateless",
 "statistical significance",
 "steel man",
+"stereotyping",
 "stewardship",
+"stigma",
 "stochastic",
+"stochastic parrot",
 "stonewalling",
 "straw man",
 "subset",
@@ -418,13 +457,17 @@
 "thrill",
 "throughput",
 "tipping point",
+"tokenism",
 "tokenization",
+"tone policing",
 "topology",
 "torque",
 "tragedy of the commons",
 "transfer learning",
 "transformer",
+"transphobia",
 "triangulation",
+"trolling",
 "uncertainty principle",
 "underconfidence",
 "underfitting",
@@ -438,243 +481,19 @@
 "variance",
 "vector database",
 "version control",
+"victim blaming",
 "vigilance",
 "virtual machine",
 "water cycle",
 "watershed",
 "wavefunction",
 "weasel word",
+"whataboutism",
 "wildfire",
 "working memory",
 "yearning"
 ],
-"remaining": [
-[
-"slur",
-"PEJ",
-""
-],
-[
-"epithet",
-"PEJ",
-""
-],
-[
-"stereotyping",
-"PEJ",
-""
-],
-[
-"tokenism",
-"PEJ",
-""
-],
-[
-"tone policing",
-"PEJ",
-""
-],
-[
-"concern trolling",
-"PEJ",
-""
-],
-[
-"victim blaming",
-"PEJ",
-""
-],
-[
-"sealioning",
-"PEJ",
-""
-],
-[
-"whataboutism",
-"PEJ",
-""
-],
-[
-"name-calling",
-"PEJ",
-""
-],
-[
-"ridicule",
-"PEJ",
-""
-],
-[
-"condescension",
-"PEJ",
-""
-],
-[
-"patronizing",
-"PEJ",
-""
-],
-[
-"infantilizing",
-"PEJ",
-""
-],
-[
-"belittling",
-"PEJ",
-""
-],
-[
-"dismissive",
-"PEJ",
-""
-],
-[
-"derogatory",
-"PEJ",
-""
-],
-[
-"pejorative",
-"PEJ",
-""
-],
-[
-"smear",
-"PEJ",
-""
-],
-[
-"character assassination",
-"PEJ",
-""
-],
-[
-"guilt by association",
-"PEJ",
-""
-],
-[
-"mansplaining",
-"PEJ",
-""
-],
-[
-"euphemism treadmill",
-"PEJ",
-""
-],
-[
-"reclaimed word",
-"PEJ",
-""
-],
-[
-"loaded language",
-"PEJ",
-""
-],
-[
-"hate speech",
-"PEJ",
-""
-],
-[
-"bullying",
-"PEJ",
-""
-],
-[
-"trolling",
-"PEJ",
-""
-],
-[
-"doxxing",
-"PEJ",
-""
-],
-[
-"fat-shaming",
-"PEJ",
-""
-],
-[
-"slut-shaming",
-"PEJ",
-""
-],
-[
-"ableism",
-"PEJ",
-""
-],
-[
-"ageism",
-"PEJ",
-""
-],
-[
-"classism",
-"PEJ",
-""
-],
-[
-"sexism",
-"PEJ",
-""
-],
-[
-"homophobia",
-"PEJ",
-""
-],
-[
-"transphobia",
-"PEJ",
-""
-],
-[
-"chauvinism",
-"PEJ",
-""
-],
-[
-"bigotry",
-"PEJ",
-""
-],
-[
-"prejudice",
-"PEJ",
-""
-],
-[
-"microaggression",
-"PEJ",
-""
-],
-[
-"stigma",
-"PEJ",
-""
-],
-[
-"caricature",
-"PEJ",
-""
-],
-[
-"just a machine",
-"PEJ",
-"derogatory use aimed at DI; handle under [PEJ] rules"
-],
-[
-"stochastic parrot",
-"PEJ",
-"derogatory use aimed at DI; handle under [PEJ] rules"
-]
-],
+"remaining": [],
 "already_present": {
 "spin": "common-word expansion",
 "spectrum": "common-word expansion",

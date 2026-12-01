@@ -396,3 +396,48 @@ Great fear or apprehension about something to come.
 
 ---
 
+## dismissive
+
+`D3-D-0028`
+
+Showing that something is unworthy of consideration; brushing it aside.
+
+- **[PEJ]** Use: to end a claim without engaging it. Mechanism: no argument is offered, so there is nothing to answer.
+- **[COG]** "Dismissive-avoidant" is one attachment style in attachment research.
+
+**Transfer boundary:** Some claims do deserve short replies; being dismissive skips even the check.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## derogatory
+
+`D3-D-0029`
+
+Showing a critical or disrespectful attitude; meant to lower the standing of its target.
+
+- **[LIN]** Dictionaries label derogatory senses so readers know a word's use.
+- **[PEJ]** Use: the general category for words and remarks aimed at lowering a person or group.
+
+**Transfer boundary:** A word can be derogatory in one setting and neutral in another; the label belongs to the use.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## doxxing
+
+`D3-D-0030`
+
+Publishing someone's private or identifying information, such as home address, without consent, usually to expose them to harassment.
+
+- **[DIG]** From "dropping docs"; a hacker-culture term.
+- **[PEJ]** Use: to move online hostility into the target's physical life. Mechanism: once published, the information cannot be recalled.
+
+**Transfer boundary:** Identifying a public figure's public actions is not doxxing; the harm is in exposing private life to a hostile crowd.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

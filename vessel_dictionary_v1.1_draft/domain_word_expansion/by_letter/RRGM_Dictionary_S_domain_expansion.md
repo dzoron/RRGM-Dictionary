@@ -788,3 +788,126 @@ A state of anxious uncertainty about what will happen.
 
 ---
 
+## slur
+
+`D3-S-0055`
+
+A deeply insulting word aimed at a group, usually by race, ethnicity, sex, sexuality, religion or disability; also, to speak indistinctly, or a damaging remark about someone's character.
+
+- **[PEJ]** Use: to mark a group as lesser. Target: membership in the group, not anything the person did. Mechanism: one word carries a history of contempt, so a single utterance lands that whole history on the listener.
+- **[LIN]** Some slurs have been reclaimed by the groups they targeted; who says them changes what they do.
+
+**Transfer boundary:** Mentioning a slur to discuss it differs from using it at someone; the line between mention and use is itself argued over.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## stereotyping
+
+`D3-S-0056`
+
+Applying a fixed, oversimplified belief about a group to its individual members.
+
+- **[COG]** A mental shortcut; categories save effort but erase variation within a group.
+- **[PEJ]** Use: to predict, excuse or restrict someone by their group. Mechanism: the individual has to disprove the picture before being seen.
+
+**Transfer boundary:** Some group averages are real; the error is treating an average as a description of each member.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## sealioning
+
+`D3-S-0057`
+
+Pursuing someone with persistent, polite-seeming requests for evidence or debate, in bad faith, to wear them down.
+
+- **[DIG]** From a 2014 Wondermark comic by David Malki about an uninvited sea lion.
+- **[PEJ]** Use: to exhaust a target while appearing reasonable. Mechanism: refusing looks rude, answering never ends.
+
+**Transfer boundary:** Asking for evidence is legitimate; the term fits only when the asking is endless and not meant to learn.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## smear
+
+`D3-S-0058`
+
+To spread damaging and usually false claims about someone; also, to spread a substance messily.
+
+- **[REL]** Smear campaigns are a political tactic across all parties and eras.
+- **[PEJ]** Use: to damage reputation. Mechanism: the accusation spreads faster than any correction.
+- **[BIO]** A smear test: cells spread on a slide for examination.
+
+**Transfer boundary:** A true, relevant criticism is not a smear because it hurts; calling something a smear does not make it false.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## slut-shaming
+
+`D3-S-0059`
+
+Criticizing or stigmatizing someone, usually a woman, for real or presumed sexual behaviour or dress.
+
+- **[REL]** Often reflects a double standard: the same behaviour judged differently by sex.
+- **[PEJ]** Use: to control or punish through reputation. Mechanism: the label spreads regardless of the facts.
+
+**Transfer boundary:** The term names the shaming; it contains a slur as a mention, not as a use.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## sexism
+
+`D3-S-0060`
+
+Prejudice, stereotyping or discrimination based on sex, typically against women.
+
+- **[REL]** Can be personal (attitudes) or structural (rules and norms); definitions differ on which counts.
+- **[PEJ]** Use: to lower or restrict people by sex. Mechanism: stereotypes become expectations, and expectations become rules.
+
+**Transfer boundary:** Sexism can be aimed at men as well; whether the word applies equally both ways is debated.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## stigma
+
+`D3-S-0061`
+
+A mark of disgrace associated with a circumstance, quality or person; in botany, the part of a flower that receives pollen.
+
+- **[COG]** Goffman (1963): stigma reduces a person "from a whole and usual person to a tainted, discounted one".
+- **[BIO]** Flower part receiving pollen; plural stigmata also names wounds in Christian tradition.
+- **[PEJ]** Use: to discount a person by one trait. Mechanism: the trait becomes the whole identity.
+
+**Transfer boundary:** Stigma can stop people seeking help; reducing it changes outcomes.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## stochastic parrot
+
+`D3-S-0062`
+
+A phrase for a language model that stitches together word patterns from its training data by probability, without reference to meaning.
+
+- **[DIG]** From Bender, Gebru, McMillan-Major and Shmitchell (2021), "On the Dangers of Stochastic Parrots", a scholarly critique of large language models' costs, biases and limits.
+- **[REL]** Supporters say it names a real limit of training on text alone. Others argue that later models show abilities the phrase does not account for. The question is open.
+- **[PEJ]** Use: as a scholarly claim it is argument; as a reflexive label it dismisses a system without examining it. Target: language models. Mechanism: the label stands in for the test.
+
+**Transfer boundary:** The paper's warnings about cost and bias stand apart from the question of understanding; what models understand is [UNK] under the Symmetry Rule.
+
+**Status:** [DEF]; [DIG] contested; [PEJ] PROVISIONAL
+
+---
+

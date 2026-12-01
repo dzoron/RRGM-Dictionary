@@ -367,3 +367,33 @@ The feeling of finding something funny or entertaining; also an entertainment.
 
 ---
 
+## ableism
+
+`D3-A-0026`
+
+Discrimination or prejudice against disabled people, including assuming non-disabled as the norm.
+
+- **[ECO]** Built environments and workplaces can exclude without anyone intending it.
+- **[PEJ]** Use: to lower or exclude disabled people. Mechanism: often structural rather than personal.
+
+**Transfer boundary:** Ableism can be in design as well as in attitude; fixing the design can remove it without blaming anyone.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## ageism
+
+`D3-A-0027`
+
+Prejudice or discrimination against people because of their age, especially older people.
+
+- **[LIN]** Coined by gerontologist Robert Butler (1969).
+- **[PEJ]** Use: to dismiss older or younger people as less capable. Mechanism: age stands in for ability.
+
+**Transfer boundary:** Age can correlate with some abilities; ageism is assuming the average applies to each person.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

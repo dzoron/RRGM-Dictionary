@@ -334,3 +334,33 @@ A Welsh word for longing for a home one cannot return to, or that never was.
 
 ---
 
+## hate speech
+
+`D3-H-0024`
+
+Speech that attacks or demeans people based on characteristics such as race, religion, ethnicity, sex, sexual orientation or disability.
+
+- **[REL]** Legal definitions differ by country: many restrict it by law, while the US protects most of it under the First Amendment.
+- **[PEJ]** Use: the speech itself lowers a group; the label is also argued over, with some saying it is applied too widely to restrict views.
+
+**Transfer boundary:** Where the line falls between offensive and prohibited speech is a live legal and political debate.
+
+**Status:** [DEF]; [REL] contested; [PEJ] PROVISIONAL
+
+---
+
+## homophobia
+
+`D3-H-0025`
+
+Dislike of, prejudice against or fear of gay, lesbian or bisexual people.
+
+- **[LIN]** Popularized by psychologist George Weinberg (1972); "phobia" here means hostility, not a clinical phobia.
+- **[PEJ]** Use: to exclude, shame or harm. Mechanism: social pressure enforces concealment.
+
+**Transfer boundary:** Supporters use the word for a real pattern of hostility; critics say it is sometimes applied to religious or moral disagreement that is not hatred.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

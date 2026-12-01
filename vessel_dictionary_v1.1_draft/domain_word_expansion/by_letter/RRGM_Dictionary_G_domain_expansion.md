@@ -146,3 +146,18 @@ Judging a claim as true or false based on its origin rather than its merits.
 
 ---
 
+## guilt by association
+
+`D3-G-0011`
+
+Judging someone guilty or bad because of people or groups they are linked to, rather than their own actions.
+
+- **[FOR]** An informal fallacy: a link is not evidence of the act.
+- **[PEJ]** Use: to taint a person through their contacts. Mechanism: any connection can be made to look damning.
+
+**Transfer boundary:** Associations can be evidence of shared aims when chosen and sustained; a single link proves little.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

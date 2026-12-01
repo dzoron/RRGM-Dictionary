@@ -130,3 +130,18 @@ The action or state of keeping careful watch for danger or difficulty.
 
 ---
 
+## victim blaming
+
+`D3-V-0010`
+
+Holding the victim of a harm wholly or partly responsible for it.
+
+- **[COG]** Linked to the just-world belief (Lerner): the wish to think people get what they deserve.
+- **[PEJ]** Use: to shift responsibility off the person who caused the harm. Mechanism: the victim is questioned while the act is not.
+
+**Transfer boundary:** Advice on reducing risk is not blame in itself; it becomes blame when it is used to excuse the harm.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

@@ -334,3 +334,33 @@ The tendency for extreme results to be followed by results closer to the average
 
 ---
 
+## ridicule
+
+`D3-R-0024`
+
+Mockery meant to make someone or something look foolish; as a verb, to mock.
+
+- **[REL]** Satire uses ridicule against the powerful; it can also enforce conformity against the weak.
+- **[PEJ]** Use: to shame or exclude. Mechanism: laughter recruits the audience, so the target faces a crowd.
+
+**Transfer boundary:** Many ideas later accepted were first ridiculed; ridicule is not a test of truth.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## reclaimed word
+
+`D3-R-0025`
+
+A word once used as a slur that members of the targeted group have taken back as a term of identity or pride.
+
+- **[LIN]** Reappropriation: the same word changes meaning with who uses it.
+- **[PEJ]** Mechanism: the target removes the word's power by choosing it. Use by outsiders can still carry the old harm.
+
+**Transfer boundary:** Reclamation is rarely unanimous within a group; some members keep rejecting the word.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

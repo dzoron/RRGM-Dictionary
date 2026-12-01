@@ -236,3 +236,18 @@ The feeling of being upset or annoyed because of being unable to change or achie
 
 ---
 
+## fat-shaming
+
+`D3-F-0017`
+
+Mocking, criticizing or humiliating people for their body weight.
+
+- **[BIO]** Research generally finds weight stigma does not lead to weight loss and is linked to worse health.
+- **[PEJ]** Use: to shame a body. Mechanism: frames weight as a moral failing.
+
+**Transfer boundary:** Talking about health is not shaming in itself; humiliation is.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

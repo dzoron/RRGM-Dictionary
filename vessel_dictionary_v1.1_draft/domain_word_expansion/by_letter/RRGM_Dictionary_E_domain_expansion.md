@@ -424,3 +424,33 @@ A feeling of listlessness and dissatisfaction from lack of interest or excitemen
 
 ---
 
+## epithet
+
+`D3-E-0030`
+
+A descriptive word or phrase attached to a name (Alexander the Great); also an abusive word or phrase.
+
+- **[LIN]** Homeric epithets: "rosy-fingered dawn", "swift-footed Achilles".
+- **[PEJ]** Use: a label that replaces the person. Mechanism: repeated enough, the tag is remembered and the person is not.
+
+**Transfer boundary:** The same word can be an honorific in one mouth and an insult in another.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## euphemism treadmill
+
+`D3-E-0031`
+
+The process by which a polite replacement word for something sensitive gradually takes on the negative associations of the word it replaced, so it is replaced in turn.
+
+- **[LIN]** Named by Steven Pinker (1994).
+- **[COG]** Suggests the attitude, not the word, carries the contempt.
+
+**Transfer boundary:** Changing words can still help by signalling respect; it cannot by itself change the attitude.
+
+**Status:** [DEF]
+
+---
+

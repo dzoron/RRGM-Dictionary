@@ -423,3 +423,35 @@ A deep, lasting sadness, often without obvious cause; also a pensive mood.
 
 ---
 
+## mansplaining
+
+`D3-M-0030`
+
+A man explaining something to a woman in a condescending way, often something she knows better than he does.
+
+- **[LIN]** Coined online around 2008, after Rebecca Solnit's essay "Men Explain Things to Me".
+- **[REL]** Supporters say it names a real, common pattern. Critics say the word itself generalizes by sex and can be used to dismiss a man's point without answering it.
+- **[PEJ]** Use: as a description of behaviour, or as a label to end an exchange. Both uses occur.
+
+**Transfer boundary:** The pattern and the word are separate questions: the behaviour can be real while a given use of the word is unfair.
+
+**Status:** [DEF]; [REL] contested; [PEJ] PROVISIONAL
+
+---
+
+## microaggression
+
+`D3-M-0031`
+
+A brief, often unintentional comment or action that conveys a slight toward a member of a marginalized group.
+
+- **[COG]** Coined by psychiatrist Chester Pierce (1970); expanded by Derald Wing Sue (2007).
+- **[REL]** Supporters say the cumulative effect is real. Critics, such as Lilienfeld (2017), say the concept is loosely defined and the evidence for harm is thin.
+- **[PEJ]** Use: the slight itself; also the label, which some say is used to police ordinary speech.
+
+**Transfer boundary:** Intent and effect can differ; the debate is over how much weight each should get.
+
+**Status:** [DEF]; [COG] contested; [PEJ] PROVISIONAL
+
+---
+

@@ -205,3 +205,47 @@ Perfect happiness or great joy.
 
 ---
 
+## belittling
+
+`D3-B-0015`
+
+Making someone or something seem unimportant or small.
+
+- **[PEJ]** Use: to lower someone's sense of worth or the value of what they did. Mechanism: repeated small dismissals add up.
+
+**Transfer boundary:** Honest criticism names a flaw; belittling shrinks the person.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## bullying
+
+`D3-B-0016`
+
+Repeated, deliberate behaviour meant to harm, intimidate or dominate someone weaker or less able to defend themselves.
+
+- **[COG]** Researchers usually require repetition, intent and a power imbalance.
+- **[PEJ]** Use: physical, verbal or social. Mechanism: isolation makes the target easier to keep down.
+
+**Transfer boundary:** A single conflict between equals is not bullying; the power gap matters.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## bigotry
+
+`D3-B-0017`
+
+Intolerance toward people who hold different opinions or belong to different groups.
+
+- **[PEJ]** Use: to exclude or demean the other group. Mechanism: the belief is held against evidence and resists change.
+- **[REL]** Each side of many disputes accuses the other of it.
+
+**Transfer boundary:** Disagreeing is not bigotry; refusing to tolerate people who disagree, or who differ, is.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+

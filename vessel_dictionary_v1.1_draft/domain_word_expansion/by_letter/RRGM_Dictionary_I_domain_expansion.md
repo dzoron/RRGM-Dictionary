@@ -305,3 +305,18 @@ Mild anger or annoyance; also soreness or inflammation of the body.
 
 ---
 
+## infantilizing
+
+`D3-I-0022`
+
+Treating an adult as a child, as if unable to make their own decisions.
+
+- **[PEJ]** Use: often aimed at older people, disabled people or women. Mechanism: decisions are taken from them "for their own good".
+- **[COG]** Can reduce the target's actual confidence and independence over time.
+
+**Transfer boundary:** Real protection needs exist; the harm is removing choice where capacity remains.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
