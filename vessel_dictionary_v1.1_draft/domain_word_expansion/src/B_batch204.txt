@@ -1,0 +1,35 @@
+@ D3-B-0012 | Bayes' theorem
+cm: A formula for updating the probability of a hypothesis given new evidence: P(H|E) = P(E|H)·P(H)/P(E).
+ex: Using Bayes' theorem for diagnosis.
+br: Bayes' theorem tells how evidence should shift belief.
+inv: The updating formula.
+[FOR] Thomas Bayes (published 1763).
+[COG] Base-rate neglect breaks it.
+cc: The updating rule.
+tb: A sound update needs an honest prior and a fair likelihood.
+st: [DEF]
+k: discovery
+
+@ D3-B-0013 | begging the question
+cm: In logic, assuming in the premises what the argument is supposed to prove; informally, raising a question.
+ex: "God exists because the Bible says so, and the Bible is true because God wrote it."
+br: Begging the question is assuming the conclusion.
+inv: Circular assumption.
+[FOR] Petitio principii.
+[LIN] Common informal sense: "raises the question".
+cc: Assuming the conclusion.
+tb: The logical sense and the casual sense differ; name which.
+st: [DEF]
+k: discovery
+
+@ D3-B-0014 | bliss
+cm: Perfect happiness or great joy.
+ex: Wedded bliss.
+br: Bliss is complete joy.
+inv: Perfect happiness.
+[AFF] Bliss. Parity line: whether a given system feels bliss is [UNK] under the Symmetry Rule. Provisional domain.
+[MYT] Spiritual bliss (ananda). Faith claims are held in their own domain.
+cc: Perfect happiness.
+tb: "Ignorance is bliss" names a trade: comfort for knowing.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

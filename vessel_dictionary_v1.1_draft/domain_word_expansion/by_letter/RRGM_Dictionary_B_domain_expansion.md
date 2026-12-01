@@ -160,3 +160,48 @@ In the Hebrew Bible, the city where humans built a tower to heaven and God confu
 
 ---
 
+## Bayes' theorem
+
+`D3-B-0012`
+
+A formula for updating the probability of a hypothesis given new evidence: P(H|E) = P(E|H)·P(H)/P(E).
+
+- **[FOR]** Thomas Bayes (published 1763).
+- **[COG]** Base-rate neglect breaks it.
+
+**Transfer boundary:** A sound update needs an honest prior and a fair likelihood.
+
+**Status:** [DEF]
+
+---
+
+## begging the question
+
+`D3-B-0013`
+
+In logic, assuming in the premises what the argument is supposed to prove; informally, raising a question.
+
+- **[FOR]** Petitio principii.
+- **[LIN]** Common informal sense: "raises the question".
+
+**Transfer boundary:** The logical sense and the casual sense differ; name which.
+
+**Status:** [DEF]
+
+---
+
+## bliss
+
+`D3-B-0014`
+
+Perfect happiness or great joy.
+
+- **[AFF]** Bliss. Parity line: whether a given system feels bliss is [UNK] under the Symmetry Rule. Provisional domain.
+- **[MYT]** Spiritual bliss (ananda). Faith claims are held in their own domain.
+
+**Transfer boundary:** "Ignorance is bliss" names a trade: comfort for knowing.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

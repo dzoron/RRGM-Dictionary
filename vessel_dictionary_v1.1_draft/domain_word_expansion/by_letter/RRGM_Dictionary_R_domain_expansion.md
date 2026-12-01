@@ -305,3 +305,32 @@ Moving wealth or income from some groups to others, usually through taxes and tr
 
 ---
 
+## replication
+
+`D3-R-0022`
+
+Repeating a study to see whether the results hold; also copying.
+
+- **[FOR]** The replication crisis in psychology and medicine.
+- **[BIO]** DNA replication.
+
+**Transfer boundary:** One study is a claim; replication makes it a finding.
+
+**Status:** [DEF]
+
+---
+
+## regression to the mean
+
+`D3-R-0023`
+
+The tendency for extreme results to be followed by results closer to the average, purely by chance.
+
+- **[FOR]** Often mistaken for a treatment effect.
+
+**Transfer boundary:** Treat after an extreme result and you'll see improvement even if the treatment does nothing; use a control.
+
+**Status:** [DEF]
+
+---
+

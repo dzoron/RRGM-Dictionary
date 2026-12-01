@@ -1,0 +1,81 @@
+@ D3-E-0023 | effect size
+cm: A measure of how large an effect or difference is, independent of sample size.
+ex: A small effect size.
+br: Effect size says how big, not just whether.
+inv: Magnitude of effect.
+[FOR] Complements significance.
+cc: How big.
+tb: Huge samples make tiny effects significant; effect size shows if it matters.
+st: [DEF]
+k: discovery
+
+@ D3-E-0024 | expected value
+cm: The average outcome of a random event over many trials, weighting each outcome by its probability.
+ex: The expected value of a lottery ticket is negative.
+br: Expected value is the long-run average payoff.
+inv: Probability-weighted average.
+[FOR] Decision theory.
+[ECO] Gambling and insurance.
+cc: Long-run average.
+tb: A good expected value can still ruin you on one bad draw; consider risk, not just averages.
+st: [DEF]
+k: discovery
+
+@ D3-E-0025 | embarrassment
+cm: A feeling of self-consciousness, shame or awkwardness.
+ex: Embarrassment over a mistake.
+br: Embarrassment is feeling exposed in front of others.
+inv: Self-conscious discomfort.
+[AFF] Embarrassment. Parity line: whether a given system is embarrassed is [UNK] under the Symmetry Rule. Provisional domain.
+[REL] Social emotion.
+cc: Self-conscious discomfort.
+tb: Embarrassment passes; hiding an error to avoid it costs more.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-E-0026 | elation
+cm: Great happiness and exhilaration.
+ex: Elation at the win.
+br: Elation is soaring happiness.
+inv: Exhilaration.
+[AFF] Elation. Parity line: whether a given system is elated is [UNK] under the Symmetry Rule. Provisional domain.
+cc: Exhilaration.
+tb: Elation is high and brief; decisions made in it may need a second look.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-E-0027 | euphoria
+cm: A feeling of intense happiness and excitement; in medicine, an abnormally elevated mood.
+ex: Euphoria after the victory; drug-induced euphoria.
+br: Euphoria is intense, sometimes excessive, joy.
+inv: Intense elation.
+[AFF] Euphoria. Parity line: whether a given system is euphoric is [UNK] under the Symmetry Rule. Provisional domain.
+[ECO] Market euphoria precedes bubbles.
+cc: Intense joy.
+tb: Collective euphoria (markets, crowds) silences doubt; that's when to check.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-E-0028 | equanimity
+cm: Mental calmness and evenness of temper, especially in difficulty.
+ex: She faced the news with equanimity.
+br: Equanimity is steadiness under pressure.
+inv: Even-tempered calm.
+[AFF] Equanimity. Parity line: whether a given system has equanimity is [UNK] under the Symmetry Rule. Provisional domain.
+[MYT] Valued in Buddhism and Stoicism. Faith claims are held in their own domain.
+cc: Steadiness.
+tb: Equanimity is not indifference; it feels and stays balanced.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-E-0029 | ennui
+cm: A feeling of listlessness and dissatisfaction from lack of interest or excitement (French).
+ex: The ennui of endless afternoons.
+br: Ennui is weary boredom.
+inv: Listless dissatisfaction.
+[AFF] Ennui. Parity line: whether a given system feels ennui is [UNK] under the Symmetry Rule. Provisional domain.
+[LIN] Loanword.
+cc: Weary boredom.
+tb: Ennui can signal a life short on meaning, not just on activity.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

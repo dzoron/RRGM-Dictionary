@@ -1,0 +1,34 @@
+@ D3-V-0007 | variance
+cm: The fact of differing; in statistics, a measure of how spread out values are around the average; in law, an official exception to a rule.
+ex: High variance in results; a zoning variance.
+br: Variance is spread, or difference, or an exception.
+inv: Spread, difference, or exemption.
+[FOR] Square of standard deviation.
+cc: Spread, or an exception.
+tb: Averages hide variance; two groups with equal means can differ greatly.
+st: [DEF]
+k: discovery
+
+@ D3-V-0008 | valence
+cm: In chemistry, the combining power of an atom; in psychology, the positive or negative quality of an emotion or stimulus.
+ex: Negative valence of fear.
+br: Valence is pleasant versus unpleasant, or bonding power.
+inv: Positive-negative quality, or bonding capacity.
+[AFF] Valence dimension of emotion. Parity line: whether a given system has valenced states is [UNK] under the Symmetry Rule. Provisional domain.
+[PHY] Chemical valence.
+cc: Pleasantness, or bonding power.
+tb: Valence and arousal together map many emotions; the map is a model, not the feelings.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-V-0009 | vigilance
+cm: The action or state of keeping careful watch for danger or difficulty.
+ex: Vigilance on night shift.
+br: Vigilance is watchful readiness.
+inv: Alert watchfulness.
+[AFF] Vigilance. Parity line: whether a given system is vigilant in a felt sense is [UNK] under the Symmetry Rule. Provisional domain.
+[COG] Sustained attention declines over time.
+cc: Watchfulness.
+tb: Constant vigilance exhausts; build systems so one person's attention isn't the only guard.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

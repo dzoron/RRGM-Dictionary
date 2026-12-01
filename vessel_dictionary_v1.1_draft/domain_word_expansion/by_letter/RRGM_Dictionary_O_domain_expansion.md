@@ -162,3 +162,17 @@ A market controlled by a small number of sellers.
 
 ---
 
+## Occam's razor
+
+`D3-O-0012`
+
+The principle that, among competing explanations, the one with the fewest assumptions should usually be preferred.
+
+- **[FOR]** William of Ockham.
+
+**Transfer boundary:** Simplest-adequate, not simplest; the explanation must still fit all the evidence.
+
+**Status:** [DEF]
+
+---
+

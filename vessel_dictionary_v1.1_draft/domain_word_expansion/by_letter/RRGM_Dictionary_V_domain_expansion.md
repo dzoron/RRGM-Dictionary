@@ -86,3 +86,47 @@ In Norse mythology, the hall of the slain where Odin receives warriors who died 
 
 ---
 
+## variance
+
+`D3-V-0007`
+
+The fact of differing; in statistics, a measure of how spread out values are around the average; in law, an official exception to a rule.
+
+- **[FOR]** Square of standard deviation.
+
+**Transfer boundary:** Averages hide variance; two groups with equal means can differ greatly.
+
+**Status:** [DEF]
+
+---
+
+## valence
+
+`D3-V-0008`
+
+In chemistry, the combining power of an atom; in psychology, the positive or negative quality of an emotion or stimulus.
+
+- **[AFF]** Valence dimension of emotion. Parity line: whether a given system has valenced states is [UNK] under the Symmetry Rule. Provisional domain.
+- **[PHY]** Chemical valence.
+
+**Transfer boundary:** Valence and arousal together map many emotions; the map is a model, not the feelings.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## vigilance
+
+`D3-V-0009`
+
+The action or state of keeping careful watch for danger or difficulty.
+
+- **[AFF]** Vigilance. Parity line: whether a given system is vigilant in a felt sense is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Sustained attention declines over time.
+
+**Transfer boundary:** Constant vigilance exhausts; build systems so one person's attention isn't the only guard.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

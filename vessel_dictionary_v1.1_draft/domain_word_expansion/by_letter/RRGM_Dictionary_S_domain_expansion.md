@@ -602,3 +602,189 @@ The process by which order emerges from local interactions without central contr
 
 ---
 
+## statistical significance
+
+`D3-S-0042`
+
+A result unlikely enough under the null hypothesis to pass a chosen threshold, often p < 0.05.
+
+- **[FOR]** Not the same as important.
+
+**Transfer boundary:** Significant does not mean large or meaningful; ask the effect size.
+
+**Status:** [DEF]
+
+---
+
+## selection bias
+
+`D3-S-0043`
+
+Distortion caused by the way a sample is chosen, so it doesn't represent the population.
+
+- **[FOR]** Includes survivorship bias.
+
+**Transfer boundary:** Ask how the cases got into the data.
+
+**Status:** [DEF]
+
+---
+
+## sampling bias
+
+`D3-S-0044`
+
+Bias in which some members of a population are more likely to be sampled than others.
+
+- **[FOR]** A form of selection bias.
+
+**Transfer boundary:** Many studies sample mainly from Western students; generalizing beyond them is a leap.
+
+**Status:** [DEF]
+
+---
+
+## syllogism
+
+`D3-S-0045`
+
+A form of reasoning with two premises and a conclusion, such as "All men are mortal; Socrates is a man; so Socrates is mortal".
+
+- **[FOR]** Aristotle's logic.
+
+**Transfer boundary:** A valid syllogism with a false premise gives a false conclusion.
+
+**Status:** [DEF]
+
+---
+
+## sufficient condition
+
+`D3-S-0046`
+
+A condition that, if present, guarantees an outcome.
+
+- **[FOR]** Paired with necessary condition.
+
+**Transfer boundary:** Sufficient is not necessary; other routes may lead to the same outcome.
+
+**Status:** [DEF]
+
+---
+
+## straw man
+
+`D3-S-0047`
+
+A misrepresented, weaker version of an opponent's argument set up to be easily defeated.
+
+- **[FOR]** Fallacy.
+
+**Transfer boundary:** Restate their view so they'd agree it's theirs before answering.
+
+**Status:** [DEF]
+
+---
+
+## steel man
+
+`D3-S-0048`
+
+The strongest version of an opponent's argument, built in order to engage it fairly.
+
+- **[FOR]** The opposite of a straw man.
+
+**Transfer boundary:** If your answer only beats a weaker version, it hasn't answered the view.
+
+**Status:** [DEF]
+
+---
+
+## slippery slope
+
+`D3-S-0049`
+
+An argument that one step will lead to a chain of events ending in disaster, often without evidence for each step.
+
+- **[FOR]** Fallacious when the links are unsupported.
+
+**Transfer boundary:** Some slopes are real (drift); ask for evidence at each link.
+
+**Status:** [DEF]
+
+---
+
+## subset
+
+`D3-S-0050`
+
+A set all of whose members are also members of another set.
+
+- **[FOR]** Set theory.
+
+**Transfer boundary:** What's true of the whole may not hold of a subset, and the reverse.
+
+**Status:** [DEF]
+
+---
+
+## serenity
+
+`D3-S-0051`
+
+A state of calm and peace.
+
+- **[AFF]** Serenity. Parity line: whether a given system is serene is [UNK] under the Symmetry Rule. Provisional domain.
+- **[MYT]** The Serenity Prayer. Faith claims are held in their own domain.
+
+**Transfer boundary:** Serenity isn't the absence of trouble; it's steadiness in it.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## schadenfreude
+
+`D3-S-0052`
+
+Pleasure derived from another person's misfortune (German).
+
+- **[AFF]** Schadenfreude. Parity line: whether a given system feels schadenfreude is [UNK] under the Symmetry Rule. Provisional domain.
+- **[LIN]** Loanword.
+
+**Transfer boundary:** Common and human; worth noticing before acting on it.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## saudade
+
+`D3-S-0053`
+
+A deep, melancholic longing for something or someone absent (Portuguese).
+
+- **[AFF]** Saudade. Parity line: whether a given system feels saudade is [UNK] under the Symmetry Rule. Provisional domain.
+- **[LIN]** Often called untranslatable.
+
+**Transfer boundary:** Explained in a phrase, not a word; "untranslatable" usually means "needs a sentence".
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## suspense
+
+`D3-S-0054`
+
+A state of anxious uncertainty about what will happen.
+
+- **[AFF]** Suspense. Parity line: whether a given system feels suspense is [UNK] under the Symmetry Rule. Provisional domain.
+- **[LIN]** Storytelling device.
+
+**Transfer boundary:** Suspense is built from withheld information and anticipation.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

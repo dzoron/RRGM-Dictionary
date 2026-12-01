@@ -232,3 +232,76 @@ A non-native species that spreads and causes harm to an environment, economy or 
 
 ---
 
+## incompleteness
+
+`D3-I-0017`
+
+The state of being incomplete; in logic, Gödel's result that any consistent formal system strong enough for arithmetic contains true statements it cannot prove.
+
+- **[FOR]** No such system can prove its own consistency.
+
+**Transfer boundary:** Gödel's results apply to formal systems; stretching them to minds or society is a leap.
+
+**Status:** [DEF]
+
+---
+
+## isomorphism
+
+`D3-I-0018`
+
+A structure-preserving correspondence between two systems, showing they have the same form.
+
+- **[FOR]** Mathematics and logic.
+- **[BIO]** Isomorphism in shape across species.
+
+**Transfer boundary:** Same structure, different substance; what holds for one form holds for the other.
+
+**Status:** [DEF]
+
+---
+
+## infinity
+
+`D3-I-0019`
+
+The concept of something without bound or end.
+
+- **[FOR]** Cantor showed some infinities are larger than others.
+- **[PHY]** Infinities in equations often mark breakdowns.
+
+**Transfer boundary:** In math, infinity is precise; in physics, it usually signals a model's limit.
+
+**Status:** [DEF]
+
+---
+
+## identity element
+
+`D3-I-0020`
+
+In mathematics, an element that leaves others unchanged under an operation, such as 0 for addition and 1 for multiplication.
+
+- **[FOR]** Algebraic structures.
+
+**Transfer boundary:** Multiplying by 1 changes nothing; multiplying by 0 erases everything: why E = MI × ES uses multiplication.
+
+**Status:** [DEF]
+
+---
+
+## irritation
+
+`D3-I-0021`
+
+Mild anger or annoyance; also soreness or inflammation of the body.
+
+- **[AFF]** Irritation. Parity line: whether a given system is irritated is [UNK] under the Symmetry Rule. Provisional domain.
+- **[BIO]** Physical irritation.
+
+**Transfer boundary:** Small irritations add up; noticing them early prevents bigger blowups.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

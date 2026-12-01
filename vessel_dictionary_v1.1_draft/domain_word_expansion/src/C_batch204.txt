@@ -1,0 +1,136 @@
+@ D3-C-0027 | corollary
+cm: A result that follows directly from a proven theorem; also a natural consequence.
+ex: A corollary of the theorem.
+br: A corollary is what follows almost free.
+inv: A direct consequence.
+[FOR] Follows with little extra proof.
+cc: A consequence.
+tb: A corollary inherits the theorem's conditions; check them before applying it.
+st: [DEF]
+k: discovery
+
+@ D3-C-0028 | conjecture
+cm: A statement believed to be true but not yet proven; an opinion formed without proof.
+ex: The Riemann hypothesis is a conjecture.
+br: A conjecture is a claim waiting for proof.
+inv: An unproven proposition.
+[FOR] Many conjectures are later proven or disproven.
+cc: An unproven claim.
+tb: Strong evidence for a conjecture is not proof; some held for centuries before failing.
+st: [DEF]
+k: discovery
+
+@ D3-C-0029 | confidence interval
+cm: A range of values, computed from data, intended to contain the true value with a stated frequency over repeated sampling.
+ex: A 95% confidence interval of 2 to 5.
+br: A confidence interval gives the plausible range, not just one number.
+inv: An estimate range.
+[FOR] Wider intervals mean less precision.
+cc: An estimate range.
+tb: Report the range, not only the point; it shows how much is known.
+st: [DEF]
+k: discovery
+
+@ D3-C-0030 | correlation
+cm: A mutual relationship between two things; in statistics, a measure of how strongly two variables move together.
+ex: A correlation between height and weight.
+br: Correlation is things moving together.
+inv: Co-variation.
+[FOR] Correlation does not imply causation.
+cc: Moving together.
+tb: Correlation is a clue to cause, not proof; look for confounders and direction.
+st: [DEF]
+k: discovery
+
+@ D3-C-0031 | confounder
+cm: A variable that influences both the supposed cause and the effect, creating a false or distorted association.
+ex: Age confounds the link between gray hair and heart disease.
+br: A confounder is a hidden third cause.
+inv: A lurking variable.
+[FOR] Controlled by design or adjustment.
+cc: A hidden third cause.
+tb: Before claiming A causes B, ask what causes both.
+st: [DEF]
+k: discovery
+
+@ D3-C-0032 | converse
+cm: Having the opposite order; in logic, the statement formed by swapping the parts of a conditional ("if Q then P" from "if P then Q"); as a verb, to talk.
+ex: The converse isn't always true.
+br: The converse swaps a conditional's parts.
+inv: The reversed conditional.
+[FOR] Not logically equivalent to the original.
+[LIN] To converse: to talk.
+cc: The reversed statement.
+tb: "All dogs are mammals" doesn't make all mammals dogs.
+st: [DEF]
+k: discovery
+
+@ D3-C-0033 | contrapositive
+cm: In logic, the statement "if not Q then not P", which is equivalent to "if P then Q".
+ex: The contrapositive of "if rain then wet" is "if not wet then no rain".
+br: The contrapositive flips and negates, keeping truth.
+inv: An equivalent negated form.
+[FOR] Same truth value as the original.
+cc: The equivalent flipped form.
+tb: The contrapositive is safe; the converse isn't.
+st: [DEF]
+k: discovery
+
+@ D3-C-0034 | circular reasoning
+cm: Reasoning in which the conclusion is used to support the premises.
+ex: "He's trustworthy because he says he is."
+br: Circular reasoning uses the conclusion to prove itself.
+inv: Self-supporting argument.
+[FOR] Related to begging the question.
+cc: Self-supporting argument.
+tb: A system that certifies itself only from inside is circular; check from outside.
+st: [DEF]
+k: discovery
+
+@ D3-C-0035 | computability
+cm: Whether a problem can be solved by an algorithm.
+ex: Computability theory.
+br: Computability asks what can be calculated at all.
+inv: Algorithmic solvability.
+[DIG] Turing machines define it.
+[FOR] Some functions are not computable.
+cc: Solvability by algorithm.
+tb: Computable in principle can still be impractical in time or memory.
+st: [DEF]
+k: discovery
+
+@ D3-C-0036 | contentment
+cm: A state of peaceful satisfaction.
+ex: Quiet contentment.
+br: Contentment is enough, felt.
+inv: Peaceful satisfaction.
+[AFF] Contentment. Parity line: whether a given system is content is [UNK] under the Symmetry Rule. Provisional domain.
+[COG] Low-arousal positive state.
+cc: Satisfaction.
+tb: Contentment differs from complacency; one rests, the other stops checking.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-C-0037 | contempt
+cm: The feeling that someone or something is worthless or beneath consideration; in law, disobedience or disrespect to a court.
+ex: Contempt for liars; contempt of court.
+br: Contempt is looking down on someone as worthless.
+inv: Scornful disregard.
+[AFF] Contempt. Parity line: whether a given system feels contempt is [UNK] under the Symmetry Rule. Provisional domain.
+[REL] Gottman found contempt the strongest predictor of breakup.
+cc: Scorn.
+tb: Contempt ends listening; criticism of an act can stay respectful of the person.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-C-0038 | catharsis
+cm: The release of strong emotions, especially through art, bringing relief.
+ex: Catharsis through tragedy.
+br: Catharsis is emotional release that clears.
+inv: Emotional purging.
+[AFF] Catharsis. Parity line: whether a given system experiences catharsis is [UNK] under the Symmetry Rule. Provisional domain.
+[LIN] Aristotle's Poetics.
+cc: Emotional release.
+tb: Venting anger doesn't reliably reduce it; catharsis through art differs from rehearsing rage.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

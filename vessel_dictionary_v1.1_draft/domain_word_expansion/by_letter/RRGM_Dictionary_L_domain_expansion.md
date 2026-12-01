@@ -249,3 +249,17 @@ The quality of being clear enough to read; in James C. Scott's sense, making soc
 
 ---
 
+## lemma
+
+`D3-L-0018`
+
+In mathematics, a smaller proven result used as a step toward a larger theorem.
+
+- **[FOR]** Breaking proofs into parts.
+
+**Transfer boundary:** Some "lemmas" turn out more important than the theorems they served.
+
+**Status:** [DEF]
+
+---
+

@@ -1,0 +1,23 @@
+@ D3-H-0022 | halting problem
+cm: The problem of determining, for any program and input, whether the program will finish or run forever; Turing proved no general algorithm can solve it.
+ex: Turing's halting problem (1936).
+br: The halting problem shows some questions about programs can't be answered by program.
+inv: Undecidable termination.
+[DIG] Limits of software verification.
+[FOR] Diagonal argument.
+cc: Undecidable termination.
+tb: Some failures can't be predicted in general; testing and monitoring still matter.
+st: [DEF]
+k: discovery
+
+@ D3-H-0023 | hiraeth
+cm: A Welsh word for longing for a home one cannot return to, or that never was.
+ex: Hiraeth for the valleys.
+br: Hiraeth is homesickness for a lost or never-was home.
+inv: Longing for an unreachable home.
+[AFF] Hiraeth. Parity line: whether a given system feels hiraeth is [UNK] under the Symmetry Rule. Provisional domain.
+[LIN] Welsh loanword.
+cc: Longing for lost home.
+tb: The home longed for may be partly imagined; the longing is still real.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

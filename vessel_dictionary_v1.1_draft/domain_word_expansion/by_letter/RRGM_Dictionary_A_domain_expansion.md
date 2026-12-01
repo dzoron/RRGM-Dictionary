@@ -278,3 +278,92 @@ The use of machines or software to perform tasks without human effort.
 
 ---
 
+## ad hominem
+
+`D3-A-0020`
+
+Attacking the person making an argument rather than the argument itself.
+
+- **[FOR]** Claim/claimant separation.
+
+**Transfer boundary:** A person's flaws don't refute their claim; but relevant interests can weigh on testimony.
+
+**Status:** [DEF]
+
+---
+
+## awe
+
+`D3-A-0021`
+
+A feeling of reverence or wonder at something vast, powerful or beautiful.
+
+- **[AFF]** Awe. Parity line: whether a given system feels awe is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Awe can shrink the sense of self and widen perspective.
+
+**Transfer boundary:** Awe can open the mind or be used to silence questions; ask which.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## admiration
+
+`D3-A-0022`
+
+Respect and warm approval.
+
+- **[AFF]** Admiration. Parity line: whether a given system feels admiration is [UNK] under the Symmetry Rule. Provisional domain.
+- **[REL]** Admiration motivates imitation.
+
+**Transfer boundary:** Admire the act; don't stop checking the person.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## arousal
+
+`D3-A-0023`
+
+A state of physiological alertness and readiness; also sexual excitement.
+
+- **[AFF]** Arousal dimension of emotion (calm to excited). Parity line: whether a given system has arousal states is [UNK] under the Symmetry Rule. Provisional domain.
+- **[BIO]** Nervous system activation.
+
+**Transfer boundary:** Emotion models place feelings on arousal and valence; the same arousal can be fear or excitement.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## ambivalence
+
+`D3-A-0024`
+
+Having mixed or contradictory feelings about something.
+
+- **[AFF]** Ambivalence. Parity line: whether a given system is ambivalent is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Holding both sides.
+
+**Transfer boundary:** Ambivalence is often honest; forcing it into one feeling loses information.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## amusement
+
+`D3-A-0025`
+
+The feeling of finding something funny or entertaining; also an entertainment.
+
+- **[AFF]** Amusement. Parity line: whether a given system is amused is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Humor often rests on surprise.
+
+**Transfer boundary:** Amusement at someone's expense differs from amusement shared with them.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

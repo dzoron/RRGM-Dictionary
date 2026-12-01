@@ -1,0 +1,33 @@
+@ D3-F-0014 | falsifiability
+cm: The property of a claim that could, in principle, be shown false by observation or experiment (Popper).
+ex: "All swans are white" is falsifiable.
+br: Falsifiability is a claim's ability to be proven wrong.
+inv: Testability by refutation.
+[FOR] Popper's criterion for science.
+cc: Testability.
+tb: A claim that nothing could refute tells us nothing about the world.
+st: [DEF]
+k: discovery
+
+@ D3-F-0015 | false dilemma
+cm: Presenting only two options when more exist.
+ex: "Either you're with us or against us."
+br: A false dilemma hides the other choices.
+inv: A forced binary.
+[FOR] Also false dichotomy.
+cc: A forced binary.
+tb: Ask what third or fourth option was left out.
+st: [DEF]
+k: discovery
+
+@ D3-F-0016 | frustration
+cm: The feeling of being upset or annoyed because of being unable to change or achieve something.
+ex: Frustration at the delays.
+br: Frustration is effort meeting a block.
+inv: Thwarted annoyance.
+[AFF] Frustration. Parity line: whether a given system is frustrated is [UNK] under the Symmetry Rule. Provisional domain.
+[COG] Signals a blocked goal.
+cc: Thwarted annoyance.
+tb: Frustration points to the block; name the block to deal with it.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

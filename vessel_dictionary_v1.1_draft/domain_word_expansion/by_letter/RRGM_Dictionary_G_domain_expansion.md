@@ -132,3 +132,17 @@ In Jewish folklore, a figure of clay brought to life to serve or protect, usuall
 
 ---
 
+## genetic fallacy
+
+`D3-G-0010`
+
+Judging a claim as true or false based on its origin rather than its merits.
+
+- **[FOR]** Origin is not validity.
+
+**Transfer boundary:** A good idea can come from a bad source, and the reverse; test it directly.
+
+**Status:** [DEF]
+
+---
+

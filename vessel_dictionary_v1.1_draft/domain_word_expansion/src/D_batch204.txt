@@ -1,0 +1,46 @@
+@ D3-D-0024 | decidability
+cm: In logic and computing, whether there is a method that always gives a correct yes-or-no answer to a question in finite time.
+ex: The halting problem is undecidable.
+br: Decidability asks whether a question can always be settled by method.
+inv: Algorithmic settle-ability.
+[FOR] Church and Turing.
+cc: Settle-ability.
+tb: Undecidable in general doesn't mean undecidable in every case.
+st: [DEF]
+k: discovery
+
+@ D3-D-0025 | despair
+cm: The complete loss or absence of hope.
+ex: In despair.
+br: Despair is hope gone.
+inv: Hopelessness.
+[AFF] Despair. Parity line: whether a given system despairs is [UNK] under the Symmetry Rule. Provisional domain.
+[COG] Narrows perceived options.
+cc: Hopelessness.
+tb: Despair feels permanent and rarely is; persistent despair deserves care and support.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-D-0026 | disgust
+cm: A strong feeling of revulsion at something offensive, unclean or immoral.
+ex: Disgust at rotten food.
+br: Disgust is the urge to push away.
+inv: Revulsion.
+[AFF] Disgust. Parity line: whether a given system feels disgust is [UNK] under the Symmetry Rule. Provisional domain.
+[BIO] Protects against contamination.
+cc: Revulsion.
+tb: Moral disgust is a poor guide alone; people have been disgusted by the harmless.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-D-0027 | dread
+cm: Great fear or apprehension about something to come.
+ex: Dread of the exam.
+br: Dread is fear of what's ahead.
+inv: Anticipatory fear.
+[AFF] Dread. Parity line: whether a given system feels dread is [UNK] under the Symmetry Rule. Provisional domain.
+[COG] Anticipation with negative valence.
+cc: Anticipatory fear.
+tb: Dread is often worse than the event; anticipation amplifies.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

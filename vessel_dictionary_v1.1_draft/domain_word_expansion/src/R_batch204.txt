@@ -1,0 +1,22 @@
+@ D3-R-0022 | replication
+cm: Repeating a study to see whether the results hold; also copying.
+ex: The finding failed replication.
+br: Replication checks a result by doing it again.
+inv: Repetition of a study.
+[FOR] The replication crisis in psychology and medicine.
+[BIO] DNA replication.
+cc: Repeating a study.
+tb: One study is a claim; replication makes it a finding.
+st: [DEF]
+k: discovery
+
+@ D3-R-0023 | regression to the mean
+cm: The tendency for extreme results to be followed by results closer to the average, purely by chance.
+ex: A star rookie's second season is often worse.
+br: Regression to the mean is extremes drifting back to normal.
+inv: Return toward average.
+[FOR] Often mistaken for a treatment effect.
+cc: Return toward average.
+tb: Treat after an extreme result and you'll see improvement even if the treatment does nothing; use a control.
+st: [DEF]
+k: discovery

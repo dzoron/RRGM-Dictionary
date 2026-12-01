@@ -1,0 +1,57 @@
+@ D3-I-0017 | incompleteness
+cm: The state of being incomplete; in logic, Gödel's result that any consistent formal system strong enough for arithmetic contains true statements it cannot prove.
+ex: Gödel's incompleteness theorems.
+br: Incompleteness means some truths lie beyond a system's proofs.
+inv: Unprovable truths in a system.
+[FOR] No such system can prove its own consistency.
+cc: Limits of proof.
+tb: Gödel's results apply to formal systems; stretching them to minds or society is a leap.
+st: [DEF]
+k: discovery
+
+@ D3-I-0018 | isomorphism
+cm: A structure-preserving correspondence between two systems, showing they have the same form.
+ex: Two graphs are isomorphic.
+br: An isomorphism shows two things share one structure.
+inv: Structural sameness.
+[FOR] Mathematics and logic.
+[BIO] Isomorphism in shape across species.
+cc: Structural sameness.
+tb: Same structure, different substance; what holds for one form holds for the other.
+st: [DEF]
+k: discovery
+
+@ D3-I-0019 | infinity
+cm: The concept of something without bound or end.
+ex: Counting to infinity.
+br: Infinity is without end.
+inv: Endlessness.
+[FOR] Cantor showed some infinities are larger than others.
+[PHY] Infinities in equations often mark breakdowns.
+cc: Endlessness.
+tb: In math, infinity is precise; in physics, it usually signals a model's limit.
+st: [DEF]
+k: discovery
+
+@ D3-I-0020 | identity element
+cm: In mathematics, an element that leaves others unchanged under an operation, such as 0 for addition and 1 for multiplication.
+ex: x + 0 = x.
+br: An identity element changes nothing.
+inv: The neutral element.
+[FOR] Algebraic structures.
+cc: The neutral element.
+tb: Multiplying by 1 changes nothing; multiplying by 0 erases everything: why E = MI × ES uses multiplication.
+st: [DEF]
+k: discovery
+
+@ D3-I-0021 | irritation
+cm: Mild anger or annoyance; also soreness or inflammation of the body.
+ex: Skin irritation; irritation at the noise.
+br: Irritation is a low-level annoyance, or soreness.
+inv: Annoyance, or inflammation.
+[AFF] Irritation. Parity line: whether a given system is irritated is [UNK] under the Symmetry Rule. Provisional domain.
+[BIO] Physical irritation.
+cc: Annoyance, or soreness.
+tb: Small irritations add up; noticing them early prevents bigger blowups.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

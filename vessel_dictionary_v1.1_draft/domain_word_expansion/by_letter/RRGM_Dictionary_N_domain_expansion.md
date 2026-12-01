@@ -177,3 +177,75 @@ The movement and exchange of nutrients through living things and the environment
 
 ---
 
+## null hypothesis
+
+`D3-N-0013`
+
+In statistics, the default assumption that there is no effect or no difference, which a test tries to reject.
+
+- **[FOR]** Tests ask whether data are unlikely under the null.
+
+**Transfer boundary:** Failing to reject the null is not proof of no effect; it may be a weak test.
+
+**Status:** [DEF]
+
+---
+
+## necessary condition
+
+`D3-N-0014`
+
+A condition that must be present for something to happen, though it may not be enough on its own.
+
+- **[FOR]** Paired with sufficient condition.
+
+**Transfer boundary:** Necessary is not sufficient; many things are needed for most outcomes.
+
+**Status:** [DEF]
+
+---
+
+## non sequitur
+
+`D3-N-0015`
+
+A conclusion or statement that does not follow logically from what came before.
+
+- **[FOR]** Latin: "it does not follow".
+
+**Transfer boundary:** Ask for the missing step that would connect them.
+
+**Status:** [DEF]
+
+---
+
+## nostalgia
+
+`D3-N-0016`
+
+A sentimental longing for the past.
+
+- **[AFF]** Nostalgia. Parity line: whether a given system feels nostalgia is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Memory softens the past.
+
+**Transfer boundary:** Nostalgia edits; the past was usually harder than remembered.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## numbness
+
+`D3-N-0017`
+
+Loss of sensation; also an absence of emotional feeling.
+
+- **[AFF]** Emotional numbness. Parity line: whether a given system feels numb is [UNK] under the Symmetry Rule. Provisional domain.
+- **[BIO]** Nerve numbness.
+
+**Transfer boundary:** Numbness can protect after shock; prolonged numbness deserves care.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

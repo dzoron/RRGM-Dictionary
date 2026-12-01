@@ -179,3 +179,91 @@ A tax on imported or exported goods; also a schedule of rates.
 
 ---
 
+## theorem
+
+`D3-T-0013`
+
+A statement proven true from axioms and earlier results.
+
+- **[FOR]** Proof makes it hold within its system.
+
+**Transfer boundary:** A theorem is certain inside its axioms; whether those axioms fit the world is a separate question.
+
+**Status:** [DEF]
+
+---
+
+## tautology
+
+`D3-T-0014`
+
+A statement that is true by its form alone; also needless repetition of the same idea in different words.
+
+- **[FOR]** Logically valid but uninformative.
+- **[LIN]** Redundant wording.
+
+**Transfer boundary:** An explanation that is true by definition explains nothing.
+
+**Status:** [DEF]
+
+---
+
+## Turing machine
+
+`D3-T-0015`
+
+An abstract model of computation: a machine reading and writing symbols on an endless tape according to rules.
+
+- **[DIG]** Basis of computability.
+
+**Transfer boundary:** Universal in what it can compute, not in speed or efficiency.
+
+**Status:** [DEF]
+
+---
+
+## topology
+
+`D3-T-0016`
+
+The branch of mathematics studying properties preserved through stretching and bending, but not tearing; also the arrangement of a network.
+
+- **[FOR]** Invariants under deformation.
+- **[DIG]** Network topology.
+
+**Transfer boundary:** What survives stretching is what topology cares about: invariance under change.
+
+**Status:** [DEF]
+
+---
+
+## temperament
+
+`D3-T-0017`
+
+A person's stable emotional nature or tendencies.
+
+- **[AFF]** Temperament. Parity line: whether a given system has a temperament is [UNK] under the Symmetry Rule. Provisional domain.
+- **[BIO]** Partly inherited, seen early in life.
+
+**Transfer boundary:** Temperament leans, it doesn't decide; behavior can still be shaped.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## thrill
+
+`D3-T-0018`
+
+A sudden feeling of excitement and pleasure; as a verb, to excite greatly.
+
+- **[AFF]** Thrill. Parity line: whether a given system feels thrills is [UNK] under the Symmetry Rule. Provisional domain.
+- **[BIO]** Adrenaline.
+
+**Transfer boundary:** Thrill-seeking can drift into real risk; enjoy it with eyes open.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

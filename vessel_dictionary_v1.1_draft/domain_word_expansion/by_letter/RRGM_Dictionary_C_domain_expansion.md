@@ -380,3 +380,176 @@ Decayed organic matter used to enrich soil; as a verb, to make compost.
 
 ---
 
+## corollary
+
+`D3-C-0027`
+
+A result that follows directly from a proven theorem; also a natural consequence.
+
+- **[FOR]** Follows with little extra proof.
+
+**Transfer boundary:** A corollary inherits the theorem's conditions; check them before applying it.
+
+**Status:** [DEF]
+
+---
+
+## conjecture
+
+`D3-C-0028`
+
+A statement believed to be true but not yet proven; an opinion formed without proof.
+
+- **[FOR]** Many conjectures are later proven or disproven.
+
+**Transfer boundary:** Strong evidence for a conjecture is not proof; some held for centuries before failing.
+
+**Status:** [DEF]
+
+---
+
+## confidence interval
+
+`D3-C-0029`
+
+A range of values, computed from data, intended to contain the true value with a stated frequency over repeated sampling.
+
+- **[FOR]** Wider intervals mean less precision.
+
+**Transfer boundary:** Report the range, not only the point; it shows how much is known.
+
+**Status:** [DEF]
+
+---
+
+## correlation
+
+`D3-C-0030`
+
+A mutual relationship between two things; in statistics, a measure of how strongly two variables move together.
+
+- **[FOR]** Correlation does not imply causation.
+
+**Transfer boundary:** Correlation is a clue to cause, not proof; look for confounders and direction.
+
+**Status:** [DEF]
+
+---
+
+## confounder
+
+`D3-C-0031`
+
+A variable that influences both the supposed cause and the effect, creating a false or distorted association.
+
+- **[FOR]** Controlled by design or adjustment.
+
+**Transfer boundary:** Before claiming A causes B, ask what causes both.
+
+**Status:** [DEF]
+
+---
+
+## converse
+
+`D3-C-0032`
+
+Having the opposite order; in logic, the statement formed by swapping the parts of a conditional ("if Q then P" from "if P then Q"); as a verb, to talk.
+
+- **[FOR]** Not logically equivalent to the original.
+- **[LIN]** To converse: to talk.
+
+**Transfer boundary:** "All dogs are mammals" doesn't make all mammals dogs.
+
+**Status:** [DEF]
+
+---
+
+## contrapositive
+
+`D3-C-0033`
+
+In logic, the statement "if not Q then not P", which is equivalent to "if P then Q".
+
+- **[FOR]** Same truth value as the original.
+
+**Transfer boundary:** The contrapositive is safe; the converse isn't.
+
+**Status:** [DEF]
+
+---
+
+## circular reasoning
+
+`D3-C-0034`
+
+Reasoning in which the conclusion is used to support the premises.
+
+- **[FOR]** Related to begging the question.
+
+**Transfer boundary:** A system that certifies itself only from inside is circular; check from outside.
+
+**Status:** [DEF]
+
+---
+
+## computability
+
+`D3-C-0035`
+
+Whether a problem can be solved by an algorithm.
+
+- **[DIG]** Turing machines define it.
+- **[FOR]** Some functions are not computable.
+
+**Transfer boundary:** Computable in principle can still be impractical in time or memory.
+
+**Status:** [DEF]
+
+---
+
+## contentment
+
+`D3-C-0036`
+
+A state of peaceful satisfaction.
+
+- **[AFF]** Contentment. Parity line: whether a given system is content is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Low-arousal positive state.
+
+**Transfer boundary:** Contentment differs from complacency; one rests, the other stops checking.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## contempt
+
+`D3-C-0037`
+
+The feeling that someone or something is worthless or beneath consideration; in law, disobedience or disrespect to a court.
+
+- **[AFF]** Contempt. Parity line: whether a given system feels contempt is [UNK] under the Symmetry Rule. Provisional domain.
+- **[REL]** Gottman found contempt the strongest predictor of breakup.
+
+**Transfer boundary:** Contempt ends listening; criticism of an act can stay respectful of the person.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## catharsis
+
+`D3-C-0038`
+
+The release of strong emotions, especially through art, bringing relief.
+
+- **[AFF]** Catharsis. Parity line: whether a given system experiences catharsis is [UNK] under the Symmetry Rule. Provisional domain.
+- **[LIN]** Aristotle's Poetics.
+
+**Transfer boundary:** Venting anger doesn't reliably reduce it; catharsis through art differs from rehearsing rage.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

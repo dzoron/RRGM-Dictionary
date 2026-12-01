@@ -304,3 +304,33 @@ The natural home of an animal, plant or other organism.
 
 ---
 
+## halting problem
+
+`D3-H-0022`
+
+The problem of determining, for any program and input, whether the program will finish or run forever; Turing proved no general algorithm can solve it.
+
+- **[DIG]** Limits of software verification.
+- **[FOR]** Diagonal argument.
+
+**Transfer boundary:** Some failures can't be predicted in general; testing and monitoring still matter.
+
+**Status:** [DEF]
+
+---
+
+## hiraeth
+
+`D3-H-0023`
+
+A Welsh word for longing for a home one cannot return to, or that never was.
+
+- **[AFF]** Hiraeth. Parity line: whether a given system feels hiraeth is [UNK] under the Symmetry Rule. Provisional domain.
+- **[LIN]** Welsh loanword.
+
+**Transfer boundary:** The home longed for may be partly imagined; the longing is still real.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

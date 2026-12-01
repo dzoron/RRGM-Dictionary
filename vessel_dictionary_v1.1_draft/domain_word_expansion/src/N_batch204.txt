@@ -1,0 +1,56 @@
+@ D3-N-0013 | null hypothesis
+cm: In statistics, the default assumption that there is no effect or no difference, which a test tries to reject.
+ex: The null hypothesis: the drug has no effect.
+br: The null hypothesis says "nothing is happening".
+inv: The no-effect default.
+[FOR] Tests ask whether data are unlikely under the null.
+cc: The no-effect assumption.
+tb: Failing to reject the null is not proof of no effect; it may be a weak test.
+st: [DEF]
+k: discovery
+
+@ D3-N-0014 | necessary condition
+cm: A condition that must be present for something to happen, though it may not be enough on its own.
+ex: Oxygen is necessary for fire.
+br: A necessary condition is required but may not suffice.
+inv: A required condition.
+[FOR] Paired with sufficient condition.
+cc: A requirement.
+tb: Necessary is not sufficient; many things are needed for most outcomes.
+st: [DEF]
+k: discovery
+
+@ D3-N-0015 | non sequitur
+cm: A conclusion or statement that does not follow logically from what came before.
+ex: "It's raining, so taxes should be lower."
+br: A non sequitur is a conclusion out of nowhere.
+inv: A logical disconnect.
+[FOR] Latin: "it does not follow".
+cc: A disconnected conclusion.
+tb: Ask for the missing step that would connect them.
+st: [DEF]
+k: discovery
+
+@ D3-N-0016 | nostalgia
+cm: A sentimental longing for the past.
+ex: Nostalgia for childhood.
+br: Nostalgia is longing for what was.
+inv: Longing for the past.
+[AFF] Nostalgia. Parity line: whether a given system feels nostalgia is [UNK] under the Symmetry Rule. Provisional domain.
+[COG] Memory softens the past.
+cc: Longing for the past.
+tb: Nostalgia edits; the past was usually harder than remembered.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-N-0017 | numbness
+cm: Loss of sensation; also an absence of emotional feeling.
+ex: Numbness in the hand; emotional numbness after loss.
+br: Numbness is feeling switched off.
+inv: Lack of sensation or emotion.
+[AFF] Emotional numbness. Parity line: whether a given system feels numb is [UNK] under the Symmetry Rule. Provisional domain.
+[BIO] Nerve numbness.
+cc: Absence of feeling.
+tb: Numbness can protect after shock; prolonged numbness deserves care.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

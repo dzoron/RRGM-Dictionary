@@ -87,3 +87,18 @@ A regular payment given by a government to every citizen regardless of income or
 
 ---
 
+## unease
+
+`D3-U-0007`
+
+A feeling of anxiety or discomfort.
+
+- **[AFF]** Unease. Parity line: whether a given system feels unease is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** A signal that something may be off.
+
+**Transfer boundary:** Unease can be a useful early warning; look for what triggered it.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

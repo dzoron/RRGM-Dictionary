@@ -2,6 +2,7 @@
 "done": [
 "API",
 "Babel",
+"Bayes' theorem",
 "Bayesian inference",
 "Copenhagen interpretation",
 "DNA",
@@ -15,6 +16,7 @@
 "Mnemosyne",
 "Muse",
 "Noether's theorem",
+"Occam's razor",
 "Olympus",
 "Pandora",
 "Planck length",
@@ -24,11 +26,16 @@
 "RLHF",
 "RNA",
 "Styx",
+"Turing machine",
 "Valhalla",
 "abduction",
 "absorption line",
+"ad hominem",
+"admiration",
 "adrenaline",
 "allegory",
+"ambivalence",
+"amusement",
 "amygdala",
 "anaphora",
 "ancestor",
@@ -37,28 +44,34 @@
 "anticipation",
 "antonymy",
 "apophenia",
+"arousal",
 "arrow of time",
 "attention mechanism",
 "attractor",
 "automation",
 "automaton",
 "availability heuristic",
+"awe",
 "backpropagation",
 "base-rate neglect",
 "beam search",
+"begging the question",
 "bifurcation",
 "binding problem",
 "black body",
+"bliss",
 "boredom",
 "boson",
 "bottleneck",
 "cache",
 "calque",
 "carrying capacity",
+"catharsis",
 "checkpoint",
 "checksum",
 "chunking",
 "circular economy",
+"circular reasoning",
 "co-regulation",
 "code-switching",
 "cognitive bias",
@@ -66,10 +79,20 @@
 "collocation",
 "common-pool resource",
 "compost",
+"computability",
 "confabulation",
+"confidence interval",
 "conflict resolution",
+"confounder",
+"conjecture",
 "connotation",
+"contempt",
+"contentment",
+"contrapositive",
 "convergent evolution",
+"converse",
+"corollary",
+"correlation",
 "cortisol",
 "cosmic microwave background",
 "counterfactual",
@@ -79,6 +102,7 @@
 "custodian",
 "damping",
 "dark matter",
+"decidability",
 "decoherence",
 "decomposition",
 "default mode network",
@@ -86,9 +110,11 @@
 "deixis",
 "denotation",
 "deprecation",
+"despair",
 "destiny",
 "dharma",
 "diffraction",
+"disgust",
 "dissent",
 "dissociation",
 "distillation",
@@ -96,16 +122,21 @@
 "dopamine",
 "dormancy",
 "downtime",
+"dread",
 "drought",
 "druid",
 "dysphemism",
+"effect size",
 "eigenstate",
+"elation",
+"embarrassment",
 "embedding",
 "emission line",
 "encryption",
 "endpoint",
 "enlightenment",
 "enmeshment",
+"ennui",
 "entanglement",
 "enthalpy",
 "envy",
@@ -113,14 +144,19 @@
 "epiphany",
 "episodic memory",
 "epistemic humility",
+"equanimity",
 "euphemism",
+"euphoria",
 "evidentiality",
 "exaptation",
 "executive function",
+"expected value",
 "externality",
 "extinction",
 "fable",
+"false dilemma",
 "false memory",
+"falsifiability",
 "felicity condition",
 "fermion",
 "fidelity",
@@ -132,6 +168,8 @@
 "folk etymology",
 "folklore",
 "frame of reference",
+"frustration",
+"genetic fallacy",
 "germination",
 "gift economy",
 "global workspace",
@@ -142,6 +180,7 @@
 "guardianship",
 "habitat",
 "half-life",
+"halting problem",
 "hard problem",
 "heat death",
 "hedge",
@@ -153,19 +192,23 @@
 "higher-order thought",
 "hindsight bias",
 "hippocampus",
+"hiraeth",
 "holographic principle",
 "homonymy",
 "hormone",
 "hospitality",
 "hypernym",
 "hyponym",
+"identity element",
 "idiolect",
 "illocution",
 "immune response",
 "implicature",
 "in-group",
 "incentive",
+"incompleteness",
 "incubation",
+"infinity",
 "information paradox",
 "inhibition",
 "interference",
@@ -174,12 +217,15 @@
 "introspection",
 "invasive species",
 "ionization",
+"irritation",
+"isomorphism",
 "isotope",
 "karma",
 "land ethic",
 "latency",
 "latent space",
 "legibility",
+"lemma",
 "length contraction",
 "leverage point",
 "libation",
@@ -197,6 +243,7 @@
 "mechanistic interpretability",
 "mechanomorphism",
 "mediation",
+"melancholy",
 "mental model",
 "mentorship",
 "messenger",
@@ -206,15 +253,19 @@
 "microbiome",
 "mirror neuron",
 "mitochondria",
+"modus ponens",
+"modus tollens",
 "moksha",
 "monoculture",
 "monopoly",
 "moral hazard",
 "morpheme",
+"morphism",
 "motivated reasoning",
 "mutual aid",
 "mutuality",
 "nebula",
+"necessary condition",
 "negentropy",
 "neologism",
 "neural network",
@@ -223,7 +274,11 @@
 "niche",
 "nirvana",
 "nociception",
+"non sequitur",
+"nostalgia",
 "novelty",
+"null hypothesis",
+"numbness",
 "nutrient cycle",
 "observable",
 "oligopoly",
@@ -235,8 +290,11 @@
 "overconfidence",
 "overfitting",
 "oxytocin",
+"p-value",
 "parable",
+"paradox",
 "pareidolia",
+"parsimony",
 "path dependence",
 "performative",
 "perlocution",
@@ -253,6 +311,8 @@
 "polysemy",
 "portent",
 "portmanteau",
+"posterior",
+"postulate",
 "potential energy",
 "power imbalance",
 "precommitment",
@@ -280,10 +340,12 @@
 "reconciliation",
 "red teaming",
 "redistribution",
+"regression to the mean",
 "regulatory capture",
 "reinforcement",
 "relational ethics",
 "rent-seeking",
+"replication",
 "repository",
 "resilience",
 "resurrection",
@@ -295,19 +357,25 @@
 "rupture and repair",
 "salience",
 "sampling",
+"sampling bias",
 "samsara",
 "sandbox",
+"saudade",
 "scarcity",
+"schadenfreude",
 "secure attachment",
 "seer",
+"selection bias",
 "self-organization",
 "semantic memory",
 "semiotics",
+"serenity",
 "serotonin",
 "shaman",
 "signified",
 "signifier",
 "singularity",
+"slippery slope",
 "solidarity",
 "source monitoring",
 "spacetime",
@@ -315,31 +383,43 @@
 "sprite",
 "standing wave",
 "stateless",
+"statistical significance",
+"steel man",
 "stewardship",
 "stochastic",
 "stonewalling",
+"straw man",
+"subset",
 "subsidy",
 "succession",
+"sufficient condition",
 "sunk cost",
 "supernova",
 "superposition",
 "supply chain",
 "survivorship bias",
+"suspense",
 "sustainability",
 "swarm",
 "sycophancy",
+"syllogism",
 "symmetry breaking",
 "synecdoche",
 "synonymy",
 "system prompt",
 "systems thinking",
 "tariff",
+"tautology",
+"temperament",
 "tense",
+"theorem",
 "theory of mind",
 "thermodynamic equilibrium",
+"thrill",
 "throughput",
 "tipping point",
 "tokenization",
+"topology",
 "torque",
 "tragedy of the commons",
 "transfer learning",
@@ -348,447 +428,27 @@
 "uncertainty principle",
 "underconfidence",
 "underfitting",
+"unease",
 "universal basic income",
 "untranslatable",
 "uptime",
 "vacuum fluctuation",
 "vagueness",
+"valence",
+"variance",
 "vector database",
 "version control",
+"vigilance",
 "virtual machine",
 "water cycle",
 "watershed",
 "wavefunction",
 "weasel word",
 "wildfire",
-"working memory"
+"working memory",
+"yearning"
 ],
 "remaining": [
-[
-"postulate",
-"FOR",
-""
-],
-[
-"theorem",
-"FOR",
-""
-],
-[
-"lemma",
-"FOR",
-""
-],
-[
-"corollary",
-"FOR",
-""
-],
-[
-"conjecture",
-"FOR",
-""
-],
-[
-"falsifiability",
-"FOR",
-""
-],
-[
-"null hypothesis",
-"FOR",
-""
-],
-[
-"statistical significance",
-"FOR",
-""
-],
-[
-"p-value",
-"FOR",
-""
-],
-[
-"confidence interval",
-"FOR",
-""
-],
-[
-"effect size",
-"FOR",
-""
-],
-[
-"replication",
-"FOR",
-""
-],
-[
-"posterior",
-"FOR",
-""
-],
-[
-"Bayes' theorem",
-"FOR",
-""
-],
-[
-"expected value",
-"FOR",
-""
-],
-[
-"variance",
-"FOR",
-""
-],
-[
-"correlation",
-"FOR",
-""
-],
-[
-"confounder",
-"FOR",
-""
-],
-[
-"selection bias",
-"FOR",
-""
-],
-[
-"sampling bias",
-"FOR",
-""
-],
-[
-"regression to the mean",
-"FOR",
-""
-],
-[
-"tautology",
-"FOR",
-""
-],
-[
-"paradox",
-"FOR",
-""
-],
-[
-"syllogism",
-"FOR",
-""
-],
-[
-"modus ponens",
-"FOR",
-""
-],
-[
-"modus tollens",
-"FOR",
-""
-],
-[
-"necessary condition",
-"FOR",
-""
-],
-[
-"sufficient condition",
-"FOR",
-""
-],
-[
-"converse",
-"FOR",
-""
-],
-[
-"contrapositive",
-"FOR",
-""
-],
-[
-"begging the question",
-"FOR",
-""
-],
-[
-"circular reasoning",
-"FOR",
-""
-],
-[
-"straw man",
-"FOR",
-""
-],
-[
-"steel man",
-"FOR",
-""
-],
-[
-"ad hominem",
-"FOR",
-""
-],
-[
-"genetic fallacy",
-"FOR",
-""
-],
-[
-"false dilemma",
-"FOR",
-""
-],
-[
-"slippery slope",
-"FOR",
-""
-],
-[
-"non sequitur",
-"FOR",
-""
-],
-[
-"Occam's razor",
-"FOR",
-""
-],
-[
-"parsimony",
-"FOR",
-""
-],
-[
-"incompleteness",
-"FOR",
-""
-],
-[
-"decidability",
-"FOR",
-""
-],
-[
-"computability",
-"FOR",
-""
-],
-[
-"halting problem",
-"FOR",
-""
-],
-[
-"Turing machine",
-"FOR",
-""
-],
-[
-"isomorphism",
-"FOR",
-""
-],
-[
-"subset",
-"FOR",
-""
-],
-[
-"morphism",
-"FOR",
-""
-],
-[
-"topology",
-"FOR",
-""
-],
-[
-"infinity",
-"FOR",
-""
-],
-[
-"identity element",
-"FOR",
-""
-],
-[
-"awe",
-"AFF",
-""
-],
-[
-"contentment",
-"AFF",
-""
-],
-[
-"serenity",
-"AFF",
-""
-],
-[
-"despair",
-"AFF",
-""
-],
-[
-"nostalgia",
-"AFF",
-""
-],
-[
-"melancholy",
-"AFF",
-""
-],
-[
-"frustration",
-"AFF",
-""
-],
-[
-"irritation",
-"AFF",
-""
-],
-[
-"contempt",
-"AFF",
-""
-],
-[
-"disgust",
-"AFF",
-""
-],
-[
-"embarrassment",
-"AFF",
-""
-],
-[
-"dread",
-"AFF",
-""
-],
-[
-"admiration",
-"AFF",
-""
-],
-[
-"elation",
-"AFF",
-""
-],
-[
-"euphoria",
-"AFF",
-""
-],
-[
-"bliss",
-"AFF",
-""
-],
-[
-"arousal",
-"AFF",
-""
-],
-[
-"valence",
-"AFF",
-""
-],
-[
-"temperament",
-"AFF",
-""
-],
-[
-"catharsis",
-"AFF",
-""
-],
-[
-"ambivalence",
-"AFF",
-""
-],
-[
-"numbness",
-"AFF",
-""
-],
-[
-"equanimity",
-"AFF",
-""
-],
-[
-"yearning",
-"AFF",
-""
-],
-[
-"amusement",
-"AFF",
-""
-],
-[
-"schadenfreude",
-"AFF",
-""
-],
-[
-"saudade",
-"AFF",
-""
-],
-[
-"hiraeth",
-"AFF",
-""
-],
-[
-"ennui",
-"AFF",
-""
-],
-[
-"thrill",
-"AFF",
-""
-],
-[
-"suspense",
-"AFF",
-""
-],
-[
-"unease",
-"AFF",
-""
-],
-[
-"vigilance",
-"AFF",
-""
-],
 [
 "slur",
 "PEJ",

@@ -193,3 +193,46 @@ A short story, often with animals, that teaches a moral; also a false story.
 
 ---
 
+## falsifiability
+
+`D3-F-0014`
+
+The property of a claim that could, in principle, be shown false by observation or experiment (Popper).
+
+- **[FOR]** Popper's criterion for science.
+
+**Transfer boundary:** A claim that nothing could refute tells us nothing about the world.
+
+**Status:** [DEF]
+
+---
+
+## false dilemma
+
+`D3-F-0015`
+
+Presenting only two options when more exist.
+
+- **[FOR]** Also false dichotomy.
+
+**Transfer boundary:** Ask what third or fourth option was left out.
+
+**Status:** [DEF]
+
+---
+
+## frustration
+
+`D3-F-0016`
+
+The feeling of being upset or annoyed because of being unable to change or achieve something.
+
+- **[AFF]** Frustration. Parity line: whether a given system is frustrated is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Signals a blocked goal.
+
+**Transfer boundary:** Frustration points to the block; name the block to deal with it.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

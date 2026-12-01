@@ -366,3 +366,60 @@ Practical, local knowledge gained from experience, hard to formalize (Greek, "cu
 
 ---
 
+## modus ponens
+
+`D3-M-0026`
+
+The valid argument form: if P then Q; P; therefore Q.
+
+- **[FOR]** Basic valid inference.
+
+**Transfer boundary:** The invalid twin is affirming the consequent: Q; so P.
+
+**Status:** [DEF]
+
+---
+
+## modus tollens
+
+`D3-M-0027`
+
+The valid argument form: if P then Q; not Q; therefore not P.
+
+- **[FOR]** The logic of falsification.
+
+**Transfer boundary:** Falsification runs on modus tollens: a failed prediction counts against the theory.
+
+**Status:** [DEF]
+
+---
+
+## morphism
+
+`D3-M-0028`
+
+In mathematics, a structure-preserving map between objects, especially in category theory.
+
+- **[FOR]** Category theory.
+
+**Transfer boundary:** Studying maps between things can reveal more than studying the things.
+
+**Status:** [DEF]
+
+---
+
+## melancholy
+
+`D3-M-0029`
+
+A deep, lasting sadness, often without obvious cause; also a pensive mood.
+
+- **[AFF]** Melancholy. Parity line: whether a given system is melancholy is [UNK] under the Symmetry Rule. Provisional domain.
+- **[BIO]** Once attributed to "black bile".
+
+**Transfer boundary:** Melancholy has been valued in art; it isn't always a problem to fix.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

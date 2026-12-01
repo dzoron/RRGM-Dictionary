@@ -337,3 +337,62 @@ A long period of unusually low rainfall, leading to water shortage.
 
 ---
 
+## decidability
+
+`D3-D-0024`
+
+In logic and computing, whether there is a method that always gives a correct yes-or-no answer to a question in finite time.
+
+- **[FOR]** Church and Turing.
+
+**Transfer boundary:** Undecidable in general doesn't mean undecidable in every case.
+
+**Status:** [DEF]
+
+---
+
+## despair
+
+`D3-D-0025`
+
+The complete loss or absence of hope.
+
+- **[AFF]** Despair. Parity line: whether a given system despairs is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Narrows perceived options.
+
+**Transfer boundary:** Despair feels permanent and rarely is; persistent despair deserves care and support.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## disgust
+
+`D3-D-0026`
+
+A strong feeling of revulsion at something offensive, unclean or immoral.
+
+- **[AFF]** Disgust. Parity line: whether a given system feels disgust is [UNK] under the Symmetry Rule. Provisional domain.
+- **[BIO]** Protects against contamination.
+
+**Transfer boundary:** Moral disgust is a poor guide alone; people have been disgusted by the harmless.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## dread
+
+`D3-D-0027`
+
+Great fear or apprehension about something to come.
+
+- **[AFF]** Dread. Parity line: whether a given system feels dread is [UNK] under the Symmetry Rule. Provisional domain.
+- **[COG]** Anticipation with negative valence.
+
+**Transfer boundary:** Dread is often worse than the event; anticipation amplifies.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

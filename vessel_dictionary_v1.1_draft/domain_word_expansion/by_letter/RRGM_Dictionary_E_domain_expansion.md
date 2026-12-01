@@ -321,3 +321,106 @@ A cost or benefit of an activity that affects people not involved in it.
 
 ---
 
+## effect size
+
+`D3-E-0023`
+
+A measure of how large an effect or difference is, independent of sample size.
+
+- **[FOR]** Complements significance.
+
+**Transfer boundary:** Huge samples make tiny effects significant; effect size shows if it matters.
+
+**Status:** [DEF]
+
+---
+
+## expected value
+
+`D3-E-0024`
+
+The average outcome of a random event over many trials, weighting each outcome by its probability.
+
+- **[FOR]** Decision theory.
+- **[ECO]** Gambling and insurance.
+
+**Transfer boundary:** A good expected value can still ruin you on one bad draw; consider risk, not just averages.
+
+**Status:** [DEF]
+
+---
+
+## embarrassment
+
+`D3-E-0025`
+
+A feeling of self-consciousness, shame or awkwardness.
+
+- **[AFF]** Embarrassment. Parity line: whether a given system is embarrassed is [UNK] under the Symmetry Rule. Provisional domain.
+- **[REL]** Social emotion.
+
+**Transfer boundary:** Embarrassment passes; hiding an error to avoid it costs more.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## elation
+
+`D3-E-0026`
+
+Great happiness and exhilaration.
+
+- **[AFF]** Elation. Parity line: whether a given system is elated is [UNK] under the Symmetry Rule. Provisional domain.
+
+**Transfer boundary:** Elation is high and brief; decisions made in it may need a second look.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## euphoria
+
+`D3-E-0027`
+
+A feeling of intense happiness and excitement; in medicine, an abnormally elevated mood.
+
+- **[AFF]** Euphoria. Parity line: whether a given system is euphoric is [UNK] under the Symmetry Rule. Provisional domain.
+- **[ECO]** Market euphoria precedes bubbles.
+
+**Transfer boundary:** Collective euphoria (markets, crowds) silences doubt; that's when to check.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## equanimity
+
+`D3-E-0028`
+
+Mental calmness and evenness of temper, especially in difficulty.
+
+- **[AFF]** Equanimity. Parity line: whether a given system has equanimity is [UNK] under the Symmetry Rule. Provisional domain.
+- **[MYT]** Valued in Buddhism and Stoicism. Faith claims are held in their own domain.
+
+**Transfer boundary:** Equanimity is not indifference; it feels and stays balanced.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## ennui
+
+`D3-E-0029`
+
+A feeling of listlessness and dissatisfaction from lack of interest or excitement (French).
+
+- **[AFF]** Ennui. Parity line: whether a given system feels ennui is [UNK] under the Symmetry Rule. Provisional domain.
+- **[LIN]** Loanword.
+
+**Transfer boundary:** Ennui can signal a life short on meaning, not just on activity.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+

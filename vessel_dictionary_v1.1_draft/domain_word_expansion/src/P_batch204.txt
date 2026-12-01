@@ -1,0 +1,58 @@
+@ D3-P-0040 | postulate
+cm: A statement taken as true without proof, as a basis for reasoning; as a verb, to assume or propose.
+ex: Euclid's fifth postulate.
+br: A postulate is a starting assumption.
+inv: An assumed premise.
+[FOR] Axioms and postulates found a system.
+[PHY] Einstein's two postulates of special relativity.
+cc: A starting assumption.
+tb: Change a postulate and a new system follows (non-Euclidean geometry); starting points are choices.
+st: [DEF]
+k: discovery
+
+@ D3-P-0041 | p-value
+cm: The probability of getting results at least as extreme as those observed, assuming the null hypothesis is true.
+ex: p = 0.03.
+br: A p-value measures how surprising the data would be if nothing were going on.
+inv: Probability of data under the null.
+[FOR] Widely misread.
+cc: Surprise under the null.
+tb: A p-value is not the probability the hypothesis is true; that is the most common misreading.
+st: [DEF]
+k: discovery
+
+@ D3-P-0042 | posterior
+cm: Located at the back; in Bayesian statistics, the updated probability after taking evidence into account.
+ex: Posterior probability.
+br: A posterior is a belief after the evidence.
+inv: Updated probability, or rear.
+[FOR] Prior times likelihood.
+[BIO] Posterior anatomy.
+cc: Updated belief, or rear.
+tb: Today's posterior is tomorrow's prior; updating continues.
+st: [DEF]
+k: discovery
+
+@ D3-P-0043 | paradox
+cm: A statement or situation that seems contradictory or absurd but may be true, or that reveals a flaw in assumptions.
+ex: The liar paradox.
+br: A paradox is an apparent contradiction.
+inv: An apparent contradiction.
+[FOR] Paradoxes often point to hidden assumptions.
+[PHY] The twin paradox.
+cc: An apparent contradiction.
+tb: A paradox is a question to resolve, not an answer to rest on.
+st: [DEF]
+k: discovery
+
+@ D3-P-0044 | parsimony
+cm: Extreme unwillingness to spend; in reasoning, economy of assumptions.
+ex: Scientific parsimony.
+br: Parsimony is economy, in money or explanation.
+inv: Economy.
+[FOR] Principle of explanatory economy.
+[BIO] Parsimony in phylogenetics.
+cc: Economy.
+tb: Parsimony guides choice among fits; it doesn't override data.
+st: [DEF]
+k: discovery

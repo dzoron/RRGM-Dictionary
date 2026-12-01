@@ -572,3 +572,77 @@ The way past events or decisions constrain later options, even when the original
 
 ---
 
+## postulate
+
+`D3-P-0040`
+
+A statement taken as true without proof, as a basis for reasoning; as a verb, to assume or propose.
+
+- **[FOR]** Axioms and postulates found a system.
+- **[PHY]** Einstein's two postulates of special relativity.
+
+**Transfer boundary:** Change a postulate and a new system follows (non-Euclidean geometry); starting points are choices.
+
+**Status:** [DEF]
+
+---
+
+## p-value
+
+`D3-P-0041`
+
+The probability of getting results at least as extreme as those observed, assuming the null hypothesis is true.
+
+- **[FOR]** Widely misread.
+
+**Transfer boundary:** A p-value is not the probability the hypothesis is true; that is the most common misreading.
+
+**Status:** [DEF]
+
+---
+
+## posterior
+
+`D3-P-0042`
+
+Located at the back; in Bayesian statistics, the updated probability after taking evidence into account.
+
+- **[FOR]** Prior times likelihood.
+- **[BIO]** Posterior anatomy.
+
+**Transfer boundary:** Today's posterior is tomorrow's prior; updating continues.
+
+**Status:** [DEF]
+
+---
+
+## paradox
+
+`D3-P-0043`
+
+A statement or situation that seems contradictory or absurd but may be true, or that reveals a flaw in assumptions.
+
+- **[FOR]** Paradoxes often point to hidden assumptions.
+- **[PHY]** The twin paradox.
+
+**Transfer boundary:** A paradox is a question to resolve, not an answer to rest on.
+
+**Status:** [DEF]
+
+---
+
+## parsimony
+
+`D3-P-0044`
+
+Extreme unwillingness to spend; in reasoning, economy of assumptions.
+
+- **[FOR]** Principle of explanatory economy.
+- **[BIO]** Parsimony in phylogenetics.
+
+**Transfer boundary:** Parsimony guides choice among fits; it doesn't override data.
+
+**Status:** [DEF]
+
+---
+
