@@ -1,0 +1,56 @@
+@ D3-C-0001 | cosmic microwave background
+cm: The faint radiation filling the universe, left over from about 380,000 years after the Big Bang.
+ex: The cosmic microwave background was discovered in 1965.
+br: The cosmic microwave background is the universe's oldest light.
+inv: Relic radiation from the early universe.
+[PHY] About 2.7 K; its tiny variations map the early universe.
+cc: The universe's afterglow.
+tb: It was found by accident, as noise in an antenna; anomalies can be data.
+st: [DEF]
+k: discovery
+
+@ D3-C-0002 | critical point
+cm: In physics, the conditions of temperature and pressure beyond which liquid and gas phases can no longer be told apart; generally, a decisive moment.
+ex: Water's critical point is about 374 °C.
+br: A critical point is where a distinction stops existing, or where things turn.
+inv: A phase boundary's end, or a turning point.
+[PHY] Near critical points, small changes have large, system-wide effects.
+[COG] Turning points in decisions.
+cc: A phase limit, or a turning point.
+tb: Near a critical point, small pushes matter most.
+st: [DEF]
+k: discovery
+
+@ D3-C-0003 | Copenhagen interpretation
+cm: The traditional interpretation of quantum mechanics, associated with Bohr and Heisenberg, in which measurement yields definite results and the wavefunction describes probabilities.
+ex: Most textbooks teach the Copenhagen interpretation.
+br: The Copenhagen view says measure, and get a result; don't ask what's underneath.
+inv: The standard quantum interpretation.
+[PHY] Criticized for not defining what counts as a measurement.
+cc: The standard interpretation.
+tb: Standard in teaching does not mean settled.
+st: [DEF]; [PHY] contested
+k: discovery
+
+@ D3-C-0004 | convergent evolution
+cm: The independent evolution of similar features in unrelated species because of similar pressures.
+ex: Bats and birds both evolved wings.
+br: Convergent evolution is different lines arriving at the same answer.
+inv: Independent similar solutions.
+[BIO] Eyes evolved many times.
+[FOR] Similarity does not prove shared ancestry.
+cc: Independent similar evolution.
+tb: Similar answers from separate paths add weight that the problem has a strong solution.
+st: [DEF]
+k: discovery
+
+@ D3-C-0005 | cortisol
+cm: A hormone released in response to stress and low blood sugar, which helps regulate metabolism and the immune system.
+ex: Cortisol peaks in the morning.
+br: Cortisol is a stress and daily-rhythm hormone.
+inv: A stress hormone.
+[BIO] Chronic high cortisol harms health.
+cc: A stress hormone.
+tb: Cortisol is necessary, not bad; the problem is prolonged excess.
+st: [DEF]
+k: discovery

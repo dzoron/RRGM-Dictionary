@@ -1,0 +1,57 @@
+@ D3-F-0001 | fermion
+cm: In physics, a particle with half-integer spin, such as an electron, proton or neutron; no two identical fermions can share the same state.
+ex: Electrons are fermions.
+br: Fermions are the particles that make up matter and won't share a state.
+inv: A matter particle.
+[PHY] The Pauli exclusion principle gives atoms their structure.
+cc: A matter particle.
+tb: The rule that fermions can't share a state is why matter takes up space.
+st: [DEF]
+k: discovery
+
+@ D3-F-0002 | frame of reference
+cm: In physics, a coordinate system from which motion is measured; generally, the set of ideas from which someone views something.
+ex: In the train's frame of reference, the passenger is at rest.
+br: A frame of reference is where you measure from.
+inv: A viewpoint for measurement or judgment.
+[PHY] Relativity: physical laws hold in all inertial frames.
+[COG] Personal frames shape interpretation.
+cc: A viewpoint.
+tb: Name the frame before comparing measurements or views.
+st: [DEF]
+k: discovery
+
+@ D3-F-0003 | flux
+cm: Continuous change; in physics, the amount of something (energy, particles, field) passing through a surface.
+ex: In a state of flux; magnetic flux.
+br: Flux is flow through, or constant change.
+inv: Flow rate through a surface, or change.
+[PHY] Flux through a surface links to sources inside it (Gauss's law).
+cc: Flow, or change.
+tb: "In flux" means unsettled; it is not the same as broken.
+st: [DEF]
+k: discovery
+
+@ D3-F-0004 | fission
+cm: The splitting of a heavy atomic nucleus into smaller ones, releasing energy; in biology, splitting of a cell into two.
+ex: Nuclear fission powers reactors.
+br: Fission is splitting.
+inv: Splitting, nuclear or cellular.
+[PHY] Chain reactions in reactors and bombs.
+[BIO] Bacteria reproduce by binary fission.
+cc: Splitting.
+tb: Fission (splitting) and fusion (joining) both release energy, from opposite ends of the element range.
+st: [DEF]
+k: discovery
+
+@ D3-F-0005 | fight-or-flight
+cm: The body's automatic response to perceived threat, preparing it to fight or flee.
+ex: A loud noise triggers fight-or-flight.
+br: Fight-or-flight is the body bracing for danger.
+inv: The acute stress response.
+[BIO] Adrenaline, faster heart, sharper focus.
+[AFF] Fear and readiness. Provisional domain.
+cc: The stress response.
+tb: There is also freeze and fawn; responses are more varied than two options.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

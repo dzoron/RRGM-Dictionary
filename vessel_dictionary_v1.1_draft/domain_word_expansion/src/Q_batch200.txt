@@ -1,0 +1,34 @@
+@ D3-Q-0001 | quantum tunneling
+cm: The quantum effect by which a particle passes through an energy barrier it could not cross under classical physics.
+ex: Tunneling lets nuclear fusion happen in the sun.
+br: Tunneling is crossing a barrier there's no classical route over.
+inv: Passing a barrier by quantum chance.
+[PHY] Probability falls fast with barrier width and height.
+[DIG] Limits how small transistors can be.
+cc: Quantum barrier-crossing.
+tb: Tunneling is real for particles at tiny scales; it doesn't apply to people walking through walls.
+st: [DEF]
+k: discovery
+
+@ D3-Q-0002 | quark
+cm: An elementary particle that combines to form protons, neutrons and other particles; quarks are never found alone.
+ex: A proton contains three quarks.
+br: Quarks are the building blocks of protons and neutrons.
+inv: A fundamental particle of hadrons.
+[PHY] Six types; held together by the strong force.
+[LIN] Named from a line in James Joyce's Finnegans Wake.
+cc: A building block of protons.
+tb: Quarks are known only in combination; confinement keeps them from being isolated.
+st: [DEF]
+k: discovery
+
+@ D3-Q-0003 | quantum field
+cm: In physics, a field filling all of space whose vibrations appear as particles.
+ex: The electron is an excitation of the electron field.
+br: A quantum field is the medium whose ripples are particles.
+inv: A field whose excitations are particles.
+[PHY] Quantum field theory is the basis of the Standard Model.
+cc: A particle-producing field.
+tb: In this view, fields are fundamental and particles are their excitations.
+st: [DEF]
+k: discovery

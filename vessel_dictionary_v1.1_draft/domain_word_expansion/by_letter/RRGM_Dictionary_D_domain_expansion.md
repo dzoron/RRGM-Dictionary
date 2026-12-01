@@ -1,0 +1,106 @@
+# RRGM Dictionary — D — domain-word pass (DRAFT)
+
+## decoherence
+
+`D3-D-0001`
+
+In quantum physics, the process by which a system's quantum behavior (superposition) is lost through interaction with its surroundings, making it behave classically.
+
+- **[PHY]** Explains why large objects don't show interference; does not by itself say which outcome occurs.
+- **[DIG]** Quantum computers must isolate qubits to delay decoherence.
+
+**Transfer boundary:** Decoherence explains why we don't see superpositions; whether it solves the measurement problem is disputed.
+
+**Status:** [DEF]; [PHY] interpretation contested
+
+---
+
+## dark matter
+
+`D3-D-0002`
+
+In cosmology, matter that does not emit or absorb light but whose gravity is inferred from the motion of galaxies and other effects.
+
+- **[PHY]** Its nature is unknown; alternatives such as modified gravity are also studied.
+- **[FOR]** An inference from effects, not a direct observation.
+
+**Transfer boundary:** "Dark matter" names a gap in knowledge, not a known substance.
+
+**Status:** [DEF]; [PHY] nature unknown
+
+---
+
+## diffraction
+
+`D3-D-0003`
+
+The spreading of waves around obstacles or through openings.
+
+- **[PHY]** X-ray diffraction revealed the structure of DNA.
+
+**Transfer boundary:** Diffraction limits how fine a detail an instrument can resolve.
+
+**Status:** [DEF]
+
+---
+
+## damping
+
+`D3-D-0004`
+
+The reduction of a vibration's strength over time through loss of energy, such as by friction.
+
+- **[PHY]** Underdamped, critically damped and overdamped systems behave differently.
+- **[COG]** "Dampen" enthusiasm.
+
+**Transfer boundary:** Too little damping rings; too much is sluggish.
+
+**Status:** [DEF]
+
+---
+
+## dopamine
+
+`D3-D-0005`
+
+A neurotransmitter involved in movement, motivation, learning and reward prediction.
+
+- **[BIO]** Low dopamine in certain brain areas is linked to Parkinson's.
+- **[COG]** Anticipation and prediction error.
+
+**Transfer boundary:** "Pleasure chemical" is a myth; dopamine is more about wanting and prediction than liking.
+
+**Status:** [DEF]
+
+---
+
+## DNA
+
+`D3-D-0006`
+
+Deoxyribonucleic acid: the molecule that carries genetic instructions in living things.
+
+- **[BIO]** Four bases (A, T, C, G) in pairs.
+- **[FOR]** DNA evidence in courts, strong but not infallible.
+- **[LIN]** "In its DNA" as a metaphor for essential character.
+
+**Transfer boundary:** The double-helix structure was found using Rosalind Franklin's X-ray data, long uncredited.
+
+**Status:** [DEF]
+
+---
+
+## dormancy
+
+`D3-D-0007`
+
+A period of inactivity with slowed metabolism, as in seeds, plants or animals.
+
+- **[BIO]** Survives hard conditions.
+
+**Transfer boundary:** Inactive is not dead; dormancy preserves capacity for later.
+
+**Status:** [DEF]
+
+---
+

@@ -1,0 +1,22 @@
+@ D3-T-0001 | thermodynamic equilibrium
+cm: A state in which a system has no net flows of heat or matter and its properties don't change over time.
+ex: A cup of coffee reaches thermodynamic equilibrium with the room.
+br: Equilibrium is when nothing net is flowing anymore.
+inv: A state of no net flow.
+[PHY] Maximum entropy for the given constraints.
+[BIO] Living things are far from equilibrium; equilibrium means death for a cell.
+cc: No net flow.
+tb: A steady state (constant flow) is not equilibrium (no flow).
+st: [DEF]
+k: discovery
+
+@ D3-T-0002 | torque
+cm: A force that causes rotation; the turning effect of a force.
+ex: A long wrench gives more torque.
+br: Torque is turning force.
+inv: Rotational force.
+[PHY] Force times distance from the pivot.
+cc: Turning force.
+tb: Leverage multiplies force by distance; where you push matters.
+st: [DEF]
+k: discovery

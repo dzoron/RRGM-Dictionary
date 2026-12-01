@@ -1,0 +1,67 @@
+@ D3-E-0001 | enthalpy
+cm: In thermodynamics, the total heat content of a system: its internal energy plus the energy needed to make room for it at a given pressure.
+ex: Burning fuel releases enthalpy as heat.
+br: Enthalpy is the energy a system holds, counting the room it takes up.
+inv: Heat content at constant pressure.
+[PHY] H = U + PV. Changes in enthalpy measure heat taken in or given off by reactions at constant pressure.
+cc: Heat content.
+tb: Enthalpy alone doesn't decide whether a reaction happens; entropy and temperature matter too (free energy).
+st: [DEF]
+k: discovery
+
+@ D3-E-0002 | entanglement
+cm: In quantum physics, a link between particles such that the state of one cannot be described without the other, however far apart they are; generally, a complicated involvement.
+ex: Entangled photons show correlated results.
+br: Entanglement is states that can only be described together.
+inv: Joint quantum state; or a tangle.
+[PHY] Correlations exceed any classical explanation (Bell tests), but cannot send messages faster than light.
+[REL] "Entanglements" as complicated ties.
+cc: A shared quantum state, or a tangle.
+tb: Entanglement does not allow faster-than-light signals; popular accounts often imply it does.
+st: [DEF]
+k: discovery
+
+@ D3-E-0003 | eigenstate
+cm: In quantum mechanics, a state in which a measured quantity has one definite value.
+ex: An energy eigenstate has one definite energy.
+br: An eigenstate gives one sure answer for one question.
+inv: A definite-value state.
+[PHY] Measuring that quantity on an eigenstate always gives the same result.
+cc: A state with one definite value.
+tb: Definite for one quantity can mean spread out for another (uncertainty).
+st: [DEF]
+k: discovery
+
+@ D3-E-0004 | emission line
+cm: A bright line in a spectrum, produced when atoms give off light at specific wavelengths.
+ex: Hydrogen's emission lines.
+br: An emission line is an atom's light signature.
+inv: A bright spectral line.
+[PHY] Identifies elements in stars and gases.
+cc: A spectral fingerprint.
+tb: Lines identify what is present far away without going there.
+st: [DEF]
+k: discovery
+
+@ D3-E-0005 | exaptation
+cm: In evolution, a trait that evolved for one function and was later used for another.
+ex: Feathers, first for warmth, were exapted for flight.
+br: Exaptation is a trait finding a new use.
+inv: Borrowed function.
+[BIO] Explains complex traits without each step needing the final function.
+[COG] Tools and ideas also get repurposed.
+cc: Repurposed trait.
+tb: Present use does not show original purpose (origin is not function).
+st: [DEF]
+k: discovery
+
+@ D3-E-0006 | enzyme
+cm: A protein that speeds up a specific chemical reaction in living things without being used up.
+ex: Digestive enzymes break down food.
+br: An enzyme is a biological catalyst.
+inv: A biological catalyst.
+[BIO] Specific to their targets.
+cc: A biological catalyst.
+tb: Speeding a reaction is not changing where it ends; enzymes don't alter equilibrium.
+st: [DEF]
+k: discovery
