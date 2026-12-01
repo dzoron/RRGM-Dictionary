@@ -117,3 +117,18 @@ Graphics processing unit: a processor designed for parallel computation, used fo
 
 ---
 
+## golem
+
+`D3-G-0009`
+
+In Jewish folklore, a figure of clay brought to life to serve or protect, usually by holy words.
+
+- **[MYT]** Folklore. Faith claims are held in their own domain.
+- **[DIG]** Used as a metaphor for AI and the maker's responsibility.
+
+**Transfer boundary:** The golem stories are about makers' duty, not only about danger from the made.
+
+**Status:** [DEF]
+
+---
+

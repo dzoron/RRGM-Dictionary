@@ -119,3 +119,46 @@ Software or work whose source is freely available to use, study, change and shar
 
 ---
 
+## Olympus
+
+`D3-O-0009`
+
+The highest mountain in Greece; in Greek myth, the home of the gods.
+
+- **[MYT]** Greek myth.
+- **[REL]** "Olympian" detachment: looking down from above.
+
+**Transfer boundary:** An Olympian view sees the whole and can miss the people in it.
+
+**Status:** [DEF]
+
+---
+
+## opportunity cost
+
+`D3-O-0010`
+
+The value of the best alternative given up when making a choice.
+
+- **[ECO]** Every choice has one.
+
+**Transfer boundary:** Free things still cost time and attention.
+
+**Status:** [DEF]
+
+---
+
+## oligopoly
+
+`D3-O-0011`
+
+A market controlled by a small number of sellers.
+
+- **[ECO]** Tacit coordination is a risk.
+
+**Transfer boundary:** Few sellers can act like one without ever agreeing to.
+
+**Status:** [DEF]
+
+---
+

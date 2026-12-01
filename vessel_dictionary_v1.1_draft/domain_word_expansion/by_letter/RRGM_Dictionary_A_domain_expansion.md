@@ -233,3 +233,48 @@ Application programming interface: a defined way for software components to comm
 
 ---
 
+## automaton
+
+`D3-A-0017`
+
+A self-operating machine, often imitating a person or animal; also a person who acts mechanically.
+
+- **[DIG]** Finite automata in computing.
+- **[MYT]** Myths of moving statues.
+
+**Transfer boundary:** Calling something "an automaton" asserts it has no inner life; that's a claim needing evidence.
+
+**Status:** [DEF]
+
+---
+
+## allegory
+
+`D3-A-0018`
+
+A story, poem or picture in which characters and events stand for deeper meanings, often moral or political.
+
+- **[LIN]** Extended metaphor.
+- **[MYT]** Plato's cave.
+
+**Transfer boundary:** An allegory's mapping is the author's claim; readers can find others.
+
+**Status:** [DEF]
+
+---
+
+## automation
+
+`D3-A-0019`
+
+The use of machines or software to perform tasks without human effort.
+
+- **[ECO]** Productivity and job change.
+- **[DIG]** AI automation.
+
+**Transfer boundary:** Automation shifts work as well as cutting it; who gains depends on choices.
+
+**Status:** [DEF]
+
+---
+

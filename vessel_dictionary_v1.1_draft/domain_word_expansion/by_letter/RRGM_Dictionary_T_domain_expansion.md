@@ -135,3 +135,47 @@ The amount of material or work processed in a given time.
 
 ---
 
+## tipping point
+
+`D3-T-0010`
+
+The point at which a small change triggers a large, often irreversible shift.
+
+- **[PHY]** Thresholds in systems.
+- **[ECO]** Social and market shifts.
+
+**Transfer boundary:** Tipping points are often seen only after they're crossed; act before.
+
+**Status:** [DEF]
+
+---
+
+## tragedy of the commons
+
+`D3-T-0011`
+
+The situation where individuals using a shared resource in their own interest deplete it, harming all.
+
+- **[ECO]** Hardin (1968).
+- **[REL]** Ostrom showed communities often avoid it through local rules.
+
+**Transfer boundary:** Not inevitable: Ostrom found many communities manage commons well.
+
+**Status:** [DEF]
+
+---
+
+## tariff
+
+`D3-T-0012`
+
+A tax on imported or exported goods; also a schedule of rates.
+
+- **[ECO]** Supporters cite protection of domestic industry; critics cite higher prices and retaliation.
+
+**Transfer boundary:** Tariffs are usually paid by importers and passed on to buyers.
+
+**Status:** [DEF]
+
+---
+

@@ -163,3 +163,33 @@ Making small adjustments to improve something; in machine learning, further trai
 
 ---
 
+## folklore
+
+`D3-F-0012`
+
+The traditional beliefs, customs and stories of a community, passed down orally.
+
+- **[MYT]** Myths, legends, tales, customs.
+- **[FOR]** Folklore can preserve real knowledge alongside invention.
+
+**Transfer boundary:** Folk knowledge can be tested; some proves sound.
+
+**Status:** [DEF]
+
+---
+
+## fable
+
+`D3-F-0013`
+
+A short story, often with animals, that teaches a moral; also a false story.
+
+- **[MYT]** Aesop, Panchatantra.
+- **[LIN]** Free fiction aimed at a lesson.
+
+**Transfer boundary:** A fable's moral can be tested in life; the story itself isn't evidence.
+
+**Status:** [DEF]
+
+---
+

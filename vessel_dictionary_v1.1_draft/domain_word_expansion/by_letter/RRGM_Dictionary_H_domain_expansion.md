@@ -232,3 +232,75 @@ Friendly and generous reception of guests or strangers.
 
 ---
 
+## hero's journey
+
+`D3-H-0017`
+
+A common story pattern, described by Joseph Campbell, in which a hero leaves home, faces trials, is transformed and returns.
+
+- **[MYT]** Campbell's The Hero with a Thousand Faces (1949).
+- **[LIN]** Used as a screenwriting template.
+
+**Transfer boundary:** Campbell's universality claim is debated; it fits some stories and is forced onto others.
+
+**Status:** [DEF]
+
+---
+
+## Hades
+
+`D3-H-0018`
+
+In Greek myth, the god of the underworld and the underworld itself.
+
+- **[MYT]** Greek myth.
+
+**Transfer boundary:** Hades was not a place of punishment for all; it was the realm of all the dead.
+
+**Status:** [DEF]
+
+---
+
+## Hermes
+
+`D3-H-0019`
+
+In Greek myth, the messenger of the gods, god of travelers, trade, thieves, language and boundaries, and guide of souls to the underworld.
+
+- **[MYT]** Roman Mercury.
+- **[LIN]** "Hermeneutics" (interpretation) is linked to his name by tradition.
+
+**Transfer boundary:** A crosser of boundaries: between gods and people, living and dead, one language and another.
+
+**Status:** [DEF]
+
+---
+
+## herald
+
+`D3-H-0020`
+
+An official messenger who brings news; also a sign that something is coming; as a verb, to announce.
+
+- **[REL]** Heralds carried proclamations.
+
+**Transfer boundary:** A herald announces; it doesn't decide.
+
+**Status:** [DEF]
+
+---
+
+## habitat
+
+`D3-H-0021`
+
+The natural home of an animal, plant or other organism.
+
+- **[BIO]** Habitat loss drives extinction.
+
+**Transfer boundary:** Protect the habitat, protect the species; habitat loss is the largest driver of extinction.
+
+**Status:** [DEF]
+
+---
+

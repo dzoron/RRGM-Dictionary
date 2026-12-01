@@ -44,3 +44,46 @@ A word or phrase used to make a claim sound stronger or more supported than it i
 
 ---
 
+## watershed
+
+`D3-W-0004`
+
+An area of land that drains into a particular river or lake; also a turning point.
+
+- **[BIO]** Water connects everything upstream.
+
+**Transfer boundary:** What happens upstream reaches everyone downstream.
+
+**Status:** [DEF]
+
+---
+
+## water cycle
+
+`D3-W-0005`
+
+The continuous movement of water through evaporation, condensation, precipitation and flow.
+
+- **[PHY]** Driven by solar energy.
+
+**Transfer boundary:** The same water has cycled for billions of years.
+
+**Status:** [DEF]
+
+---
+
+## wildfire
+
+`D3-W-0006`
+
+A large, uncontrolled fire in wild land.
+
+- **[BIO]** Some ecosystems need fire to renew.
+- **[ECO]** Suppression policies can build up fuel.
+
+**Transfer boundary:** Putting out every fire can make the next one worse; Indigenous controlled burning managed land for millennia.
+
+**Status:** [DEF]
+
+---
+

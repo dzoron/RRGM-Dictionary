@@ -203,3 +203,32 @@ The degree to which a model's decisions can be understood by humans; also the fi
 
 ---
 
+## incentive
+
+`D3-I-0015`
+
+Something that motivates or encourages action.
+
+- **[ECO]** Incentives shape behavior.
+- **[FOR]** Ask what incentives a system creates.
+
+**Transfer boundary:** Incentives work, often in unintended directions.
+
+**Status:** [DEF]
+
+---
+
+## invasive species
+
+`D3-I-0016`
+
+A non-native species that spreads and causes harm to an environment, economy or health.
+
+- **[BIO]** Lacks local predators.
+
+**Transfer boundary:** Non-native isn't automatically invasive; harm is the test. The term shouldn't be carried over to people.
+
+**Status:** [DEF]
+
+---
+

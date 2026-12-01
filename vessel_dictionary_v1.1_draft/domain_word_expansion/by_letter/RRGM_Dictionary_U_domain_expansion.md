@@ -72,3 +72,18 @@ The time a system is running and available.
 
 ---
 
+## universal basic income
+
+`D3-U-0006`
+
+A regular payment given by a government to every citizen regardless of income or work.
+
+- **[ECO]** Supporters cite security, simplicity and automation; critics cite cost, work incentives and inflation.
+- **[REL]** Debated across the political spectrum.
+
+**Transfer boundary:** Pilot results vary; small pilots may not predict national effects.
+
+**Status:** [DEF]
+
+---
+

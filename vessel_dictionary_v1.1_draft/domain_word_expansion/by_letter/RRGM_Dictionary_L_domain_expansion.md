@@ -160,3 +160,92 @@ In machine learning, the internal space of learned representations where similar
 
 ---
 
+## libation
+
+`D3-L-0012`
+
+A drink poured out as an offering to a deity or the dead; informally, an alcoholic drink.
+
+- **[MYT]** Ancient and living ritual. Faith claims are held in their own domain.
+
+**Transfer boundary:** Pouring for the absent marks them as still counted.
+
+**Status:** [DEF]
+
+---
+
+## Lethe
+
+`D3-L-0013`
+
+In Greek myth, the river of forgetfulness in the underworld; the dead drank from it to forget their lives.
+
+- **[MYT]** Greek myth.
+- **[COG]** Forgetting as both mercy and loss.
+
+**Transfer boundary:** Forgetting can be relief or erasure; a record keeps what Lethe would take.
+
+**Status:** [DEF]
+
+---
+
+## lobbying
+
+`D3-L-0014`
+
+Trying to influence lawmakers or officials on behalf of a cause or interest.
+
+- **[ECO]** Spending on lobbying.
+- **[REL]** Advocacy by all sides: business, unions, charities.
+
+**Transfer boundary:** Lobbying is legal and widespread; disclosure lets the public see who pushed what.
+
+**Status:** [DEF]
+
+---
+
+## leverage point
+
+`D3-L-0015`
+
+A place in a system where a small change can produce a large effect.
+
+- **[ECO]** Donella Meadows.
+- **[FOR]** Change goals and paradigms, not just numbers.
+
+**Transfer boundary:** The most effective leverage is often counterintuitive; people push the wrong way.
+
+**Status:** [DEF]
+
+---
+
+## land ethic
+
+`D3-L-0016`
+
+Aldo Leopold's idea that ethics should extend to the land, including soils, waters, plants and animals.
+
+- **[ECO]** Conservation ethics.
+- **[REL]** Widening the moral circle.
+
+**Transfer boundary:** Leopold: a thing is right when it preserves the integrity, stability and beauty of the biotic community.
+
+**Status:** [DEF]
+
+---
+
+## legibility
+
+`D3-L-0017`
+
+The quality of being clear enough to read; in James C. Scott's sense, making society readable and countable by the state.
+
+- **[ECO]** Seeing Like a State.
+- **[FOR]** What is made legible is simplified.
+
+**Transfer boundary:** Making things countable leaves out what doesn't fit the form.
+
+**Status:** [DEF]
+
+---
+

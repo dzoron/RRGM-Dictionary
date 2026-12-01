@@ -409,3 +409,166 @@ The aspect of character a person presents to others; in AI, a defined character 
 
 ---
 
+## portent
+
+`D3-P-0029`
+
+A sign or warning that something, especially something bad, is about to happen.
+
+- **[MYT]** Omens in many traditions. Faith claims are held in their own domain.
+- **[FOR]** Portents read after the fact are hindsight.
+
+**Transfer boundary:** A portent noticed only after the event is hindsight, not foresight.
+
+**Status:** [DEF]
+
+---
+
+## Prometheus
+
+`D3-P-0030`
+
+In Greek myth, the Titan who stole fire from the gods and gave it to humans, and was punished for it.
+
+- **[MYT]** Greek myth.
+- **[DIG]** Frankenstein's subtitle: The Modern Prometheus.
+
+**Transfer boundary:** Prometheus is read as hero or as warning; the myth holds both.
+
+**Status:** [DEF]
+
+---
+
+## Pandora
+
+`D3-P-0031`
+
+In Greek myth, the first woman, who opened a jar (later "box") releasing evils into the world, leaving hope inside.
+
+- **[MYT]** Greek myth (Hesiod).
+- **[PEJ]** The myth has been used to blame women for the world's ills.
+
+**Transfer boundary:** Hope stayed in the jar; whether that is comfort or one more trap is debated.
+
+**Status:** [DEF]; [PEJ] PROVISIONAL
+
+---
+
+## prophet
+
+`D3-P-0032`
+
+A person regarded as an inspired messenger of a god; also a person who predicts or advocates a new idea.
+
+- **[MYT]** In Judaism, Christianity and Islam. Faith claims are held in their own domain.
+- **[REL]** Prophets often challenged the powerful.
+
+**Transfer boundary:** "A prophet is not without honor except in his own country."
+
+**Status:** [DEF]
+
+---
+
+## profane
+
+`D3-P-0033`
+
+Relating to the ordinary or secular rather than the sacred; also disrespectful of sacred things, or vulgar.
+
+- **[MYT]** Durkheim's sacred/profane distinction.
+- **[LIN]** Profanity.
+
+**Transfer boundary:** Profane once just meant "outside the temple"; the insult came later.
+
+**Status:** [DEF]
+
+---
+
+## parable
+
+`D3-P-0034`
+
+A simple story used to illustrate a moral or spiritual lesson.
+
+- **[MYT]** Parables in many scriptures. Faith claims are held in their own domain.
+- **[FOR]** Read as history, a parable can mislead.
+
+**Transfer boundary:** A parable is aimed at meaning, not record; reading it as fact misreads it.
+
+**Status:** [DEF]
+
+---
+
+## public good
+
+`D3-P-0035`
+
+A good that anyone can use without reducing its availability to others, and from which no one can easily be excluded; also the general welfare.
+
+- **[ECO]** Free-rider problem.
+
+**Transfer boundary:** Knowledge is a public good; locking it up turns it private.
+
+**Status:** [DEF]
+
+---
+
+## principal-agent problem
+
+`D3-P-0036`
+
+A conflict of interest when one party (the agent) acts on behalf of another (the principal) but has different incentives.
+
+- **[ECO]** Corporate governance.
+- **[REL]** Representatives and those represented.
+
+**Transfer boundary:** Ask whose interests your agent's pay rewards.
+
+**Status:** [DEF]
+
+---
+
+## polyculture
+
+`D3-P-0037`
+
+Growing several crops together in the same space.
+
+- **[BIO]** Diversity reduces pest outbreaks.
+
+**Transfer boundary:** Each plant helps the others; diversity as a design principle.
+
+**Status:** [DEF]
+
+---
+
+## permaculture
+
+`D3-P-0038`
+
+An approach to agriculture and design that mimics natural ecosystems to create sustainable, self-maintaining systems.
+
+- **[BIO]** Perennial systems.
+- **[ECO]** Sustainable design.
+
+**Transfer boundary:** Some permaculture claims outpace evidence; principles are sounder than slogans.
+
+**Status:** [DEF]
+
+---
+
+## path dependence
+
+`D3-P-0039`
+
+The way past events or decisions constrain later options, even when the original reasons no longer apply.
+
+- **[ECO]** Standards and institutions.
+- **[FOR]** Origin shapes options, not merit.
+
+**Transfer boundary:** Something being standard doesn't prove it's best; it may just have come first.
+
+**Status:** [DEF]
+
+---
+

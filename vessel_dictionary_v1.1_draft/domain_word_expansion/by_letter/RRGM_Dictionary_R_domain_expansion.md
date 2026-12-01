@@ -204,3 +204,104 @@ A reduction or reversal; in computing, returning a system to an earlier state.
 
 ---
 
+## resurrection
+
+`D3-R-0015`
+
+Rising from the dead; in Christianity, the rising of Jesus; also a revival of something.
+
+- **[MYT]** Central to Christian faith. Faith claims are held in their own domain.
+- **[LIN]** Revival of trends.
+
+**Transfer boundary:** A faith claim in its tradition; the revival sense carries no such claim.
+
+**Status:** [DEF]; [MYT] faith claims held in their own domain
+
+---
+
+## rebirth
+
+`D3-R-0016`
+
+Being born again, in reincarnation or spiritual renewal; also a revival.
+
+- **[MYT]** Reincarnation; being "born again". Faith claims are held in their own domain.
+
+**Transfer boundary:** Renewal keeps something of what came before; a rebirth isn't a blank start.
+
+**Status:** [DEF]
+
+---
+
+## revelation
+
+`D3-R-0017`
+
+A surprising disclosure; in religion, divine disclosure of truth; Revelation is the last book of the Christian Bible.
+
+- **[MYT]** Revealed scripture. Faith claims are held in their own domain.
+
+**Transfer boundary:** Revealed truth is held in its tradition; outside it, claims need ordinary evidence.
+
+**Status:** [DEF]
+
+---
+
+## resilience
+
+`D3-R-0018`
+
+The ability to recover from difficulties; in ecology and engineering, the capacity to absorb disturbance and keep functioning.
+
+- **[BIO]** Ecosystem resilience.
+- **[COG]** Psychological resilience.
+
+**Transfer boundary:** Praising resilience can excuse the conditions people have to be resilient against.
+
+**Status:** [DEF]
+
+---
+
+## rent-seeking
+
+`D3-R-0019`
+
+Seeking to gain wealth by manipulating rules or influence rather than creating value.
+
+- **[ECO]** Wasteful competition for privilege.
+
+**Transfer boundary:** Rent-seeking moves value around and burns some on the way.
+
+**Status:** [DEF]
+
+---
+
+## regulatory capture
+
+`D3-R-0020`
+
+When a regulatory agency comes to serve the interests of the industry it regulates rather than the public.
+
+- **[ECO]** Revolving doors.
+- **[FOR]** Who checks the checker?
+
+**Transfer boundary:** Independence of overseers must be built in, not assumed.
+
+**Status:** [DEF]
+
+---
+
+## redistribution
+
+`D3-R-0021`
+
+Moving wealth or income from some groups to others, usually through taxes and transfers.
+
+- **[ECO]** Supporters cite fairness and reduced poverty; critics cite incentives, liberty and efficiency.
+
+**Transfer boundary:** Every economy distributes somehow; the debate is about how much and by what rules.
+
+**Status:** [DEF]
+
+---
+

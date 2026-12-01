@@ -249,3 +249,91 @@ Time when a system is not working; also time for rest.
 
 ---
 
+## destiny
+
+`D3-D-0018`
+
+The events that will necessarily happen to a person or thing in the future; fate.
+
+- **[MYT]** Destiny in many traditions. Faith claims are held in their own domain.
+- **[COG]** Believing in destiny can steady or excuse.
+
+**Transfer boundary:** "Destiny" after success and "bad luck" after failure: a story fitted to the outcome.
+
+**Status:** [DEF]
+
+---
+
+## dharma
+
+`D3-D-0019`
+
+In Hinduism, the moral order and one's duty; in Buddhism, the teaching of the Buddha and the nature of reality; in Jainism and Sikhism, related concepts of righteous path.
+
+- **[MYT]** Meaning varies by tradition. Faith claims are held in their own domain.
+
+**Transfer boundary:** One word, several meanings across traditions; name which.
+
+**Status:** [DEF]; [MYT] faith claims held in their own domain
+
+---
+
+## druid
+
+`D3-D-0020`
+
+A priest, teacher or judge in ancient Celtic religion; also a member of modern revival movements.
+
+- **[MYT]** Known mostly from Roman sources. Faith claims are held in their own domain.
+- **[FOR]** Much "druid lore" is modern reconstruction.
+
+**Transfer boundary:** The ancient druids left no writing; much of what is said about them came from their enemies or later imagination.
+
+**Status:** [DEF]
+
+---
+
+## deflation
+
+`D3-D-0021`
+
+A general fall in prices; also the letting out of air; also a reduction in someone's confidence.
+
+- **[ECO]** Can stall spending and growth.
+
+**Transfer boundary:** Falling prices sound good but can trap economies in delay and debt.
+
+**Status:** [DEF]
+
+---
+
+## decomposition
+
+`D3-D-0022`
+
+The process of rotting or decaying; also breaking something into its parts.
+
+- **[BIO]** Decomposers recycle nutrients.
+- **[FOR]** Breaking problems into parts.
+
+**Transfer boundary:** Breaking a problem down helps; check that the parts still add up to the whole.
+
+**Status:** [DEF]
+
+---
+
+## drought
+
+`D3-D-0023`
+
+A long period of unusually low rainfall, leading to water shortage.
+
+- **[BIO]** Crop and ecosystem stress.
+- **[ECO]** Famine risk.
+
+**Transfer boundary:** Drought becomes famine through policy and distribution as well as weather.
+
+**Status:** [DEF]
+
+---
+

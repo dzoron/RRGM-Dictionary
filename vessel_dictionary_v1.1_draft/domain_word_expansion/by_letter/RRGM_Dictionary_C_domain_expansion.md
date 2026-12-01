@@ -321,3 +321,62 @@ A value computed from data to detect errors or changes.
 
 ---
 
+## carrying capacity
+
+`D3-C-0023`
+
+The largest population an environment can support sustainably.
+
+- **[BIO]** Population ecology.
+- **[ECO]** Resource limits.
+
+**Transfer boundary:** Carrying capacity depends on technology and use; it isn't fixed.
+
+**Status:** [DEF]
+
+---
+
+## common-pool resource
+
+`D3-C-0024`
+
+A resource, such as a fishery or pasture, that is shared and from which it is hard to exclude users, but whose use by one reduces what's left for others.
+
+- **[ECO]** Ostrom's research.
+
+**Transfer boundary:** Good management uses clear boundaries, local rules and graduated sanctions.
+
+**Status:** [DEF]
+
+---
+
+## circular economy
+
+`D3-C-0025`
+
+An economic system aimed at eliminating waste by reusing, repairing and recycling materials.
+
+- **[ECO]** Contrasts with take-make-dispose.
+- **[BIO]** Mirrors nutrient cycles.
+
+**Transfer boundary:** Recycling is the last loop; repair and reuse come first.
+
+**Status:** [DEF]
+
+---
+
+## compost
+
+`D3-C-0026`
+
+Decayed organic matter used to enrich soil; as a verb, to make compost.
+
+- **[BIO]** Microbes break down matter.
+- **[ECO]** Closing the loop.
+
+**Transfer boundary:** Decay feeds growth; endings are inputs.
+
+**Status:** [DEF]
+
+---
+

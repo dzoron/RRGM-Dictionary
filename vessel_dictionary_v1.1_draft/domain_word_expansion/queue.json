@@ -1,20 +1,34 @@
 {
 "done": [
 "API",
+"Babel",
 "Bayesian inference",
 "Copenhagen interpretation",
 "DNA",
+"Eden",
+"Elysium",
 "GPU",
+"Hades",
+"Hermes",
+"Lethe",
 "LoRA",
+"Mnemosyne",
+"Muse",
 "Noether's theorem",
+"Olympus",
+"Pandora",
 "Planck length",
 "Planck time",
+"Prometheus",
 "RAG",
 "RLHF",
 "RNA",
+"Styx",
+"Valhalla",
 "abduction",
 "absorption line",
 "adrenaline",
+"allegory",
 "amygdala",
 "anaphora",
 "ancestor",
@@ -26,6 +40,8 @@
 "arrow of time",
 "attention mechanism",
 "attractor",
+"automation",
+"automaton",
 "availability heuristic",
 "backpropagation",
 "base-rate neglect",
@@ -38,14 +54,18 @@
 "bottleneck",
 "cache",
 "calque",
+"carrying capacity",
 "checkpoint",
 "checksum",
 "chunking",
+"circular economy",
 "co-regulation",
 "code-switching",
 "cognitive bias",
 "cognitive dissonance",
 "collocation",
+"common-pool resource",
+"compost",
 "confabulation",
 "conflict resolution",
 "connotation",
@@ -60,10 +80,14 @@
 "damping",
 "dark matter",
 "decoherence",
+"decomposition",
 "default mode network",
+"deflation",
 "deixis",
 "denotation",
 "deprecation",
+"destiny",
+"dharma",
 "diffraction",
 "dissent",
 "dissociation",
@@ -72,24 +96,30 @@
 "dopamine",
 "dormancy",
 "downtime",
+"drought",
+"druid",
 "dysphemism",
 "eigenstate",
 "embedding",
 "emission line",
 "encryption",
 "endpoint",
+"enlightenment",
 "enmeshment",
 "entanglement",
 "enthalpy",
 "envy",
 "enzyme",
+"epiphany",
 "episodic memory",
 "epistemic humility",
 "euphemism",
 "evidentiality",
 "exaptation",
 "executive function",
+"externality",
 "extinction",
+"fable",
 "false memory",
 "felicity condition",
 "fermion",
@@ -100,20 +130,25 @@
 "fission",
 "flux",
 "folk etymology",
+"folklore",
 "frame of reference",
 "germination",
 "gift economy",
 "global workspace",
 "gluon",
+"golem",
 "grammatical person",
 "grapheme",
 "guardianship",
+"habitat",
 "half-life",
 "hard problem",
 "heat death",
 "hedge",
 "helium",
+"herald",
 "heredity",
+"hero's journey",
 "hibernation",
 "higher-order thought",
 "hindsight bias",
@@ -129,6 +164,7 @@
 "immune response",
 "implicature",
 "in-group",
+"incentive",
 "incubation",
 "information paradox",
 "inhibition",
@@ -136,32 +172,47 @@
 "interoception",
 "interpretability",
 "introspection",
+"invasive species",
 "ionization",
 "isotope",
+"karma",
+"land ethic",
 "latency",
 "latent space",
+"legibility",
 "length contraction",
+"leverage point",
+"libation",
 "lineage",
 "lingua franca",
 "loaded question",
 "loanword",
+"lobbying",
 "long-term memory",
 "loss function",
 "love bombing",
 "many-worlds",
+"marginal cost",
 "measurement problem",
 "mechanistic interpretability",
 "mechanomorphism",
 "mediation",
 "mental model",
 "mentorship",
+"messenger",
 "metacognition",
 "metadata",
+"metis",
 "microbiome",
 "mirror neuron",
 "mitochondria",
+"moksha",
+"monoculture",
+"monopoly",
+"moral hazard",
 "morpheme",
 "motivated reasoning",
+"mutual aid",
 "mutuality",
 "nebula",
 "negentropy",
@@ -169,19 +220,27 @@
 "neural network",
 "neuron",
 "neutrino",
+"niche",
+"nirvana",
 "nociception",
 "novelty",
+"nutrient cycle",
 "observable",
+"oligopoly",
 "open source",
+"opportunity cost",
 "osmosis",
 "ostracism",
 "out-group",
 "overconfidence",
 "overfitting",
 "oxytocin",
+"parable",
 "pareidolia",
+"path dependence",
 "performative",
 "perlocution",
+"permaculture",
 "persona",
 "phenomenology",
 "phoneme",
@@ -190,7 +249,9 @@
 "pidgin",
 "plasma",
 "pollination",
+"polyculture",
 "polysemy",
+"portent",
 "portmanteau",
 "potential energy",
 "power imbalance",
@@ -200,34 +261,50 @@
 "presupposition",
 "presupposition trigger",
 "priming",
+"principal-agent problem",
 "procedural memory",
+"profane",
 "projection",
+"prophet",
 "proprioception",
 "protein folding",
 "psychologist's fallacy",
+"public good",
 "qualia",
 "quantization",
 "quantum field",
 "quantum tunneling",
 "quark",
 "reality monitoring",
+"rebirth",
 "reconciliation",
 "red teaming",
+"redistribution",
+"regulatory capture",
 "reinforcement",
 "relational ethics",
+"rent-seeking",
 "repository",
+"resilience",
+"resurrection",
 "retrieval",
+"revelation",
 "reward model",
 "rollback",
 "rumination",
 "rupture and repair",
 "salience",
 "sampling",
+"samsara",
 "sandbox",
+"scarcity",
 "secure attachment",
+"seer",
+"self-organization",
 "semantic memory",
 "semiotics",
 "serotonin",
+"shaman",
 "signified",
 "signifier",
 "singularity",
@@ -235,33 +312,43 @@
 "source monitoring",
 "spacetime",
 "speech act",
+"sprite",
 "standing wave",
 "stateless",
 "stewardship",
 "stochastic",
 "stonewalling",
+"subsidy",
+"succession",
 "sunk cost",
 "supernova",
 "superposition",
+"supply chain",
 "survivorship bias",
+"sustainability",
 "swarm",
 "sycophancy",
 "symmetry breaking",
 "synecdoche",
 "synonymy",
 "system prompt",
+"systems thinking",
+"tariff",
 "tense",
 "theory of mind",
 "thermodynamic equilibrium",
 "throughput",
+"tipping point",
 "tokenization",
 "torque",
+"tragedy of the commons",
 "transfer learning",
 "transformer",
 "triangulation",
 "uncertainty principle",
 "underconfidence",
 "underfitting",
+"universal basic income",
 "untranslatable",
 "uptime",
 "vacuum fluctuation",
@@ -269,461 +356,14 @@
 "vector database",
 "version control",
 "virtual machine",
+"water cycle",
+"watershed",
 "wavefunction",
 "weasel word",
+"wildfire",
 "working memory"
 ],
 "remaining": [
-[
-"hero's journey",
-"MYT",
-""
-],
-[
-"portent",
-"MYT",
-""
-],
-[
-"destiny",
-"MYT",
-""
-],
-[
-"karma",
-"MYT",
-""
-],
-[
-"dharma",
-"MYT",
-""
-],
-[
-"samsara",
-"MYT",
-""
-],
-[
-"nirvana",
-"MYT",
-""
-],
-[
-"moksha",
-"MYT",
-""
-],
-[
-"enlightenment",
-"MYT",
-""
-],
-[
-"resurrection",
-"MYT",
-""
-],
-[
-"rebirth",
-"MYT",
-""
-],
-[
-"epiphany",
-"MYT",
-""
-],
-[
-"revelation",
-"MYT",
-""
-],
-[
-"libation",
-"MYT",
-""
-],
-[
-"golem",
-"MYT",
-""
-],
-[
-"automaton",
-"MYT",
-""
-],
-[
-"Prometheus",
-"MYT",
-""
-],
-[
-"Pandora",
-"MYT",
-""
-],
-[
-"Babel",
-"MYT",
-""
-],
-[
-"Eden",
-"MYT",
-""
-],
-[
-"Valhalla",
-"MYT",
-""
-],
-[
-"Olympus",
-"MYT",
-""
-],
-[
-"Elysium",
-"MYT",
-""
-],
-[
-"Hades",
-"MYT",
-""
-],
-[
-"Styx",
-"MYT",
-""
-],
-[
-"Lethe",
-"MYT",
-""
-],
-[
-"Mnemosyne",
-"MYT",
-""
-],
-[
-"Muse",
-"MYT",
-""
-],
-[
-"sprite",
-"MYT",
-""
-],
-[
-"shaman",
-"MYT",
-""
-],
-[
-"druid",
-"MYT",
-""
-],
-[
-"seer",
-"MYT",
-""
-],
-[
-"prophet",
-"MYT",
-""
-],
-[
-"messenger",
-"MYT",
-""
-],
-[
-"Hermes",
-"MYT",
-""
-],
-[
-"herald",
-"MYT",
-""
-],
-[
-"profane",
-"MYT",
-""
-],
-[
-"folklore",
-"MYT",
-""
-],
-[
-"fable",
-"MYT",
-""
-],
-[
-"parable",
-"MYT",
-""
-],
-[
-"allegory",
-"MYT",
-""
-],
-[
-"niche",
-"ECO",
-""
-],
-[
-"carrying capacity",
-"ECO",
-""
-],
-[
-"succession",
-"ECO",
-""
-],
-[
-"habitat",
-"ECO",
-""
-],
-[
-"resilience",
-"ECO",
-""
-],
-[
-"tipping point",
-"ECO",
-""
-],
-[
-"externality",
-"ECO",
-""
-],
-[
-"tragedy of the commons",
-"ECO",
-""
-],
-[
-"common-pool resource",
-"ECO",
-""
-],
-[
-"public good",
-"ECO",
-""
-],
-[
-"scarcity",
-"ECO",
-""
-],
-[
-"opportunity cost",
-"ECO",
-""
-],
-[
-"marginal cost",
-"ECO",
-""
-],
-[
-"deflation",
-"ECO",
-""
-],
-[
-"incentive",
-"ECO",
-""
-],
-[
-"moral hazard",
-"ECO",
-""
-],
-[
-"principal-agent problem",
-"ECO",
-""
-],
-[
-"rent-seeking",
-"ECO",
-""
-],
-[
-"regulatory capture",
-"ECO",
-""
-],
-[
-"monopoly",
-"ECO",
-""
-],
-[
-"oligopoly",
-"ECO",
-""
-],
-[
-"lobbying",
-"ECO",
-""
-],
-[
-"subsidy",
-"ECO",
-""
-],
-[
-"tariff",
-"ECO",
-""
-],
-[
-"sustainability",
-"ECO",
-""
-],
-[
-"circular economy",
-"ECO",
-""
-],
-[
-"leverage point",
-"ECO",
-""
-],
-[
-"supply chain",
-"ECO",
-""
-],
-[
-"automation",
-"ECO",
-""
-],
-[
-"universal basic income",
-"ECO",
-""
-],
-[
-"redistribution",
-"ECO",
-""
-],
-[
-"mutual aid",
-"ECO",
-""
-],
-[
-"land ethic",
-"ECO",
-""
-],
-[
-"watershed",
-"ECO",
-""
-],
-[
-"compost",
-"ECO",
-""
-],
-[
-"decomposition",
-"ECO",
-""
-],
-[
-"nutrient cycle",
-"ECO",
-""
-],
-[
-"water cycle",
-"ECO",
-""
-],
-[
-"drought",
-"ECO",
-""
-],
-[
-"wildfire",
-"ECO",
-""
-],
-[
-"invasive species",
-"ECO",
-""
-],
-[
-"monoculture",
-"ECO",
-""
-],
-[
-"polyculture",
-"ECO",
-""
-],
-[
-"permaculture",
-"ECO",
-""
-],
-[
-"legibility",
-"ECO",
-""
-],
-[
-"metis",
-"ECO",
-""
-],
-[
-"systems thinking",
-"ECO",
-""
-],
-[
-"self-organization",
-"ECO",
-""
-],
-[
-"path dependence",
-"ECO",
-""
-],
 [
 "postulate",
 "FOR",

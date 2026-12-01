@@ -220,3 +220,149 @@ Data that describes other data, such as dates, authors or file sizes.
 
 ---
 
+## moksha
+
+`D3-M-0016`
+
+In Hinduism and Jainism, liberation from the cycle of rebirth.
+
+- **[MYT]** Paths include knowledge, devotion and action. Faith claims are held in their own domain.
+
+**Transfer boundary:** Parallel to nirvana but distinct in its tradition; don't merge them.
+
+**Status:** [DEF]; [MYT] faith claims held in their own domain
+
+---
+
+## Mnemosyne
+
+`D3-M-0017`
+
+In Greek myth, the Titan goddess of memory and mother of the Muses.
+
+- **[MYT]** Mother of the Muses.
+- **[COG]** Mnemonics come from her name.
+
+**Transfer boundary:** Memory is the mother of the arts in the myth: what is remembered can be made.
+
+**Status:** [DEF]
+
+---
+
+## Muse
+
+`D3-M-0018`
+
+In Greek myth, one of nine goddesses who inspire the arts and sciences; also a person or force that inspires an artist; as a verb (lowercase), to think deeply.
+
+- **[MYT]** Nine Muses.
+- **[REL]** The "muse" role often erased the muse's own work.
+
+**Transfer boundary:** Many "muses" were collaborators whose credit went to the artist.
+
+**Status:** [DEF]
+
+---
+
+## messenger
+
+`D3-M-0019`
+
+A person who carries messages.
+
+- **[REL]** The messenger's job is fidelity to the message.
+- **[MYT]** Messenger gods and angels.
+
+**Transfer boundary:** Blaming the messenger confuses the news with its carrier.
+
+**Status:** [DEF]
+
+---
+
+## marginal cost
+
+`D3-M-0020`
+
+The cost of producing one more unit of something.
+
+- **[ECO]** Drives pricing decisions.
+
+**Transfer boundary:** Near-zero marginal cost makes knowledge cheap to share; that's why openness is possible.
+
+**Status:** [DEF]
+
+---
+
+## moral hazard
+
+`D3-M-0021`
+
+The situation where someone takes more risk because they are protected from its consequences.
+
+- **[ECO]** Insurance and finance.
+
+**Transfer boundary:** Protection changes behavior; design for it.
+
+**Status:** [DEF]
+
+---
+
+## monopoly
+
+`D3-M-0022`
+
+Exclusive control of the supply of a product or service by one company; also a board game.
+
+- **[ECO]** Antitrust laws.
+
+**Transfer boundary:** Monopolies can come from merit or from blocking rivals; judge by conduct.
+
+**Status:** [DEF]
+
+---
+
+## mutual aid
+
+`D3-M-0023`
+
+Voluntary, reciprocal exchange of resources and services among members of a community.
+
+- **[REL]** Kropotkin's Mutual Aid (1902).
+- **[BIO]** Cooperation in evolution.
+
+**Transfer boundary:** Mutual aid treats help as shared, not charity from above.
+
+**Status:** [DEF]
+
+---
+
+## monoculture
+
+`D3-M-0024`
+
+Growing a single crop over a wide area; also a culture dominated by one set of ideas.
+
+- **[BIO]** Vulnerable to pests and disease.
+- **[REL]** Uniform thinking misses errors.
+
+**Transfer boundary:** Uniformity is efficient until something hits all of it at once.
+
+**Status:** [DEF]
+
+---
+
+## metis
+
+`D3-M-0025`
+
+Practical, local knowledge gained from experience, hard to formalize (Greek, "cunning intelligence"; used by James C. Scott).
+
+- **[ECO]** Lost when plans override local practice.
+- **[COG]** Tacit knowledge.
+
+**Transfer boundary:** Metis can't be fully written down; plans that ignore it fail.
+
+**Status:** [DEF]
+
+---
+

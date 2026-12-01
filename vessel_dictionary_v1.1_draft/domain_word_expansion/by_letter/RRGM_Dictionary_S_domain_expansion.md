@@ -425,3 +425,180 @@ A box of sand for children to play in; in computing, an isolated environment for
 
 ---
 
+## samsara
+
+`D3-S-0030`
+
+In Indian religions, the cycle of birth, death and rebirth driven by karma.
+
+- **[MYT]** Hinduism, Buddhism, Jainism, Sikhism. Faith claims are held in their own domain.
+
+**Transfer boundary:** A claim held in its tradition; outside it, a framework for meaning rather than an empirical finding.
+
+**Status:** [DEF]; [MYT] faith claims held in their own domain
+
+---
+
+## Styx
+
+`D3-S-0031`
+
+In Greek myth, the river separating the world of the living from the underworld.
+
+- **[MYT]** Charon ferries souls across.
+
+**Transfer boundary:** Oaths sworn on the Styx bound even gods.
+
+**Status:** [DEF]
+
+---
+
+## sprite
+
+`D3-S-0032`
+
+An elf or fairy; in computing, a small graphic that moves on a screen; also a carbonated drink brand.
+
+- **[MYT]** Folklore spirits.
+- **[DIG]** Game graphics.
+
+**Transfer boundary:** Same word, folklore and code.
+
+**Status:** [DEF]
+
+---
+
+## shaman
+
+`D3-S-0033`
+
+A person believed to reach and influence the spirit world, typically through trance, to heal or guide a community.
+
+- **[MYT]** The word comes from the Evenki (Tungusic) language. Faith claims are held in their own domain.
+- **[REL]** Applying it to all Indigenous healers flattens distinct traditions.
+
+**Transfer boundary:** Use each tradition's own term when you can; "shaman" is a borrowed catch-all.
+
+**Status:** [DEF]
+
+---
+
+## seer
+
+`D3-S-0034`
+
+A person who is believed to see the future; also one who sees deeply.
+
+- **[MYT]** Seers in many traditions. Faith claims are held in their own domain.
+- **[FOR]** Predictions need scoring, hits and misses.
+
+**Transfer boundary:** Count the misses, not just the remembered hits.
+
+**Status:** [DEF]
+
+---
+
+## succession
+
+`D3-S-0035`
+
+A sequence of following; the passing of a position to an heir; in ecology, the gradual change of species in an area over time.
+
+- **[BIO]** Pioneer species to mature community.
+- **[REL]** Succession planning.
+
+**Transfer boundary:** Succession plans prevent crises at handover.
+
+**Status:** [DEF]
+
+---
+
+## scarcity
+
+`D3-S-0036`
+
+The state of being in short supply.
+
+- **[ECO]** The basic problem of economics.
+- **[COG]** Scarcity narrows attention.
+
+**Transfer boundary:** Some scarcity is natural; some is made. Ask which.
+
+**Status:** [DEF]
+
+---
+
+## subsidy
+
+`D3-S-0037`
+
+Money granted by a government to help an industry or activity.
+
+- **[ECO]** Supporters cite public benefit; critics cite distortion and waste.
+
+**Transfer boundary:** Subsidies shape markets; ask who receives them and why.
+
+**Status:** [DEF]
+
+---
+
+## sustainability
+
+`D3-S-0038`
+
+The ability to be maintained over time; especially, meeting present needs without harming the ability of future generations to meet theirs.
+
+- **[ECO]** Environmental, social and economic.
+- **[BIO]** Ecological limits.
+
+**Transfer boundary:** "Sustainable" on a label needs checking; claims outrun measures (greenwashing).
+
+**Status:** [DEF]
+
+---
+
+## supply chain
+
+`D3-S-0039`
+
+The sequence of processes and organizations involved in producing and delivering a product.
+
+- **[ECO]** Global supply chains.
+- **[FOR]** Hidden labor and harm along the chain.
+
+**Transfer boundary:** A chain is as strong as its weakest link, and as ethical as its least-seen.
+
+**Status:** [DEF]
+
+---
+
+## systems thinking
+
+`D3-S-0040`
+
+An approach that looks at how parts of a system interact over time rather than at parts in isolation.
+
+- **[ECO]** Meadows, Senge.
+- **[FOR]** Feedback loops and delays.
+
+**Transfer boundary:** Systems thinking can explain everything after the fact; it earns its keep in prediction.
+
+**Status:** [DEF]
+
+---
+
+## self-organization
+
+`D3-S-0041`
+
+The process by which order emerges from local interactions without central control.
+
+- **[BIO]** Swarms, cells.
+- **[PHY]** Crystals, convection.
+
+**Transfer boundary:** No designer is needed for order; that doesn't mean no conditions.
+
+**Status:** [DEF]
+
+---
+

@@ -249,3 +249,75 @@ Converting information into a code to prevent unauthorized access.
 
 ---
 
+## enlightenment
+
+`D3-E-0018`
+
+The state of having knowledge or understanding; in Buddhism, awakening; the Enlightenment was an 18th-century European intellectual movement emphasizing reason.
+
+- **[MYT]** Buddhist awakening (bodhi). Faith claims are held in their own domain.
+- **[FOR]** The Enlightenment's reason and inquiry.
+
+**Transfer boundary:** The Enlightenment championed reason and also kept many exclusions; both are its record.
+
+**Status:** [DEF]
+
+---
+
+## epiphany
+
+`D3-E-0019`
+
+A sudden insight or realization; in Christianity, the feast celebrating the revelation of Jesus to the Magi.
+
+- **[MYT]** Christian feast, January 6. Faith claims are held in their own domain.
+- **[COG]** Insight often follows incubation.
+
+**Transfer boundary:** An epiphany feels certain; it still needs testing.
+
+**Status:** [DEF]
+
+---
+
+## Eden
+
+`D3-E-0020`
+
+In the Bible, the garden where Adam and Eve first lived; also a place of perfect happiness.
+
+- **[MYT]** Genesis. Faith claims are held in their own domain.
+
+**Transfer boundary:** "Back to Eden" longings imagine a past without problems; most pasts weren't.
+
+**Status:** [DEF]
+
+---
+
+## Elysium
+
+`D3-E-0021`
+
+In Greek myth, the paradise where heroes and the virtuous lived after death.
+
+- **[MYT]** Greek myth. Faith claims are held in their own domain.
+
+**Transfer boundary:** Paris's Champs-Élysées is named after it.
+
+**Status:** [DEF]
+
+---
+
+## externality
+
+`D3-E-0022`
+
+A cost or benefit of an activity that affects people not involved in it.
+
+- **[ECO]** Market failure.
+
+**Transfer boundary:** Ask who pays the costs that don't show up in the price.
+
+**Status:** [DEF]
+
+---
+

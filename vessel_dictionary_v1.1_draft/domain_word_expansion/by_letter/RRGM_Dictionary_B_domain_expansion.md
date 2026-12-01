@@ -145,3 +145,18 @@ The narrow neck of a bottle; a point of congestion that limits the whole system.
 
 ---
 
+## Babel
+
+`D3-B-0011`
+
+In the Hebrew Bible, the city where humans built a tower to heaven and God confused their languages; also a confusion of voices.
+
+- **[MYT]** Genesis 11. Faith claims are held in their own domain.
+- **[LIN]** Translation and mutual understanding.
+
+**Transfer boundary:** Read as punishment of pride, or as the origin of diversity; both readings exist.
+
+**Status:** [DEF]
+
+---
+

@@ -133,3 +133,47 @@ A network of neurons; in computing, a model made of layers of connected units wh
 
 ---
 
+## nirvana
+
+`D3-N-0010`
+
+In Buddhism, the release from suffering and the cycle of rebirth, through the ending of craving; informally, a state of bliss.
+
+- **[MYT]** "Blowing out" of the fires of craving. Faith claims are held in their own domain.
+- **[LIN]** Informal use as perfect bliss.
+
+**Transfer boundary:** The informal "bliss" sense loses the original meaning of extinguishing craving.
+
+**Status:** [DEF]; [MYT] faith claims held in their own domain
+
+---
+
+## niche
+
+`D3-N-0011`
+
+A shallow recess in a wall; a specialized market or role; in ecology, the role and position of a species in its environment.
+
+- **[BIO]** Species fill niches.
+- **[ECO]** Niche markets.
+
+**Transfer boundary:** A niche fits until conditions change; specialists are fragile.
+
+**Status:** [DEF]
+
+---
+
+## nutrient cycle
+
+`D3-N-0012`
+
+The movement and exchange of nutrients through living things and the environment.
+
+- **[BIO]** Carbon, nitrogen, phosphorus cycles.
+
+**Transfer boundary:** Nothing is wasted in a working cycle; breaking it creates both shortage and pollution.
+
+**Status:** [DEF]
+
+---
+

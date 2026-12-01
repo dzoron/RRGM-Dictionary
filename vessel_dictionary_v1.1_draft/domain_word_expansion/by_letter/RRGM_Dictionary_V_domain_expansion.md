@@ -72,3 +72,17 @@ Software that emulates a computer, running its own operating system inside anoth
 
 ---
 
+## Valhalla
+
+`D3-V-0006`
+
+In Norse mythology, the hall of the slain where Odin receives warriors who died in battle.
+
+- **[MYT]** Norse myth. Faith claims are held in their own domain.
+
+**Transfer boundary:** Modern use often romanticizes violence the sagas treated with more weight.
+
+**Status:** [DEF]
+
+---
+
