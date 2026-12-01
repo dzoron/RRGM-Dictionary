@@ -202,3 +202,33 @@ A word with a broad meaning that includes more specific words.
 
 ---
 
+## hedge
+
+`D3-H-0015`
+
+A row of bushes forming a boundary; in language, a word or phrase that softens a claim; in finance, an investment to reduce risk.
+
+- **[LIN]** Hedges signal uncertainty or politeness.
+- **[ECO]** Hedging against losses.
+
+**Transfer boundary:** Hedge where the uncertainty is real and would change the answer; empty hedges dilute meaning.
+
+**Status:** [DEF]
+
+---
+
+## hospitality
+
+`D3-H-0016`
+
+Friendly and generous reception of guests or strangers.
+
+- **[REL]** A duty in many traditions.
+- **[ECO]** The hospitality industry.
+
+**Transfer boundary:** Hospitality to strangers is a test of a community's values.
+
+**Status:** [DEF]
+
+---
+

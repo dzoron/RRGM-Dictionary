@@ -29,3 +29,18 @@ The limited mental workspace that holds and handles information for a short time
 
 ---
 
+## weasel word
+
+`D3-W-0003`
+
+A word or phrase used to make a claim sound stronger or more supported than it is, or to avoid commitment.
+
+- **[LIN]** Vague attributions.
+- **[FOR]** Ask "who says?" and "which studies?".
+
+**Transfer boundary:** "Up to" sets a ceiling, not a typical value.
+
+**Status:** [DEF]
+
+---
+

@@ -1,0 +1,47 @@
+@ D3-G-0005 | grammatical person
+cm: The distinction between speaker (first person), addressee (second person) and others (third person) in grammar.
+ex: "I" is first person; "they" is third.
+br: Grammatical person marks who is speaking, spoken to, or spoken of.
+inv: Speaker, listener, other.
+[LIN] Shapes perspective in writing.
+[REL] Speaking about someone in the third person in front of them excludes them.
+cc: Speaker-listener-other marking.
+tb: The choice of person frames who has standing in the sentence.
+st: [DEF]
+k: discovery
+
+@ D3-G-0006 | guardianship
+cm: The legal responsibility to care for another person or their property.
+ex: Guardianship of a minor.
+br: Guardianship is caring for someone who can't fully decide for themselves.
+inv: Legal custodial care.
+[FOR] Courts appoint and review guardians.
+[REL] Power with duty.
+cc: Custodial care.
+tb: Guardianship needs checks; the protector also needs oversight.
+st: [DEF]
+k: discovery
+
+@ D3-G-0007 | gift economy
+cm: A system in which goods and services are given without explicit agreement of immediate return, relying on reciprocity and relationships.
+ex: Open-source software has gift-economy features.
+br: A gift economy runs on giving, not trading.
+inv: Exchange by gift.
+[REL] Mauss's The Gift.
+[ECO] Contrasts with market exchange.
+cc: Exchange by giving.
+tb: Gifts create bonds and obligations; free isn't the same as without return.
+st: [DEF]
+k: discovery
+
+@ D3-G-0008 | GPU
+cm: Graphics processing unit: a processor designed for parallel computation, used for graphics and machine learning.
+ex: Training on GPUs.
+br: A GPU does many calculations at once.
+inv: A parallel processor.
+[DIG] Central to AI training.
+[ECO] GPU supply shapes the AI industry.
+cc: A parallel processor.
+tb: Compute access shapes who can build large models.
+st: [DEF]
+k: discovery

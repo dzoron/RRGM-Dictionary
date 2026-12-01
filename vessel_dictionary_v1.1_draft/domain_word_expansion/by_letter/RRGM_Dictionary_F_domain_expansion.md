@@ -118,3 +118,48 @@ A popular but mistaken belief about a word's origin, sometimes changing the word
 
 ---
 
+## felicity condition
+
+`D3-F-0009`
+
+In speech act theory, a condition that must hold for an utterance to succeed as the act it claims to be.
+
+- **[LIN]** Austin: an infelicitous act misfires.
+- **[FOR]** An apology without regret fails a sincerity condition.
+
+**Transfer boundary:** Saying the words is not enough; the conditions behind them decide if the act happened.
+
+**Status:** [DEF]
+
+---
+
+## fidelity
+
+`D3-F-0010`
+
+Faithfulness to a person, cause or belief; also accuracy in reproduction.
+
+- **[REL]** Keeping commitments.
+- **[DIG]** Signal fidelity.
+
+**Transfer boundary:** Fidelity to a source means not adding what isn't there.
+
+**Status:** [DEF]
+
+---
+
+## fine-tuning
+
+`D3-F-0011`
+
+Making small adjustments to improve something; in machine learning, further training a pretrained model on specific data.
+
+- **[DIG]** Shapes model behavior; what changes inside is often unclear.
+- **[PHY]** The "fine-tuning" argument about physical constants is debated.
+
+**Transfer boundary:** Fine-tuning changes behavior; check what it may have broken elsewhere.
+
+**Status:** [DEF]
+
+---
+

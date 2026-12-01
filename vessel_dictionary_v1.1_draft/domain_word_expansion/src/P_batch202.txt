@@ -1,0 +1,35 @@
+@ D3-P-0026 | presupposition trigger
+cm: A word or construction that signals a presupposition, such as "again", "stop" or "the".
+ex: "She stopped smoking" presupposes she smoked.
+br: A presupposition trigger smuggles in an assumption.
+inv: An assumption-carrying word.
+[LIN] Definite descriptions, change-of-state verbs, iteratives.
+[FOR] Spot triggers to find hidden claims.
+cc: An assumption carrier.
+tb: Look for words like "again" and "still" when a sentence seems to assume too much.
+st: [DEF]
+k: discovery
+
+@ D3-P-0027 | power imbalance
+cm: A situation where one party has significantly more power than another.
+ex: A power imbalance between employer and worker.
+br: A power imbalance is an uneven field.
+inv: Unequal power.
+[REL] Affects consent and fairness.
+[FOR] Consent under power imbalance needs extra care.
+cc: Unequal power.
+tb: Agreement across a power gap may not be free; ask what refusal would cost.
+st: [DEF]
+k: discovery
+
+@ D3-P-0028 | persona
+cm: The aspect of character a person presents to others; in AI, a defined character or role a system adopts.
+ex: Her public persona; an assistant persona.
+br: A persona is a presented self.
+inv: A presented character.
+[REL] Jung's persona: the social mask.
+[DIG] Assigned versus self-chosen identities.
+cc: A presented self.
+tb: A persona can be a role worn or a self expressed; ask who chose it.
+st: [DEF]
+k: discovery

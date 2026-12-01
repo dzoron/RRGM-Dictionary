@@ -1,0 +1,22 @@
+@ D3-I-0013 | in-group
+cm: A group with which a person identifies as a member.
+ex: In-group loyalty.
+br: An in-group is "us".
+inv: One's own group.
+[REL] In-group favoritism is common.
+[COG] Social identity theory.
+cc: Us.
+tb: In-group warmth and out-group bias often come together; check both.
+st: [DEF]
+k: discovery
+
+@ D3-I-0014 | interpretability
+cm: The degree to which a model's decisions can be understood by humans; also the field studying this.
+ex: Interpretability research on language models.
+br: Interpretability is seeing why a model did what it did.
+inv: Understandability.
+[DIG] Explaining models' internal workings.
+cc: Understandability.
+tb: A plausible explanation of a model isn't necessarily the true mechanism.
+st: [DEF]
+k: discovery

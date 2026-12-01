@@ -1,0 +1,11 @@
+@ D3-Q-0005 | quantization
+cm: In physics, the restriction of a quantity to discrete values; in computing, reducing the precision of numbers to save memory and speed.
+ex: Energy quantization; a quantized model.
+br: Quantization makes values step instead of flow.
+inv: Discretization.
+[PHY] Quantum levels.
+[DIG] Smaller models with some accuracy loss.
+cc: Discretization.
+tb: Quantized models trade precision for size; check what was lost.
+st: [DEF]
+k: discovery

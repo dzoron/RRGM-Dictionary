@@ -60,3 +60,62 @@ Excessive certainty in one's own judgments or abilities.
 
 ---
 
+## ostracism
+
+`D3-O-0005`
+
+Exclusion from a group or society.
+
+- **[REL]** Ancient Athens voted to exile citizens by ostracism.
+- **[AFF]** Exclusion hurts like physical pain in some studies. Provisional domain.
+
+**Transfer boundary:** Exclusion is a strong punishment; use it knowing its cost.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## out-group
+
+`D3-O-0006`
+
+A group with which a person does not identify.
+
+- **[REL]** Out-groups are judged more harshly and seen as more alike.
+
+**Transfer boundary:** "They're all the same" is out-group homogeneity, a bias, not a finding.
+
+**Status:** [DEF]
+
+---
+
+## overfitting
+
+`D3-O-0007`
+
+In statistics and machine learning, fitting a model too closely to training data, including its noise, so it performs poorly on new data.
+
+- **[DIG]** Checked by testing on held-out data.
+- **[FOR]** Stories that fit every past detail may predict nothing.
+
+**Transfer boundary:** A theory that fits everything perfectly may have learned the noise.
+
+**Status:** [DEF]
+
+---
+
+## open source
+
+`D3-O-0008`
+
+Software or work whose source is freely available to use, study, change and share under a license.
+
+- **[DIG]** Licenses such as GPL, MIT, CC BY-SA (for non-code).
+- **[ECO]** Gift-economy features.
+
+**Transfer boundary:** Open source still has licenses; open doesn't mean no conditions.
+
+**Status:** [DEF]
+
+---
+

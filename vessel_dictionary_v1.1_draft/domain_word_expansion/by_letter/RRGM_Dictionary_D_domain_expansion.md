@@ -175,3 +175,77 @@ The literal, direct meaning of a word.
 
 ---
 
+## dog whistle
+
+`D3-D-0013`
+
+A whistle at a pitch only dogs hear; in politics, coded language that seems ordinary but signals a specific meaning to a target group.
+
+- **[LIN]** Relies on in-group knowledge.
+- **[REL]** Accusations of dog-whistling are made across the political spectrum.
+
+**Transfer boundary:** Real dog whistles exist; the charge itself can also be used to read hidden meaning into plain words. Show the code's use.
+
+**Status:** [DEF]
+
+---
+
+## dissent
+
+`D3-D-0014`
+
+Disagreement with an official or majority view; as a verb, to disagree.
+
+- **[REL]** Healthy groups protect dissent.
+- **[FOR]** Dissenting opinions record the case against.
+
+**Transfer boundary:** A system that punishes dissent loses its error correction.
+
+**Status:** [DEF]
+
+---
+
+## distillation
+
+`D3-D-0015`
+
+Purifying a liquid by heating and condensing; in machine learning, training a smaller model to imitate a larger one.
+
+- **[PHY]** Separation by boiling point.
+- **[DIG]** Student and teacher models.
+
+**Transfer boundary:** A distilled model copies behaviors, including some flaws.
+
+**Status:** [DEF]
+
+---
+
+## deprecation
+
+`D3-D-0016`
+
+Disapproval; in software, marking a feature as outdated and due to be removed.
+
+- **[DIG]** Warns users to migrate.
+
+**Transfer boundary:** Deprecation gives warning; removal without it breaks trust.
+
+**Status:** [DEF]
+
+---
+
+## downtime
+
+`D3-D-0017`
+
+Time when a system is not working; also time for rest.
+
+- **[DIG]** Outages and maintenance.
+- **[REL]** Rest time.
+
+**Transfer boundary:** Planned downtime prevents unplanned downtime; rest works the same way.
+
+**Status:** [DEF]
+
+---
+

@@ -1,0 +1,71 @@
+@ D3-E-0012 | evidentiality
+cm: In linguistics, the grammatical marking of the source of information, such as whether the speaker saw something or heard about it.
+ex: Some languages require marking "I saw" versus "I heard".
+br: Evidentiality is grammar that says how you know.
+inv: Grammatical source marking.
+[LIN] Quechua and Turkish mark evidentiality.
+[FOR] Provenance built into speech.
+cc: Source marking.
+tb: English leaves source unmarked; adding "I read that" or "I saw" restores it.
+st: [DEF]
+k: discovery
+
+@ D3-E-0013 | embedding
+cm: Fixing something firmly inside something else; in machine learning, representing items such as words as vectors so that similar items are close together.
+ex: Word embeddings place "king" near "queen".
+br: An embedding places meaning in a space of numbers.
+inv: Insertion, or a vector representation.
+[DIG] Used for search, recommendation and models.
+[LIN] Distributional meaning: words known by their company.
+cc: Insertion, or a vector representation.
+tb: Close in embedding space means used similarly, not identical in meaning; embeddings also carry social biases from data.
+st: [DEF]
+k: discovery
+
+@ D3-E-0014 | enmeshment
+cm: A relationship pattern in which boundaries between people are blurred and individual autonomy is reduced.
+ex: Enmeshment in families.
+br: Enmeshment is too little boundary between people.
+inv: Blurred boundaries.
+[REL] Family systems therapy.
+cc: Blurred boundaries.
+tb: Closeness and enmeshment differ; closeness keeps two selves.
+st: [DEF]
+k: discovery
+
+@ D3-E-0015 | envy
+cm: Discontent or resentment aroused by someone else's possessions, qualities or luck.
+ex: Envy of a friend's success.
+br: Envy is wanting what another has, with resentment.
+inv: Resentful desire.
+[REL] Damages relationships if hidden.
+[AFF] Envy. Provisional domain.
+[MYT] One of the seven deadly sins in Christian tradition. Faith claims are held in their own domain.
+cc: Resentful wanting.
+tb: Envy differs from jealousy (fear of losing what you have).
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-E-0016 | endpoint
+cm: The point at which something ends; in computing, a specific address where an API can be reached.
+ex: An endpoint of a line; a REST endpoint.
+br: An endpoint is an end, or an address to call.
+inv: An end, or an API address.
+[DIG] URLs for services.
+[BIO] Clinical trial endpoints.
+cc: An end, or an address.
+tb: In trials, the endpoint chosen decides what "worked" means.
+st: [DEF]
+k: discovery
+
+@ D3-E-0017 | encryption
+cm: Converting information into a code to prevent unauthorized access.
+ex: End-to-end encryption.
+br: Encryption locks information so only keyholders can read it.
+inv: Coding for secrecy.
+[DIG] Public-key and symmetric encryption.
+[FOR] Privacy and security law.
+cc: Coding for secrecy.
+tb: Encryption protects content, not always metadata.
+st: [DEF]
+k: discovery

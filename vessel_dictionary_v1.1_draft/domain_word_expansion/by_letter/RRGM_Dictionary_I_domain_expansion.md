@@ -174,3 +174,32 @@ In speech act theory, the act performed in saying something, such as asking, war
 
 ---
 
+## in-group
+
+`D3-I-0013`
+
+A group with which a person identifies as a member.
+
+- **[REL]** In-group favoritism is common.
+- **[COG]** Social identity theory.
+
+**Transfer boundary:** In-group warmth and out-group bias often come together; check both.
+
+**Status:** [DEF]
+
+---
+
+## interpretability
+
+`D3-I-0014`
+
+The degree to which a model's decisions can be understood by humans; also the field studying this.
+
+- **[DIG]** Explaining models' internal workings.
+
+**Transfer boundary:** A plausible explanation of a model isn't necessarily the true mechanism.
+
+**Status:** [DEF]
+
+---
+

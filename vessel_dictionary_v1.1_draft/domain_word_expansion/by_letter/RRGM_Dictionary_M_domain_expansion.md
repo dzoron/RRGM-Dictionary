@@ -147,3 +147,76 @@ The smallest unit of meaning in a language, such as "un-", "break" and "-able" i
 
 ---
 
+## mutuality
+
+`D3-M-0011`
+
+The sharing of feelings, actions or benefits between people.
+
+- **[REL]** A sign of balanced relationships.
+
+**Transfer boundary:** Mutuality isn't equal amounts every time; it's both sides counting.
+
+**Status:** [DEF]
+
+---
+
+## mentorship
+
+`D3-M-0012`
+
+Guidance by a more experienced person to a less experienced one.
+
+- **[REL]** Two-way learning at its best.
+
+**Transfer boundary:** A good mentor makes themselves less needed over time.
+
+**Status:** [DEF]
+
+---
+
+## mediation
+
+`D3-M-0013`
+
+Intervention by a neutral party to help others resolve a dispute.
+
+- **[REL]** Mediators help parties find agreement; they don't impose.
+- **[FOR]** Alternative to court.
+
+**Transfer boundary:** Mediation works when both sides can walk away; power gaps need attention.
+
+**Status:** [DEF]
+
+---
+
+## mechanistic interpretability
+
+`D3-M-0014`
+
+Research that tries to reverse-engineer the internal computations of neural networks into understandable mechanisms.
+
+- **[DIG]** Circuits and features.
+- **[FOR]** Mechanism over correlation.
+
+**Transfer boundary:** Mechanisms found in small models may not transfer to large ones.
+
+**Status:** [DEF]
+
+---
+
+## metadata
+
+`D3-M-0015`
+
+Data that describes other data, such as dates, authors or file sizes.
+
+- **[DIG]** Can reveal more than content.
+- **[FOR]** Provenance records.
+
+**Transfer boundary:** Metadata can expose who, where and when even when content is hidden.
+
+**Status:** [DEF]
+
+---
+

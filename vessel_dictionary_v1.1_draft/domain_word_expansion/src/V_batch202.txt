@@ -1,0 +1,45 @@
+@ D3-V-0002 | vagueness
+cm: The quality of being unclear or imprecise, especially having borderline cases.
+ex: "Tall" is vague; "heap" too (the sorites paradox).
+br: Vagueness is fuzzy edges in meaning.
+inv: Imprecision with borderline cases.
+[LIN] Different from ambiguity (several distinct meanings).
+[FOR] Vague claims resist testing.
+cc: Fuzziness.
+tb: Some vagueness is honest; vagueness that avoids every test is not.
+st: [DEF]
+k: discovery
+
+@ D3-V-0003 | vector database
+cm: A database that stores items as vectors (embeddings) and finds similar items by distance.
+ex: A vector database powers semantic search.
+br: A vector database finds things by similarity of meaning.
+inv: Similarity-search storage.
+[DIG] Used with RAG.
+cc: Similarity storage.
+tb: Similar is not the same as relevant; check results.
+st: [DEF]
+k: discovery
+
+@ D3-V-0004 | version control
+cm: A system that records changes to files over time so earlier versions can be recalled.
+ex: Git is a version control system.
+br: Version control keeps every change on record.
+inv: Change tracking.
+[DIG] Branches, commits, merges.
+[FOR] An auditable history.
+cc: Change tracking.
+tb: Version control makes mistakes recoverable and authorship traceable.
+st: [DEF]
+k: discovery
+
+@ D3-V-0005 | virtual machine
+cm: Software that emulates a computer, running its own operating system inside another.
+ex: Run Linux in a virtual machine.
+br: A virtual machine is a computer inside a computer.
+inv: An emulated computer.
+[DIG] Isolation and portability.
+cc: An emulated computer.
+tb: Same software behavior can run on very different hardware; pattern over carrier.
+st: [DEF]
+k: discovery

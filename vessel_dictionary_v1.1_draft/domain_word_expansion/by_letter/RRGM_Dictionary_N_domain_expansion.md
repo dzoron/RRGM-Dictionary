@@ -118,3 +118,18 @@ A newly coined word or expression.
 
 ---
 
+## neural network
+
+`D3-N-0009`
+
+A network of neurons; in computing, a model made of layers of connected units whose weights are learned from data.
+
+- **[DIG]** Deep learning.
+- **[BIO]** Biological neural networks.
+
+**Transfer boundary:** Artificial neural networks are inspired by brains, not copies of them.
+
+**Status:** [DEF]
+
+---
+

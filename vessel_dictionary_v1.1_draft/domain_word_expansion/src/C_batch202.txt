@@ -1,0 +1,68 @@
+@ D3-C-0017 | co-regulation
+cm: The process by which people help each other manage emotions and arousal through interaction.
+ex: A parent soothing a crying child is co-regulation.
+br: Co-regulation is calming each other.
+inv: Mutual regulation.
+[REL] Precedes self-regulation in development.
+[AFF] Shared emotional steadying. Provisional domain.
+cc: Mutual calming.
+tb: Co-regulation needs a steady partner; two dysregulated people can amplify each other.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-C-0018 | custodian
+cm: A person responsible for looking after something, such as a building, collection or record.
+ex: Custodian of the archive.
+br: A custodian keeps something safe.
+inv: A keeper.
+[REL] Keeping on behalf of others.
+[DIG] Data custodians.
+cc: A keeper.
+tb: A custodian keeps; they don't own.
+st: [DEF]
+k: discovery
+
+@ D3-C-0019 | conflict resolution
+cm: Methods for ending disputes peacefully.
+ex: Conflict resolution training.
+br: Conflict resolution is settling disputes without harm.
+inv: Settling disputes.
+[REL] Negotiation, mediation, repair.
+cc: Settling disputes.
+tb: Resolution addresses the cause; suppression just quiets the symptom.
+st: [DEF]
+k: discovery
+
+@ D3-C-0020 | checkpoint
+cm: A place where travelers are stopped and checked; in computing, a saved state of a process or model.
+ex: A border checkpoint; a model checkpoint.
+br: A checkpoint is a place to stop and check, or a saved point.
+inv: An inspection point, or a saved state.
+[DIG] Restoring from a checkpoint.
+cc: An inspection point, or a save.
+tb: Save checkpoints before big changes so you can return.
+st: [DEF]
+k: discovery
+
+@ D3-C-0021 | cache
+cm: A hidden store of things; in computing, fast storage of recently used data.
+ex: A cache of supplies; clear the browser cache.
+br: A cache keeps things close for quick use.
+inv: A hidden or fast store.
+[DIG] Speeds access, risks staleness.
+cc: A store.
+tb: A cache can serve old data; check freshness when it matters.
+st: [DEF]
+k: discovery
+
+@ D3-C-0022 | checksum
+cm: A value computed from data to detect errors or changes.
+ex: Verify the download's checksum.
+br: A checksum is a fingerprint for detecting change.
+inv: An integrity check value.
+[DIG] Detects corruption.
+[FOR] A small check that catches big errors.
+cc: An integrity fingerprint.
+tb: A matching checksum shows the file is unchanged, not that it is correct.
+st: [DEF]
+k: discovery

@@ -59,3 +59,18 @@ In philosophy, the subjective qualities of experience, such as how red looks or 
 
 ---
 
+## quantization
+
+`D3-Q-0005`
+
+In physics, the restriction of a quantity to discrete values; in computing, reducing the precision of numbers to save memory and speed.
+
+- **[PHY]** Quantum levels.
+- **[DIG]** Smaller models with some accuracy loss.
+
+**Transfer boundary:** Quantized models trade precision for size; check what was lost.
+
+**Status:** [DEF]
+
+---
+

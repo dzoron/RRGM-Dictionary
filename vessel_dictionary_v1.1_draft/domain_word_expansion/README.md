@@ -6,8 +6,8 @@ The baseline and the common-word expansion cover everyday English. This pass add
 
 ## Progress
 
-- **Done:** 180 headwords (180 sense records) in 2 batches.
-- **Remaining:** 312 candidates. The queue is in `queue.json`.
+- **Done:** 272 headwords (272 sense records) in 3 batches.
+- **Remaining:** 220 candidates. The queue is in `queue.json`.
 - **Already present:** 46 candidates were already headwords and are listed in `queue.json`.
 
 ## How the list was made

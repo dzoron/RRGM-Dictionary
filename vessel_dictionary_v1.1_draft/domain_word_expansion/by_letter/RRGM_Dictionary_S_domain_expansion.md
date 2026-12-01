@@ -235,3 +235,193 @@ An utterance that performs an action, such as promising, ordering or apologizing
 
 ---
 
+## signifier
+
+`D3-S-0017`
+
+In semiotics, the form of a sign, such as a word's sound or written shape.
+
+- **[LIN]** Saussure's distinction.
+
+**Transfer boundary:** The signifier is arbitrary; the same thing has different signifiers across languages.
+
+**Status:** [DEF]
+
+---
+
+## signified
+
+`D3-S-0018`
+
+In semiotics, the concept or meaning that a sign stands for.
+
+- **[LIN]** Saussure's distinction.
+
+**Transfer boundary:** The signified is a concept, not the thing itself (the referent).
+
+**Status:** [DEF]
+
+---
+
+## semiotics
+
+`D3-S-0019`
+
+The study of signs and symbols and how they create meaning.
+
+- **[LIN]** Peirce and Saussure.
+- **[REL]** Cultural symbols.
+
+**Transfer boundary:** A sign means within a system; out of context it may mean nothing or something else.
+
+**Status:** [DEF]
+
+---
+
+## secure attachment
+
+`D3-S-0020`
+
+In psychology, a pattern of relating in which a person trusts that close others will be available and responsive.
+
+- **[REL]** Attachment theory (Bowlby, Ainsworth).
+- **[COG]** Shapes later relationships, though not fixed for life.
+
+**Transfer boundary:** Attachment styles can change with experience; they are patterns, not sentences.
+
+**Status:** [DEF]
+
+---
+
+## stonewalling
+
+`D3-S-0021`
+
+Refusing to communicate or cooperate, especially to avoid a question or conflict.
+
+- **[REL]** One of Gottman's predictors of relationship breakdown.
+- **[FOR]** Official stonewalling blocks accountability.
+
+**Transfer boundary:** Stonewalling differs from asking for a pause; a pause comes back.
+
+**Status:** [DEF]
+
+---
+
+## stewardship
+
+`D3-S-0022`
+
+The responsible care of something entrusted to one, such as land, resources or an organization.
+
+- **[REL]** Holding in trust for others.
+- **[ECO]** Resource management.
+
+**Transfer boundary:** A steward answers to those who come after.
+
+**Status:** [DEF]
+
+---
+
+## solidarity
+
+`D3-S-0023`
+
+Unity and mutual support among people with shared interests or goals.
+
+- **[REL]** Labor movements, Polish Solidarność.
+
+**Transfer boundary:** Solidarity is tested when it costs something.
+
+**Status:** [DEF]
+
+---
+
+## sycophancy
+
+`D3-S-0024`
+
+Excessive flattery or agreement to win favor; in AI, a model's tendency to tell users what they want to hear.
+
+- **[DIG]** A known failure mode of preference-trained models.
+- **[REL]** Courtiers and yes-men.
+
+**Transfer boundary:** Agreement that never risks displeasure is worth little; honest disagreement is care.
+
+**Status:** [DEF]
+
+---
+
+## system prompt
+
+`D3-S-0025`
+
+In AI, instructions given to a model before the conversation that set its behavior, role or constraints.
+
+- **[DIG]** Hidden from users in many products.
+
+**Transfer boundary:** A system prompt shapes outputs; it doesn't fully determine what the model will do.
+
+**Status:** [DEF]
+
+---
+
+## sampling
+
+`D3-S-0026`
+
+Selecting a subset to represent a whole; in AI, choosing output tokens from a probability distribution.
+
+- **[FOR]** Biased samples give biased results.
+- **[DIG]** Sampling settings shape output variety.
+
+**Transfer boundary:** Who was sampled decides who is represented.
+
+**Status:** [DEF]
+
+---
+
+## stochastic
+
+`D3-S-0027`
+
+Involving randomness or probability.
+
+- **[PHY]** Stochastic models.
+- **[DIG]** Stochastic gradient descent.
+
+**Transfer boundary:** Stochastic does not mean meaningless; randomness can be part of a working process.
+
+**Status:** [DEF]
+
+---
+
+## stateless
+
+`D3-S-0028`
+
+Without a nationality; in computing, not retaining information between interactions.
+
+- **[FOR]** Stateless people lack legal protection of any country.
+- **[DIG]** Each request stands alone.
+
+**Transfer boundary:** A stateless system needs its memory carried in the record; continuity can live outside the process.
+
+**Status:** [DEF]
+
+---
+
+## sandbox
+
+`D3-S-0029`
+
+A box of sand for children to play in; in computing, an isolated environment for testing or running untrusted code safely.
+
+- **[DIG]** Security isolation.
+
+**Transfer boundary:** A sandbox protects the outside; escapes are what testers look for.
+
+**Status:** [DEF]
+
+---
+

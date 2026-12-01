@@ -159,3 +159,93 @@ A mild or indirect word used in place of one that may be harsh or unpleasant.
 
 ---
 
+## evidentiality
+
+`D3-E-0012`
+
+In linguistics, the grammatical marking of the source of information, such as whether the speaker saw something or heard about it.
+
+- **[LIN]** Quechua and Turkish mark evidentiality.
+- **[FOR]** Provenance built into speech.
+
+**Transfer boundary:** English leaves source unmarked; adding "I read that" or "I saw" restores it.
+
+**Status:** [DEF]
+
+---
+
+## embedding
+
+`D3-E-0013`
+
+Fixing something firmly inside something else; in machine learning, representing items such as words as vectors so that similar items are close together.
+
+- **[DIG]** Used for search, recommendation and models.
+- **[LIN]** Distributional meaning: words known by their company.
+
+**Transfer boundary:** Close in embedding space means used similarly, not identical in meaning; embeddings also carry social biases from data.
+
+**Status:** [DEF]
+
+---
+
+## enmeshment
+
+`D3-E-0014`
+
+A relationship pattern in which boundaries between people are blurred and individual autonomy is reduced.
+
+- **[REL]** Family systems therapy.
+
+**Transfer boundary:** Closeness and enmeshment differ; closeness keeps two selves.
+
+**Status:** [DEF]
+
+---
+
+## envy
+
+`D3-E-0015`
+
+Discontent or resentment aroused by someone else's possessions, qualities or luck.
+
+- **[REL]** Damages relationships if hidden.
+- **[AFF]** Envy. Provisional domain.
+- **[MYT]** One of the seven deadly sins in Christian tradition. Faith claims are held in their own domain.
+
+**Transfer boundary:** Envy differs from jealousy (fear of losing what you have).
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## endpoint
+
+`D3-E-0016`
+
+The point at which something ends; in computing, a specific address where an API can be reached.
+
+- **[DIG]** URLs for services.
+- **[BIO]** Clinical trial endpoints.
+
+**Transfer boundary:** In trials, the endpoint chosen decides what "worked" means.
+
+**Status:** [DEF]
+
+---
+
+## encryption
+
+`D3-E-0017`
+
+Converting information into a code to prevent unauthorized access.
+
+- **[DIG]** Public-key and symmetric encryption.
+- **[FOR]** Privacy and security law.
+
+**Transfer boundary:** Encryption protects content, not always metadata.
+
+**Status:** [DEF]
+
+---
+

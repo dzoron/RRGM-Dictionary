@@ -1,38 +1,53 @@
 {
 "done": [
+"API",
 "Bayesian inference",
 "Copenhagen interpretation",
 "DNA",
+"GPU",
+"LoRA",
 "Noether's theorem",
 "Planck length",
 "Planck time",
+"RAG",
+"RLHF",
 "RNA",
 "abduction",
 "absorption line",
 "adrenaline",
 "amygdala",
 "anaphora",
+"ancestor",
 "angular momentum",
 "anthropomorphism",
 "anticipation",
 "antonymy",
 "apophenia",
 "arrow of time",
+"attention mechanism",
 "attractor",
 "availability heuristic",
+"backpropagation",
 "base-rate neglect",
+"beam search",
 "bifurcation",
 "binding problem",
 "black body",
 "boredom",
 "boson",
+"bottleneck",
+"cache",
 "calque",
+"checkpoint",
+"checksum",
 "chunking",
+"co-regulation",
 "code-switching",
 "cognitive bias",
 "cognitive dissonance",
 "collocation",
 "confabulation",
+"conflict resolution",
 "connotation",
 "convergent evolution",
 "cortisol",
@@ -41,43 +56,62 @@
 "creole",
 "critical point",
 "curiosity",
+"custodian",
 "damping",
 "dark matter",
 "decoherence",
 "default mode network",
 "deixis",
 "denotation",
+"deprecation",
 "diffraction",
+"dissent",
 "dissociation",
+"distillation",
+"dog whistle",
 "dopamine",
 "dormancy",
+"downtime",
 "dysphemism",
 "eigenstate",
+"embedding",
 "emission line",
+"encryption",
+"endpoint",
+"enmeshment",
 "entanglement",
 "enthalpy",
+"envy",
 "enzyme",
 "episodic memory",
 "epistemic humility",
 "euphemism",
+"evidentiality",
 "exaptation",
 "executive function",
 "extinction",
 "false memory",
+"felicity condition",
 "fermion",
+"fidelity",
 "fight-or-flight",
 "figure-ground",
+"fine-tuning",
 "fission",
 "flux",
 "folk etymology",
 "frame of reference",
 "germination",
+"gift economy",
 "global workspace",
 "gluon",
+"grammatical person",
 "grapheme",
+"guardianship",
 "half-life",
 "hard problem",
 "heat death",
+"hedge",
 "helium",
 "heredity",
 "hibernation",
@@ -87,47 +121,68 @@
 "holographic principle",
 "homonymy",
 "hormone",
+"hospitality",
 "hypernym",
 "hyponym",
 "idiolect",
 "illocution",
 "immune response",
 "implicature",
+"in-group",
 "incubation",
 "information paradox",
 "inhibition",
 "interference",
 "interoception",
+"interpretability",
 "introspection",
 "ionization",
 "isotope",
+"latency",
+"latent space",
 "length contraction",
+"lineage",
+"lingua franca",
+"loaded question",
 "loanword",
 "long-term memory",
+"loss function",
+"love bombing",
 "many-worlds",
 "measurement problem",
+"mechanistic interpretability",
 "mechanomorphism",
+"mediation",
 "mental model",
+"mentorship",
 "metacognition",
+"metadata",
 "microbiome",
 "mirror neuron",
 "mitochondria",
 "morpheme",
 "motivated reasoning",
+"mutuality",
 "nebula",
 "negentropy",
 "neologism",
+"neural network",
 "neuron",
 "neutrino",
 "nociception",
 "novelty",
 "observable",
+"open source",
 "osmosis",
+"ostracism",
+"out-group",
 "overconfidence",
+"overfitting",
 "oxytocin",
 "pareidolia",
 "performative",
 "perlocution",
+"persona",
 "phenomenology",
 "phoneme",
 "phonon",
@@ -138,10 +193,12 @@
 "polysemy",
 "portmanteau",
 "potential energy",
+"power imbalance",
 "precommitment",
 "predictive processing",
 "prefrontal cortex",
 "presupposition",
+"presupposition trigger",
 "priming",
 "procedural memory",
 "projection",
@@ -149,499 +206,74 @@
 "protein folding",
 "psychologist's fallacy",
 "qualia",
+"quantization",
 "quantum field",
 "quantum tunneling",
 "quark",
 "reality monitoring",
+"reconciliation",
+"red teaming",
 "reinforcement",
+"relational ethics",
+"repository",
+"retrieval",
+"reward model",
+"rollback",
 "rumination",
+"rupture and repair",
 "salience",
+"sampling",
+"sandbox",
+"secure attachment",
 "semantic memory",
+"semiotics",
 "serotonin",
+"signified",
+"signifier",
 "singularity",
+"solidarity",
 "source monitoring",
 "spacetime",
 "speech act",
 "standing wave",
+"stateless",
+"stewardship",
+"stochastic",
+"stonewalling",
 "sunk cost",
 "supernova",
 "superposition",
 "survivorship bias",
 "swarm",
+"sycophancy",
 "symmetry breaking",
 "synecdoche",
 "synonymy",
+"system prompt",
+"tense",
 "theory of mind",
 "thermodynamic equilibrium",
+"throughput",
+"tokenization",
 "torque",
 "transfer learning",
+"transformer",
+"triangulation",
 "uncertainty principle",
 "underconfidence",
+"underfitting",
+"untranslatable",
+"uptime",
 "vacuum fluctuation",
+"vagueness",
+"vector database",
+"version control",
+"virtual machine",
 "wavefunction",
+"weasel word",
 "working memory"
 ],
 "remaining": [
-[
-"felicity condition",
-"LIN",
-""
-],
-[
-"hedge",
-"LIN",
-""
-],
-[
-"evidentiality",
-"LIN",
-""
-],
-[
-"tense",
-"LIN",
-""
-],
-[
-"grammatical person",
-"LIN",
-""
-],
-[
-"signifier",
-"LIN",
-""
-],
-[
-"signified",
-"LIN",
-""
-],
-[
-"semiotics",
-"LIN",
-""
-],
-[
-"presupposition trigger",
-"LIN",
-""
-],
-[
-"vagueness",
-"LIN",
-""
-],
-[
-"loaded question",
-"LIN",
-""
-],
-[
-"dog whistle",
-"LIN",
-""
-],
-[
-"weasel word",
-"LIN",
-""
-],
-[
-"lingua franca",
-"LIN",
-""
-],
-[
-"untranslatable",
-"LIN",
-""
-],
-[
-"tokenization",
-"LIN",
-""
-],
-[
-"embedding",
-"LIN",
-""
-],
-[
-"secure attachment",
-"REL",
-""
-],
-[
-"co-regulation",
-"REL",
-""
-],
-[
-"rupture and repair",
-"REL",
-""
-],
-[
-"mutuality",
-"REL",
-""
-],
-[
-"reconciliation",
-"REL",
-""
-],
-[
-"ostracism",
-"REL",
-""
-],
-[
-"in-group",
-"REL",
-""
-],
-[
-"out-group",
-"REL",
-""
-],
-[
-"stonewalling",
-"REL",
-""
-],
-[
-"love bombing",
-"REL",
-""
-],
-[
-"triangulation",
-"REL",
-""
-],
-[
-"enmeshment",
-"REL",
-""
-],
-[
-"power imbalance",
-"REL",
-""
-],
-[
-"mentorship",
-"REL",
-""
-],
-[
-"stewardship",
-"REL",
-""
-],
-[
-"guardianship",
-"REL",
-""
-],
-[
-"custodian",
-"REL",
-""
-],
-[
-"solidarity",
-"REL",
-""
-],
-[
-"hospitality",
-"REL",
-""
-],
-[
-"gift economy",
-"REL",
-""
-],
-[
-"fidelity",
-"REL",
-""
-],
-[
-"envy",
-"REL",
-""
-],
-[
-"ancestor",
-"REL",
-""
-],
-[
-"lineage",
-"REL",
-""
-],
-[
-"dissent",
-"REL",
-""
-],
-[
-"mediation",
-"REL",
-""
-],
-[
-"conflict resolution",
-"REL",
-""
-],
-[
-"relational ethics",
-"REL",
-""
-],
-[
-"fine-tuning",
-"DIG",
-""
-],
-[
-"latency",
-"DIG",
-""
-],
-[
-"attention mechanism",
-"DIG",
-""
-],
-[
-"transformer",
-"DIG",
-""
-],
-[
-"neural network",
-"DIG",
-""
-],
-[
-"backpropagation",
-"DIG",
-""
-],
-[
-"loss function",
-"DIG",
-""
-],
-[
-"overfitting",
-"DIG",
-""
-],
-[
-"underfitting",
-"DIG",
-""
-],
-[
-"reward model",
-"DIG",
-""
-],
-[
-"RLHF",
-"DIG",
-""
-],
-[
-"sycophancy",
-"DIG",
-""
-],
-[
-"system prompt",
-"DIG",
-""
-],
-[
-"persona",
-"DIG",
-""
-],
-[
-"retrieval",
-"DIG",
-""
-],
-[
-"RAG",
-"DIG",
-""
-],
-[
-"vector database",
-"DIG",
-""
-],
-[
-"checkpoint",
-"DIG",
-""
-],
-[
-"quantization",
-"DIG",
-""
-],
-[
-"distillation",
-"DIG",
-""
-],
-[
-"LoRA",
-"DIG",
-""
-],
-[
-"red teaming",
-"DIG",
-""
-],
-[
-"interpretability",
-"DIG",
-""
-],
-[
-"mechanistic interpretability",
-"DIG",
-""
-],
-[
-"latent space",
-"DIG",
-""
-],
-[
-"sampling",
-"DIG",
-""
-],
-[
-"beam search",
-"DIG",
-""
-],
-[
-"stochastic",
-"DIG",
-""
-],
-[
-"cache",
-"DIG",
-""
-],
-[
-"stateless",
-"DIG",
-""
-],
-[
-"API",
-"DIG",
-""
-],
-[
-"endpoint",
-"DIG",
-""
-],
-[
-"encryption",
-"DIG",
-""
-],
-[
-"checksum",
-"DIG",
-""
-],
-[
-"version control",
-"DIG",
-""
-],
-[
-"repository",
-"DIG",
-""
-],
-[
-"open source",
-"DIG",
-""
-],
-[
-"metadata",
-"DIG",
-""
-],
-[
-"deprecation",
-"DIG",
-""
-],
-[
-"rollback",
-"DIG",
-""
-],
-[
-"sandbox",
-"DIG",
-""
-],
-[
-"virtual machine",
-"DIG",
-""
-],
-[
-"GPU",
-"DIG",
-""
-],
-[
-"throughput",
-"DIG",
-""
-],
-[
-"bottleneck",
-"DIG",
-""
-],
-[
-"uptime",
-"DIG",
-""
-],
-[
-"downtime",
-"DIG",
-""
-],
 [
 "hero's journey",
 "MYT",

@@ -1,0 +1,33 @@
+@ D3-B-0008 | backpropagation
+cm: The algorithm used to train neural networks by passing error signals backward to adjust weights.
+ex: Backpropagation updates each weight.
+br: Backpropagation sends error back to fix weights.
+inv: Error-driven weight updating.
+[DIG] Uses the chain rule from calculus.
+cc: Backward error correction.
+tb: Whether brains learn by anything like backpropagation is debated.
+st: [DEF]
+k: discovery
+
+@ D3-B-0009 | beam search
+cm: A search algorithm that keeps the top several candidate sequences at each step, used in text generation.
+ex: Beam search in translation.
+br: Beam search explores a few best paths at once.
+inv: Limited-width search.
+[DIG] Balances quality and cost.
+cc: Limited-width search.
+tb: Keeping a few options open beats committing to the first; but the beam can still miss the best path.
+st: [DEF]
+k: discovery
+
+@ D3-B-0010 | bottleneck
+cm: The narrow neck of a bottle; a point of congestion that limits the whole system.
+ex: The bottleneck is the single reviewer.
+br: A bottleneck is where everything has to squeeze through.
+inv: A limiting constraint.
+[DIG] Performance limits.
+[BIO] Population bottlenecks reduce genetic diversity.
+cc: A constraint point.
+tb: Improving anything but the bottleneck rarely helps the whole.
+st: [DEF]
+k: discovery

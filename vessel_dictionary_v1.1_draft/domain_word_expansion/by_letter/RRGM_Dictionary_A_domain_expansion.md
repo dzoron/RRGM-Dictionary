@@ -189,3 +189,47 @@ The relation between words with opposite meanings.
 
 ---
 
+## ancestor
+
+`D3-A-0014`
+
+A person from whom one is descended; also an early form from which something developed.
+
+- **[REL]** Ancestor honoring in many cultures.
+- **[BIO]** Common ancestors in evolution.
+
+**Transfer boundary:** Ancestors shape inheritance; they don't settle what descendants must do.
+
+**Status:** [DEF]
+
+---
+
+## attention mechanism
+
+`D3-A-0015`
+
+In machine learning, a method that lets a model weigh different parts of its input when producing each part of its output.
+
+- **[DIG]** Core of transformers.
+- **[COG]** Named after attention, but not the same as human attention.
+
+**Transfer boundary:** Attention weights are not explanations; they show what was combined, not why.
+
+**Status:** [DEF]
+
+---
+
+## API
+
+`D3-A-0016`
+
+Application programming interface: a defined way for software components to communicate.
+
+- **[DIG]** Endpoints, requests, responses.
+
+**Transfer boundary:** An API is a contract; changing it breaks those who rely on it.
+
+**Status:** [DEF]
+
+---
+

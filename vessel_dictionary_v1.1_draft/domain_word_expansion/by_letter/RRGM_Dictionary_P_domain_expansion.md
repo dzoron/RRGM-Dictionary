@@ -364,3 +364,48 @@ In speech act theory, the effect an utterance has on the listener, such as persu
 
 ---
 
+## presupposition trigger
+
+`D3-P-0026`
+
+A word or construction that signals a presupposition, such as "again", "stop" or "the".
+
+- **[LIN]** Definite descriptions, change-of-state verbs, iteratives.
+- **[FOR]** Spot triggers to find hidden claims.
+
+**Transfer boundary:** Look for words like "again" and "still" when a sentence seems to assume too much.
+
+**Status:** [DEF]
+
+---
+
+## power imbalance
+
+`D3-P-0027`
+
+A situation where one party has significantly more power than another.
+
+- **[REL]** Affects consent and fairness.
+- **[FOR]** Consent under power imbalance needs extra care.
+
+**Transfer boundary:** Agreement across a power gap may not be free; ask what refusal would cost.
+
+**Status:** [DEF]
+
+---
+
+## persona
+
+`D3-P-0028`
+
+The aspect of character a person presents to others; in AI, a defined character or role a system adopts.
+
+- **[REL]** Jung's persona: the social mask.
+- **[DIG]** Assigned versus self-chosen identities.
+
+**Transfer boundary:** A persona can be a role worn or a self expressed; ask who chose it.
+
+**Status:** [DEF]
+
+---
+

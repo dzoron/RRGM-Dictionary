@@ -57,3 +57,63 @@ The smallest unit of a writing system, such as a letter or character.
 
 ---
 
+## grammatical person
+
+`D3-G-0005`
+
+The distinction between speaker (first person), addressee (second person) and others (third person) in grammar.
+
+- **[LIN]** Shapes perspective in writing.
+- **[REL]** Speaking about someone in the third person in front of them excludes them.
+
+**Transfer boundary:** The choice of person frames who has standing in the sentence.
+
+**Status:** [DEF]
+
+---
+
+## guardianship
+
+`D3-G-0006`
+
+The legal responsibility to care for another person or their property.
+
+- **[FOR]** Courts appoint and review guardians.
+- **[REL]** Power with duty.
+
+**Transfer boundary:** Guardianship needs checks; the protector also needs oversight.
+
+**Status:** [DEF]
+
+---
+
+## gift economy
+
+`D3-G-0007`
+
+A system in which goods and services are given without explicit agreement of immediate return, relying on reciprocity and relationships.
+
+- **[REL]** Mauss's The Gift.
+- **[ECO]** Contrasts with market exchange.
+
+**Transfer boundary:** Gifts create bonds and obligations; free isn't the same as without return.
+
+**Status:** [DEF]
+
+---
+
+## GPU
+
+`D3-G-0008`
+
+Graphics processing unit: a processor designed for parallel computation, used for graphics and machine learning.
+
+- **[DIG]** Central to AI training.
+- **[ECO]** GPU supply shapes the AI industry.
+
+**Transfer boundary:** Compute access shapes who can build large models.
+
+**Status:** [DEF]
+
+---
+

@@ -102,3 +102,46 @@ A state of weariness and restlessness from lack of interest or stimulation.
 
 ---
 
+## backpropagation
+
+`D3-B-0008`
+
+The algorithm used to train neural networks by passing error signals backward to adjust weights.
+
+- **[DIG]** Uses the chain rule from calculus.
+
+**Transfer boundary:** Whether brains learn by anything like backpropagation is debated.
+
+**Status:** [DEF]
+
+---
+
+## beam search
+
+`D3-B-0009`
+
+A search algorithm that keeps the top several candidate sequences at each step, used in text generation.
+
+- **[DIG]** Balances quality and cost.
+
+**Transfer boundary:** Keeping a few options open beats committing to the first; but the beam can still miss the best path.
+
+**Status:** [DEF]
+
+---
+
+## bottleneck
+
+`D3-B-0010`
+
+The narrow neck of a bottle; a point of congestion that limits the whole system.
+
+- **[DIG]** Performance limits.
+- **[BIO]** Population bottlenecks reduce genetic diversity.
+
+**Transfer boundary:** Improving anything but the bottleneck rarely helps the whole.
+
+**Status:** [DEF]
+
+---
+

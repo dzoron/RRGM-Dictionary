@@ -234,3 +234,90 @@ A habitual combination of words that occur together more often than by chance.
 
 ---
 
+## co-regulation
+
+`D3-C-0017`
+
+The process by which people help each other manage emotions and arousal through interaction.
+
+- **[REL]** Precedes self-regulation in development.
+- **[AFF]** Shared emotional steadying. Provisional domain.
+
+**Transfer boundary:** Co-regulation needs a steady partner; two dysregulated people can amplify each other.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## custodian
+
+`D3-C-0018`
+
+A person responsible for looking after something, such as a building, collection or record.
+
+- **[REL]** Keeping on behalf of others.
+- **[DIG]** Data custodians.
+
+**Transfer boundary:** A custodian keeps; they don't own.
+
+**Status:** [DEF]
+
+---
+
+## conflict resolution
+
+`D3-C-0019`
+
+Methods for ending disputes peacefully.
+
+- **[REL]** Negotiation, mediation, repair.
+
+**Transfer boundary:** Resolution addresses the cause; suppression just quiets the symptom.
+
+**Status:** [DEF]
+
+---
+
+## checkpoint
+
+`D3-C-0020`
+
+A place where travelers are stopped and checked; in computing, a saved state of a process or model.
+
+- **[DIG]** Restoring from a checkpoint.
+
+**Transfer boundary:** Save checkpoints before big changes so you can return.
+
+**Status:** [DEF]
+
+---
+
+## cache
+
+`D3-C-0021`
+
+A hidden store of things; in computing, fast storage of recently used data.
+
+- **[DIG]** Speeds access, risks staleness.
+
+**Transfer boundary:** A cache can serve old data; check freshness when it matters.
+
+**Status:** [DEF]
+
+---
+
+## checksum
+
+`D3-C-0022`
+
+A value computed from data to detect errors or changes.
+
+- **[DIG]** Detects corruption.
+- **[FOR]** A small check that catches big errors.
+
+**Transfer boundary:** A matching checksum shows the file is unchanged, not that it is correct.
+
+**Status:** [DEF]
+
+---
+

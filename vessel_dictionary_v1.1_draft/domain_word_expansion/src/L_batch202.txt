@@ -1,0 +1,92 @@
+@ D3-L-0004 | loaded question
+cm: A question that contains an unjustified assumption, so any direct answer accepts it.
+ex: "Have you stopped lying?"
+br: A loaded question traps the answer with its assumption.
+inv: A question with a built-in claim.
+[FOR] The complex question fallacy.
+[LIN] Uses presupposition.
+cc: A trap question.
+tb: Answer the assumption first, then the question if it survives.
+st: [DEF]
+k: discovery
+
+@ D3-L-0005 | lingua franca
+cm: A language used for communication between speakers of different native languages.
+ex: English is a lingua franca of science.
+br: A lingua franca is a shared bridge language.
+inv: A common contact language.
+[LIN] Latin, Arabic, Swahili and others served this role.
+[REL] Advantages native speakers.
+cc: A bridge language.
+tb: A lingua franca eases exchange and also favors those born to it.
+st: [DEF]
+k: discovery
+
+@ D3-L-0006 | love bombing
+cm: Overwhelming someone with affection, praise or attention, often to gain influence or control.
+ex: Cults have used love bombing to recruit.
+br: Love bombing is affection used as a lever.
+inv: Manipulative overwhelming affection.
+[REL] Often followed by withdrawal or control.
+cc: Affection as a lever.
+tb: Early intensity alone isn't proof; the pattern of affection-then-control is.
+st: [DEF]
+k: discovery
+
+@ D3-L-0007 | lineage
+cm: A line of descent from an ancestor; also the history of how something developed.
+ex: Royal lineage; the lineage of an idea.
+br: A lineage is a line back to origins.
+inv: Line of descent.
+[REL] Kinship.
+[FOR] Intellectual lineage of ideas.
+cc: Descent line.
+tb: Lineage gives context, not authority; a claim stands on its own.
+st: [DEF]
+k: discovery
+
+@ D3-L-0008 | latency
+cm: The delay between an action and its response; also the state of being present but not yet active.
+ex: Network latency; the virus's latency period.
+br: Latency is delay, or hidden presence.
+inv: Delay, or dormancy.
+[DIG] Response time.
+[BIO] Latent infections.
+cc: Delay, or hidden presence.
+tb: Latent is not absent; it may become active later.
+st: [DEF]
+k: discovery
+
+@ D3-L-0009 | loss function
+cm: In machine learning, a function that measures how far a model's predictions are from the targets; training tries to reduce it.
+ex: Cross-entropy loss.
+br: A loss function scores how wrong a model is.
+inv: An error measure.
+[DIG] Shapes what a model learns.
+[FOR] The measure defines the goal.
+cc: An error score.
+tb: A model optimizes what the loss measures, which may differ from what you wanted.
+st: [DEF]
+k: discovery
+
+@ D3-L-0010 | LoRA
+cm: Low-rank adaptation: a method of fine-tuning large models by training small added matrices instead of all weights.
+ex: Training a LoRA on a corpus.
+br: LoRA adds a small trainable layer to steer a big model.
+inv: Lightweight fine-tuning.
+[DIG] Cheap to train and swap.
+cc: Lightweight fine-tuning.
+tb: A LoRA steers; it can't add capacity the base model lacks.
+st: [DEF]
+k: discovery
+
+@ D3-L-0011 | latent space
+cm: In machine learning, the internal space of learned representations where similar inputs lie near each other.
+ex: Moving through latent space changes a generated image.
+br: Latent space is a model's inner map of patterns.
+inv: Learned representation space.
+[DIG] Generative models sample from it.
+cc: Internal representation space.
+tb: Latent space dimensions rarely map neatly to human concepts.
+st: [DEF]
+k: discovery

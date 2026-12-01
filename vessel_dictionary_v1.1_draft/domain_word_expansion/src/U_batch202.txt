@@ -1,0 +1,32 @@
+@ D3-U-0003 | untranslatable
+cm: Impossible to translate exactly into another language.
+ex: Saudade is often called untranslatable.
+br: Untranslatable means no exact equivalent.
+inv: Without exact equivalent.
+[LIN] Usually means "needs a phrase, not a word".
+cc: Without exact equivalent.
+tb: Few things are truly untranslatable; most need explanation rather than a single word.
+st: [DEF]
+k: discovery
+
+@ D3-U-0004 | underfitting
+cm: In statistics and machine learning, a model too simple to capture the pattern in the data.
+ex: A straight line underfits a curve.
+br: Underfitting is missing the real pattern.
+inv: Too-loose fit.
+[DIG] High error even on training data.
+cc: Too-loose fit.
+tb: Too simple is an error too; parsimony has a floor.
+st: [DEF]
+k: discovery
+
+@ D3-U-0005 | uptime
+cm: The time a system is running and available.
+ex: 99.9% uptime.
+br: Uptime is time working.
+inv: Availability.
+[DIG] Service guarantees.
+cc: Availability.
+tb: 99.9% uptime still allows almost nine hours down per year.
+st: [DEF]
+k: discovery

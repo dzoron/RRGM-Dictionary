@@ -30,3 +30,45 @@ Less certainty in one's own judgments or abilities than the evidence supports.
 
 ---
 
+## untranslatable
+
+`D3-U-0003`
+
+Impossible to translate exactly into another language.
+
+- **[LIN]** Usually means "needs a phrase, not a word".
+
+**Transfer boundary:** Few things are truly untranslatable; most need explanation rather than a single word.
+
+**Status:** [DEF]
+
+---
+
+## underfitting
+
+`D3-U-0004`
+
+In statistics and machine learning, a model too simple to capture the pattern in the data.
+
+- **[DIG]** High error even on training data.
+
+**Transfer boundary:** Too simple is an error too; parsimony has a floor.
+
+**Status:** [DEF]
+
+---
+
+## uptime
+
+`D3-U-0005`
+
+The time a system is running and available.
+
+- **[DIG]** Service guarantees.
+
+**Transfer boundary:** 99.9% uptime still allows almost nine hours down per year.
+
+**Status:** [DEF]
+
+---
+
