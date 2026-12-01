@@ -1,0 +1,34 @@
+@ D3-A-0014 | ancestor
+cm: A person from whom one is descended; also an early form from which something developed.
+ex: Our ancestors; the ancestor of the modern bicycle.
+br: An ancestor is who or what came before.
+inv: A forebear.
+[REL] Ancestor honoring in many cultures.
+[BIO] Common ancestors in evolution.
+cc: A forebear.
+tb: Ancestors shape inheritance; they don't settle what descendants must do.
+st: [DEF]
+k: discovery
+
+@ D3-A-0015 | attention mechanism
+cm: In machine learning, a method that lets a model weigh different parts of its input when producing each part of its output.
+ex: Attention lets a model relate words far apart in a sentence.
+br: An attention mechanism decides what to weigh most.
+inv: Learned input weighting.
+[DIG] Core of transformers.
+[COG] Named after attention, but not the same as human attention.
+cc: Learned weighting.
+tb: Attention weights are not explanations; they show what was combined, not why.
+st: [DEF]
+k: discovery
+
+@ D3-A-0016 | API
+cm: Application programming interface: a defined way for software components to communicate.
+ex: The weather API returns forecasts.
+br: An API is an agreed doorway between programs.
+inv: A software interface.
+[DIG] Endpoints, requests, responses.
+cc: A software interface.
+tb: An API is a contract; changing it breaks those who rely on it.
+st: [DEF]
+k: discovery

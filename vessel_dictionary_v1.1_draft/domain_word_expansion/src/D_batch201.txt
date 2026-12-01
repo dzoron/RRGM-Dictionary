@@ -1,0 +1,55 @@
+@ D3-D-0008 | dissociation
+cm: A disconnection between thoughts, feelings, memories or sense of identity; in chemistry, the separation of a compound into parts.
+ex: Dissociation during stress.
+br: Dissociation is coming apart, in mind or in chemistry.
+inv: Disconnection, or separation.
+[COG] Ranges from daydreaming to clinical conditions.
+[PHY] Molecules dissociate into ions.
+cc: Disconnection.
+tb: Mild dissociation is common; persistent dissociation deserves professional care.
+st: [DEF]
+k: discovery
+
+@ D3-D-0009 | default mode network
+cm: A set of brain regions more active when a person is not focused on the outside world, such as during mind-wandering or self-reflection.
+ex: Daydreaming engages the default mode network.
+br: The default mode network is the brain's inward-turning system.
+inv: The resting-state network.
+[COG] Linked to self-related thought and memory.
+cc: The inward network.
+tb: "Resting" is a misnomer; the brain is busy.
+st: [DEF]
+k: discovery
+
+@ D3-D-0010 | deixis
+cm: Words whose meaning depends on context, such as "here", "now", "I" and "you".
+ex: "Here" means different places for different speakers.
+br: Deixis is words that point from where the speaker stands.
+inv: Context-pointing words.
+[LIN] Person, place and time deixis.
+cc: Pointing words.
+tb: A message with "here" and "now" needs its context recorded to be read later.
+st: [DEF]
+k: discovery
+
+@ D3-D-0011 | dysphemism
+cm: A harsh or offensive word used in place of a neutral one.
+ex: "Bean counter" for accountant.
+br: A dysphemism makes something sound worse.
+inv: A harsh substitute.
+[LIN] The opposite of euphemism.
+cc: A harsh term.
+tb: Dysphemism argues by tone; strip it and see what's left.
+st: [DEF]
+k: discovery
+
+@ D3-D-0012 | denotation
+cm: The literal, direct meaning of a word.
+ex: "Home" denotes a dwelling.
+br: Denotation is what a word literally refers to.
+inv: Literal meaning.
+[LIN] Paired with connotation.
+cc: Literal meaning.
+tb: Arguments about denotation can hide disputes about connotation.
+st: [DEF]
+k: discovery

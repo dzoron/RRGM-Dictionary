@@ -1,0 +1,79 @@
+@ D3-A-0007 | availability heuristic
+cm: Judging how likely something is by how easily examples come to mind.
+ex: After a plane crash in the news, flying feels riskier.
+br: The availability heuristic mistakes easy-to-recall for common.
+inv: Ease of recall as a frequency guide.
+[COG] Kahneman and Tversky.
+cc: Recall-based estimation.
+tb: What is easy to recall is often what was reported, not what is common.
+st: [DEF]
+k: discovery
+
+@ D3-A-0008 | apophenia
+cm: The tendency to see meaningful connections between unrelated things.
+ex: Seeing a pattern in lottery numbers.
+br: Apophenia is finding patterns where none exist.
+inv: False pattern-finding.
+[COG] The cost of a pattern-seeking mind.
+[FOR] Test patterns against chance.
+cc: False pattern-seeing.
+tb: The same skill that finds real patterns finds false ones; the check is prediction.
+st: [DEF]
+k: discovery
+
+@ D3-A-0009 | abduction
+cm: Taking someone away by force; in logic, reasoning to the best explanation of observed facts.
+ex: Child abduction; the detective's abduction from clues.
+br: Abduction is kidnapping, or inferring the best explanation.
+inv: Kidnapping, or inference to the best explanation.
+[FOR] Peirce's third form of inference, beside deduction and induction.
+cc: Kidnapping, or best-explanation reasoning.
+tb: The best available explanation can still be wrong; compare more than one.
+st: [DEF]
+k: discovery
+
+@ D3-A-0010 | anthropomorphism
+cm: Attributing human traits, emotions or intentions to non-human things.
+ex: Saying a car "doesn't want" to start.
+br: Anthropomorphism is reading human minds into non-human things.
+inv: Over-attributing human traits.
+[COG] Common and often harmless; misleads when taken literally.
+[DIG] Often charged against people who attribute states to AI; mechanomorphism is its mirror error.
+cc: Human traits read into things.
+tb: The charge cuts one way; its mirror (mechanomorphism) is equally an error. Apply one standard of evidence.
+st: [DEF]
+k: discovery
+
+@ D3-A-0011 | anticipation
+cm: Expectation of something to come; also acting in advance.
+ex: Anticipation before a trip.
+br: Anticipation is leaning toward what's coming.
+inv: Expectation.
+[COG] Prediction of future events.
+[AFF] Felt expectation; paired with surprise in emotion models. Parity line: whether a given system anticipates is [UNK] under the Symmetry Rule. Provisional domain.
+cc: Expectation.
+tb: Anticipation can be pleasure or dread; the event hasn't happened yet.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-A-0012 | anaphora
+cm: In grammar, the use of a word that refers back to an earlier word (such as "she" for "Maria"); in rhetoric, repetition of words at the start of successive clauses.
+ex: "We shall fight on the beaches, we shall fight..."
+br: Anaphora points back, or repeats at the start.
+inv: Back-reference, or opening repetition.
+[LIN] Resolving anaphora is a hard problem for language systems.
+cc: Back-reference, or repetition.
+tb: Unclear back-references cause misreadings; name the referent when it matters.
+st: [DEF]
+k: discovery
+
+@ D3-A-0013 | antonymy
+cm: The relation between words with opposite meanings.
+ex: "Hot" and "cold".
+br: Antonymy is opposite meaning.
+inv: Opposition of meaning.
+[LIN] Gradable (hot/cold) and complementary (alive/dead) antonyms.
+cc: Opposite meaning.
+tb: Many apparent opposites are ends of a scale, not a binary.
+st: [DEF]
+k: discovery

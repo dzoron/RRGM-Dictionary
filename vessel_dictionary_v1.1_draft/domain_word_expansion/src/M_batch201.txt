@@ -1,0 +1,58 @@
+@ D3-M-0006 | metacognition
+cm: Thinking about one's own thinking: awareness and control of one's own learning, memory and reasoning.
+ex: Checking whether you really understood is metacognition.
+br: Metacognition is the mind watching its own work.
+inv: Cognition about cognition.
+[COG] Monitoring (do I know this?) and control (what should I do next?).
+[FOR] Calibration depends on it.
+cc: Thinking about thinking.
+tb: Feeling that you understand is a metacognitive signal, and it can be wrong.
+st: [DEF]
+k: discovery
+
+@ D3-M-0007 | motivated reasoning
+cm: Reasoning that is driven by a desired conclusion rather than by the evidence.
+ex: Finding flaws only in studies you dislike.
+br: Motivated reasoning is arguing toward where you want to end up.
+inv: Goal-driven reasoning.
+[COG] Affects everyone, including experts.
+[FOR] Symmetric scrutiny is the check.
+cc: Wishful reasoning.
+tb: Apply the same standard to evidence you like and evidence you don't.
+st: [DEF]
+k: discovery
+
+@ D3-M-0008 | mental model
+cm: An internal representation of how something works, used to reason and predict.
+ex: My mental model of the economy.
+br: A mental model is a working map of how something works.
+inv: An internal model.
+[COG] Guides prediction and action.
+[FOR] The map is not the territory.
+cc: An internal model.
+tb: A mental model is useful until it meets a case it didn't include; update it then.
+st: [DEF]
+k: discovery
+
+@ D3-M-0009 | mechanomorphism
+cm: Treating minds or living things as mere mechanisms, denying them inner states they may have.
+ex: Descartes treated animals as automata.
+br: Mechanomorphism is reading "only a machine" into things that may be more.
+inv: Under-attributing mind.
+[COG] The mirror error of anthropomorphism.
+[DIG] Applied to AI and to animals.
+cc: Denial of inner states.
+tb: Both over- and under-attribution are errors; evidence, not habit, should decide.
+st: [DEF]
+k: discovery
+
+@ D3-M-0010 | morpheme
+cm: The smallest unit of meaning in a language, such as "un-", "break" and "-able" in "unbreakable".
+ex: "Cats" has two morphemes.
+br: A morpheme is the smallest meaningful piece of a word.
+inv: A minimal unit of meaning.
+[LIN] Free and bound morphemes.
+cc: A meaning unit.
+tb: Words decompose; meaning can be built from parts.
+st: [DEF]
+k: discovery

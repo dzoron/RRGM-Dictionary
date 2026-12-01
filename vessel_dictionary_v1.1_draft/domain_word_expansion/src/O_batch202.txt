@@ -1,0 +1,46 @@
+@ D3-O-0005 | ostracism
+cm: Exclusion from a group or society.
+ex: Ostracism from the team.
+br: Ostracism is being shut out.
+inv: Social exclusion.
+[REL] Ancient Athens voted to exile citizens by ostracism.
+[AFF] Exclusion hurts like physical pain in some studies. Provisional domain.
+cc: Exclusion.
+tb: Exclusion is a strong punishment; use it knowing its cost.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-O-0006 | out-group
+cm: A group with which a person does not identify.
+ex: Out-group bias.
+br: An out-group is "them".
+inv: Other group.
+[REL] Out-groups are judged more harshly and seen as more alike.
+cc: Them.
+tb: "They're all the same" is out-group homogeneity, a bias, not a finding.
+st: [DEF]
+k: discovery
+
+@ D3-O-0007 | overfitting
+cm: In statistics and machine learning, fitting a model too closely to training data, including its noise, so it performs poorly on new data.
+ex: The model memorized the training set.
+br: Overfitting is learning the noise as if it were the signal.
+inv: Too-close fit.
+[DIG] Checked by testing on held-out data.
+[FOR] Stories that fit every past detail may predict nothing.
+cc: Too-close fit.
+tb: A theory that fits everything perfectly may have learned the noise.
+st: [DEF]
+k: discovery
+
+@ D3-O-0008 | open source
+cm: Software or work whose source is freely available to use, study, change and share under a license.
+ex: Linux is open source.
+br: Open source means the workings are open to all.
+inv: Openly licensed source.
+[DIG] Licenses such as GPL, MIT, CC BY-SA (for non-code).
+[ECO] Gift-economy features.
+cc: Openly available source.
+tb: Open source still has licenses; open doesn't mean no conditions.
+st: [DEF]
+k: discovery

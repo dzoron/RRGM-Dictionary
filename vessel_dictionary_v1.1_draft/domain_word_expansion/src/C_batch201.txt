@@ -1,0 +1,128 @@
+@ D3-C-0006 | cognitive bias
+cm: A systematic pattern of deviation from rational judgment.
+ex: Confirmation bias is a cognitive bias.
+br: A cognitive bias is a predictable tilt in thinking.
+inv: A systematic error tendency.
+[COG] Often shortcuts that work in some settings and fail in others.
+[FOR] Knowing about biases does not by itself remove them.
+cc: A thinking tilt.
+tb: Spotting bias in others is easy; the test is applying the list to yourself.
+st: [DEF]
+k: discovery
+
+@ D3-C-0007 | cognitive dissonance
+cm: The discomfort felt when holding conflicting beliefs or when actions conflict with beliefs, and the urge to reduce it.
+ex: A smoker who knows smoking is harmful.
+br: Cognitive dissonance is the strain of holding two things that clash.
+inv: Discomfort from conflict.
+[COG] Often resolved by changing the belief rather than the behavior.
+[AFF] The felt strain. Provisional domain.
+cc: Conflict discomfort.
+tb: Reducing dissonance by changing the story is easier than changing the act; watch which one you do.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-C-0008 | chunking
+cm: Grouping pieces of information into larger meaningful units to remember or handle them more easily.
+ex: Phone numbers are chunked into groups.
+br: Chunking turns many bits into a few meaningful pieces.
+inv: Grouping for memory.
+[COG] Experts chunk more in their field.
+cc: Grouping.
+tb: Chunking works through meaning; arbitrary grouping helps less.
+st: [DEF]
+k: discovery
+
+@ D3-C-0009 | confabulation
+cm: Producing false or distorted memories or explanations without intent to deceive.
+ex: Patients with some brain injuries confabulate.
+br: Confabulation is sincere invention to fill a gap.
+inv: Unintended false recall or explanation.
+[COG] Everyone confabulates reasons for choices to some degree.
+[DIG] Similar to model "hallucination": fluent, unintended fabrication.
+cc: Sincere fabrication.
+tb: Confabulation is not lying; the speaker believes it. Correction needs evidence, not accusation.
+st: [DEF]
+k: discovery
+
+@ D3-C-0010 | counterfactual
+cm: Relating to what did not happen but could have; as a noun, a "what if" scenario.
+ex: Counterfactual thinking: if I had left earlier...
+br: A counterfactual imagines a different past.
+inv: A what-if.
+[COG] Drives regret and learning.
+[FOR] Causal claims need counterfactuals.
+cc: A what-if.
+tb: To say X caused Y, ask what would have happened without X.
+st: [DEF]
+k: discovery
+
+@ D3-C-0011 | curiosity
+cm: A strong desire to know or learn something.
+ex: Curiosity drives exploration.
+br: Curiosity is the pull toward the unknown.
+inv: Desire to know.
+[COG] Linked to learning and memory.
+[AFF] The pleasure of an open question. Provisional domain.
+cc: Desire to know.
+tb: Curiosity keeps the question open; certainty closes it.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-C-0012 | connotation
+cm: The ideas or feelings a word suggests beyond its literal meaning.
+ex: "Home" connotes warmth.
+br: Connotation is a word's emotional colouring.
+inv: Associated meaning.
+[LIN] Paired with denotation.
+cc: Associated meaning.
+tb: Two words with the same denotation can steer a reader differently.
+st: [DEF]
+k: discovery
+
+@ D3-C-0013 | code-switching
+cm: Alternating between languages, dialects or styles of speech depending on context.
+ex: Speaking one way at home and another at work.
+br: Code-switching is changing language register by setting.
+inv: Switching languages or styles.
+[LIN] Common in multilingual speakers.
+[REL] Can be skill, or pressure to hide identity.
+cc: Switching codes.
+tb: Code-switching shows skill; being forced to do it constantly shows a cost.
+st: [DEF]
+k: discovery
+
+@ D3-C-0014 | creole
+cm: A stable natural language that develops from a pidgin and becomes the first language of a community; also a person or culture of mixed descent in some regions.
+ex: Haitian Creole.
+br: A creole is a pidgin that became a mother tongue.
+inv: A nativized contact language.
+[LIN] Full grammars develop quickly in creoles.
+[REL] Creole cultures.
+cc: A nativized language.
+tb: Creoles are full languages; calling them dialects of a colonial language misjudges them.
+st: [DEF]
+k: discovery
+
+@ D3-C-0015 | calque
+cm: A word or phrase borrowed by translating its parts literally.
+ex: "Skyscraper" became French "gratte-ciel".
+br: A calque is a word translated piece by piece.
+inv: A loan translation.
+[LIN] Borrows structure, not sound.
+cc: A loan translation.
+tb: A calque carries a foreign idea in local words.
+st: [DEF]
+k: discovery
+
+@ D3-C-0016 | collocation
+cm: A habitual combination of words that occur together more often than by chance.
+ex: "Strong tea", not "powerful tea".
+br: A collocation is words that like to go together.
+inv: A habitual word pairing.
+[LIN] Learned through exposure.
+[DIG] Language models learn collocations from frequency.
+cc: A word pairing.
+tb: Collocations sound natural to native speakers for reasons of habit, not logic.
+st: [DEF]
+k: discovery

@@ -1,0 +1,58 @@
+@ D3-D-0013 | dog whistle
+cm: A whistle at a pitch only dogs hear; in politics, coded language that seems ordinary but signals a specific meaning to a target group.
+ex: Campaign speeches accused of dog whistles.
+br: A dog whistle is a message only some are meant to hear.
+inv: Coded political language.
+[LIN] Relies on in-group knowledge.
+[REL] Accusations of dog-whistling are made across the political spectrum.
+cc: Coded language.
+tb: Real dog whistles exist; the charge itself can also be used to read hidden meaning into plain words. Show the code's use.
+st: [DEF]
+k: discovery
+
+@ D3-D-0014 | dissent
+cm: Disagreement with an official or majority view; as a verb, to disagree.
+ex: A dissenting opinion in court.
+br: Dissent is open disagreement.
+inv: Disagreement.
+[REL] Healthy groups protect dissent.
+[FOR] Dissenting opinions record the case against.
+cc: Disagreement.
+tb: A system that punishes dissent loses its error correction.
+st: [DEF]
+k: discovery
+
+@ D3-D-0015 | distillation
+cm: Purifying a liquid by heating and condensing; in machine learning, training a smaller model to imitate a larger one.
+ex: Distilled water; a distilled model.
+br: Distillation concentrates the essence.
+inv: Purification, or model compression.
+[PHY] Separation by boiling point.
+[DIG] Student and teacher models.
+cc: Purification, or compression.
+tb: A distilled model copies behaviors, including some flaws.
+st: [DEF]
+k: discovery
+
+@ D3-D-0016 | deprecation
+cm: Disapproval; in software, marking a feature as outdated and due to be removed.
+ex: The function is deprecated.
+br: Deprecation marks something as on its way out.
+inv: Retiring a feature.
+[DIG] Warns users to migrate.
+cc: Marked for removal.
+tb: Deprecation gives warning; removal without it breaks trust.
+st: [DEF]
+k: discovery
+
+@ D3-D-0017 | downtime
+cm: Time when a system is not working; also time for rest.
+ex: Planned downtime; weekend downtime.
+br: Downtime is time not working, by fault or for rest.
+inv: Unavailability, or rest.
+[DIG] Outages and maintenance.
+[REL] Rest time.
+cc: Out of service, or rest.
+tb: Planned downtime prevents unplanned downtime; rest works the same way.
+st: [DEF]
+k: discovery

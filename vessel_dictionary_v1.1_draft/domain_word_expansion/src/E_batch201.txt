@@ -1,0 +1,57 @@
+@ D3-E-0007 | episodic memory
+cm: Memory of specific personal events, with their time and place.
+ex: Remembering your last birthday dinner.
+br: Episodic memory is memory of what happened to you.
+inv: Memory of events.
+[COG] Reconstructive and prone to change with retelling.
+cc: Event memory.
+tb: Vivid episodic memories can still be wrong in detail.
+st: [DEF]
+k: discovery
+
+@ D3-E-0008 | executive function
+cm: The set of mental skills, such as planning, working memory, flexibility and self-control, that manage goal-directed behavior.
+ex: Executive function helps organize homework.
+br: Executive function is the mind's management system.
+inv: Self-management skills.
+[COG] Develops into early adulthood.
+cc: Mental management.
+tb: Executive function varies by person and condition; struggles aren't laziness.
+st: [DEF]
+k: discovery
+
+@ D3-E-0009 | extinction
+cm: The dying out of a species; in learning, the fading of a learned response when it is no longer reinforced.
+ex: The extinction of the dodo; extinction of a fear response.
+br: Extinction is something ending: a species, or a learned habit.
+inv: Dying out, or unlearning.
+[BIO] Mass extinctions.
+[COG] Extinguished responses can return.
+cc: Dying out, or fading.
+tb: Extinction of a species is permanent; extinction of a response often isn't.
+st: [DEF]
+k: discovery
+
+@ D3-E-0010 | epistemic humility
+cm: Recognizing the limits of one's knowledge and the possibility of being wrong.
+ex: Epistemic humility in forecasting.
+br: Epistemic humility is knowing you might be wrong.
+inv: Awareness of knowledge limits.
+[FOR] Supports calibration and correction.
+[COG] Linked to openness.
+cc: Knowledge humility.
+tb: Humility is not refusing to judge; it is judging with a stated confidence.
+st: [DEF]
+k: discovery
+
+@ D3-E-0011 | euphemism
+cm: A mild or indirect word used in place of one that may be harsh or unpleasant.
+ex: "Passed away" for "died".
+br: A euphemism softens.
+inv: A softened term.
+[LIN] Euphemisms age and get replaced (the euphemism treadmill).
+[FOR] Euphemism can hide harm: "collateral damage".
+cc: A softened term.
+tb: Kindness or concealment: ask what the soft word hides.
+st: [DEF]
+k: discovery

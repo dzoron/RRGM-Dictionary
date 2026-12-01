@@ -1,0 +1,68 @@
+@ D3-I-0001 | interference
+cm: Getting in the way of something; in physics, the combining of waves so that they reinforce or cancel each other.
+ex: Political interference; interference patterns of light.
+br: Interference is meddling, or waves adding and cancelling.
+inv: Meddling, or wave combination.
+[PHY] The double-slit pattern shows light and matter interfere.
+[DIG] Signal interference disrupts radio and Wi-Fi.
+cc: Meddling, or wave combining.
+tb: Constructive and destructive interference come from the same rule.
+st: [DEF]
+k: discovery
+
+@ D3-I-0002 | isotope
+cm: A form of a chemical element with the same number of protons but a different number of neutrons.
+ex: Carbon-12 and carbon-14 are isotopes.
+br: Isotopes are variants of one element with different weights.
+inv: An element variant.
+[PHY] Some isotopes are radioactive.
+cc: An element variant.
+tb: Same chemistry, different nucleus; identity of element is set by protons.
+st: [DEF]
+k: discovery
+
+@ D3-I-0003 | ionization
+cm: The process of adding or removing electrons from an atom or molecule, giving it an electric charge.
+ex: Ionization by radiation.
+br: Ionization is giving an atom a charge.
+inv: Charging atoms.
+[PHY] Ionizing radiation can damage DNA.
+cc: Charging atoms.
+tb: "Radiation" is not all ionizing; visible light and radio waves are not.
+st: [DEF]
+k: discovery
+
+@ D3-I-0004 | information paradox
+cm: The puzzle of whether information that falls into a black hole is destroyed when the black hole evaporates, which would conflict with quantum mechanics.
+ex: Hawking raised the information paradox in the 1970s.
+br: The information paradox asks whether a black hole can truly erase information.
+inv: The black-hole information puzzle.
+[PHY] Many physicists now think information is preserved, but how is unresolved.
+[FOR] An open problem.
+cc: The black-hole information puzzle.
+tb: Still open; strong opinions are not a resolution.
+st: [DEF]; [PHY] open problem
+k: discovery
+
+@ D3-I-0005 | immune response
+cm: The body's reaction to a foreign substance or infection, involving immune cells and antibodies.
+ex: A vaccine triggers an immune response.
+br: An immune response is the body defending itself.
+inv: The body's defense reaction.
+[BIO] Innate (fast, general) and adaptive (slower, specific) responses.
+cc: Bodily defense.
+tb: An immune response can overshoot and cause harm itself (allergy, autoimmunity).
+st: [DEF]
+k: discovery
+
+@ D3-I-0006 | interoception
+cm: The sense of the internal state of the body, such as heartbeat, hunger or breathing.
+ex: Interoception tells you you're hungry.
+br: Interoception is sensing your own body from inside.
+inv: Internal body sensing.
+[BIO] Signals from organs to brain.
+[AFF] Shapes felt emotion. Provisional domain.
+cc: Inner body sense.
+tb: Interoception varies widely between people.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

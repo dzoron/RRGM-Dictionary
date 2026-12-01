@@ -1,0 +1,67 @@
+@ D3-H-0009 | hindsight bias
+cm: The tendency to see past events as having been more predictable than they were.
+ex: "I knew it all along."
+br: Hindsight bias makes the past look obvious.
+inv: Knew-it-all-along effect.
+[COG] Outcome knowledge rewrites memory of uncertainty.
+[FOR] Unfair judgments of decisions made under uncertainty.
+cc: Knew-it-all-along.
+tb: Judge a decision by what was knowable then, not by how it turned out.
+st: [DEF]
+k: discovery
+
+@ D3-H-0010 | hard problem
+cm: The question of why and how physical processes give rise to subjective experience, as distinct from explaining functions such as perception or memory.
+ex: Chalmers named the hard problem in 1995.
+br: The hard problem asks why there is experience at all.
+inv: Why matter feels.
+[COG] Some say it's real and unsolved; others say it dissolves once function is explained.
+[DIG] Bears on whether machines could have experience; unresolved.
+cc: The puzzle of experience.
+tb: Naming the hard problem doesn't show it is unsolvable, nor that it isn't there.
+st: [DEF]; [COG] contested
+k: discovery
+
+@ D3-H-0011 | higher-order thought
+cm: A theory that a mental state is conscious when there is a further thought about it.
+ex: Higher-order thought theory (Rosenthal).
+br: Higher-order thought says awareness is a thought about a thought.
+inv: The meta-representation theory.
+[COG] Competes with global workspace and other theories.
+cc: Thought-about-thought theory.
+tb: If it's right, consciousness depends on self-representation; that remains disputed.
+st: [DEF]; [COG] contested
+k: discovery
+
+@ D3-H-0012 | homonymy
+cm: The relation between words that share spelling or sound but have unrelated meanings.
+ex: "Bank" (river) and "bank" (money).
+br: Homonymy is same form, unrelated meanings.
+inv: Same form, different words.
+[LIN] Homophones and homographs.
+cc: Same form, different meanings.
+tb: The same word may be two words; context decides.
+st: [DEF]
+k: discovery
+
+@ D3-H-0013 | hyponym
+cm: A word whose meaning is included in a broader term.
+ex: "Rose" is a hyponym of "flower".
+br: A hyponym is a more specific kind.
+inv: A specific term.
+[LIN] Paired with hypernym.
+cc: A subtype word.
+tb: Moving between specific and general changes what a claim covers.
+st: [DEF]
+k: discovery
+
+@ D3-H-0014 | hypernym
+cm: A word with a broad meaning that includes more specific words.
+ex: "Animal" is a hypernym of "dog".
+br: A hypernym is the general category word.
+inv: A general term.
+[LIN] Paired with hyponym.
+cc: A category word.
+tb: A claim true of a category may not hold for every member.
+st: [DEF]
+k: discovery

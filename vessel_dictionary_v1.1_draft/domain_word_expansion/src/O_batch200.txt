@@ -1,0 +1,35 @@
+@ D3-O-0001 | observable
+cm: Able to be seen or noticed; in physics, a quantity that can be measured, such as position or energy.
+ex: Observable effects; in quantum theory, energy is an observable.
+br: An observable is what a measurement can return.
+inv: Measurable, or a measurable quantity.
+[PHY] Represented by operators in quantum mechanics.
+[FOR] Science prefers claims tied to observables.
+cc: Noticeable, or a measurable quantity.
+tb: Not observable now is not the same as not real; tools improve.
+st: [DEF]
+k: discovery
+
+@ D3-O-0002 | oxytocin
+cm: A hormone involved in childbirth, breastfeeding and social bonding.
+ex: Oxytocin rises during labor.
+br: Oxytocin is a hormone of birth and bonding.
+inv: A bonding and birth hormone.
+[BIO] Causes uterine contractions and milk release.
+[REL] Affects trust and attachment, but effects depend on context.
+cc: A bonding hormone.
+tb: "Love hormone" oversimplifies; it can increase in-group favoritism too.
+st: [DEF]
+k: discovery
+
+@ D3-O-0003 | osmosis
+cm: The movement of water through a membrane from a less concentrated solution to a more concentrated one; informally, gradual absorption of ideas.
+ex: Plant roots take in water by osmosis; learned it by osmosis.
+br: Osmosis is water following concentration.
+inv: Water movement across membranes.
+[BIO] Keeps cells balanced.
+[COG] "By osmosis": learning without study.
+cc: Membrane water flow.
+tb: Learning "by osmosis" still takes exposure and time.
+st: [DEF]
+k: discovery

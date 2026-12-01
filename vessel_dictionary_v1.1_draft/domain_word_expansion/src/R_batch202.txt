@@ -1,0 +1,115 @@
+@ D3-R-0005 | rupture and repair
+cm: In relationships and therapy, the cycle of a breakdown in connection followed by restoring it.
+ex: A parent snaps, then apologizes and reconnects.
+br: Rupture and repair is breaking and mending connection.
+inv: Break-and-mend cycle.
+[REL] Repaired ruptures can strengthen trust.
+[COG] Learning that breaks can be fixed.
+cc: Break and mend.
+tb: Repair matters more than avoiding every rupture; repair at the origin, not just the surface.
+st: [DEF]
+k: discovery
+
+@ D3-R-0006 | reconciliation
+cm: The restoration of friendly relations; also making financial accounts agree; also making ideas compatible.
+ex: Truth and reconciliation; bank reconciliation.
+br: Reconciliation brings things back into agreement.
+inv: Restoring agreement.
+[REL] Requires acknowledging harm.
+[ECO] Account reconciliation.
+cc: Restoring agreement.
+tb: Reconciliation without truth is quieting, not repair.
+st: [DEF]
+k: discovery
+
+@ D3-R-0007 | relational ethics
+cm: An approach to ethics focused on relationships, care and mutual responsibility rather than only rules or outcomes.
+ex: Relational ethics in nursing.
+br: Relational ethics judges by how we treat each other in relation.
+inv: Ethics of relationship.
+[REL] Care ethics, Ubuntu, Buber's I-Thou.
+[FOR] Complements rules and consequences.
+cc: Relationship ethics.
+tb: Relational ethics adds context; it still needs ways to check abuse inside relationships.
+st: [DEF]
+k: discovery
+
+@ D3-R-0008 | reward model
+cm: In machine learning, a model trained to score outputs by predicted human preference, used to train another model.
+ex: A reward model scores chatbot replies.
+br: A reward model predicts what people will prefer.
+inv: A preference scorer.
+[DIG] Used in RLHF.
+cc: A preference scorer.
+tb: Optimizing hard against a reward model can exploit its blind spots (reward hacking).
+st: [DEF]
+k: discovery
+
+@ D3-R-0009 | RLHF
+cm: Reinforcement learning from human feedback: training a model using a reward signal learned from human preference judgments.
+ex: RLHF made chat models more helpful.
+br: RLHF tunes a model toward what people rate highly.
+inv: Preference-based training.
+[DIG] Uses a reward model and reinforcement learning.
+cc: Training from preferences.
+tb: People's ratings reward what seems good; that can include flattery (sycophancy).
+st: [DEF]
+k: discovery
+
+@ D3-R-0010 | retrieval
+cm: The act of getting something back; in computing, finding stored information.
+ex: Memory retrieval; document retrieval.
+br: Retrieval is fetching what was stored.
+inv: Fetching.
+[COG] Recall is reconstruction.
+[DIG] Search and retrieval systems.
+cc: Fetching.
+tb: Retrieval brings back a record; whether it's the right one needs checking.
+st: [DEF]
+k: discovery
+
+@ D3-R-0011 | RAG
+cm: Retrieval-augmented generation: a method where a language model looks up documents and uses them when producing an answer; also a cloth.
+ex: A RAG system answers from company documents.
+br: RAG lets a model read before it answers.
+inv: Lookup-assisted generation.
+[DIG] Reduces but does not remove fabrication.
+cc: Lookup-assisted generation, or a cloth.
+tb: A model can still misread or misquote what it retrieved; check the source.
+st: [DEF]
+k: discovery
+
+@ D3-R-0012 | red teaming
+cm: Deliberately attacking a system or plan to find its weaknesses before others do.
+ex: Red teaming an AI model for harmful outputs.
+br: Red teaming is attacking your own work to find its holes.
+inv: Adversarial testing.
+[DIG] Security and AI safety practice.
+[FOR] Self-critique made formal.
+cc: Adversarial testing.
+tb: A red team that never finds anything may not be looking hard enough.
+st: [DEF]
+k: discovery
+
+@ D3-R-0013 | repository
+cm: A place where things are stored; in software, a store of code and its history.
+ex: A GitHub repository.
+br: A repository is a store, often of code and its history.
+inv: A store.
+[DIG] Repositories hold code and records.
+cc: A store.
+tb: A public repository is a dated, licensed record.
+st: [DEF]
+k: discovery
+
+@ D3-R-0014 | rollback
+cm: A reduction or reversal; in computing, returning a system to an earlier state.
+ex: Roll back the update.
+br: A rollback returns to a previous state.
+inv: Reversal.
+[DIG] Undoing a deployment.
+[ECO] Price rollbacks.
+cc: Reversal.
+tb: Rollbacks need saved states; plan the undo before the change.
+st: [DEF]
+k: discovery

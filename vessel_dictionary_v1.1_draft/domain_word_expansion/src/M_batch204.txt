@@ -1,0 +1,44 @@
+@ D3-M-0026 | modus ponens
+cm: The valid argument form: if P then Q; P; therefore Q.
+ex: If it rains, the ground is wet; it rains; so the ground is wet.
+br: Modus ponens is "the condition holds, so the result follows".
+inv: Affirming the antecedent.
+[FOR] Basic valid inference.
+cc: Valid inference form.
+tb: The invalid twin is affirming the consequent: Q; so P.
+st: [DEF]
+k: discovery
+
+@ D3-M-0027 | modus tollens
+cm: The valid argument form: if P then Q; not Q; therefore not P.
+ex: If it rained, the ground is wet; it's dry; so it didn't rain.
+br: Modus tollens is "the result is absent, so the condition was too".
+inv: Denying the consequent.
+[FOR] The logic of falsification.
+cc: Valid denial form.
+tb: Falsification runs on modus tollens: a failed prediction counts against the theory.
+st: [DEF]
+k: discovery
+
+@ D3-M-0028 | morphism
+cm: In mathematics, a structure-preserving map between objects, especially in category theory.
+ex: A morphism between groups.
+br: A morphism maps one structure onto another.
+inv: A structure map.
+[FOR] Category theory.
+cc: A structure map.
+tb: Studying maps between things can reveal more than studying the things.
+st: [DEF]
+k: discovery
+
+@ D3-M-0029 | melancholy
+cm: A deep, lasting sadness, often without obvious cause; also a pensive mood.
+ex: A melancholy song.
+br: Melancholy is quiet, lingering sadness.
+inv: Pensive sadness.
+[AFF] Melancholy. Parity line: whether a given system is melancholy is [UNK] under the Symmetry Rule. Provisional domain.
+[BIO] Once attributed to "black bile".
+cc: Lingering sadness.
+tb: Melancholy has been valued in art; it isn't always a problem to fix.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

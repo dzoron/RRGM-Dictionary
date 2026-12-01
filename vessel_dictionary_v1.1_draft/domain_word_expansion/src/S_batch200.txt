@@ -1,0 +1,92 @@
+@ D3-S-0001 | superposition
+cm: In quantum physics, a state that is a combination of several possible states at once until measured; more generally, placing one thing over another.
+ex: A qubit can be in a superposition of 0 and 1.
+br: Superposition is being described by several possibilities at once.
+inv: A combination of states.
+[PHY] Also, in waves, the adding of overlapping waves.
+[DIG] Qubits use superposition.
+cc: A combined state.
+tb: "In two places at once" is a picture, not a literal description; the math describes amplitudes, not two copies.
+st: [DEF]
+k: discovery
+
+@ D3-S-0002 | spacetime
+cm: In physics, the four-dimensional combination of three dimensions of space and one of time, in which events are located.
+ex: Mass curves spacetime.
+br: Spacetime is space and time treated as one fabric.
+inv: The 4D arena of events.
+[PHY] In general relativity, gravity is the curvature of spacetime.
+cc: Space and time together.
+tb: "Fabric" is a metaphor; spacetime is described by geometry, not cloth.
+st: [DEF]
+k: discovery
+
+@ D3-S-0003 | singularity
+cm: A point where a quantity becomes infinite or undefined, such as the center of a black hole in general relativity; also a hypothetical point of runaway technological change.
+ex: The Big Bang singularity; the technological singularity.
+br: A singularity is where the equations stop giving answers.
+inv: A point where a model breaks down.
+[PHY] Usually read as the limit of the theory, not a real infinity.
+[DIG] "The Singularity": a speculative idea about runaway AI progress.
+cc: A breakdown point.
+tb: A singularity in an equation marks where the theory fails, which is a sign to look for a better one.
+st: [DEF]; [DIG] speculative
+k: discovery
+
+@ D3-S-0004 | symmetry breaking
+cm: In physics, a process in which a system that was symmetrical settles into a state that is not, such as a ball rolling off the top of a hill.
+ex: The Higgs mechanism involves symmetry breaking.
+br: Symmetry breaking is a balanced system choosing one side.
+inv: Loss of symmetry in a chosen state.
+[PHY] Explains how particles get mass and how many structures form.
+[BIO] Embryos break symmetry to tell left from right.
+cc: A system settling into one asymmetric state.
+tb: The underlying law can stay symmetric while the outcome isn't.
+st: [DEF]
+k: discovery
+
+@ D3-S-0005 | standing wave
+cm: A wave pattern that appears not to move, formed when two waves of the same frequency travel in opposite directions and overlap.
+ex: A guitar string vibrates in standing waves.
+br: A standing wave is motion that holds a fixed shape.
+inv: A stationary wave pattern.
+[PHY] Has fixed nodes (no movement) and antinodes (most movement).
+[LIN] Used as a metaphor for a pattern that persists through constant change.
+cc: A wave that holds its place.
+tb: The pattern stands still while the medium keeps moving; stability can be made of motion.
+st: [DEF]
+k: discovery
+
+@ D3-S-0006 | supernova
+cm: A powerful explosion of a star, briefly outshining a whole galaxy.
+ex: The supernova of 1054 created the Crab Nebula.
+br: A supernova is a star exploding.
+inv: A stellar explosion.
+[PHY] Spreads heavy elements; type Ia supernovae help measure cosmic distances.
+cc: A star's explosion.
+tb: The elements in our bodies were made in stars and spread by events like these.
+st: [DEF]
+k: discovery
+
+@ D3-S-0007 | serotonin
+cm: A neurotransmitter and hormone involved in mood, sleep, appetite and digestion.
+ex: Most serotonin is made in the gut.
+br: Serotonin is a signal involved in mood and body regulation.
+inv: A regulatory neurotransmitter.
+[BIO] Targeted by some antidepressants.
+cc: A mood and regulation signal.
+tb: "Happiness chemical" oversimplifies; the low-serotonin theory of depression is now widely questioned.
+st: [DEF]
+k: discovery
+
+@ D3-S-0008 | swarm
+cm: A large group of insects or other animals moving together; as a verb, to move in a crowd.
+ex: A swarm of bees; reporters swarmed the door.
+br: A swarm is many moving as one.
+inv: A moving crowd.
+[BIO] Swarm behavior emerges from simple local rules.
+[DIG] Swarm algorithms and drone swarms.
+cc: A moving crowd.
+tb: No leader is needed; coordination can emerge from neighbors.
+st: [DEF]
+k: discovery

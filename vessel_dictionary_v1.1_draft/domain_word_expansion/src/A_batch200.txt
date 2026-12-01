@@ -1,0 +1,69 @@
+@ D3-A-0001 | arrow of time
+cm: The one-way direction of time, from past to future, linked in physics to the increase of entropy.
+ex: Broken eggs don't unbreak: the arrow of time.
+br: The arrow of time is why time has a direction.
+inv: Time's direction.
+[PHY] Most basic physical laws are time-symmetric; the arrow comes from low-entropy beginnings.
+[COG] We remember the past, not the future.
+cc: Time's direction.
+tb: Why the early universe had such low entropy is still open.
+st: [DEF]; [PHY] partly open
+k: discovery
+
+@ D3-A-0002 | attractor
+cm: In mathematics and physics, a state or set of states that a system tends to evolve toward.
+ex: A pendulum with friction has an attractor at rest.
+br: An attractor is where a system ends up returning.
+inv: A state systems settle toward.
+[PHY] Strange attractors appear in chaotic systems.
+[COG] Habits and ideas can behave like attractors.
+cc: A settling state.
+tb: An attractor is defined by a system's rules; change the rules and it moves.
+st: [DEF]
+k: discovery
+
+@ D3-A-0003 | angular momentum
+cm: The rotational equivalent of momentum: how much an object is spinning, depending on mass, shape and speed.
+ex: A skater spins faster by pulling in her arms.
+br: Angular momentum is spinning that keeps itself going.
+inv: Rotational momentum.
+[PHY] Conserved in closed systems.
+cc: Rotational momentum.
+tb: Conservation explains why a spinning skater speeds up without being pushed.
+st: [DEF]
+k: discovery
+
+@ D3-A-0004 | absorption line
+cm: A dark line in a spectrum, produced when atoms absorb light at specific wavelengths.
+ex: Absorption lines in sunlight reveal its elements.
+br: An absorption line is a gap where atoms took light.
+inv: A dark spectral line.
+[PHY] Used to find atmospheres of exoplanets.
+cc: A spectral gap.
+tb: An absence can be information: what's missing from the light tells what's in the way.
+st: [DEF]
+k: discovery
+
+@ D3-A-0005 | adrenaline
+cm: A hormone and neurotransmitter (epinephrine) released in stress, increasing heart rate and energy for action.
+ex: An adrenaline rush.
+br: Adrenaline is the body's emergency fuel signal.
+inv: The fight-or-flight hormone.
+[BIO] Used medically to treat severe allergic reactions.
+[AFF] The rush of excitement or fear. Provisional domain.
+cc: The fight-or-flight hormone.
+tb: Excitement and fear share the adrenaline rush; meaning comes from the reading.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-A-0006 | amygdala
+cm: An almond-shaped group of nuclei in the brain involved in emotion, especially fear and threat detection.
+ex: The amygdala reacts to threats quickly.
+br: The amygdala flags what matters emotionally.
+inv: An emotion-processing region.
+[BIO] Part of the limbic system.
+[AFF] Fear and salience. Provisional domain.
+cc: An emotion region.
+tb: "Fear center" oversimplifies; it handles salience broadly, not only fear.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

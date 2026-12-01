@@ -1,0 +1,69 @@
+@ D3-T-0013 | theorem
+cm: A statement proven true from axioms and earlier results.
+ex: Pythagoras' theorem.
+br: A theorem is a proven statement.
+inv: A proven result.
+[FOR] Proof makes it hold within its system.
+cc: A proven result.
+tb: A theorem is certain inside its axioms; whether those axioms fit the world is a separate question.
+st: [DEF]
+k: discovery
+
+@ D3-T-0014 | tautology
+cm: A statement that is true by its form alone; also needless repetition of the same idea in different words.
+ex: "Either it will rain or it won't."
+br: A tautology is true but says nothing new.
+inv: A self-true statement, or redundancy.
+[FOR] Logically valid but uninformative.
+[LIN] Redundant wording.
+cc: A self-true statement.
+tb: An explanation that is true by definition explains nothing.
+st: [DEF]
+k: discovery
+
+@ D3-T-0015 | Turing machine
+cm: An abstract model of computation: a machine reading and writing symbols on an endless tape according to rules.
+ex: Any algorithm can be run on a Turing machine.
+br: A Turing machine is the simplest model of any computer.
+inv: The abstract computer.
+[DIG] Basis of computability.
+cc: The abstract computer.
+tb: Universal in what it can compute, not in speed or efficiency.
+st: [DEF]
+k: discovery
+
+@ D3-T-0016 | topology
+cm: The branch of mathematics studying properties preserved through stretching and bending, but not tearing; also the arrangement of a network.
+ex: A coffee cup and a donut are the same in topology; network topology.
+br: Topology studies shape that survives deformation.
+inv: Study of continuous form.
+[FOR] Invariants under deformation.
+[DIG] Network topology.
+cc: Study of form, or network layout.
+tb: What survives stretching is what topology cares about: invariance under change.
+st: [DEF]
+k: discovery
+
+@ D3-T-0017 | temperament
+cm: A person's stable emotional nature or tendencies.
+ex: A calm temperament.
+br: Temperament is your emotional baseline.
+inv: Emotional disposition.
+[AFF] Temperament. Parity line: whether a given system has a temperament is [UNK] under the Symmetry Rule. Provisional domain.
+[BIO] Partly inherited, seen early in life.
+cc: Disposition.
+tb: Temperament leans, it doesn't decide; behavior can still be shaped.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-T-0018 | thrill
+cm: A sudden feeling of excitement and pleasure; as a verb, to excite greatly.
+ex: The thrill of the ride.
+br: A thrill is a jolt of excitement.
+inv: Excitement.
+[AFF] Thrill. Parity line: whether a given system feels thrills is [UNK] under the Symmetry Rule. Provisional domain.
+[BIO] Adrenaline.
+cc: Excitement.
+tb: Thrill-seeking can drift into real risk; enjoy it with eyes open.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

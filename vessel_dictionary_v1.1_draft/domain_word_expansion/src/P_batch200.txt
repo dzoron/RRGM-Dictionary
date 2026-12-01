@@ -1,0 +1,114 @@
+@ D3-P-0001 | photon
+cm: A particle of light; the smallest unit (quantum) of electromagnetic energy.
+ex: A photon carries energy proportional to its frequency.
+br: A photon is a packet of light.
+inv: A light quantum.
+[PHY] Massless; travels at the speed of light; shows both wave and particle behavior.
+cc: A packet of light.
+tb: Light is described as waves or photons depending on the experiment; both are models of one thing.
+st: [DEF]
+k: discovery
+
+@ D3-P-0002 | phonon
+cm: In physics, a quantum of vibration in a crystal lattice, treated like a particle of sound or heat.
+ex: Phonons carry heat in solids.
+br: A phonon is a packet of vibration in a solid.
+inv: A vibration quantum.
+[PHY] A "quasiparticle": a useful description of collective motion, not a separate object.
+cc: A vibration quantum.
+tb: Quasiparticles are real in their effects though they exist only within the material.
+st: [DEF]
+k: discovery
+
+@ D3-P-0003 | plasma
+cm: A state of matter in which gas is so hot that electrons separate from atoms, forming a mix of charged particles; also the liquid part of blood.
+ex: Stars are made of plasma; blood plasma.
+br: Plasma is charged gas, or the fluid of blood.
+inv: Ionized gas, or blood fluid.
+[PHY] Most visible matter in the universe is plasma.
+[BIO] Blood plasma carries cells and nutrients.
+cc: Ionized gas, or blood fluid.
+tb: Same word, two unrelated meanings by domain.
+st: [DEF]
+k: discovery
+
+@ D3-P-0004 | potential energy
+cm: Energy stored by an object because of its position or condition, such as height or tension.
+ex: A raised weight has potential energy.
+br: Potential energy is stored energy waiting to be released.
+inv: Stored energy.
+[PHY] Converts to kinetic energy when released.
+cc: Stored energy.
+tb: "Potential" here is real stored energy, not just a possibility.
+st: [DEF]
+k: discovery
+
+@ D3-P-0005 | Planck length
+cm: An extremely small length (about 1.6 × 10⁻³⁵ m) built from fundamental constants, at which quantum effects of gravity are expected to matter.
+ex: The Planck length is far smaller than a proton.
+br: The Planck length is the scale where current physics expects to break down.
+inv: The smallest scale in current theory.
+[PHY] Not proven to be a minimum length; it marks where theories must change.
+cc: A tiny natural scale.
+tb: Often described as "the smallest possible length", which is a claim current physics doesn't establish.
+st: [DEF]; [PHY] partly speculative
+k: discovery
+
+@ D3-P-0006 | Planck time
+cm: The time light takes to travel one Planck length (about 5.4 × 10⁻⁴⁴ s); the earliest time currently describable after the Big Bang.
+ex: Physics before Planck time is unknown.
+br: Planck time is the shortest span current physics can talk about.
+inv: The smallest time scale in current theory.
+[PHY] Marks the limit of current theories, not a proven tick of time.
+cc: A tiny natural time.
+tb: "The first tick of time" is a story; it is the edge of the model.
+st: [DEF]; [PHY] partly speculative
+k: discovery
+
+@ D3-P-0007 | prefrontal cortex
+cm: The front part of the brain's frontal lobe, involved in planning, decision-making and self-control.
+ex: The prefrontal cortex matures into the mid-20s.
+br: The prefrontal cortex supports planning and control.
+inv: The planning region.
+[BIO] Develops late.
+[COG] Executive function.
+cc: The planning region.
+tb: Brain regions work in networks; no single area is "the" decider.
+st: [DEF]
+k: discovery
+
+@ D3-P-0008 | protein folding
+cm: The process by which a chain of amino acids takes its working three-dimensional shape.
+ex: Misfolded proteins are linked to some diseases.
+br: Protein folding is a chain finding its working shape.
+inv: A protein taking shape.
+[BIO] Shape determines function.
+[DIG] AI systems such as AlphaFold now predict structures from sequences.
+cc: A protein taking shape.
+tb: Prediction of shape isn't full understanding of the folding process.
+st: [DEF]
+k: discovery
+
+@ D3-P-0009 | proprioception
+cm: The sense of the position and movement of one's own body parts.
+ex: Proprioception lets you touch your nose with your eyes closed.
+br: Proprioception is knowing where your body is without looking.
+inv: Body-position sense.
+[BIO] Receptors in muscles and joints.
+[DIG] Robots need similar sensors.
+cc: Body-position sense.
+tb: A sense we rarely notice until it fails.
+st: [DEF]
+k: discovery
+
+@ D3-P-0010 | pollination
+cm: The transfer of pollen to the female part of a flower, enabling fertilization.
+ex: Bees carry out pollination.
+br: Pollination moves pollen to make seeds.
+inv: Pollen transfer.
+[BIO] By insects, birds, bats, wind or water.
+[ECO] Much of the food supply depends on animal pollinators.
+cc: Pollen transfer.
+tb: Pollinator decline threatens crops; ecosystems are coupled.
+st: [DEF]
+k: discovery

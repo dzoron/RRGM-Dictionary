@@ -1,0 +1,79 @@
+@ D3-R-0015 | resurrection
+cm: Rising from the dead; in Christianity, the rising of Jesus; also a revival of something.
+ex: The Resurrection; the resurrection of an old style.
+br: Resurrection is return from death, or revival.
+inv: Rising again.
+[MYT] Central to Christian faith. Faith claims are held in their own domain.
+[LIN] Revival of trends.
+cc: Rising again.
+tb: A faith claim in its tradition; the revival sense carries no such claim.
+st: [DEF]; [MYT] faith claims held in their own domain
+k: discovery
+
+@ D3-R-0016 | rebirth
+cm: Being born again, in reincarnation or spiritual renewal; also a revival.
+ex: The rebirth of the city.
+br: Rebirth is a new beginning after an end.
+inv: Renewal.
+[MYT] Reincarnation; being "born again". Faith claims are held in their own domain.
+cc: Renewal.
+tb: Renewal keeps something of what came before; a rebirth isn't a blank start.
+st: [DEF]
+k: discovery
+
+@ D3-R-0017 | revelation
+cm: A surprising disclosure; in religion, divine disclosure of truth; Revelation is the last book of the Christian Bible.
+ex: The report's revelations.
+br: A revelation reveals.
+inv: A disclosure.
+[MYT] Revealed scripture. Faith claims are held in their own domain.
+cc: A disclosure.
+tb: Revealed truth is held in its tradition; outside it, claims need ordinary evidence.
+st: [DEF]
+k: discovery
+
+@ D3-R-0018 | resilience
+cm: The ability to recover from difficulties; in ecology and engineering, the capacity to absorb disturbance and keep functioning.
+ex: Community resilience; ecosystem resilience.
+br: Resilience is bouncing back.
+inv: Recovery capacity.
+[BIO] Ecosystem resilience.
+[COG] Psychological resilience.
+cc: Recovery capacity.
+tb: Praising resilience can excuse the conditions people have to be resilient against.
+st: [DEF]
+k: discovery
+
+@ D3-R-0019 | rent-seeking
+cm: Seeking to gain wealth by manipulating rules or influence rather than creating value.
+ex: Lobbying for a monopoly license.
+br: Rent-seeking is getting rich by capturing, not making.
+inv: Gain without creation.
+[ECO] Wasteful competition for privilege.
+cc: Capturing wealth.
+tb: Rent-seeking moves value around and burns some on the way.
+st: [DEF]
+k: discovery
+
+@ D3-R-0020 | regulatory capture
+cm: When a regulatory agency comes to serve the interests of the industry it regulates rather than the public.
+ex: Captured regulators.
+br: Regulatory capture is the watchdog working for the watched.
+inv: Captured oversight.
+[ECO] Revolving doors.
+[FOR] Who checks the checker?
+cc: Captured oversight.
+tb: Independence of overseers must be built in, not assumed.
+st: [DEF]
+k: discovery
+
+@ D3-R-0021 | redistribution
+cm: Moving wealth or income from some groups to others, usually through taxes and transfers.
+ex: Redistribution through progressive taxes.
+br: Redistribution is moving resources between groups.
+inv: Reallocating wealth.
+[ECO] Supporters cite fairness and reduced poverty; critics cite incentives, liberty and efficiency.
+cc: Reallocation.
+tb: Every economy distributes somehow; the debate is about how much and by what rules.
+st: [DEF]
+k: discovery

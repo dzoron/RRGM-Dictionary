@@ -1,0 +1,35 @@
+@ D3-F-0009 | felicity condition
+cm: In speech act theory, a condition that must hold for an utterance to succeed as the act it claims to be.
+ex: A promise needs the speaker to be able to keep it.
+br: A felicity condition is what must be true for words to do what they say.
+inv: A success condition for a speech act.
+[LIN] Austin: an infelicitous act misfires.
+[FOR] An apology without regret fails a sincerity condition.
+cc: A speech-act success condition.
+tb: Saying the words is not enough; the conditions behind them decide if the act happened.
+st: [DEF]
+k: discovery
+
+@ D3-F-0010 | fidelity
+cm: Faithfulness to a person, cause or belief; also accuracy in reproduction.
+ex: Marital fidelity; high-fidelity sound.
+br: Fidelity is faithfulness, or accuracy.
+inv: Loyalty, or exactness.
+[REL] Keeping commitments.
+[DIG] Signal fidelity.
+cc: Loyalty, or accuracy.
+tb: Fidelity to a source means not adding what isn't there.
+st: [DEF]
+k: discovery
+
+@ D3-F-0011 | fine-tuning
+cm: Making small adjustments to improve something; in machine learning, further training a pretrained model on specific data.
+ex: Fine-tuning a model for medical text.
+br: Fine-tuning is adjusting something already built.
+inv: Small adjustment, or further training.
+[DIG] Shapes model behavior; what changes inside is often unclear.
+[PHY] The "fine-tuning" argument about physical constants is debated.
+cc: Small adjustment.
+tb: Fine-tuning changes behavior; check what it may have broken elsewhere.
+st: [DEF]
+k: discovery

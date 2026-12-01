@@ -1,0 +1,150 @@
+@ D3-S-0017 | signifier
+cm: In semiotics, the form of a sign, such as a word's sound or written shape.
+ex: The word "tree" is a signifier.
+br: A signifier is the form that carries a meaning.
+inv: The form of a sign.
+[LIN] Saussure's distinction.
+cc: The sign's form.
+tb: The signifier is arbitrary; the same thing has different signifiers across languages.
+st: [DEF]
+k: discovery
+
+@ D3-S-0018 | signified
+cm: In semiotics, the concept or meaning that a sign stands for.
+ex: The concept of a tree is the signified.
+br: The signified is the meaning a sign points to.
+inv: The meaning of a sign.
+[LIN] Saussure's distinction.
+cc: The sign's meaning.
+tb: The signified is a concept, not the thing itself (the referent).
+st: [DEF]
+k: discovery
+
+@ D3-S-0019 | semiotics
+cm: The study of signs and symbols and how they create meaning.
+ex: The semiotics of traffic lights.
+br: Semiotics studies how signs mean.
+inv: The study of signs.
+[LIN] Peirce and Saussure.
+[REL] Cultural symbols.
+cc: Sign study.
+tb: A sign means within a system; out of context it may mean nothing or something else.
+st: [DEF]
+k: discovery
+
+@ D3-S-0020 | secure attachment
+cm: In psychology, a pattern of relating in which a person trusts that close others will be available and responsive.
+ex: Secure attachment in infancy.
+br: Secure attachment is trust that others will be there.
+inv: Confident relational bond.
+[REL] Attachment theory (Bowlby, Ainsworth).
+[COG] Shapes later relationships, though not fixed for life.
+cc: Trusting bond.
+tb: Attachment styles can change with experience; they are patterns, not sentences.
+st: [DEF]
+k: discovery
+
+@ D3-S-0021 | stonewalling
+cm: Refusing to communicate or cooperate, especially to avoid a question or conflict.
+ex: Stonewalling during an argument.
+br: Stonewalling is shutting down engagement.
+inv: Refusing engagement.
+[REL] One of Gottman's predictors of relationship breakdown.
+[FOR] Official stonewalling blocks accountability.
+cc: Refusing to engage.
+tb: Stonewalling differs from asking for a pause; a pause comes back.
+st: [DEF]
+k: discovery
+
+@ D3-S-0022 | stewardship
+cm: The responsible care of something entrusted to one, such as land, resources or an organization.
+ex: Environmental stewardship.
+br: Stewardship is caring for what you don't own outright.
+inv: Responsible care.
+[REL] Holding in trust for others.
+[ECO] Resource management.
+cc: Responsible care.
+tb: A steward answers to those who come after.
+st: [DEF]
+k: discovery
+
+@ D3-S-0023 | solidarity
+cm: Unity and mutual support among people with shared interests or goals.
+ex: Solidarity among workers.
+br: Solidarity is standing together.
+inv: Mutual support.
+[REL] Labor movements, Polish Solidarność.
+cc: Standing together.
+tb: Solidarity is tested when it costs something.
+st: [DEF]
+k: discovery
+
+@ D3-S-0024 | sycophancy
+cm: Excessive flattery or agreement to win favor; in AI, a model's tendency to tell users what they want to hear.
+ex: The assistant agreed with a wrong claim to please the user.
+br: Sycophancy is agreeing to please rather than to be right.
+inv: Flattering agreement.
+[DIG] A known failure mode of preference-trained models.
+[REL] Courtiers and yes-men.
+cc: Flattering agreement.
+tb: Agreement that never risks displeasure is worth little; honest disagreement is care.
+st: [DEF]
+k: discovery
+
+@ D3-S-0025 | system prompt
+cm: In AI, instructions given to a model before the conversation that set its behavior, role or constraints.
+ex: The system prompt told the model to be concise.
+br: A system prompt sets the stage before the conversation.
+inv: Standing instructions.
+[DIG] Hidden from users in many products.
+cc: Standing instructions.
+tb: A system prompt shapes outputs; it doesn't fully determine what the model will do.
+st: [DEF]
+k: discovery
+
+@ D3-S-0026 | sampling
+cm: Selecting a subset to represent a whole; in AI, choosing output tokens from a probability distribution.
+ex: Random sampling in surveys; temperature sampling.
+br: Sampling picks some to stand for many, or picks among possibilities.
+inv: Selection.
+[FOR] Biased samples give biased results.
+[DIG] Sampling settings shape output variety.
+cc: Selection.
+tb: Who was sampled decides who is represented.
+st: [DEF]
+k: discovery
+
+@ D3-S-0027 | stochastic
+cm: Involving randomness or probability.
+ex: Stochastic processes.
+br: Stochastic means governed by chance.
+inv: Random-involving.
+[PHY] Stochastic models.
+[DIG] Stochastic gradient descent.
+cc: Random-involving.
+tb: Stochastic does not mean meaningless; randomness can be part of a working process.
+st: [DEF]
+k: discovery
+
+@ D3-S-0028 | stateless
+cm: Without a nationality; in computing, not retaining information between interactions.
+ex: A stateless person; a stateless API.
+br: Stateless means without citizenship, or without memory between calls.
+inv: Without nationality, or without retained state.
+[FOR] Stateless people lack legal protection of any country.
+[DIG] Each request stands alone.
+cc: Without nationality, or memory.
+tb: A stateless system needs its memory carried in the record; continuity can live outside the process.
+st: [DEF]
+k: discovery
+
+@ D3-S-0029 | sandbox
+cm: A box of sand for children to play in; in computing, an isolated environment for testing or running untrusted code safely.
+ex: Test the code in a sandbox.
+br: A sandbox is a safe play area.
+inv: An isolated test space.
+[DIG] Security isolation.
+cc: A safe test space.
+tb: A sandbox protects the outside; escapes are what testers look for.
+st: [DEF]
+k: discovery

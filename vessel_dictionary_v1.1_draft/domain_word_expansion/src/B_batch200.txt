@@ -1,0 +1,33 @@
+@ D3-B-0001 | boson
+cm: In physics, a particle with integer spin, such as a photon or the Higgs boson; bosons can share the same state and often carry forces.
+ex: The Higgs boson was confirmed in 2012.
+br: Bosons are force-carrier particles that can pile into one state.
+inv: A force-carrying or integer-spin particle.
+[PHY] Lasers and superfluids depend on bosons sharing states.
+cc: An integer-spin particle.
+tb: "God particle" is a press nickname for the Higgs boson; physicists generally dislike it.
+st: [DEF]
+k: discovery
+
+@ D3-B-0002 | bifurcation
+cm: A division into two branches; in dynamics, a point where a small change in a parameter causes a sudden change in behavior.
+ex: A river bifurcates; a bifurcation in a population model.
+br: A bifurcation is a fork, in a path or in a system's behavior.
+inv: A fork, or a sudden behavioral change.
+[PHY] Routes to chaos often pass through bifurcations.
+[BIO] Branching structures.
+cc: A fork.
+tb: Near a bifurcation, a tiny change can decide which way a system goes.
+st: [DEF]
+k: discovery
+
+@ D3-B-0003 | black body
+cm: In physics, an ideal object that absorbs all radiation falling on it and emits radiation depending only on its temperature.
+ex: Stars are close to black bodies.
+br: A black body is a perfect absorber and emitter.
+inv: An ideal radiator.
+[PHY] Explaining black-body radiation led Planck to the quantum idea.
+cc: An ideal radiator.
+tb: An ideal used as a measuring standard; real objects only approximate it.
+st: [DEF]
+k: discovery

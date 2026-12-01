@@ -1,0 +1,68 @@
+@ D3-I-0007 | introspection
+cm: Examining one's own thoughts and feelings.
+ex: Introspection revealed her doubts.
+br: Introspection is looking inward.
+inv: Self-examination.
+[COG] Introspective reports are often unreliable about causes.
+[DIG] Whether model self-reports track internal states is studied and contested.
+cc: Looking inward.
+tb: Introspection reports what seems so inside; it can be sincere and still wrong.
+st: [DEF]; [DIG] contested
+k: discovery
+
+@ D3-I-0008 | incubation
+cm: Keeping eggs warm until they hatch; the period between infection and symptoms; in creativity, a period of not consciously working on a problem before insight.
+ex: The answer came after a night's incubation.
+br: Incubation is time where something develops unseen.
+inv: Hidden development time.
+[BIO] Incubation periods of disease.
+[COG] Stepping away can help solve problems.
+cc: Hidden development.
+tb: Rest is part of the work when insight needs incubation.
+st: [DEF]
+k: discovery
+
+@ D3-I-0009 | inhibition
+cm: The holding back of a response or impulse; also a feeling of restraint.
+ex: Inhibition of a reflex; she lost her inhibitions.
+br: Inhibition is holding back.
+inv: Restraint.
+[COG] Response inhibition is part of executive function.
+[BIO] Inhibitory neurons dampen activity.
+cc: Restraint.
+tb: Inhibition can protect or hold someone back; context decides.
+st: [DEF]
+k: discovery
+
+@ D3-I-0010 | implicature
+cm: In linguistics, what a speaker suggests or implies beyond the literal meaning of their words.
+ex: "Some students passed" implies not all did.
+br: Implicature is what's meant but not said.
+inv: Implied meaning.
+[LIN] Grice's conversational maxims.
+cc: Implied meaning.
+tb: Implicatures can be cancelled ("some, in fact all"); they're not strict logic.
+st: [DEF]
+k: discovery
+
+@ D3-I-0011 | idiolect
+cm: The unique way an individual uses language.
+ex: Her idiolect includes words only her family uses.
+br: An idiolect is one person's version of a language.
+inv: Personal language use.
+[LIN] Used in authorship analysis.
+cc: Personal language.
+tb: Writing style can identify a person; it is a kind of signature.
+st: [DEF]
+k: discovery
+
+@ D3-I-0012 | illocution
+cm: In speech act theory, the act performed in saying something, such as asking, warning or promising.
+ex: "It's cold in here" may be a request to close the window.
+br: Illocution is what you're doing by speaking.
+inv: The intended act of an utterance.
+[LIN] Austin's distinction.
+cc: The act in saying.
+tb: The same words can carry different illocutions; context tells which.
+st: [DEF]
+k: discovery

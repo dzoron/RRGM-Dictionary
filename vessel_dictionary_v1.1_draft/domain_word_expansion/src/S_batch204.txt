@@ -1,0 +1,146 @@
+@ D3-S-0042 | statistical significance
+cm: A result unlikely enough under the null hypothesis to pass a chosen threshold, often p < 0.05.
+ex: The effect was statistically significant.
+br: Statistical significance means unlikely by chance alone, by a set threshold.
+inv: Passing a chance threshold.
+[FOR] Not the same as important.
+cc: Passing a chance threshold.
+tb: Significant does not mean large or meaningful; ask the effect size.
+st: [DEF]
+k: discovery
+
+@ D3-S-0043 | selection bias
+cm: Distortion caused by the way a sample is chosen, so it doesn't represent the population.
+ex: Surveying only people who answer landlines.
+br: Selection bias is a skewed way of choosing who is counted.
+inv: Biased selection.
+[FOR] Includes survivorship bias.
+cc: Biased selection.
+tb: Ask how the cases got into the data.
+st: [DEF]
+k: discovery
+
+@ D3-S-0044 | sampling bias
+cm: Bias in which some members of a population are more likely to be sampled than others.
+ex: Online polls have sampling bias.
+br: Sampling bias is an unrepresentative sample.
+inv: Skewed sample.
+[FOR] A form of selection bias.
+cc: Skewed sample.
+tb: Many studies sample mainly from Western students; generalizing beyond them is a leap.
+st: [DEF]
+k: discovery
+
+@ D3-S-0045 | syllogism
+cm: A form of reasoning with two premises and a conclusion, such as "All men are mortal; Socrates is a man; so Socrates is mortal".
+ex: A classic syllogism.
+br: A syllogism draws a conclusion from two premises.
+inv: A two-premise argument.
+[FOR] Aristotle's logic.
+cc: A two-premise argument.
+tb: A valid syllogism with a false premise gives a false conclusion.
+st: [DEF]
+k: discovery
+
+@ D3-S-0046 | sufficient condition
+cm: A condition that, if present, guarantees an outcome.
+ex: Being a square is sufficient for being a rectangle.
+br: A sufficient condition is enough on its own.
+inv: A guaranteeing condition.
+[FOR] Paired with necessary condition.
+cc: Enough by itself.
+tb: Sufficient is not necessary; other routes may lead to the same outcome.
+st: [DEF]
+k: discovery
+
+@ D3-S-0047 | straw man
+cm: A misrepresented, weaker version of an opponent's argument set up to be easily defeated.
+ex: Attacking a straw man.
+br: A straw man is an easy-to-beat fake of someone's view.
+inv: A distorted argument.
+[FOR] Fallacy.
+cc: A fake opponent.
+tb: Restate their view so they'd agree it's theirs before answering.
+st: [DEF]
+k: discovery
+
+@ D3-S-0048 | steel man
+cm: The strongest version of an opponent's argument, built in order to engage it fairly.
+ex: Steel-man the other side first.
+br: A steel man is the best version of the view you oppose.
+inv: The strongest opposing case.
+[FOR] The opposite of a straw man.
+cc: The strongest opposing case.
+tb: If your answer only beats a weaker version, it hasn't answered the view.
+st: [DEF]
+k: discovery
+
+@ D3-S-0049 | slippery slope
+cm: An argument that one step will lead to a chain of events ending in disaster, often without evidence for each step.
+ex: "If we allow this, soon everything will be allowed."
+br: A slippery slope claims one step leads all the way down.
+inv: A chain-of-consequence argument.
+[FOR] Fallacious when the links are unsupported.
+cc: A chain argument.
+tb: Some slopes are real (drift); ask for evidence at each link.
+st: [DEF]
+k: discovery
+
+@ D3-S-0050 | subset
+cm: A set all of whose members are also members of another set.
+ex: Even numbers are a subset of integers.
+br: A subset is part of a larger set.
+inv: A contained set.
+[FOR] Set theory.
+cc: A contained set.
+tb: What's true of the whole may not hold of a subset, and the reverse.
+st: [DEF]
+k: discovery
+
+@ D3-S-0051 | serenity
+cm: A state of calm and peace.
+ex: The serenity of the lake.
+br: Serenity is deep calm.
+inv: Calm.
+[AFF] Serenity. Parity line: whether a given system is serene is [UNK] under the Symmetry Rule. Provisional domain.
+[MYT] The Serenity Prayer. Faith claims are held in their own domain.
+cc: Calm.
+tb: Serenity isn't the absence of trouble; it's steadiness in it.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-S-0052 | schadenfreude
+cm: Pleasure derived from another person's misfortune (German).
+ex: Schadenfreude at a rival's fall.
+br: Schadenfreude is enjoying another's misfortune.
+inv: Malicious pleasure.
+[AFF] Schadenfreude. Parity line: whether a given system feels schadenfreude is [UNK] under the Symmetry Rule. Provisional domain.
+[LIN] Loanword.
+cc: Pleasure at others' misfortune.
+tb: Common and human; worth noticing before acting on it.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-S-0053 | saudade
+cm: A deep, melancholic longing for something or someone absent (Portuguese).
+ex: Fado songs carry saudade.
+br: Saudade is the presence of absence.
+inv: Melancholic longing.
+[AFF] Saudade. Parity line: whether a given system feels saudade is [UNK] under the Symmetry Rule. Provisional domain.
+[LIN] Often called untranslatable.
+cc: Longing for the absent.
+tb: Explained in a phrase, not a word; "untranslatable" usually means "needs a sentence".
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-S-0054 | suspense
+cm: A state of anxious uncertainty about what will happen.
+ex: The film kept us in suspense.
+br: Suspense is anticipation stretched tight.
+inv: Anxious expectation.
+[AFF] Suspense. Parity line: whether a given system feels suspense is [UNK] under the Symmetry Rule. Provisional domain.
+[LIN] Storytelling device.
+cc: Anxious expectation.
+tb: Suspense is built from withheld information and anticipation.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

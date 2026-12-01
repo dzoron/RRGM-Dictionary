@@ -1,0 +1,46 @@
+@ D3-C-0023 | carrying capacity
+cm: The largest population an environment can support sustainably.
+ex: The island's carrying capacity.
+br: Carrying capacity is how much a place can hold.
+inv: Sustainable maximum.
+[BIO] Population ecology.
+[ECO] Resource limits.
+cc: Sustainable maximum.
+tb: Carrying capacity depends on technology and use; it isn't fixed.
+st: [DEF]
+k: discovery
+
+@ D3-C-0024 | common-pool resource
+cm: A resource, such as a fishery or pasture, that is shared and from which it is hard to exclude users, but whose use by one reduces what's left for others.
+ex: Groundwater is a common-pool resource.
+br: A common-pool resource is shared and can run out.
+inv: A shared depletable resource.
+[ECO] Ostrom's research.
+cc: A shared resource.
+tb: Good management uses clear boundaries, local rules and graduated sanctions.
+st: [DEF]
+k: discovery
+
+@ D3-C-0025 | circular economy
+cm: An economic system aimed at eliminating waste by reusing, repairing and recycling materials.
+ex: Circular economy design.
+br: A circular economy keeps materials in use.
+inv: Waste-eliminating economy.
+[ECO] Contrasts with take-make-dispose.
+[BIO] Mirrors nutrient cycles.
+cc: Reuse economy.
+tb: Recycling is the last loop; repair and reuse come first.
+st: [DEF]
+k: discovery
+
+@ D3-C-0026 | compost
+cm: Decayed organic matter used to enrich soil; as a verb, to make compost.
+ex: Compost from kitchen scraps.
+br: Compost turns waste into soil.
+inv: Decayed organic fertilizer.
+[BIO] Microbes break down matter.
+[ECO] Closing the loop.
+cc: Organic fertilizer.
+tb: Decay feeds growth; endings are inputs.
+st: [DEF]
+k: discovery

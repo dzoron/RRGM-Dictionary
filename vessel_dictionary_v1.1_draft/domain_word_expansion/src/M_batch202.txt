@@ -1,0 +1,57 @@
+@ D3-M-0011 | mutuality
+cm: The sharing of feelings, actions or benefits between people.
+ex: Mutuality of respect.
+br: Mutuality is two-way giving and regard.
+inv: Reciprocity.
+[REL] A sign of balanced relationships.
+cc: Two-way regard.
+tb: Mutuality isn't equal amounts every time; it's both sides counting.
+st: [DEF]
+k: discovery
+
+@ D3-M-0012 | mentorship
+cm: Guidance by a more experienced person to a less experienced one.
+ex: Mentorship in a new job.
+br: Mentorship is guided growth.
+inv: Guidance.
+[REL] Two-way learning at its best.
+cc: Guidance.
+tb: A good mentor makes themselves less needed over time.
+st: [DEF]
+k: discovery
+
+@ D3-M-0013 | mediation
+cm: Intervention by a neutral party to help others resolve a dispute.
+ex: Divorce mediation.
+br: Mediation is helped negotiation.
+inv: Assisted dispute resolution.
+[REL] Mediators help parties find agreement; they don't impose.
+[FOR] Alternative to court.
+cc: Assisted resolution.
+tb: Mediation works when both sides can walk away; power gaps need attention.
+st: [DEF]
+k: discovery
+
+@ D3-M-0014 | mechanistic interpretability
+cm: Research that tries to reverse-engineer the internal computations of neural networks into understandable mechanisms.
+ex: Finding circuits that detect curves.
+br: Mechanistic interpretability takes models apart to see how they work.
+inv: Model reverse-engineering.
+[DIG] Circuits and features.
+[FOR] Mechanism over correlation.
+cc: Reverse-engineering models.
+tb: Mechanisms found in small models may not transfer to large ones.
+st: [DEF]
+k: discovery
+
+@ D3-M-0015 | metadata
+cm: Data that describes other data, such as dates, authors or file sizes.
+ex: Photo metadata includes location.
+br: Metadata is data about data.
+inv: Descriptive data.
+[DIG] Can reveal more than content.
+[FOR] Provenance records.
+cc: Data about data.
+tb: Metadata can expose who, where and when even when content is hidden.
+st: [DEF]
+k: discovery
