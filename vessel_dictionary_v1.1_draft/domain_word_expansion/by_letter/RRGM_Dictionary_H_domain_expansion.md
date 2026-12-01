@@ -116,3 +116,89 @@ A state of deep inactivity and lowered body temperature that some animals enter 
 
 ---
 
+## hindsight bias
+
+`D3-H-0009`
+
+The tendency to see past events as having been more predictable than they were.
+
+- **[COG]** Outcome knowledge rewrites memory of uncertainty.
+- **[FOR]** Unfair judgments of decisions made under uncertainty.
+
+**Transfer boundary:** Judge a decision by what was knowable then, not by how it turned out.
+
+**Status:** [DEF]
+
+---
+
+## hard problem
+
+`D3-H-0010`
+
+The question of why and how physical processes give rise to subjective experience, as distinct from explaining functions such as perception or memory.
+
+- **[COG]** Some say it's real and unsolved; others say it dissolves once function is explained.
+- **[DIG]** Bears on whether machines could have experience; unresolved.
+
+**Transfer boundary:** Naming the hard problem doesn't show it is unsolvable, nor that it isn't there.
+
+**Status:** [DEF]; [COG] contested
+
+---
+
+## higher-order thought
+
+`D3-H-0011`
+
+A theory that a mental state is conscious when there is a further thought about it.
+
+- **[COG]** Competes with global workspace and other theories.
+
+**Transfer boundary:** If it's right, consciousness depends on self-representation; that remains disputed.
+
+**Status:** [DEF]; [COG] contested
+
+---
+
+## homonymy
+
+`D3-H-0012`
+
+The relation between words that share spelling or sound but have unrelated meanings.
+
+- **[LIN]** Homophones and homographs.
+
+**Transfer boundary:** The same word may be two words; context decides.
+
+**Status:** [DEF]
+
+---
+
+## hyponym
+
+`D3-H-0013`
+
+A word whose meaning is included in a broader term.
+
+- **[LIN]** Paired with hypernym.
+
+**Transfer boundary:** Moving between specific and general changes what a claim covers.
+
+**Status:** [DEF]
+
+---
+
+## hypernym
+
+`D3-H-0014`
+
+A word with a broad meaning that includes more specific words.
+
+- **[LIN]** Paired with hyponym.
+
+**Transfer boundary:** A claim true of a category may not hold for every member.
+
+**Status:** [DEF]
+
+---
+

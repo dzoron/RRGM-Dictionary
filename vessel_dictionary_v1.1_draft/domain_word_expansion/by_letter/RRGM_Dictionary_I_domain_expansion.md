@@ -87,3 +87,90 @@ The sense of the internal state of the body, such as heartbeat, hunger or breath
 
 ---
 
+## introspection
+
+`D3-I-0007`
+
+Examining one's own thoughts and feelings.
+
+- **[COG]** Introspective reports are often unreliable about causes.
+- **[DIG]** Whether model self-reports track internal states is studied and contested.
+
+**Transfer boundary:** Introspection reports what seems so inside; it can be sincere and still wrong.
+
+**Status:** [DEF]; [DIG] contested
+
+---
+
+## incubation
+
+`D3-I-0008`
+
+Keeping eggs warm until they hatch; the period between infection and symptoms; in creativity, a period of not consciously working on a problem before insight.
+
+- **[BIO]** Incubation periods of disease.
+- **[COG]** Stepping away can help solve problems.
+
+**Transfer boundary:** Rest is part of the work when insight needs incubation.
+
+**Status:** [DEF]
+
+---
+
+## inhibition
+
+`D3-I-0009`
+
+The holding back of a response or impulse; also a feeling of restraint.
+
+- **[COG]** Response inhibition is part of executive function.
+- **[BIO]** Inhibitory neurons dampen activity.
+
+**Transfer boundary:** Inhibition can protect or hold someone back; context decides.
+
+**Status:** [DEF]
+
+---
+
+## implicature
+
+`D3-I-0010`
+
+In linguistics, what a speaker suggests or implies beyond the literal meaning of their words.
+
+- **[LIN]** Grice's conversational maxims.
+
+**Transfer boundary:** Implicatures can be cancelled ("some, in fact all"); they're not strict logic.
+
+**Status:** [DEF]
+
+---
+
+## idiolect
+
+`D3-I-0011`
+
+The unique way an individual uses language.
+
+- **[LIN]** Used in authorship analysis.
+
+**Transfer boundary:** Writing style can identify a person; it is a kind of signature.
+
+**Status:** [DEF]
+
+---
+
+## illocution
+
+`D3-I-0012`
+
+In speech act theory, the act performed in saying something, such as asking, warning or promising.
+
+- **[LIN]** Austin's distinction.
+
+**Transfer boundary:** The same words can carry different illocutions; context tells which.
+
+**Status:** [DEF]
+
+---
+

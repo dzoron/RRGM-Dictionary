@@ -73,3 +73,48 @@ The body's automatic response to perceived threat, preparing it to fight or flee
 
 ---
 
+## figure-ground
+
+`D3-F-0006`
+
+The perception of a visual scene as an object (figure) against a background (ground).
+
+- **[COG]** The mind chooses what is figure.
+- **[LIN]** Foreground and background in a story.
+
+**Transfer boundary:** What is treated as background goes unexamined; flip it sometimes.
+
+**Status:** [DEF]
+
+---
+
+## false memory
+
+`D3-F-0007`
+
+A recollection of an event that did not happen, or happened differently.
+
+- **[COG]** Loftus's research.
+- **[FOR]** Eyewitness testimony.
+
+**Transfer boundary:** Confidence doesn't mark accuracy; corroborate important memories.
+
+**Status:** [DEF]
+
+---
+
+## folk etymology
+
+`D3-F-0008`
+
+A popular but mistaken belief about a word's origin, sometimes changing the word's form.
+
+- **[LIN]** Can reshape words.
+- **[FOR]** Plausible stories aren't evidence.
+
+**Transfer boundary:** "Rule of thumb" origin myths spread widely; check etymologies.
+
+**Status:** [DEF]
+
+---
+

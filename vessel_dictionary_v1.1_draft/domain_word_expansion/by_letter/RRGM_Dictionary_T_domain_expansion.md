@@ -29,3 +29,33 @@ A force that causes rotation; the turning effect of a force.
 
 ---
 
+## theory of mind
+
+`D3-T-0003`
+
+The ability to understand that others have their own beliefs, desires and knowledge, which may differ from one's own.
+
+- **[COG]** False-belief tasks test it.
+- **[DIG]** Whether language models have theory of mind or only pass tests of it is contested.
+
+**Transfer boundary:** Passing a theory-of-mind test shows the behavior; what lies behind it is the open question, for children and machines alike.
+
+**Status:** [DEF]; [DIG] contested
+
+---
+
+## transfer learning
+
+`D3-T-0004`
+
+Applying knowledge learned in one task or domain to another.
+
+- **[COG]** Near transfer is easier than far transfer.
+- **[DIG]** Pretrained models fine-tuned for new tasks.
+
+**Transfer boundary:** Transfer works when structures match; check the match.
+
+**Status:** [DEF]
+
+---
+

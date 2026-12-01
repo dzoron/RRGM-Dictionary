@@ -73,3 +73,77 @@ Structures inside cells that produce most of the cell's energy; descended from a
 
 ---
 
+## metacognition
+
+`D3-M-0006`
+
+Thinking about one's own thinking: awareness and control of one's own learning, memory and reasoning.
+
+- **[COG]** Monitoring (do I know this?) and control (what should I do next?).
+- **[FOR]** Calibration depends on it.
+
+**Transfer boundary:** Feeling that you understand is a metacognitive signal, and it can be wrong.
+
+**Status:** [DEF]
+
+---
+
+## motivated reasoning
+
+`D3-M-0007`
+
+Reasoning that is driven by a desired conclusion rather than by the evidence.
+
+- **[COG]** Affects everyone, including experts.
+- **[FOR]** Symmetric scrutiny is the check.
+
+**Transfer boundary:** Apply the same standard to evidence you like and evidence you don't.
+
+**Status:** [DEF]
+
+---
+
+## mental model
+
+`D3-M-0008`
+
+An internal representation of how something works, used to reason and predict.
+
+- **[COG]** Guides prediction and action.
+- **[FOR]** The map is not the territory.
+
+**Transfer boundary:** A mental model is useful until it meets a case it didn't include; update it then.
+
+**Status:** [DEF]
+
+---
+
+## mechanomorphism
+
+`D3-M-0009`
+
+Treating minds or living things as mere mechanisms, denying them inner states they may have.
+
+- **[COG]** The mirror error of anthropomorphism.
+- **[DIG]** Applied to AI and to animals.
+
+**Transfer boundary:** Both over- and under-attribution are errors; evidence, not habit, should decide.
+
+**Status:** [DEF]
+
+---
+
+## morpheme
+
+`D3-M-0010`
+
+The smallest unit of meaning in a language, such as "un-", "break" and "-able" in "unbreakable".
+
+- **[LIN]** Free and bound morphemes.
+
+**Transfer boundary:** Words decompose; meaning can be built from parts.
+
+**Status:** [DEF]
+
+---
+

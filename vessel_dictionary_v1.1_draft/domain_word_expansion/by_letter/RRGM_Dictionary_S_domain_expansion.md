@@ -117,3 +117,121 @@ A large group of insects or other animals moving together; as a verb, to move in
 
 ---
 
+## semantic memory
+
+`D3-S-0009`
+
+Memory of general facts, meanings and knowledge, not tied to when they were learned.
+
+- **[COG]** Organized by meaning and association.
+- **[LIN]** Holds word meanings.
+
+**Transfer boundary:** Knowing a fact without its source makes it hard to judge its reliability (source monitoring).
+
+**Status:** [DEF]
+
+---
+
+## salience
+
+`D3-S-0010`
+
+The quality of standing out or seeming important.
+
+- **[COG]** Salience guides attention, not always toward what matters most.
+- **[AFF]** Emotion raises salience. Provisional domain.
+
+**Transfer boundary:** Salient is not the same as important; vivid risks feel bigger than they are.
+
+**Status:** [DEF]; [AFF] PROVISIONAL
+
+---
+
+## survivorship bias
+
+`D3-S-0011`
+
+Drawing conclusions from the cases that survived a selection process while overlooking those that did not.
+
+- **[COG]** Wald's bomber armor example.
+- **[FOR]** Missing data is not random.
+
+**Transfer boundary:** Ask where the failures went before trusting the lesson from successes.
+
+**Status:** [DEF]
+
+---
+
+## sunk cost
+
+`D3-S-0012`
+
+A cost already paid that cannot be recovered; the sunk-cost fallacy is continuing something because of what has already been spent.
+
+- **[ECO]** Rational choice looks forward.
+- **[COG]** Commitment escalation.
+
+**Transfer boundary:** Past investment is history; decide on future costs and benefits.
+
+**Status:** [DEF]
+
+---
+
+## source monitoring
+
+`D3-S-0013`
+
+The process of determining where a memory or piece of knowledge came from.
+
+- **[COG]** Errors produce false memories and unintended plagiarism.
+- **[FOR]** Provenance for memory.
+
+**Transfer boundary:** A fact without a source is harder to weigh; keep sources.
+
+**Status:** [DEF]
+
+---
+
+## synecdoche
+
+`D3-S-0014`
+
+A figure of speech where a part stands for the whole or the whole for a part.
+
+- **[LIN]** Related to metonymy.
+
+**Transfer boundary:** Calling workers "hands" can reduce people to their labor.
+
+**Status:** [DEF]
+
+---
+
+## synonymy
+
+`D3-S-0015`
+
+The relation between words with the same or nearly the same meaning.
+
+- **[LIN]** Perfect synonyms are rare; connotation differs.
+
+**Transfer boundary:** Near-synonyms carry different connotations; swapping one can change the claim.
+
+**Status:** [DEF]
+
+---
+
+## speech act
+
+`D3-S-0016`
+
+An utterance that performs an action, such as promising, ordering or apologizing.
+
+- **[LIN]** Austin and Searle.
+- **[FOR]** Promises and declarations create obligations.
+
+**Transfer boundary:** Some words change the world when said; who says them, and with what authority, matters.
+
+**Status:** [DEF]
+
+---
+

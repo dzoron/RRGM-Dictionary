@@ -1,547 +1,187 @@
 {
 "done": [
+"Bayesian inference",
 "Copenhagen interpretation",
 "DNA",
 "Noether's theorem",
 "Planck length",
 "Planck time",
 "RNA",
+"abduction",
 "absorption line",
 "adrenaline",
 "amygdala",
+"anaphora",
 "angular momentum",
+"anthropomorphism",
+"anticipation",
+"antonymy",
+"apophenia",
 "arrow of time",
 "attractor",
+"availability heuristic",
+"base-rate neglect",
 "bifurcation",
+"binding problem",
 "black body",
+"boredom",
 "boson",
+"calque",
+"chunking",
+"code-switching",
+"cognitive bias",
+"cognitive dissonance",
+"collocation",
+"confabulation",
+"connotation",
 "convergent evolution",
 "cortisol",
 "cosmic microwave background",
+"counterfactual",
+"creole",
 "critical point",
+"curiosity",
 "damping",
 "dark matter",
 "decoherence",
+"default mode network",
+"deixis",
+"denotation",
 "diffraction",
+"dissociation",
 "dopamine",
 "dormancy",
+"dysphemism",
 "eigenstate",
 "emission line",
 "entanglement",
 "enthalpy",
 "enzyme",
+"episodic memory",
+"epistemic humility",
+"euphemism",
 "exaptation",
+"executive function",
+"extinction",
+"false memory",
 "fermion",
 "fight-or-flight",
+"figure-ground",
 "fission",
 "flux",
+"folk etymology",
 "frame of reference",
 "germination",
+"global workspace",
 "gluon",
+"grapheme",
 "half-life",
+"hard problem",
 "heat death",
 "helium",
 "heredity",
 "hibernation",
+"higher-order thought",
+"hindsight bias",
 "hippocampus",
 "holographic principle",
+"homonymy",
 "hormone",
+"hypernym",
+"hyponym",
+"idiolect",
+"illocution",
 "immune response",
+"implicature",
+"incubation",
 "information paradox",
+"inhibition",
 "interference",
 "interoception",
+"introspection",
 "ionization",
 "isotope",
 "length contraction",
+"loanword",
+"long-term memory",
 "many-worlds",
 "measurement problem",
+"mechanomorphism",
+"mental model",
+"metacognition",
 "microbiome",
 "mirror neuron",
 "mitochondria",
+"morpheme",
+"motivated reasoning",
 "nebula",
 "negentropy",
+"neologism",
 "neuron",
 "neutrino",
 "nociception",
+"novelty",
 "observable",
 "osmosis",
+"overconfidence",
 "oxytocin",
+"pareidolia",
+"performative",
+"perlocution",
+"phenomenology",
+"phoneme",
 "phonon",
 "photon",
+"pidgin",
 "plasma",
 "pollination",
+"polysemy",
+"portmanteau",
 "potential energy",
+"precommitment",
+"predictive processing",
 "prefrontal cortex",
+"presupposition",
+"priming",
+"procedural memory",
+"projection",
 "proprioception",
 "protein folding",
+"psychologist's fallacy",
+"qualia",
 "quantum field",
 "quantum tunneling",
 "quark",
+"reality monitoring",
+"reinforcement",
+"rumination",
+"salience",
+"semantic memory",
 "serotonin",
 "singularity",
+"source monitoring",
 "spacetime",
+"speech act",
 "standing wave",
+"sunk cost",
 "supernova",
 "superposition",
+"survivorship bias",
 "swarm",
 "symmetry breaking",
+"synecdoche",
+"synonymy",
+"theory of mind",
 "thermodynamic equilibrium",
 "torque",
+"transfer learning",
 "uncertainty principle",
+"underconfidence",
 "vacuum fluctuation",
-"wavefunction"
+"wavefunction",
+"working memory"
 ],
 "remaining": [
-[
-"metacognition",
-"COG",
-""
-],
-[
-"working memory",
-"COG",
-""
-],
-[
-"long-term memory",
-"COG",
-""
-],
-[
-"episodic memory",
-"COG",
-""
-],
-[
-"semantic memory",
-"COG",
-""
-],
-[
-"procedural memory",
-"COG",
-""
-],
-[
-"salience",
-"COG",
-""
-],
-[
-"priming",
-"COG",
-""
-],
-[
-"cognitive bias",
-"COG",
-""
-],
-[
-"availability heuristic",
-"COG",
-""
-],
-[
-"base-rate neglect",
-"COG",
-""
-],
-[
-"survivorship bias",
-"COG",
-""
-],
-[
-"hindsight bias",
-"COG",
-""
-],
-[
-"sunk cost",
-"COG",
-""
-],
-[
-"motivated reasoning",
-"COG",
-""
-],
-[
-"cognitive dissonance",
-"COG",
-""
-],
-[
-"chunking",
-"COG",
-""
-],
-[
-"mental model",
-"COG",
-""
-],
-[
-"theory of mind",
-"COG",
-""
-],
-[
-"introspection",
-"COG",
-""
-],
-[
-"confabulation",
-"COG",
-""
-],
-[
-"apophenia",
-"COG",
-""
-],
-[
-"pareidolia",
-"COG",
-""
-],
-[
-"figure-ground",
-"COG",
-""
-],
-[
-"predictive processing",
-"COG",
-""
-],
-[
-"Bayesian inference",
-"COG",
-""
-],
-[
-"abduction",
-"COG",
-""
-],
-[
-"incubation",
-"COG",
-""
-],
-[
-"rumination",
-"COG",
-""
-],
-[
-"dissociation",
-"COG",
-""
-],
-[
-"qualia",
-"COG",
-""
-],
-[
-"phenomenology",
-"COG",
-""
-],
-[
-"hard problem",
-"COG",
-""
-],
-[
-"binding problem",
-"COG",
-""
-],
-[
-"global workspace",
-"COG",
-""
-],
-[
-"higher-order thought",
-"COG",
-""
-],
-[
-"default mode network",
-"COG",
-""
-],
-[
-"executive function",
-"COG",
-""
-],
-[
-"inhibition",
-"COG",
-""
-],
-[
-"reinforcement",
-"COG",
-""
-],
-[
-"extinction",
-"COG",
-""
-],
-[
-"transfer learning",
-"COG",
-""
-],
-[
-"psychologist's fallacy",
-"COG",
-""
-],
-[
-"projection",
-"COG",
-""
-],
-[
-"anthropomorphism",
-"COG",
-""
-],
-[
-"mechanomorphism",
-"COG",
-""
-],
-[
-"precommitment",
-"COG",
-""
-],
-[
-"counterfactual",
-"COG",
-""
-],
-[
-"false memory",
-"COG",
-""
-],
-[
-"source monitoring",
-"COG",
-""
-],
-[
-"reality monitoring",
-"COG",
-""
-],
-[
-"curiosity",
-"COG",
-""
-],
-[
-"anticipation",
-"COG",
-""
-],
-[
-"novelty",
-"COG",
-""
-],
-[
-"boredom",
-"COG",
-""
-],
-[
-"epistemic humility",
-"COG",
-""
-],
-[
-"overconfidence",
-"COG",
-""
-],
-[
-"underconfidence",
-"COG",
-""
-],
-[
-"morpheme",
-"LIN",
-""
-],
-[
-"phoneme",
-"LIN",
-""
-],
-[
-"grapheme",
-"LIN",
-""
-],
-[
-"implicature",
-"LIN",
-""
-],
-[
-"presupposition",
-"LIN",
-""
-],
-[
-"deixis",
-"LIN",
-""
-],
-[
-"anaphora",
-"LIN",
-""
-],
-[
-"synecdoche",
-"LIN",
-""
-],
-[
-"euphemism",
-"LIN",
-""
-],
-[
-"dysphemism",
-"LIN",
-""
-],
-[
-"connotation",
-"LIN",
-""
-],
-[
-"denotation",
-"LIN",
-""
-],
-[
-"code-switching",
-"LIN",
-""
-],
-[
-"idiolect",
-"LIN",
-""
-],
-[
-"pidgin",
-"LIN",
-""
-],
-[
-"creole",
-"LIN",
-""
-],
-[
-"loanword",
-"LIN",
-""
-],
-[
-"calque",
-"LIN",
-""
-],
-[
-"neologism",
-"LIN",
-""
-],
-[
-"portmanteau",
-"LIN",
-""
-],
-[
-"folk etymology",
-"LIN",
-""
-],
-[
-"polysemy",
-"LIN",
-""
-],
-[
-"homonymy",
-"LIN",
-""
-],
-[
-"synonymy",
-"LIN",
-""
-],
-[
-"antonymy",
-"LIN",
-""
-],
-[
-"hyponym",
-"LIN",
-""
-],
-[
-"hypernym",
-"LIN",
-""
-],
-[
-"collocation",
-"LIN",
-""
-],
-[
-"speech act",
-"LIN",
-""
-],
-[
-"performative",
-"LIN",
-""
-],
-[
-"illocution",
-"LIN",
-""
-],
-[
-"perlocution",
-"LIN",
-""
-],
 [
 "felicity condition",
 "LIN",

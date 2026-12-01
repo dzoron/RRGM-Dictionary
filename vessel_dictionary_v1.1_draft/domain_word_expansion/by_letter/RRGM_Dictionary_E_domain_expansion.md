@@ -86,3 +86,76 @@ A protein that speeds up a specific chemical reaction in living things without b
 
 ---
 
+## episodic memory
+
+`D3-E-0007`
+
+Memory of specific personal events, with their time and place.
+
+- **[COG]** Reconstructive and prone to change with retelling.
+
+**Transfer boundary:** Vivid episodic memories can still be wrong in detail.
+
+**Status:** [DEF]
+
+---
+
+## executive function
+
+`D3-E-0008`
+
+The set of mental skills, such as planning, working memory, flexibility and self-control, that manage goal-directed behavior.
+
+- **[COG]** Develops into early adulthood.
+
+**Transfer boundary:** Executive function varies by person and condition; struggles aren't laziness.
+
+**Status:** [DEF]
+
+---
+
+## extinction
+
+`D3-E-0009`
+
+The dying out of a species; in learning, the fading of a learned response when it is no longer reinforced.
+
+- **[BIO]** Mass extinctions.
+- **[COG]** Extinguished responses can return.
+
+**Transfer boundary:** Extinction of a species is permanent; extinction of a response often isn't.
+
+**Status:** [DEF]
+
+---
+
+## epistemic humility
+
+`D3-E-0010`
+
+Recognizing the limits of one's knowledge and the possibility of being wrong.
+
+- **[FOR]** Supports calibration and correction.
+- **[COG]** Linked to openness.
+
+**Transfer boundary:** Humility is not refusing to judge; it is judging with a stated confidence.
+
+**Status:** [DEF]
+
+---
+
+## euphemism
+
+`D3-E-0011`
+
+A mild or indirect word used in place of one that may be harsh or unpleasant.
+
+- **[LIN]** Euphemisms age and get replaced (the euphemism treadmill).
+- **[FOR]** Euphemism can hide harm: "collateral damage".
+
+**Transfer boundary:** Kindness or concealment: ask what the soft word hides.
+
+**Status:** [DEF]
+
+---
+

@@ -1,0 +1,93 @@
+@ D3-S-0009 | semantic memory
+cm: Memory of general facts, meanings and knowledge, not tied to when they were learned.
+ex: Knowing Paris is in France.
+br: Semantic memory is what you know, not when you learned it.
+inv: Factual memory.
+[COG] Organized by meaning and association.
+[LIN] Holds word meanings.
+cc: Fact memory.
+tb: Knowing a fact without its source makes it hard to judge its reliability (source monitoring).
+st: [DEF]
+k: discovery
+
+@ D3-S-0010 | salience
+cm: The quality of standing out or seeming important.
+ex: The red button's salience drew attention.
+br: Salience is what grabs attention.
+inv: Prominence.
+[COG] Salience guides attention, not always toward what matters most.
+[AFF] Emotion raises salience. Provisional domain.
+cc: Prominence.
+tb: Salient is not the same as important; vivid risks feel bigger than they are.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery
+
+@ D3-S-0011 | survivorship bias
+cm: Drawing conclusions from the cases that survived a selection process while overlooking those that did not.
+ex: Studying only successful companies.
+br: Survivorship bias is learning only from the winners.
+inv: Selection on the survivors.
+[COG] Wald's bomber armor example.
+[FOR] Missing data is not random.
+cc: Survivor-only reasoning.
+tb: Ask where the failures went before trusting the lesson from successes.
+st: [DEF]
+k: discovery
+
+@ D3-S-0012 | sunk cost
+cm: A cost already paid that cannot be recovered; the sunk-cost fallacy is continuing something because of what has already been spent.
+ex: Finishing a bad movie because you paid for the ticket.
+br: A sunk cost is spent and gone; it shouldn't steer what comes next.
+inv: An unrecoverable past cost.
+[ECO] Rational choice looks forward.
+[COG] Commitment escalation.
+cc: A spent cost.
+tb: Past investment is history; decide on future costs and benefits.
+st: [DEF]
+k: discovery
+
+@ D3-S-0013 | source monitoring
+cm: The process of determining where a memory or piece of knowledge came from.
+ex: Did I read that or dream it?
+br: Source monitoring asks where a memory came from.
+inv: Tracking memory origins.
+[COG] Errors produce false memories and unintended plagiarism.
+[FOR] Provenance for memory.
+cc: Origin tracking.
+tb: A fact without a source is harder to weigh; keep sources.
+st: [DEF]
+k: discovery
+
+@ D3-S-0014 | synecdoche
+cm: A figure of speech where a part stands for the whole or the whole for a part.
+ex: "All hands on deck" (hands for sailors).
+br: Synecdoche lets a part name the whole.
+inv: Part-for-whole naming.
+[LIN] Related to metonymy.
+cc: Part-for-whole.
+tb: Calling workers "hands" can reduce people to their labor.
+st: [DEF]
+k: discovery
+
+@ D3-S-0015 | synonymy
+cm: The relation between words with the same or nearly the same meaning.
+ex: "Big" and "large".
+br: Synonymy is different words, same meaning.
+inv: Sameness of meaning.
+[LIN] Perfect synonyms are rare; connotation differs.
+cc: Same meaning.
+tb: Near-synonyms carry different connotations; swapping one can change the claim.
+st: [DEF]
+k: discovery
+
+@ D3-S-0016 | speech act
+cm: An utterance that performs an action, such as promising, ordering or apologizing.
+ex: "I promise" is a speech act.
+br: A speech act is saying as doing.
+inv: An action done by speaking.
+[LIN] Austin and Searle.
+[FOR] Promises and declarations create obligations.
+cc: An action by words.
+tb: Some words change the world when said; who says them, and with what authority, matters.
+st: [DEF]
+k: discovery

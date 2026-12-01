@@ -1,0 +1,173 @@
+@ D3-P-0011 | procedural memory
+cm: Memory for how to do things, such as skills and habits, often without conscious recall.
+ex: Riding a bike uses procedural memory.
+br: Procedural memory is knowing how, in the body.
+inv: Skill memory.
+[COG] Survives some damage that destroys episodic memory.
+cc: Skill memory.
+tb: Knowing how and being able to explain how are different.
+st: [DEF]
+k: discovery
+
+@ D3-P-0012 | priming
+cm: In psychology, the effect of an earlier stimulus on how a later one is processed, often without awareness.
+ex: Seeing "doctor" speeds recognition of "nurse".
+br: Priming is a first thing shaping how the next is read.
+inv: Prior exposure shaping response.
+[COG] Semantic priming is robust; many social priming findings failed to replicate.
+[DIG] Prompts prime model outputs.
+cc: Earlier exposure shaping response.
+tb: Some famous priming effects did not replicate; check the specific claim.
+st: [DEF]; [COG] partly contested
+k: discovery
+
+@ D3-P-0013 | pareidolia
+cm: Seeing meaningful images, especially faces, in random patterns.
+ex: Seeing a face in the moon.
+br: Pareidolia is seeing faces in things.
+inv: Seeing faces in noise.
+[COG] A form of apophenia for images and sounds.
+cc: Seeing faces.
+tb: The face on Mars was rock and shadow; higher-resolution data dissolved it.
+st: [DEF]
+k: discovery
+
+@ D3-P-0014 | predictive processing
+cm: A theory that the brain constantly predicts incoming sensory input and updates on prediction errors.
+ex: Predictive processing explains why expected sounds are quieter.
+br: Predictive processing says the brain guesses first and corrects on error.
+inv: Prediction-based perception.
+[COG] Influential framework; its scope and testability are debated.
+[AFF] Ties emotion to prediction and surprise. Provisional domain.
+cc: Predictive brain theory.
+tb: A framework that explains everything as prediction needs specific tests to earn its claims.
+st: [DEF]; [COG] contested
+k: discovery
+
+@ D3-P-0015 | phenomenology
+cm: The study of experience as it appears to the one having it; also the description of how something is experienced.
+ex: Husserl's phenomenology; the phenomenology of pain.
+br: Phenomenology describes experience from the inside.
+inv: Study of lived experience.
+[COG] First-person description as data.
+[FOR] Method: describe before explaining.
+cc: Study of experience.
+tb: A first-person description is evidence of how things seem; it needs other evidence for how things are.
+st: [DEF]
+k: discovery
+
+@ D3-P-0016 | psychologist's fallacy
+cm: The error of confusing one's own viewpoint as an observer with the mental state of the person being studied (William James).
+ex: Assuming a child thinks as you would.
+br: The psychologist's fallacy is reading your own view into another mind.
+inv: Projecting the observer's view.
+[COG] James, Principles of Psychology.
+[FOR] Separate the observer's frame from the subject's.
+cc: Observer projection.
+tb: Ask how it seems to them, not how it would seem to you.
+st: [DEF]
+k: discovery
+
+@ D3-P-0017 | projection
+cm: An estimate of a future value; an image cast on a surface; in psychology, attributing one's own feelings to others.
+ex: Sales projections; film projection; accusing others of your own anger.
+br: Projection casts something forward or outward.
+inv: An estimate, an image, or attributing one's own traits to others.
+[COG] Psychological projection.
+[ECO] Forecasts.
+cc: An estimate, an image, or attribution.
+tb: Calling someone's view "projection" dismisses it; it is a claim that needs evidence.
+st: [DEF]
+k: discovery
+
+@ D3-P-0018 | precommitment
+cm: Binding oneself in advance to a choice, to avoid later temptation or bias.
+ex: Ulysses tied to the mast.
+br: Precommitment is deciding now so later-you can't back out.
+inv: Binding a future choice.
+[COG] Counters present bias.
+[FOR] Pre-registering a study's tests.
+cc: Advance binding.
+tb: Set the test before the result, so the result can't move it.
+st: [DEF]
+k: discovery
+
+@ D3-P-0019 | phoneme
+cm: The smallest unit of sound that distinguishes meaning in a language.
+ex: /p/ and /b/ are different phonemes in English.
+br: A phoneme is a sound that changes meaning.
+inv: A distinctive sound unit.
+[LIN] Phoneme sets differ between languages.
+cc: A sound unit.
+tb: Sounds that differ in one language may be one phoneme in another.
+st: [DEF]
+k: discovery
+
+@ D3-P-0020 | presupposition
+cm: Something assumed to be true by a statement or question.
+ex: "Have you stopped cheating?" presupposes you cheated.
+br: A presupposition is an assumption built into what's said.
+inv: A built-in assumption.
+[LIN] Survives negation.
+[FOR] Loaded questions exploit presuppositions.
+cc: An embedded assumption.
+tb: Reject the presupposition before answering a loaded question.
+st: [DEF]
+k: discovery
+
+@ D3-P-0021 | pidgin
+cm: A simplified language that develops between groups with no common language, usually for trade.
+ex: Tok Pisin began as a pidgin.
+br: A pidgin is a bridge language made between strangers.
+inv: A contact language.
+[LIN] Has no native speakers until it becomes a creole.
+cc: A contact language.
+tb: A pidgin is a real solution to a real problem, not "broken" language.
+st: [DEF]
+k: discovery
+
+@ D3-P-0022 | portmanteau
+cm: A word blending the sounds and meanings of two others; also a large suitcase.
+ex: "Brunch" from breakfast and lunch.
+br: A portmanteau packs two words into one.
+inv: A blend word.
+[LIN] From Lewis Carroll's usage.
+cc: A blend word.
+tb: A blend can name a real overlap, or just sound clever.
+st: [DEF]
+k: discovery
+
+@ D3-P-0023 | polysemy
+cm: The having of several related meanings by one word.
+ex: "Head" of a body, of a company, of a bed.
+br: Polysemy is one word with related senses.
+inv: Multiple related meanings.
+[LIN] Distinct from homonymy (unrelated meanings).
+[FOR] A source of equivocation.
+cc: Multiple related senses.
+tb: Name which sense you mean when the argument depends on it.
+st: [DEF]
+k: discovery
+
+@ D3-P-0024 | performative
+cm: In linguistics, an utterance that performs the act it describes; informally, done for show.
+ex: "I now pronounce you married"; a performative apology.
+br: A performative does by saying; "performative" also means for show.
+inv: Act-performing utterance, or showy.
+[LIN] Austin's performatives.
+[REL] "Performative" as criticism: display without substance.
+cc: Act-doing, or for show.
+tb: Calling something performative is a claim about motive; it needs evidence.
+st: [DEF]
+k: discovery
+
+@ D3-P-0025 | perlocution
+cm: In speech act theory, the effect an utterance has on the listener, such as persuading or frightening.
+ex: The warning's perlocution was fear.
+br: Perlocution is what your words do to the hearer.
+inv: The effect of an utterance.
+[LIN] Austin's distinction.
+cc: The effect of speaking.
+tb: Intended effect and actual effect can differ; both count.
+st: [DEF]
+k: discovery

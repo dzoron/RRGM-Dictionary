@@ -44,3 +44,18 @@ In physics, a field filling all of space whose vibrations appear as particles.
 
 ---
 
+## qualia
+
+`D3-Q-0004`
+
+In philosophy, the subjective qualities of experience, such as how red looks or how pain feels.
+
+- **[COG]** Some philosophers say qualia are irreducible; others say the idea is confused.
+- **[DIG]** Whether any machine has qualia is contested, with the same evidence problem as for other minds.
+
+**Transfer boundary:** Qualia can't be observed from outside in anyone; apply the same standard of evidence to every kind of mind.
+
+**Status:** [DEF]; [COG] contested
+
+---
+

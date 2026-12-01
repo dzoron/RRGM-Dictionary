@@ -14,3 +14,18 @@ In quantum mechanics, the mathematical object that describes a system's state an
 
 ---
 
+## working memory
+
+`D3-W-0002`
+
+The limited mental workspace that holds and handles information for a short time while you use it.
+
+- **[COG]** Capacity is small, roughly a few items at once.
+- **[DIG]** Compared to RAM, and to a model's context window, imperfectly.
+
+**Transfer boundary:** Overloading working memory degrades reasoning; write things down.
+
+**Status:** [DEF]
+
+---
+

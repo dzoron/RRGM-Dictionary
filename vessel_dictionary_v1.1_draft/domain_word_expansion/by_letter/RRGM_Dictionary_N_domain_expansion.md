@@ -88,3 +88,33 @@ The nervous system's detection of harmful stimuli, which can lead to the experie
 
 ---
 
+## novelty
+
+`D3-N-0007`
+
+The quality of being new or unusual; also a small cheap toy or ornament.
+
+- **[COG]** Novelty draws attention.
+- **[DIG]** Novelty search in algorithms.
+
+**Transfer boundary:** New is not better; novelty fades and value stays or doesn't.
+
+**Status:** [DEF]
+
+---
+
+## neologism
+
+`D3-N-0008`
+
+A newly coined word or expression.
+
+- **[LIN]** Coinage meets a naming need.
+- **[DIG]** New terms for new technologies and minds.
+
+**Transfer boundary:** A neologism earns its place by naming something old words can't.
+
+**Status:** [DEF]
+
+---
+

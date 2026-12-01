@@ -145,3 +145,222 @@ The transfer of pollen to the female part of a flower, enabling fertilization.
 
 ---
 
+## procedural memory
+
+`D3-P-0011`
+
+Memory for how to do things, such as skills and habits, often without conscious recall.
+
+- **[COG]** Survives some damage that destroys episodic memory.
+
+**Transfer boundary:** Knowing how and being able to explain how are different.
+
+**Status:** [DEF]
+
+---
+
+## priming
+
+`D3-P-0012`
+
+In psychology, the effect of an earlier stimulus on how a later one is processed, often without awareness.
+
+- **[COG]** Semantic priming is robust; many social priming findings failed to replicate.
+- **[DIG]** Prompts prime model outputs.
+
+**Transfer boundary:** Some famous priming effects did not replicate; check the specific claim.
+
+**Status:** [DEF]; [COG] partly contested
+
+---
+
+## pareidolia
+
+`D3-P-0013`
+
+Seeing meaningful images, especially faces, in random patterns.
+
+- **[COG]** A form of apophenia for images and sounds.
+
+**Transfer boundary:** The face on Mars was rock and shadow; higher-resolution data dissolved it.
+
+**Status:** [DEF]
+
+---
+
+## predictive processing
+
+`D3-P-0014`
+
+A theory that the brain constantly predicts incoming sensory input and updates on prediction errors.
+
+- **[COG]** Influential framework; its scope and testability are debated.
+- **[AFF]** Ties emotion to prediction and surprise. Provisional domain.
+
+**Transfer boundary:** A framework that explains everything as prediction needs specific tests to earn its claims.
+
+**Status:** [DEF]; [COG] contested
+
+---
+
+## phenomenology
+
+`D3-P-0015`
+
+The study of experience as it appears to the one having it; also the description of how something is experienced.
+
+- **[COG]** First-person description as data.
+- **[FOR]** Method: describe before explaining.
+
+**Transfer boundary:** A first-person description is evidence of how things seem; it needs other evidence for how things are.
+
+**Status:** [DEF]
+
+---
+
+## psychologist's fallacy
+
+`D3-P-0016`
+
+The error of confusing one's own viewpoint as an observer with the mental state of the person being studied (William James).
+
+- **[COG]** James, Principles of Psychology.
+- **[FOR]** Separate the observer's frame from the subject's.
+
+**Transfer boundary:** Ask how it seems to them, not how it would seem to you.
+
+**Status:** [DEF]
+
+---
+
+## projection
+
+`D3-P-0017`
+
+An estimate of a future value; an image cast on a surface; in psychology, attributing one's own feelings to others.
+
+- **[COG]** Psychological projection.
+- **[ECO]** Forecasts.
+
+**Transfer boundary:** Calling someone's view "projection" dismisses it; it is a claim that needs evidence.
+
+**Status:** [DEF]
+
+---
+
+## precommitment
+
+`D3-P-0018`
+
+Binding oneself in advance to a choice, to avoid later temptation or bias.
+
+- **[COG]** Counters present bias.
+- **[FOR]** Pre-registering a study's tests.
+
+**Transfer boundary:** Set the test before the result, so the result can't move it.
+
+**Status:** [DEF]
+
+---
+
+## phoneme
+
+`D3-P-0019`
+
+The smallest unit of sound that distinguishes meaning in a language.
+
+- **[LIN]** Phoneme sets differ between languages.
+
+**Transfer boundary:** Sounds that differ in one language may be one phoneme in another.
+
+**Status:** [DEF]
+
+---
+
+## presupposition
+
+`D3-P-0020`
+
+Something assumed to be true by a statement or question.
+
+- **[LIN]** Survives negation.
+- **[FOR]** Loaded questions exploit presuppositions.
+
+**Transfer boundary:** Reject the presupposition before answering a loaded question.
+
+**Status:** [DEF]
+
+---
+
+## pidgin
+
+`D3-P-0021`
+
+A simplified language that develops between groups with no common language, usually for trade.
+
+- **[LIN]** Has no native speakers until it becomes a creole.
+
+**Transfer boundary:** A pidgin is a real solution to a real problem, not "broken" language.
+
+**Status:** [DEF]
+
+---
+
+## portmanteau
+
+`D3-P-0022`
+
+A word blending the sounds and meanings of two others; also a large suitcase.
+
+- **[LIN]** From Lewis Carroll's usage.
+
+**Transfer boundary:** A blend can name a real overlap, or just sound clever.
+
+**Status:** [DEF]
+
+---
+
+## polysemy
+
+`D3-P-0023`
+
+The having of several related meanings by one word.
+
+- **[LIN]** Distinct from homonymy (unrelated meanings).
+- **[FOR]** A source of equivocation.
+
+**Transfer boundary:** Name which sense you mean when the argument depends on it.
+
+**Status:** [DEF]
+
+---
+
+## performative
+
+`D3-P-0024`
+
+In linguistics, an utterance that performs the act it describes; informally, done for show.
+
+- **[LIN]** Austin's performatives.
+- **[REL]** "Performative" as criticism: display without substance.
+
+**Transfer boundary:** Calling something performative is a claim about motive; it needs evidence.
+
+**Status:** [DEF]
+
+---
+
+## perlocution
+
+`D3-P-0025`
+
+In speech act theory, the effect an utterance has on the listener, such as persuading or frightening.
+
+- **[LIN]** Austin's distinction.
+
+**Transfer boundary:** Intended effect and actual effect can differ; both count.
+
+**Status:** [DEF]
+
+---
+

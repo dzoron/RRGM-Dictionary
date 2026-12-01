@@ -1,0 +1,46 @@
+@ D3-B-0004 | base-rate neglect
+cm: Ignoring how common something is in general when judging a specific case.
+ex: A positive test for a rare disease is often a false positive.
+br: Base-rate neglect is forgetting how common the thing is to begin with.
+inv: Ignoring prior frequency.
+[COG] Specific details crowd out statistics.
+[FOR] Bayes' rule corrects it.
+cc: Ignoring the base rate.
+tb: Ask "how common is this in the first place?" before judging the case.
+st: [DEF]
+k: discovery
+
+@ D3-B-0005 | Bayesian inference
+cm: A method of updating the probability of a hypothesis as new evidence arrives, using Bayes' rule.
+ex: Bayesian inference updates beliefs with data.
+br: Bayesian inference is updating beliefs by evidence, step by step.
+inv: Probabilistic updating.
+[FOR] Prior times likelihood, normalized.
+[COG] Proposed as a model of perception and learning.
+cc: Evidence-based updating.
+tb: Results depend on the prior; state it.
+st: [DEF]
+k: discovery
+
+@ D3-B-0006 | binding problem
+cm: The question of how the brain combines separately processed features, such as color, shape and motion, into one unified experience.
+ex: The binding problem asks how a red ball is seen as one thing.
+br: The binding problem asks how pieces become one experience.
+inv: Feature unification.
+[COG] Proposed answers include neural synchrony; unresolved.
+cc: How features unify.
+tb: An open question; "the brain just does it" isn't an answer.
+st: [DEF]; [COG] open problem
+k: discovery
+
+@ D3-B-0007 | boredom
+cm: A state of weariness and restlessness from lack of interest or stimulation.
+ex: Boredom on a long drive.
+br: Boredom is attention with nothing to hold it.
+inv: Under-stimulation.
+[COG] Signals a mismatch between challenge and engagement.
+[AFF] Restless weariness. Provisional domain.
+cc: Weariness.
+tb: Boredom is information: the task isn't meeting the mind.
+st: [DEF]; [AFF] PROVISIONAL
+k: discovery

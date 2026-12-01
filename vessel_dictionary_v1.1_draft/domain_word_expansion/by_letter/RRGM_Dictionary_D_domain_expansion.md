@@ -104,3 +104,74 @@ A period of inactivity with slowed metabolism, as in seeds, plants or animals.
 
 ---
 
+## dissociation
+
+`D3-D-0008`
+
+A disconnection between thoughts, feelings, memories or sense of identity; in chemistry, the separation of a compound into parts.
+
+- **[COG]** Ranges from daydreaming to clinical conditions.
+- **[PHY]** Molecules dissociate into ions.
+
+**Transfer boundary:** Mild dissociation is common; persistent dissociation deserves professional care.
+
+**Status:** [DEF]
+
+---
+
+## default mode network
+
+`D3-D-0009`
+
+A set of brain regions more active when a person is not focused on the outside world, such as during mind-wandering or self-reflection.
+
+- **[COG]** Linked to self-related thought and memory.
+
+**Transfer boundary:** "Resting" is a misnomer; the brain is busy.
+
+**Status:** [DEF]
+
+---
+
+## deixis
+
+`D3-D-0010`
+
+Words whose meaning depends on context, such as "here", "now", "I" and "you".
+
+- **[LIN]** Person, place and time deixis.
+
+**Transfer boundary:** A message with "here" and "now" needs its context recorded to be read later.
+
+**Status:** [DEF]
+
+---
+
+## dysphemism
+
+`D3-D-0011`
+
+A harsh or offensive word used in place of a neutral one.
+
+- **[LIN]** The opposite of euphemism.
+
+**Transfer boundary:** Dysphemism argues by tone; strip it and see what's left.
+
+**Status:** [DEF]
+
+---
+
+## denotation
+
+`D3-D-0012`
+
+The literal, direct meaning of a word.
+
+- **[LIN]** Paired with connotation.
+
+**Transfer boundary:** Arguments about denotation can hide disputes about connotation.
+
+**Status:** [DEF]
+
+---
+

@@ -1,0 +1,23 @@
+@ D3-T-0003 | theory of mind
+cm: The ability to understand that others have their own beliefs, desires and knowledge, which may differ from one's own.
+ex: Children develop theory of mind around age four.
+br: Theory of mind is modeling other minds.
+inv: Attributing mental states to others.
+[COG] False-belief tasks test it.
+[DIG] Whether language models have theory of mind or only pass tests of it is contested.
+cc: Understanding other minds.
+tb: Passing a theory-of-mind test shows the behavior; what lies behind it is the open question, for children and machines alike.
+st: [DEF]; [DIG] contested
+k: discovery
+
+@ D3-T-0004 | transfer learning
+cm: Applying knowledge learned in one task or domain to another.
+ex: Learning Spanish helps with Italian.
+br: Transfer learning is carrying skill to a new task.
+inv: Skill transfer.
+[COG] Near transfer is easier than far transfer.
+[DIG] Pretrained models fine-tuned for new tasks.
+cc: Skill transfer.
+tb: Transfer works when structures match; check the match.
+st: [DEF]
+k: discovery

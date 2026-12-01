@@ -45,3 +45,18 @@ The movement of water through a membrane from a less concentrated solution to a 
 
 ---
 
+## overconfidence
+
+`D3-O-0004`
+
+Excessive certainty in one's own judgments or abilities.
+
+- **[COG]** Common in experts and novices.
+- **[FOR]** Calibration checks expose it.
+
+**Transfer boundary:** Track your predictions to see if your confidence earns itself.
+
+**Status:** [DEF]
+
+---
+

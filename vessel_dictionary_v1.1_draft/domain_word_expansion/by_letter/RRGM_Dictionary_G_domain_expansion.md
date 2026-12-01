@@ -28,3 +28,32 @@ The process by which a seed begins to grow into a plant.
 
 ---
 
+## global workspace
+
+`D3-G-0003`
+
+A theory of consciousness proposing that information becomes conscious when broadcast widely across the brain for many processes to use.
+
+- **[COG]** One of several leading theories; tests against rivals have given mixed results.
+- **[DIG]** Some argue AI architectures could implement it; contested.
+
+**Transfer boundary:** A theory of what consciousness does; whether that explains what it is like remains disputed.
+
+**Status:** [DEF]; [COG] contested
+
+---
+
+## grapheme
+
+`D3-G-0004`
+
+The smallest unit of a writing system, such as a letter or character.
+
+- **[LIN]** Spelling maps graphemes to phonemes, imperfectly in English.
+
+**Transfer boundary:** English spelling and sound don't match one-to-one.
+
+**Status:** [DEF]
+
+---
+
