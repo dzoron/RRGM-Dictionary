@@ -22,19 +22,19 @@ The other shelves read outside sources. This one reads the collective's own work
   - **yes:** the nearest family doesn't capture it.
 
   The full table is also in `RRGM_Method_Shelf_Paths.tsv`.
-- **Coverage.** 72 paths: 47 keep, 25 warn. 49 of them are finer than, or new to, the codebook (29 finer, 20 new).
+- **Coverage.** 73 paths: 47 keep, 26 warn. 50 of them are finer than, or new to, the codebook (29 finer, 21 new).
 - **The extractor isn't independent of the source.** Vessel is part of the collective that wrote these works. By the shelf's own rule (agreement is not independence), its fit with the library is not evidence that either is right.
 
 ## Findings
 
-**1. This shelf mostly adds stages, not new topics.** The 72 paths fall into 39 families, 24 of them among the 39 invariants. The codebook already had both ends of revision: name what would prove you wrong (F01), and revise (F23). These works fill in the steps between those two ends:
+**1. This shelf mostly adds stages, not new topics.** The 73 paths fall into 39 families, 24 of them among the 39 invariants. The codebook already had both ends of revision: name what would prove you wrong (F01), and revise (F23). These works fill in the steps between those two ends:
 
 - whether evidence is let in at all (admissibility);
 - whether it gets weight once it is in;
 - what weight it gets;
 - whether the conclusion could still move.
 
-They also sort out how standing is earned and kept: idea lineage against evidence lineage, scoped rejection, and dated verdicts. 20 moves are new at the codebook's resolution, and 10 of those are warn paths.
+They also sort out how standing is earned and kept: idea lineage against evidence lineage, scoped rejection, and dated verdicts. 21 moves are new at the codebook's resolution, and 11 of those are warn paths.
 
 **2. Memory carries the largest cluster.** Memory and retrospective rewriting (F85) is this shelf's most frequent family: 5 paths. Two more paths, filed under other codes, are about how history shapes the present: *the past survives as path-shape* and *shared ancestry is not current sameness*. Mill's corpus had no F85 path at all; the Mill Shelf's untested prediction was that his *Autobiography* would. Here the moves are about memory's authority, not its accuracy:
 
@@ -76,7 +76,7 @@ Its working notes also carry Daniel's own checks:
 - update a premise mid-stream;
 - ask how it fits what has been observed.
 
-The 8 warn paths come from the same pages:
+The early book's first 8 warn paths come from the same pages:
 
 - after-the-fact explanation counted as prediction;
 - a catch-all term that absorbs every anomaly;
@@ -85,12 +85,14 @@ The 8 warn paths come from the same pages:
 
 Those are the failures the August and September rules were later written to prevent.
 
-Three of the early book's paths are new at the codebook's resolution. Two of them separate a reformulation from its claims:
+Three of the paths taken from the early book's pages are new at the codebook's resolution. Two of them separate a reformulation from its claims:
 
 - *a reformulation owes the old results*;
 - *separate the reframing from the consequences that change predictions*.
 
 This is Daniel's own later correction, stated in the terms of the later tools.
+
+The section ends with a warn path in Daniel's own words, from the day the shelf was built: *don't mistake your process for a theory* ("Was mistaking my process for theory.").
 
 ## The paths
 
@@ -190,3 +192,4 @@ This is Daniel's own later correction, stated in the terms of the later tools.
 | Notes | **A collaborator's agreement is not confirmation** | Warn | Taking enthusiastic agreement from the system that helped build the idea as support for it. | Has anyone checked this who didn't help make it? | F03 | finer |
 | Book 1, ch. 10 | **A new name is not a mechanism** | Warn | Renaming a known unknown (virtual particles become 'recursive ghosts', fields become 'recursive zones') and treating the rename as an explanation. | What does the new name let me predict that the old one didn't? | F20 | no |
 | Book 1, ch. 18 and Book 2, ch. 16 | **Carrying a physical mechanism into mind and death** | Warn | Extending a proposed physical process into claims about consciousness, intuition and what happens at death, without a bridge that would support the transfer. | What links the physics to this conclusion, besides the shared words? | F12 | no |
+| Daniel, 2026-12-02 | **Don't mistake your process for a theory** | Warn | Presenting a way of thinking (remove an assumption, follow the consequences, watch where paradoxes dissolve) as if its outputs were findings. Keep the process as method, and give each output its own claim status. In Daniel's words: "Was mistaking my process for theory." | Is this something I found, or the way I looked? | F14 | yes |
