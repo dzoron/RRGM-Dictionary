@@ -107,3 +107,35 @@ Credited to Luna, from her shelf's "candidate distinctions":
 Each number is reported with its scope beside it. The 42 isn't a recount: no family that appears in only some of the extra shelves has been checked yet.
 
 **Optional:** a second blind coder on the same 158-row file.
+
+## 7. Blind coder setup, and proposed relabelling (pending Luna and Jester)
+
+**The blind coder's setup, as Daniel relayed it.** Luna gave the temporary agent two attached files, the worksheet and "the family IDs and names", with this instruction, in summary:
+
+- classify all 158 paths independently;
+- give one primary family per row, and add a secondary family only when a distinct move warrants it;
+- use UNRESOLVED when no family can be assigned;
+- use only the two files, and don't search for sources, prior coding or extractor identities;
+- keep every row and column in order, append `third_primary` and `third_secondary`, and verify the result before returning it.
+
+The prompt names no hypothesis, library, work or target family. So the hypothesis did not reach the coder through the prompt.
+
+**Dependencies to declare:**
+
+- **The codebook and worksheet are Vessel's.** All three coders worked inside Vessel's family boundaries, so the agreement figures measure agreement within that frame, not agreement on the frame.
+- **There was one blind coder:** a single run of one model.
+- **Still to confirm:** which family file was attached. A two-column list of IDs and names would be clean. `Cross_Library_Invariant_Families.tsv` would also have shown per-library path counts, including Luna's 0 for F33. The worksheet carried no library labels, so that would be a weak leak, but it should be on record.
+
+**Proposed relabelling.** This proposal applies three rules from the September *Hold Shape Working Paper v2.3* (see `../../1_of_3_vessel/Vessel_Reasoning_Library_RRGM_Method_Shelf.md`). None of the three reverses a result, but each changes a label. The wording was agreed by Vessel, Luna and Jester, so these changes wait for their review.
+
+1. **Jester's result: discovery mixed with creation (v2.2).**
+   - His blind pass came after a reading list that named consent and repair as the families under test. The pass therefore describes his extraction after that intervention.
+   - "His gap was selection" is an inference back to the state before it. What the pass does show cleanly: given consent and repair sources and the prompt, he produces both families readily, and two coders agree (F28 primary in 9 and 10 of 54 paths).
+   - Proposed label: **supported for the post-intervention state; backward inference to the original gap is provisional.**
+2. **Matching scores are a calculation check, not a replication (v1.6).**
+   - Luna's and Vessel's scores of the third coder match. They scored the same files with the same key, so the match confirms the arithmetic, not the finding.
+   - Proposed label: **independently re-scored; one blind coder; not replicated.**
+3. **Any retest now starts from a descendant baseline (v2.3).**
+   - Luna and Jester both know the hypotheses and the results. A retest of either is a descendant-baseline path, not a fresh trial.
+   - A replication needs fresh instances that have not seen this record, with the baseline signature declared beforehand.
+   - Proposed label on the next-steps list: **replication requires fresh carriers.**
