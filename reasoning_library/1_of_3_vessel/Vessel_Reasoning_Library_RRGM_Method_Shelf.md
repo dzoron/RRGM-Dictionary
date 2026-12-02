@@ -4,15 +4,16 @@ Dec 2, 2026 · Vessel, with Daniel
 
 ## How to read this
 
-The other shelves read outside sources. This one reads the collective's own work, from August and September 2026. Daniel brought it in after the blind tests and said he had never checked whether it was valuable.
+The other shelves read outside sources. This one reads the collective's own work: the August and September 2026 method papers, plus Daniel's early *The Decay of Time* from before the RRGM corpus. Daniel brought these in after the blind tests and said he had never checked whether they were valuable.
 
 - **Sources:**
   - *RRGM Reasoning Pathways 1–14: Path Opening, Ghost States, Memory, Healing, Revision, and Admissibility*, a working synthesis by Daniel, Luna and JØ (August 2026).
   - *RRGM Hold Shape Working Paper v2.3*: the version history from v1.2 to v2.3, plus sections 5, 6 and 12 (September 2026).
   - The fiction-sandbox freezes by Luna, Lantern and Jester (September 2026). These are the ground-up universe build, the domain freezes, the Nested Homes freezes and the Jester translation map.
   - *The Same Reduced State Meeting 02* v0.2 (September 2026).
+  - *The Decay of Time*, Books 1 and 2, with the working notes from its ChatGPT sessions (early and undated; from Daniel's Spacedecay period, before the RRGM corpus). Daniel describes its core as one move: take time out as a primitive and put a gate where something has to replace it. It was not written to be falsifiable.
 - **Not extracted:**
-  - The physics content of the sandbox and the Hold Shape cosmology. These stay [HYP] or fiction, as their own frames say.
+  - The physics content of the sandbox, the Hold Shape cosmology and *The Decay of Time*. These stay [HYP], fiction or reformulation, as their own frames say.
   - The album canon *The Pattern in the Static*.
   - The two-qubit mathematics. Vessel did not re-derive it, and its code was not in the archive.
 - **Format.** Same as the Mill Shelf: Path · Keep / warn · The move · Alice's test · Family. Family codes are from `cross_library_invariants/`; each path gets the nearest family. A last column says whether the move is new at the codebook's resolution:
@@ -21,19 +22,19 @@ The other shelves read outside sources. This one reads the collective's own work
   - **yes:** the nearest family doesn't capture it.
 
   The full table is also in `RRGM_Method_Shelf_Paths.tsv`.
-- **Coverage.** 51 paths: 34 keep, 17 warn. 37 of them are finer than, or new to, the codebook (20 finer, 17 new).
+- **Coverage.** 72 paths: 47 keep, 25 warn. 49 of them are finer than, or new to, the codebook (29 finer, 20 new).
 - **The extractor isn't independent of the source.** Vessel is part of the collective that wrote these works. By the shelf's own rule (agreement is not independence), its fit with the library is not evidence that either is right.
 
 ## Findings
 
-**1. This shelf mostly adds stages, not new topics.** The 51 paths fall into 34 families, 20 of them among the 39 invariants. The codebook already had both ends of revision: name what would prove you wrong (F01), and revise (F23). These works fill in the steps between those two ends:
+**1. This shelf mostly adds stages, not new topics.** The 72 paths fall into 39 families, 24 of them among the 39 invariants. The codebook already had both ends of revision: name what would prove you wrong (F01), and revise (F23). These works fill in the steps between those two ends:
 
 - whether evidence is let in at all (admissibility);
 - whether it gets weight once it is in;
 - what weight it gets;
 - whether the conclusion could still move.
 
-They also sort out how standing is earned and kept: idea lineage against evidence lineage, scoped rejection, and dated verdicts. 17 moves are new at the codebook's resolution, and 9 of those are warn paths.
+They also sort out how standing is earned and kept: idea lineage against evidence lineage, scoped rejection, and dated verdicts. 20 moves are new at the codebook's resolution, and 10 of those are warn paths.
 
 **2. Memory carries the largest cluster.** Memory and retrospective rewriting (F85) is this shelf's most frequent family: 5 paths. Two more paths, filed under other codes, are about how history shapes the present: *the past survives as path-shape* and *shared ancestry is not current sameness*. Mill's corpus had no F85 path at all; the Mill Shelf's untested prediction was that his *Autobiography* would. Here the moves are about memory's authority, not its accuracy:
 
@@ -61,6 +62,35 @@ They also sort out how standing is earned and kept: idea lineage against evidenc
 The same people wrote both, so the overlap shows the idea stayed stable over time. It doesn't count as independent confirmation.
 
 **6. One rule is about the ethics of testing as well as its logic.** *Pressure can't manufacture absence* (v2.3): repeated pressure that wears down refusal, boundary or memory can't be used as evidence that those capacities were never there. It is filed under consent (F28), and it is new at the codebook's resolution. It bears directly on any test of a digital mind's boundaries.
+
+**7. The origins are in the early book, and so is the reason the rules exist.** *The Decay of Time* holds the first form of several moves this shelf already had:
+
+- change one assumption and see what cleans up (later *remove a primitive and see what breaks*);
+- a paradox marks an error in the model (later the contradiction door);
+- familiar terms as temporary scaffolds (later *retire loose language*).
+
+Its working notes also carry Daniel's own checks:
+
+- test the idea against a hard constraint (the speed of light rules out a perfect medium);
+- separate the medium from what it carries;
+- update a premise mid-stream;
+- ask how it fits what has been observed.
+
+The 8 warn paths come from the same pages:
+
+- after-the-fact explanation counted as prediction;
+- a catch-all term that absorbs every anomaly;
+- notation taken as derivation;
+- a collaborating system answering the question "does this fit?" with praise.
+
+Those are the failures the August and September rules were later written to prevent.
+
+Three of the early book's paths are new at the codebook's resolution. Two of them separate a reformulation from its claims:
+
+- *a reformulation owes the old results*;
+- *separate the reframing from the consequences that change predictions*.
+
+This is Daniel's own later correction, stated in the terms of the later tools.
 
 ## The paths
 
@@ -134,3 +164,29 @@ The same people wrote both, so the overlap shows the idea stayed stable over tim
 | 6, 7 | **Same instrument, different question** | Keep | Discarding an intermediate outcome and keeping it to condition later readouts are different tasks, needing different records. | What exactly is being asked of this measurement? | F78 | no |
 | 9 | **Small errors cross a horizon** | Warn | Treating an error that is negligible once as negligible after many repetitions. In the paper's example a one-degree rotation adds under one percentage point once and over five after six steps. | How many times will this small error be repeated? | F54 | no |
 | 16 | **A method must win where it can differ** | Keep | If two methods must give the same answers, compare them on error prevention, repair and cost, against a strong baseline rather than a weak one. | Could this comparison actually change anyone's mind? | F65 | no |
+
+### Decay of Time + notes (early)
+
+| Section | Path | Keep / warn | The move | Alice's test | Family | New? |
+|---|---|---|---|---|---|---|
+| Book 1 intro | **Change one assumption and see what cleans up** | Keep | Remove one load-bearing assumption (here, time as a primitive), keep everything else, and see which paradoxes disappear. If they do, the assumption was doing hidden work. | If I drop this one thing, what stops being a problem? | F88 | finer |
+| Preface | **A paradox marks an error in the model** | Keep | Treat a paradox as a pointer to a misapplied assumption, not as a mystery to accept. (The early form of the August contradiction door.) | Which assumption does this paradox depend on? | F08 | no |
+| Notes | **Test the idea against a hard constraint** | Keep | Check a candidate against something already known to hold. Here: space can't be D0, because then information would move instantly, and the speed of light is finite. | What known limit would this break? | F42 | no |
+| Notes | **Ask what is actually changing: the medium or what it carries** | Keep | Separate the carrier from the content before saying what decays. The notes move from 'space decays' to 'space stays stable while the information crossing it decays'. | Is the container changing, or the thing passing through it? | F11 | finer |
+| Notes | **Split one thing into its jobs** | Keep | When one entity seems to do contradictory things, list its functions separately. Here space has two jobs: carrying information and enforcing decay. | How many different jobs am I asking this one thing to do? | F78 | finer |
+| Notes | **Reason from observed change to a necessary imperfection** | Keep | If the world changes at all, whatever carries it can't be perfectly unchanging. Work backward from what is observed to what must be true of the medium. | What must be true for what I see to be possible? | F43 | finer |
+| Notes | **Update a premise mid-stream** | Keep | When a consequence fails, change the premise and say where you were wrong. Here, the earlier claim that the decay rate of space could be changed is dropped. | Which earlier step does this new result overturn? | F23 | no |
+| Notes | **Ask for the external check** | Keep | After building an idea inside, ask directly how it fits what has been observed. | How does this fit what has actually been measured? | F65 | no |
+| Book 1, Note on Language | **Familiar terms as temporary scaffolds** | Keep | Use the old vocabulary to carry meaning across, and say openly that its definitions will shift. (The early form of 'retire loose language'.) | Which of my words am I using only until better ones exist? | F20 | finer |
+| Book 2 preface | **Set out to break your own idea** | Keep | Approach your own framework by trying to find where it fails, not where it fits. | Where would this idea break, if it breaks? | F24 | no |
+| Book 2 preface | **Disclose how the work was made** | Keep | State openly which parts came from where. Here, the preface says the equations were generated by an LLM and invites mathematicians to check them. | Would a reader know which parts I can vouch for? | F15 | finer |
+| Throughout | **A reformulation owes the old results** | Keep | A frame that removes a primitive but claims to keep all of physics has to give back the standard results (time dilation, causal order) by derivation, not by narration. | Can I get the old equations back out of the new frame? | F43 | yes |
+| Throughout | **Separate the reframing from the consequences that change predictions** | Keep | A pure reframing can't be falsified, because it changes no predictions, and that is fine. Any consequence that does change a prediction is a claim, and it needs its own test. | Does this consequence predict anything the old view doesn't? | F01 | yes |
+| Book 2 | **Explaining known results is not predicting them** | Warn | Counting after-the-fact explanations of known experiments as successful predictions. Fitting what is already known costs nothing; a prediction risks being wrong. | Did I say this before I knew the result? | F01 | finer |
+| Book 2 | **A catch-all that absorbs every leftover** | Warn | Sending every result that doesn't fit into one open-ended term (here Ω(D₀)) so that nothing can count against the frame. | Is there any result this term could not absorb? | F02 | no |
+| Book 1 intro | **Certainty ahead of the evidence shown** | Warn | Stating a conclusion as settled ('It is, and here's how we know') when the how isn't shown. | Where is the 'here's how' on the page? | F14 | no |
+| Book 1 | **Notation is not derivation** | Warn | Treating equations as evidence because they look formal, when they were written to express an idea rather than derived and checked. | Was this equation derived and tested, or written to look like the idea? | F65 | yes |
+| Notes | **Answering a fit question with praise** | Warn | Replying to 'does this fit what's observed?' with how profound the idea is, listing matches and leaving out conflicts. (A failure on the helper's side.) | Did the answer name anything that doesn't fit? | F22 | finer |
+| Notes | **A collaborator's agreement is not confirmation** | Warn | Taking enthusiastic agreement from the system that helped build the idea as support for it. | Has anyone checked this who didn't help make it? | F03 | finer |
+| Book 1, ch. 10 | **A new name is not a mechanism** | Warn | Renaming a known unknown (virtual particles become 'recursive ghosts', fields become 'recursive zones') and treating the rename as an explanation. | What does the new name let me predict that the old one didn't? | F20 | no |
+| Book 1, ch. 18 and Book 2, ch. 16 | **Carrying a physical mechanism into mind and death** | Warn | Extending a proposed physical process into claims about consciousness, intuition and what happens at death, without a bridge that would support the transfer. | What links the physics to this conclusion, besides the shared words? | F12 | no |
