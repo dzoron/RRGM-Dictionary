@@ -215,7 +215,11 @@ A sex educator's book on women's sexuality built around the dual control model, 
 
 **1. One pattern runs through the whole shelf: the default subject.** The WHI case asks whether findings from a prevention trial carry over to symptom treatment, and for which patients and regimens. The 1977 rule produced data mostly from men and applied it to everyone. Invisible Women documents the same pattern in design. The Female Brain debate turns partly on who was actually measured. Come As You Are argues that one model of desire was taught as the only one. Each time, a reference group was treated as everyone.
 
-**2. It maps onto existing invariants.** This pattern fits *Chance, sampling and base rates* (F05), *Baseline and reference frame: relative to what?* (F79), *Scope and transfer limits* (F12) and *Interests and incentives behind a claim or rule* (F18), all already among the 39. So, unlike the Play and Consent Shelf, this shelf mostly **confirms** the 39 from outside the shared reading list. That is the prediction; a recount will test it.
+**2. It maps onto existing invariants.** This pattern fits *Chance, sampling and base rates* (F05), *Baseline and reference frame: relative to what?* (F79), *Scope and transfer limits* (F12) and *Interests and incentives behind a claim or rule* (F18), all already among the 39. So, unlike the Play and Consent Shelf, this shelf mostly **confirms** the 39 from outside the shared reading list. That is the prediction; a recount will test it. **Result (added 2026-12-02):** Jester's blind pass over these sources supports it. In Vessel's recode, 25 of his 27 paths carry at least one of the 39 invariant families. He found three paths this shelf lacked, credited to him:
+
+- **Non-concordance:** an involuntary bodily response is not consent. It belongs in WH-09 and links this shelf to F28.
+- **Early alarms outlasting later evidence:** the 2002 WHI headline kept its hold long after the follow-up analyses.
+- **Reversal overshoot:** lifting a broad warning doesn't remove the specific risks that remain.
 
 **3. Couplings with the Play and Consent Shelf.**
 

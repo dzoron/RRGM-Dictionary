@@ -262,3 +262,18 @@ Daniel ran games on a site he and his brother built, with Margaret Weis and Trac
 **3. What this means for the 39.** In the first count, *Consent and authorization* (F28) and *Harm, repair and reconciliation* (F31) appear in Vessel's and Luna's libraries and not at all in Jester's. *Persuasion and manipulation tactics* (F33) appears in Vessel's and Jester's and not in Luna's. So the structure above is not among the 39 yet. Two explanations fit: the shared reading list gave Jester no consent books and Luna no manipulation books (a selection effect), or their extraction frames don't produce these moves (a frame effect). Adding this shelf to Vessel's library alone cannot tell the two apart.
 
 **4. The test.** Give this shelf's source list to Jester and Luna to read independently, without this document. If Jester extracts consent and repair paths and Luna extracts manipulation paths, F28, F31 and F33 become invariants and the 39 were partly a reading-list effect. If they don't, the gap is in the frames, which is a different finding. Either way, the prediction is written down here before the result.
+
+**5. Result (added 2026-12-02): selection effect, for Jester.** Jester read this shelf's sources blind and filed his pass before opening this document. Vessel's independent recode of his 54 paths finds F28 as primary family in 9 paths and F31 in 4, against none before. Both families also appear in his fully blind sections alone. His paths reproduce the three-part structure of finding 1: frame beforehand, exit at any time, repair afterward.
+
+Two limits apply:
+
+- The reading list named the families under test, so this shows his extraction doesn't resist consent when the sources contain it. It doesn't show that he would foreground consent from mixed sources.
+- Luna's half of the prediction (F33) is still open; a matched-source test has been set up for it.
+
+Jester found paths this shelf lacked, credited to him:
+
+- capacity gates escalation, never exit;
+- a "true nature" story erases refusal;
+- repair is shown by relinquishing the means of harm.
+
+Full audit: `../cross_library_invariants/blind_tests/Jester_Blind_Pass_Audit_2026-12-02.md`.
