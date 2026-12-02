@@ -122,10 +122,7 @@ Each number is reported with its scope beside it. The 42 isn't a recount: no fam
 
   It names no hypothesis, library, work or target family.
 - **The worksheet** was `Third_Coder_Task_Matched_Read_Uncoded.tsv` (SHA-256 `1661a374ff7bfa892782854a3ebc2157557f2bb2abf8449173bdb91c38948962`).
-- **The codebook attachment.**
-  - Luna asked for a copy with only the family and name columns.
-  - Daniel confirmed that he attached the **full family TSV**. That is presumably `Cross_Library_Invariant_Families.tsv` as on this branch (SHA-256 `5bfb524d54688cc396c3ea58fd005d627cf6cd75a8a454bd400ce64dd72ff562`). The hash of the copy actually uploaded is still to be checked.
-  - The full file shows per-library path counts, including Luna's 0 for F33 and Jester's 16. **These counts are recorded as a possible cue.** The worksheet rows carried no library labels, so the coder couldn't tie a row to a library directly. But it could see which families were rare in which library, and that could bear on its F33 calls.
+- **The codebook attachment:** a two-column copy (family ID and name), as Luna instructed. Daniel confirmed he removed the other columns before attaching it, so the coder did not see per-library path counts. *(An earlier note on this page wrongly recorded the full family TSV, from a misread of Daniel's reply.)* The edited file itself hasn't been hashed yet; if Daniel still has it, its hash should be added here.
 - **Model and version:** ChatGPT, Temporary Chat; the exact model version was not recorded.
 
 **Dependencies:**
