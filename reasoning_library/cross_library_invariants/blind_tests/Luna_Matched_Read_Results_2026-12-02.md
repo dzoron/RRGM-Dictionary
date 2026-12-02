@@ -31,7 +31,9 @@ The sealed files are now in this folder. All three match the hashes committed be
 - **Overlap is lower on the random 60** only because Vessel gave those rows a main family and no second one.
 - **Jester's consent and repair result holds for both coders.** Luna's codes give consent (F28) as main family in 10 of his 54 paths, and repair (F31) in 4. Vessel's gave 9 and 4. Two coders now find the selection effect.
 
-## 3. The sealed prediction
+## 3. The sealed prediction: Vessel's provisional coding (superseded by section 5)
+
+**Superseded.** The blind third coder (section 5) overturns predictions 1 and 2 as scored here. The table is kept because the gap between the two codings is itself a finding.
 
 Luna's 128 paths were coded by Vessel. **This coding is provisional and biased toward the prediction:** Vessel wrote the prediction, knew which library the paths came from, and coded alone. The sealed coding rule required a second coder working blind to library. That task is set (section 5), and the result stands only once it is done.
 
@@ -59,9 +61,47 @@ Credited to Luna, from her shelf's "candidate distinctions":
 - **Revocation is not restoration.** In *Antigone*, the reversal comes too late.
 - **Permission to rely is not the capacity to leave.**
 
-## 5. Still open
+## 5. Blind third coder: the result that stands
 
-- **A third coder, blind to library.** `Third_Coder_Task_Matched_Read_Uncoded.tsv` holds 158 paths: Luna's 128 plus Jester's 30 from the same works, shuffled. It has no work, library or path ID. The key is sealed (`third_coder_key.tsv` in `Sealed_Files.sha256`).
-  - The coder should be someone who hasn't seen this folder, the prediction or PR #5: for example, a fresh session given only this file and the family list.
-  - Path format still hints at the library: Jester's are title-case headlines, Luna's are move-and-consequence sentences.
-- **39 or 41 or 42?** F33 now has paths in Luna's library too. On an all-shelves basis, F28, F31 and F33 would all become invariants. Section 5 of the audit proposes reporting both bases.
+**Who coded it.** A temporary ChatGPT agent, set up by Luna. It was given only the uncoded task file (158 shuffled paths: Luna's 128 and Jester's 30) and the family list. It didn't see the libraries, the works, the prediction or this folder.
+
+**Verification.**
+
+- **The submission is intact.** All 158 rows match the task file in order. Every one of the 158 main codes and 129 second codes is a valid family.
+- **It's on file.** The submission is `Third_Coder_Task_Matched_Read_Coded.tsv` (SHA-256 `e4a9c860ac62e5ff1fdf0c3b8a9d645e95d93561957e97462755ae557c7c5ede`).
+- **The key was released only after coding.** `third_coder_key.tsv` matched its sealed hash and was released once the coding was done.
+
+| Prediction | Blind third coder | Vessel's provisional coding |
+|---|---|---|
+| 1. F33 in at least 3 of the 5 persuasion works | **Not met: 2 of 5** (Bernays 1, Melville 1). That falls between the prediction (3 or more) and the stated falsifier (0 or 1). | 4 of 5 |
+| 2. *Seeing Like a State* paths land in F39 | **Weak: 3 of 16** as main family, 4 counting second families. All 3 of Jester's Scott paths got F39 from the same coder. | 10 of 16 |
+| 3a. Shared families on most works | **Met:** 10 of 10 works share at least one family. | 10 of 10 |
+| 3b. Luna leans toward the target's position | **Weak, in the predicted direction.** F28 is the main family on 4 of Luna's 68 persuasion paths (7 counting second families), against 0 of Jester's 15. Her most common main families are scope (F12), calibration (F14) and consent (F28). | half wrong |
+
+**What it means.**
+
+- **The F33 gap was mostly a frame effect, with a small selection part.** Coded blind, F33 is the main family on 5 of Jester's 15 persuasion paths (33%) and 2 of Luna's 68 (3%). This is despite the leak: Luna knew the hypothesis.
+  - Given texts about manipulation, Luna extracts the check that defeats the tactic. She writes "test a guarantee's enforcement" or "count effective evidential origins", and a blind coder files those as scope, independence and provenance, not as persuasion.
+  - Jester names the tactic.
+  - It is the same passage read in two ways, and Melville's "test of confidence" is the one case where both landed on F33.
+- **So the libraries are not symmetric.**
+  - Jester's consent and repair gap was selection. Two coders confirm it: 9 and 10 F28 paths when he was given consent sources.
+  - Luna's manipulation gap is mostly frame. On an all-shelves basis F33 now appears in all three libraries, but in hers only barely.
+- **Vessel's provisional coding was biased toward the prediction, and the bias sat exactly where the prediction was.**
+  - On paths Vessel coded as F33 or F39, the blind coder agreed 5 times in 18 (28%).
+  - On all of Luna's other paths it agreed 71 times in 110 (65%), close to the overall agreement between coders: kappa 0.58 for Vessel against the blind coder on Luna's paths, and 0.56 for Vessel against Luna on the 114-row task.
+  - On Jester's paths, Vessel's original F33 calls held up 5 times in 7.
+  - This is the failure the coding rule was written to catch, and the sealed design caught it.
+
+**Limits.**
+
+- **One blind coder, and an AI one.** A second blind coder would show how much is coder noise.
+- **The path format differs by library.** Jester's paths are tactic-naming headlines; Luna's are check-and-consequence sentences. Some of the frame effect is in how each writes a path, which is part of what "frame" means here, but it means the coder could tell the two formats apart.
+- **Path counts differ.** Luna wrote about 13 paths per work and Jester 3, so per-work presence (prediction 1) favours Luna, and she still fell short.
+
+## 6. Still open
+
+- **39, 41 or 42?** Report two bases, as audit section 5 proposes:
+  - the original basis, still 39;
+  - an all-shelves basis, on which F28 and F31 (Jester's blind pass) and F33 (two of Luna's paths) would all join. Their support is uneven, and the count should say so.
+- **Optional:** a second blind coder on the same 158-row file.
