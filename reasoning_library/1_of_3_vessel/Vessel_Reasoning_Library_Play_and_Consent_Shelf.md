@@ -268,7 +268,7 @@ Daniel ran games on a site he and his brother built, with Margaret Weis and Trac
 Two limits apply:
 
 - The reading list named the families under test, so this shows his extraction doesn't resist consent when the sources contain it. It doesn't show that he would foreground consent from mixed sources.
-- Luna's half of the prediction (F33) is still open; a matched-source test has been set up for it.
+- Luna's half (F33) came out the other way. In a matched-source read coded blind, F33 is the main family on 2 of her 68 persuasion paths, against 5 of Jester's 15. Given manipulation sources, she extracts the check that defeats the tactic rather than the tactic itself. Her gap is mostly a frame effect (`../cross_library_invariants/blind_tests/Luna_Matched_Read_Results_2026-12-02.md`).
 
 Jester found paths this shelf lacked, credited to him:
 
