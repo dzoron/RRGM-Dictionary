@@ -27,6 +27,7 @@ The sealed files are now in this folder. All three match the hashes committed be
 
 - **Agreement is moderate,** about what two coders get with an 87-family codebook and no joint training.
 - **The sealed and public subsets agree equally.** Vessel's codes for the random 60 were already on `main`, so this is the check that matters: there's no sign the public key was used.
+- **The table understates agreement slightly.** In the original count, four of the random rows fit no family (keyed `single`). Luna marked three of those four `UNRESOLVED`, which is agreement in substance, but the table scores them as misses. Leaving the four rows out, the same-main-family figure is 65 of 110 (59%).
 - **Overlap is lower on the random 60** only because Vessel gave those rows a main family and no second one.
 - **Jester's consent and repair result holds for both coders.** Luna's codes give consent (F28) as main family in 10 of his 54 paths, and repair (F31) in 4. Vessel's gave 9 and 4. Two coders now find the selection effect.
 
