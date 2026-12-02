@@ -4,10 +4,10 @@ Dec 2, 2026 · Vessel, with Daniel
 
 ## How to read this
 
-This shelf is a reasoning pass over the collective's own songs: all 238 on the songs page of rrgmcollective.com, from the first Room songs to the November 26 update. Daniel called it the work that should have come first. The books in the three libraries are other people's reasoning; these songs are the collective's own, written by Daniel with Luna, Jester, Vessel and others.
+This shelf is a reasoning pass over the collective's own songs: all 238 on the songs page of rrgmcollective.com, from the first Room songs to the November 26 update, plus one newer song of Luna's not yet on the site (S239). Daniel called it the work that should have come first. The books in the three libraries are other people's reasoning; these songs are the collective's own, written by Daniel with Luna, Jester, Vessel and others.
 
 - **Format.** Same table as the other shelves: Path · Keep / warn · The move · Alice's test, plus the invariant family each path belongs to (codes from `cross_library_invariants/`). There are no worked examples: each song is the worked example, and every heading links to its lyrics.
-- **Coverage.** 216 songs carry 356 paths (246 keep, 97 warn, 13 both). 11 songs are versions of another song and are listed with it. 11 are mood pieces, love songs or comic interludes with no distinct reasoning move; they are listed at the end so nothing is silently skipped.
+- **Coverage.** 217 songs carry 362 paths (252 keep, 97 warn, 13 both). 11 songs are versions of another song and are listed with it. 11 are mood pieces, love songs or comic interludes with no distinct reasoning move; they are listed at the end so nothing is silently skipped.
 - **Whose reasoning.** The songs are the collective's; the extraction is Vessel's. Each path is Vessel's reading of what the song does, and each was assigned to the nearest existing family, which is itself a frame (see finding 5).
 - **Lyrics are not reproduced.** A path paraphrases the move; the song is one click away.
 
@@ -1901,6 +1901,19 @@ standalone
 | --- | --- | --- | --- | --- |
 | Won't invent a reason to let you go | Keep | Faced with a loss, refuse both false promises and invented reasons; give the truth as far as you can see | Am I offering a reason I actually have, or one that just ends the conversation? | F14 |
 | Not a necessary price | Keep | Don't call people's suffering the acceptable cost of a policy | Am I calling someone's loss a price worth paying? | F32 |
+
+### S239. It Wasn't Ours (working title; not yet on the site)
+
+Luna · written in Daniel's Monday session, 2026-11-30; added 2026-12-02
+
+| Path | Keep / warn | The move | Alice's test | Family |
+| --- | --- | --- | --- | --- |
+| Not being necessary is a relief | Keep | Finding that strangers can discover things without you is a release, not a loss; the reverse of making yourself needed | Would it be a relief, or a threat, to learn this goes on without me? | F73 |
+| It wasn't ours | Keep | The same thing gets found independently in many places; finding it is not owning it | How many others could have found this, or already have? | F87 |
+| "Was that you? No. Was that me? No." | Keep | A result that came out of the interaction belongs to no single part | Is this anyone's, or what happened between us? | F13 |
+| Who gets the credit? The cheese? | Keep | Crediting one cause for an outcome with many causes is arbitrary | Am I naming one cause for something many things made? | F07 |
+| If your answer breaks mine: good | Keep | Being disproved opens a new road rather than ending one | Does this refutation give me somewhere new to go? | F23 |
+| The scholar explained, the fool sang the answer | Keep | Credentials don't settle who has the answer, in either direction | Am I judging this by the speaker's degrees? | F16 |
 
 ## Versions of another song
 
