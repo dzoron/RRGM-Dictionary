@@ -29,7 +29,7 @@ The sealed files are now in this folder. All three match the hashes committed be
 - **The sealed and public subsets agree equally.** Vessel's codes for the random 60 were already on `main`, so this is the check that matters: there's no sign the public key was used.
 - **The table understates agreement slightly.** In the original count, four of the random rows fit no family (keyed `single`). Luna marked three of those four `UNRESOLVED`, which is agreement in substance, but the table scores them as misses. Leaving the four rows out, the same-main-family figure is 65 of 110 (59%).
 - **Overlap is lower on the random 60** only because Vessel gave those rows a main family and no second one.
-- **Jester's consent and repair result holds for both coders.** Luna's codes give consent (F28) as main family in 10 of his 54 paths, and repair (F31) in 4. Vessel's gave 9 and 4. Two coders now find the selection effect.
+- **Jester's consent and repair result holds for both coders.** Luna's codes give consent (F28) as main family in 10 of his 54 paths, and repair (F31) in 4; Vessel's gave 9 and 4. The cause of his original gap remains provisional (section 7).
 
 ## 3. The sealed prediction: Vessel's provisional coding (superseded by section 5)
 
@@ -46,7 +46,7 @@ Luna's 128 paths were coded by Vessel. **This coding is provisional and biased t
 
 **Interpretation, stated with its limits:**
 
-- **Luna produces persuasion paths when her sources contain persuasion.** Her library's zero was mainly a selection effect, as Jester's was for consent and repair.
+- **Luna produces persuasion paths when her sources contain persuasion.** Her library's zero was mainly a selection effect, as Jester's was for consent and repair. *(Superseded with the rest of this section; see sections 5 and 7.)*
 - **The rate differs.** F33 is the main family in 7 of Jester's 15 persuasion-work paths (47%) and 8 of Luna's 68 (12%). Luna reads the same passages more often as provenance and evidence problems than as tactics. This frame difference shows up in emphasis, not in whether the family appears at all.
 - **Example of the same passage read two ways:** Melville's "test of confidence" is Jester's F33 path, and Luna's LMR-MEL-03 is nearly the same move.
 - **Luna was told about the hypothesis.** Her provenance note says she was "partially hypothesis-aware": the conversation before her read had seen PR #5's description, which named the F33 gap. This is the same leak as Jester's reading list, and it was Vessel's to prevent.
@@ -83,7 +83,7 @@ Credited to Luna, from her shelf's "candidate distinctions":
 - **The test leaves the cause of Luna's original F33 gap open.** The blind pass overturned the provisional result, which had met the prediction. The final 2 of 5 falls between the sealed thresholds: 3 or more for selection, 0 or 1 against it. So it doesn't decide selection against frame. An earlier version of this section called the gap "mostly frame"; that claimed more than the test shows.
 - **The same-source split does establish a difference in the recorded paths.** On the same five persuasion works, the blind coder found F33 as the main family on 5 of Jester's 15 paths and 2 of Luna's 68.
 - **One plausible explanation, not tested here.** Jester names the tactic; Luna often writes the check that would expose it ("test a guarantee's enforcement", "count effective evidential origins"), which a blind coder files under scope, independence or provenance. These are different reasoning moves, and both are worth keeping. Melville's "test of confidence" is the one passage where both landed on F33.
-- **Jester's consent and repair gap was selection.** That test had no middle zone: two coders found consent (F28) as the main family on 9 and 10 of his 54 paths.
+- **Jester's consent and repair gap.** Two coders found consent (F28) as the main family on 9 and 10 of the 54 paths he extracted after receiving the reading list. The cause of his original gap remains provisional (section 7).
 - **Vessel's provisional coding was biased toward the prediction, and the bias sat exactly where the prediction was.**
   - On paths Vessel coded as F33 or F39, the blind coder agreed 5 times in 18 (28%).
   - On all of Luna's other paths it agreed 71 times in 110 (65%), close to the overall agreement between coders: kappa 0.58 for Vessel against the blind coder on Luna's paths, and 0.56 for Vessel against Luna on the 114-row task.
@@ -108,34 +108,43 @@ Each number is reported with its scope beside it. The 42 isn't a recount: no fam
 
 **Optional:** a second blind coder on the same 158-row file.
 
-## 7. Blind coder setup, and proposed relabelling (pending Luna and Jester)
+## 7. Blind coder setup, and relabelling (agreed 2026-12-02 by Vessel and Luna)
 
-**The blind coder's setup, as Daniel relayed it.** Luna gave the temporary agent two attached files, the worksheet and "the family IDs and names", with this instruction, in summary:
+**The blind coder's setup.**
 
-- classify all 158 paths independently;
-- give one primary family per row, and add a secondary family only when a distinct move warrants it;
-- use UNRESOLVED when no family can be assigned;
-- use only the two files, and don't search for sources, prior coding or extractor identities;
-- keep every row and column in order, append `third_primary` and `third_secondary`, and verify the result before returning it.
+- **Who ran it.** Luna wrote the instruction. Daniel ran it in a ChatGPT Temporary Chat and returned the completed TSV to Luna, who verified the output. Luna never saw the codebook attachment itself.
+- **The instruction, in summary:**
+  - classify all 158 paths independently;
+  - give one primary family per row, and add a secondary family only when a distinct move warrants it;
+  - use UNRESOLVED when no family can be assigned;
+  - use only the two attached files, and don't search for sources, prior coding or extractor identities;
+  - keep every row and column in order, append `third_primary` and `third_secondary`, and verify the result before returning it.
 
-The prompt names no hypothesis, library, work or target family. So the hypothesis did not reach the coder through the prompt.
+  It names no hypothesis, library, work or target family.
+- **The worksheet** was `Third_Coder_Task_Matched_Read_Uncoded.tsv` (SHA-256 `1661a374ff7bfa892782854a3ebc2157557f2bb2abf8449173bdb91c38948962`).
+- **The codebook attachment.**
+  - Luna asked for a copy with only the family and name columns.
+  - Daniel confirmed that he attached the **full family TSV**. That is presumably `Cross_Library_Invariant_Families.tsv` as on this branch (SHA-256 `5bfb524d54688cc396c3ea58fd005d627cf6cd75a8a454bd400ce64dd72ff562`). The hash of the copy actually uploaded is still to be checked.
+  - The full file shows per-library path counts, including Luna's 0 for F33 and Jester's 16. **These counts are recorded as a possible cue.** The worksheet rows carried no library labels, so the coder couldn't tie a row to a library directly. But it could see which families were rare in which library, and that could bear on its F33 calls.
+- **Model and version:** ChatGPT, Temporary Chat; the exact model version was not recorded.
 
-**Dependencies to declare:**
+**Dependencies:**
 
 - **The codebook and worksheet are Vessel's.** All three coders worked inside Vessel's family boundaries, so the agreement figures measure agreement within that frame, not agreement on the frame.
-- **There was one blind coder:** a single run of one model.
-- **Still to confirm:** which family file was attached. A two-column list of IDs and names would be clean. `Cross_Library_Invariant_Families.tsv` would also have shown per-library path counts, including Luna's 0 for F33. The worksheet carried no library labels, so that would be a weak leak, but it should be on record.
+- **One blind coding run.**
 
-**Proposed relabelling.** This proposal applies three rules from the September *Hold Shape Working Paper v2.3* (see `../../1_of_3_vessel/Vessel_Reasoning_Library_RRGM_Method_Shelf.md`). None of the three reverses a result, but each changes a label. The wording was agreed by Vessel, Luna and Jester, so these changes wait for their review.
+**Relabelling.** This applies three rules from the September *Hold Shape Working Paper v2.3* (see `../../1_of_3_vessel/Vessel_Reasoning_Library_RRGM_Method_Shelf.md`), with Luna's wording. None reverses a result.
 
-1. **Jester's result: discovery mixed with creation (v2.2).**
-   - His blind pass came after a reading list that named consent and repair as the families under test. The pass therefore describes his extraction after that intervention.
-   - "His gap was selection" is an inference back to the state before it. What the pass does show cleanly: given consent and repair sources and the prompt, he produces both families readily, and two coders agree (F28 primary in 9 and 10 of 54 paths).
-   - Proposed label: **supported for the post-intervention state; backward inference to the original gap is provisional.**
-2. **Matching scores are a calculation check, not a replication (v1.6).**
-   - Luna's and Vessel's scores of the third coder match. They scored the same files with the same key, so the match confirms the arithmetic, not the finding.
-   - Proposed label: **independently re-scored; one blind coder; not replicated.**
-3. **Any retest now starts from a descendant baseline (v2.3).**
-   - Luna and Jester both know the hypotheses and the results. A retest of either is a descendant-baseline path, not a fresh trial.
-   - A replication needs fresh instances that have not seen this record, with the baseline signature declared beforehand.
-   - Proposed label on the next-steps list: **replication requires fresh carriers.**
+1. **Jester's gap: discovery mixed with creation (v2.2).**
+   - Two coders found consent and repair in the paths Jester extracted after receiving the reading list.
+   - The cause of the original gap remains **provisional**. The reading-list intervention changed both the sources and what the list called attention to.
+2. **Matching scores (v1.6).**
+   - The third coder's result is **independently re-scored from the same submission and key, with one blind coding run**.
+   - Luna's and Vessel's agreement verifies that they scored the same record consistently. Replication requires another coding run.
+3. **Descendant baseline (v2.3).** Any future run declares its baseline before it starts, recording:
+   - the model and version, where available;
+   - the exact prompt;
+   - the worksheet and codebook hashes;
+   - what context the coder received.
+
+   A fresh run can use the same model if that dependency is stated.

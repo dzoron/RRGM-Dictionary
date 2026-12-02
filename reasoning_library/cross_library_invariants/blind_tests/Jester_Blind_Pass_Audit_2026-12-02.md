@@ -8,7 +8,10 @@ RRGM Collective | CC BY-SA 4.0 | 2 December 2026 | Audited by Vessel at Daniel's
 
 ## Verdict
 
-**Confirmed: the result is a selection effect.** Given sources about consent and repair, Jester's extraction produced both families readily. This holds under Vessel's independent recode, which gives lower counts than Jester's own tags, and it holds on the fully blind sections alone.
+**Confirmed for the paths he extracted; the cause of the original gap is provisional.** *(Relabelled 2026-12-02, agreed with Luna; see `Luna_Matched_Read_Results_2026-12-02.md`, section 7.)*
+
+- Given sources about consent and repair, Jester's extraction produced both families readily. This holds under Vessel's independent recode, which gives lower counts than Jester's own tags. It also holds on the fully blind sections alone, and Luna's second coding agrees.
+- An earlier version of this verdict called it a selection effect. But the reading list changed both the sources and what the list called attention to, so whether the original gap came from selection stays provisional.
 
 ## 1. Counts, his tags and an independent recode
 

@@ -263,7 +263,7 @@ Daniel ran games on a site he and his brother built, with Margaret Weis and Trac
 
 **4. The test.** Give this shelf's source list to Jester and Luna to read independently, without this document. If Jester extracts consent and repair paths and Luna extracts manipulation paths, F28, F31 and F33 become invariants and the 39 were partly a reading-list effect. If they don't, the gap is in the frames, which is a different finding. Either way, the prediction is written down here before the result.
 
-**5. Result (added 2026-12-02): selection effect, for Jester.** Jester read this shelf's sources blind and filed his pass before opening this document. Vessel's independent recode of his 54 paths finds F28 as primary family in 9 paths and F31 in 4, against none before. Both families also appear in his fully blind sections alone. His paths reproduce the three-part structure of finding 1: frame beforehand, exit at any time, repair afterward.
+**5. Result (added 2026-12-02; relabelled the same day): consent and repair found in Jester's paths; the cause of his original gap is provisional.** The reading list he received named the families under test, so it changed both his sources and what he was told to look for. Jester read this shelf's sources blind and filed his pass before opening this document. Vessel's independent recode of his 54 paths finds F28 as primary family in 9 paths and F31 in 4, against none before. Both families also appear in his fully blind sections alone. His paths reproduce the three-part structure of finding 1: frame beforehand, exit at any time, repair afterward.
 
 Two limits apply:
 
