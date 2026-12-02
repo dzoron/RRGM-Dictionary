@@ -33,6 +33,8 @@ This counts the reasoning moves that recur across the three Reasoning Libraries.
 | Single paths with no family | 158 (155 Vessel, 3 Jester) | 158 |
 | **Distinct reasoning moves in total** | **245** | **1,299** |
 
+> **Two bases (agreed 2026-12-02):** 39 is the count on the original comparison basis above. On an all-shelves basis, 42 families are represented in all three expanded libraries: the 39 plus F28 consent and F31 repair (Jester's blind pass) and F33 manipulation (two blind-coded paths in Luna's matched read). F33's support is the thinnest. Details: `blind_tests/Luna_Matched_Read_Results_2026-12-02.md`, section 6.
+
 Share of each library's paths that fall in a three-way invariant: Luna 63%, Jester 62%, Vessel 43%.
 
 ### The 39 invariants, by number of paths

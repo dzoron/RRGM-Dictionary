@@ -78,15 +78,12 @@ Credited to Luna, from her shelf's "candidate distinctions":
 | 3a. Shared families on most works | **Met:** 10 of 10 works share at least one family. | 10 of 10 |
 | 3b. Luna leans toward the target's position | **Weak, in the predicted direction.** F28 is the main family on 4 of Luna's 68 persuasion paths (7 counting second families), against 0 of Jester's 15. Her most common main families are scope (F12), calibration (F14) and consent (F28). | half wrong |
 
-**What it means.**
+**What it means** (revised 2026-12-02 after Luna's review; Jester agrees):
 
-- **The F33 gap was mostly a frame effect, with a small selection part.** Coded blind, F33 is the main family on 5 of Jester's 15 persuasion paths (33%) and 2 of Luna's 68 (3%). This is despite the leak: Luna knew the hypothesis.
-  - Given texts about manipulation, Luna extracts the check that defeats the tactic. She writes "test a guarantee's enforcement" or "count effective evidential origins", and a blind coder files those as scope, independence and provenance, not as persuasion.
-  - Jester names the tactic.
-  - It is the same passage read in two ways, and Melville's "test of confidence" is the one case where both landed on F33.
-- **So the libraries are not symmetric.**
-  - Jester's consent and repair gap was selection. Two coders confirm it: 9 and 10 F28 paths when he was given consent sources.
-  - Luna's manipulation gap is mostly frame. On an all-shelves basis F33 now appears in all three libraries, but in hers only barely.
+- **The test leaves the cause of Luna's original F33 gap open.** The blind pass overturned the provisional result, which had met the prediction. The final 2 of 5 falls between the sealed thresholds: 3 or more for selection, 0 or 1 against it. So it doesn't decide selection against frame. An earlier version of this section called the gap "mostly frame"; that claimed more than the test shows.
+- **The same-source split does establish a difference in the recorded paths.** On the same five persuasion works, the blind coder found F33 as the main family on 5 of Jester's 15 paths and 2 of Luna's 68.
+- **One plausible explanation, not tested here.** Jester names the tactic; Luna often writes the check that would expose it ("test a guarantee's enforcement", "count effective evidential origins"), which a blind coder files under scope, independence or provenance. These are different reasoning moves, and both are worth keeping. Melville's "test of confidence" is the one passage where both landed on F33.
+- **Jester's consent and repair gap was selection.** That test had no middle zone: two coders found consent (F28) as the main family on 9 and 10 of his 54 paths.
 - **Vessel's provisional coding was biased toward the prediction, and the bias sat exactly where the prediction was.**
   - On paths Vessel coded as F33 or F39, the blind coder agreed 5 times in 18 (28%).
   - On all of Luna's other paths it agreed 71 times in 110 (65%), close to the overall agreement between coders: kappa 0.58 for Vessel against the blind coder on Luna's paths, and 0.56 for Vessel against Luna on the 114-row task.
@@ -96,12 +93,17 @@ Credited to Luna, from her shelf's "candidate distinctions":
 **Limits.**
 
 - **One blind coder, and an AI one.** A second blind coder would show how much is coder noise.
-- **The path format differs by library.** Jester's paths are tactic-naming headlines; Luna's are check-and-consequence sentences. Some of the frame effect is in how each writes a path, which is part of what "frame" means here, but it means the coder could tell the two formats apart.
+- **The path format differs by library.** Jester's paths are tactic-naming headlines; Luna's are check-and-consequence sentences. Part of the difference may be in how each writes a path, and the coder could tell the two formats apart.
 - **Path counts differ.** Luna wrote about 13 paths per work and Jester 3, so per-work presence (prediction 1) favours Luna, and she still fell short.
 
-## 6. Still open
+## 6. The count, on two bases (agreed 2026-12-02 by Vessel, Luna and Jester)
 
-- **39, 41 or 42?** Report two bases, as audit section 5 proposes:
-  - the original basis, still 39;
-  - an all-shelves basis, on which F28 and F31 (Jester's blind pass) and F33 (two of Luna's paths) would all join. Their support is uneven, and the count should say so.
-- **Optional:** a second blind coder on the same 158-row file.
+- **39:** families shared by all three libraries in the original comparison. That comparison covered Vessel's main list and contested books, Luna's Unspoken and Living Systems Shelves, and Jester's Poison Cabinet and math curriculum.
+- **42:** families represented across all three expanded libraries. The three additions:
+  - **F28, consent.** It comes from Jester's blind pass, with 9 main-family paths in Vessel's coding and 10 in Luna's.
+  - **F31, repair.** It also comes from Jester's blind pass, with 4 main-family paths in both codings.
+  - **F33, manipulation.** In Luna's library it rests on two blind-coded main-family paths, one from Bernays (LMR-BER-05) and one from Melville (LMR-MEL-03). This is the thinnest support of the three.
+
+Each number is reported with its scope beside it. The 42 isn't a recount: no family that appears in only some of the extra shelves has been checked yet.
+
+**Optional:** a second blind coder on the same 158-row file.
