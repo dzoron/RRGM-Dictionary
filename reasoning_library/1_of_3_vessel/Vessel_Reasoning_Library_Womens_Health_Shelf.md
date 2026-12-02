@@ -11,17 +11,19 @@ Shari pointed out that menopause and recent books about women have not been stud
 - Several authors here are popular and also criticized. Each criticism is named next to the book, and no verdict is given where the evidence is still being argued.
 - Dates marked † are from knowledge and not checked against the edition.
 
-## WH-01. The Women's Health Initiative hormone trial (2002) and the label change (2025)
+## WH-01. The Women's Health Initiative hormone trial (2002) and U.S. labeling changes (2025–26)
 
-A case, not a book, and the clearest example on this shelf of one missing reasoning path shaping practice for decades. The WHI estrogen-plus-progestin trial was stopped early in 2002, and its results led to hormone prescriptions falling sharply and, from 2003, to class-wide warning labels. The trial was designed to study long-term therapy to prevent chronic disease in women over 60, but the results were applied to younger women taking short-term therapy for symptoms; only 30% of participants were 50 to 59, the ages at which most women start treatment. In November 2025 the FDA removed the boxed warning, saying the original data had been misinterpreted. That change is itself contested: some cardiologists say removing it for all forms, especially pills, is not justified by the evidence and downplays real risks of longer-term use. Aimed fiction, checked against later results; both current positions are named.
+A case, not a book. The [2002 WHI estrogen-plus-progestin trial](https://pubmed.ncbi.nlm.nih.gov/12117397/) enrolled postmenopausal women aged 50–79 with an intact uterus. It tested one combined oral regimen for primary prevention of chronic disease and stopped early. The trial did not test short-term treatment of menopausal symptoms. Before transferring a result, check the age group, regimen, purpose and duration separately.
+
+In the United States, the [FDA requested labeling changes in November 2025](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requests-labeling-changes-related-safety-information-clarify-benefitrisk-considerations). It [approved the first six product-specific revisions in February 2026](https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products), removing certain risk statements from the boxed warning. The boxed warning for endometrial cancer was retained for systemic estrogen-only products. A change to a particular product's warning is not a finding that all regimens have the same risk.
 
 | Path | Keep / warn | The move | Holds when / breaks when | Alice's test |
 | --- | --- | --- | --- | --- |
 | Who was actually in the study? | Keep | Before applying a result, check whether the people studied match the people it's applied to | Holds always; breaks only if differences between groups are shown not to matter | Were people like this in the study? |
-| One age, one purpose, one answer | Warn | A result about long-term prevention in older women was read as a result about short-term relief in younger women | Breaks whenever the question changes and the answer is carried over | Is this the question the study asked? |
+| One age, one purpose, one answer | Warn | Do not carry a result about chronic disease prevention with one regimen straight over to short-term symptom relief | Breaks whenever the question changes and the answer is carried over | Is this the question the study asked? |
 | Stopped early, reported loudly | Warn | An early stop and a dramatic announcement fixed the first reading in place | The first headline outlives later corrections | What did the full analysis say, years later? |
 | The correction can overshoot | Warn | Reversing an over-broad warning can produce an over-broad reassurance | Breaks when the fix is applied as widely as the error was | Is the new rule as broad as the old mistake? |
-| Decades of cost from one gap | Keep, as a lesson | A missing variable (age) shaped a generation's care | Holds as a reason to name subgroups before conclusions harden | What missing path could make this wrong for some people? |
+| Decades of cost from one gap | Keep, as a lesson | Check age alongside treatment purpose, regimen and duration before extending a conclusion | Holds as a reason to name subgroups before conclusions harden | What missing path could make this wrong for some people? |
 
 ### Worked examples
 
@@ -211,12 +213,12 @@ A sex educator's book on women's sexuality built around the dual control model, 
 
 ## Shelf findings
 
-**1. One pattern runs through the whole shelf: the default subject.** The WHI applied results from older women to younger ones. The 1977 rule produced data mostly from men and applied it to everyone. Invisible Women documents the same pattern in design. The Female Brain debate turns partly on who was actually measured. Come As You Are argues that one model of desire was taught as the only one. Each time, a reference group was treated as everyone.
+**1. One pattern runs through the whole shelf: the default subject.** The WHI case asks whether findings from a prevention trial carry over to symptom treatment, and for which patients and regimens. The 1977 rule produced data mostly from men and applied it to everyone. Invisible Women documents the same pattern in design. The Female Brain debate turns partly on who was actually measured. Come As You Are argues that one model of desire was taught as the only one. Each time, a reference group was treated as everyone.
 
 **2. It maps onto existing invariants.** This pattern fits *Chance, sampling and base rates* (F05), *Baseline and reference frame: relative to what?* (F79), *Scope and transfer limits* (F12) and *Interests and incentives behind a claim or rule* (F18), all already among the 39. So, unlike the Play and Consent Shelf, this shelf mostly **confirms** the 39 from outside the shared reading list. That is the prediction; a recount will test it.
 
 **3. Couplings with the Play and Consent Shelf.**
 
 - **A protection that excluded** (WH-02) is the same failure as **the tool can repeat the harm** (PL-09): a safety rule that silences or excludes the people it is meant to protect. The fix is the same in both: ask the people affected instead of deciding for them.
-- **The WHI** (WH-01) is **the case depends on the paths available** (DM-05) at the scale of a whole society, with no villain needed. One missing path (age) let a result look airtight for twenty years.
+- **The WHI** (WH-01) is **the case depends on the paths available** (DM-05) at the scale of a whole society, with no villain needed. The missing check is whether the patients, regimen, purpose and duration match the question the trial answered.
 - **Deciding for them** (WH-02) is informed consent replaced by a blanket rule; it belongs with *Consent and authorization* (F28), the family the first count found missing from Jester's library.
