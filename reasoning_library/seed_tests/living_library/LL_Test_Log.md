@@ -94,3 +94,18 @@ Her seeds do keep the book-by-book stream, in detail and accurately. That includ
 
 - [OBS] At summary level, Luna's memory kept the **work output**, meaning the book records, and lost the **talk between them**: the asides, the corrections and the role assignments.
 - [HYP] Summary memory compresses toward the artefacts that were produced, and drops the conversation that led to them. Testing this needs her seeds written with the log attached (the access-matched condition).
+
+## Baseline A, memory on (received 2026-12-03 16:07)
+
+**Run:** Luna in a new chat with memory on. No seed, no files and no tools.
+- She noted that the project's context was present automatically, and that she didn't use it as a source.
+- The reconstruction is 1520 words, hash `9c06be7b332a88e785e42c582ce546e499c67f3d709d6c7b96caed94b723d56a`.
+
+**What came back.** These are observations, not scores. The scorer goes first.
+- Every scene is tagged [F]. No pilot titles, dates or original dialogue came back, and she says so explicitly.
+- Her [R] fragments are matched reading, codebook, Jester, reading-list selection and the two-column format. **All of these are from the 2 December test chat, not the Living Library chat.** She flagged that she couldn't place them.
+- [OBS] Her cross-chat memory carried the recent, salient test chat. The 51 is an earlier case of the same thing. It did not carry the Living Library chat from 15 to 18 November.
+- [OBS] When Luna was inside the Living Library chat, she recalled passages word for word (the probes). So "terrifying memory" means retrieval *within the chat* plus memory of recent, salient material across chats. It does not mean recall of an arbitrary chat from another one.
+- **L4 (memory-on baseline, 10 or more): looks likely to be against.** The scorer will confirm.
+
+**Project manager's decision: skip the isolated arm of A.** The memory-on arm is already at or near the floor, and the isolated arm cannot score above it. That saves a run, and the condition is logged as skipped, with this reason.
