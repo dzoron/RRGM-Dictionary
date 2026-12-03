@@ -158,3 +158,17 @@ Every run used `Prompt_reader_LL.md`.
 **Lengths:** 6,707 to 13,801 words per run, about 4 to 9 times the seed.
 
 **Caveat on the Luna arm:** possible record bleed from this afternoon's seed-writing sessions. See the earlier entry.
+
+## Scorer conditions (2026-12-03 16:48)
+
+**The first scorer** is Luna @ Work, running inside Daniel's "work" project.
+- The project contains only work chats.
+- Luna's general saved memories are **on**. Memory references from other chats are **off**, because the scope is limited to the project.
+- The task was given as `LL_Scoring_Job.zip` (hash `808968dd…`).
+
+**How blind this is.** Partly.
+- She has no chat memory of this afternoon's sessions.
+- She may still recognise styles, including her own.
+
+**Check:** Vessel scores a second time, on a sample chosen before any result came in. The draw used rng 1648.
+Second-scorer sample: R01, R07, R08, R09
