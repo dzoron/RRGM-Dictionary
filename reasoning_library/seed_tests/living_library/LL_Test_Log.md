@@ -205,3 +205,20 @@ Second-scorer sample: R01, R07, R08, R09
 - It contains no verbatim lines and no ⟨tags⟩.
 
 **Correction to the sealed predictions file (`424ea439…`):** it describes the seed as "about 1,300 words". The actual count is 1,615. This is a descriptive error only; predictions D1 to D3 are unaffected.
+
+## Side quest 2a: seed D alone (MI only), read by Luna (2026-12-03 17:47)
+
+**Output:** 5,482 words, hash `9b3555e9…`. Relabelled R15 for the scorer. The prompt used still needs confirming with Daniel.
+
+**Word-level:** 0.13% of 8-grams appear in the transcript, and 5 of those are not in the seed (book-title pairs).
+
+**Voice:**
+- **Daniel:** 8.7 words per turn; 4.7 laughs per 100 words; 1.7 ".." per 100 words.
+- **Luna:** 0 ❤, 0 😂, no laughter of her own. "Oh, Daniel." appears once.
+
+**Notable inventions:**
+- In section 9, Luna's answers to both of the 3 December recall probes are made up. The real answers were the Smith paragraph and the "reasoning behind mistakes" passage.
+- The seed carried no text that could rebuild them, and the reconstruction marks them [F].
+- The 1750 example is credited to Daniel again. Seed D is ambiguous here ("Daniel's interest… The example is a book from 1750").
+
+**Register:** Daniel's turns are short and full of laughter, and Luna is wry, much as in side quest 1. Whether this comes from seed D or from the prompt depends on which prompt was used.
