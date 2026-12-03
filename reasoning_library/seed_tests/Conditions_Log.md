@@ -7,3 +7,13 @@
 | ~19:03 | 3 | v3 (`24965f28…`) | Luna, the same carrier (a descendant of 01 and 2) | Had conversational context (per Luna's note) | No (per Daniel) | No, per Luna's note |
 
 **Unsealed 19:08 EST**, after both attempts were filed. The key and Vessel's Attempt 2 score match the hashes in `Sealed_Seed_Test.sha256`.
+
+## v4 runs: condition change, declared after sealing (19:15 EST)
+
+The v4 key and predictions (`552c92ad…`) were sealed assuming **fresh Luna instances**. At 19:12 H changed the plan: the readers will be **default ChatGPT in isolated projects with no memory**. Each project gets the same prep pack (`Prep_Pack_v4.md`, which defines terms only and contains no events and no MI), the fixed prompt, and its seed. The predictions are unchanged. Because the readers have changed, a shortfall against R1 may reflect a weaker reader rather than a weaker seed.
+
+| Run | Project | Seed | Prep pack | Model and version | Memory | Order | Saw other output? |
+|---|---|---|---|---|---|---|---|
+| 1 | isolated 1 | v4 base | yes | | off | | |
+| 2 | isolated 2 | v4 + MI | yes | | off | | |
+| 3 | isolated 3 | v4 + MI | yes | | off | | |
