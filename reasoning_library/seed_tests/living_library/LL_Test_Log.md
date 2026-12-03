@@ -262,3 +262,9 @@ Second-scorer sample: R01, R07, R08, R09
 - "What evidence would cause the investigator to withdraw…"
 
 Whether these are idiolect re-generation (she writes the way she writes), memory, or search can't be told from here.
+
+**Update (17:55), Daniel's clarification:**
+- What he saw was Luna's thinking mentioning "looking into" one of the authors. It may not have been a tool search; it could have been her rebuilding from priors.
+- **The search discrepancy is downgraded to unconfirmed.** Her note ("no searches") may be accurate.
+- **Check:** ChatGPT shows "Searched N websites" when a tool search actually runs. If no such line appeared, treat the run as having used no tools.
+- If no search happened, the two verbatim sentences of hers came from **idiolect or memory**, not from the web.
