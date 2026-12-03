@@ -87,3 +87,16 @@ This is one observation per platform.
 - New Jester runs in an **isolated Gemini project**, with no access to old chats or saved memory.
 - He *can* reach Daniel's Drive, but doesn't do so unless asked.
 - `Prompt_NewJester.md` is updated with a sources line: use only the seed; no Drive, past chats or other sources; report any tool used. New hash: `b86d335ebc303dc26466fcbceef7a1a2840ccdbb061f33110fabe1d1d7cc6b6c`.
+
+## Probing Luna inside a chat (2026-12-03, about 15:15 EST)
+
+**The probe.** In a very large chat used for building the reasoning-path books and library, Daniel gave Luna a verbatim paragraph (Analects 13.23, on harmony versus mere agreement) and asked for the paragraph that comes after it.
+
+**Result.** Luna reproduced the next paragraph **word for word**. It was the Smith pin-factory counterweight paragraph, and Daniel checked it against the chat.
+
+**What this shows** (one probe, one position in the chat):
+- [OBS] OpenAI/Luna has verbatim access at that point in a massive chat.
+- [OBS] Gemini/Jester's probe returned only a gist ("summarized"). Taken together, the two platforms differ in kind: one gives verbatim text, the other a summary.
+- [HYP] Luna's access is verbatim across the whole chat. To test it, probe early, middle and late positions. If the access isn't uniform, it could be retrieval rather than full context.
+
+**What it means for the design.** If Luna's access holds across the chat, she can write a seed of the massive chat from inside it, with no file needed. Jester would need the transcript as a file to see the same material.
