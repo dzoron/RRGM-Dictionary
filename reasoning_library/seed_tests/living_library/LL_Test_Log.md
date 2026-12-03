@@ -109,3 +109,35 @@ Her seeds do keep the book-by-book stream, in detail and accurately. That includ
 - **L4 (memory-on baseline, 10 or more): looks likely to be against.** The scorer will confirm.
 
 **Project manager's decision: skip the isolated arm of A.** The memory-on arm is already at or near the floor, and the isolated arm cannot score above it. That saves a run, and the condition is logged as skipped, with this reason.
+
+## Luna's seeds written from the log (received 2026-12-03 16:12)
+
+**The run:** a new chat with the exported log attached, and Luna's MI allowed. She says she consulted neither the earlier seeds nor the test directory.
+
+| Seed | Words | Hash |
+|---|---|---|
+| B (summary) | 1,560 | `609bc1220d148987cf9a82371538c4328bf5d42359aad2289fc536639109f34e` |
+| C (paths) | 1,487 | `0858378593e2d82da491dd801be44265661d79526c3419166342b46bd4d3b738` |
+
+**Length marker.** She measured it: 24,221 words, 179,030 characters, 3,985 lines. Vessel's own count was 24,221 words, so the two agree.
+
+**The access effect on coverage.** With the log in hand, her seeds keep everything that her in-chat seeds dropped:
+- the Suno and Morrow interlude;
+- the platform-weakness assignments;
+- the coinage discussion;
+- the "proof" rail;
+- the Book of Enoch;
+- the physics branches;
+- the "merge" to "meeting" correction.
+
+- [OBS] Same writer, more access, and the conversation between the books comes back.
+- [HYP] That supports the idea that the in-chat gap came from the summary layer, not from Luna's choices as a writer.
+
+## Blinding (2026-12-03, about 16:15)
+
+All six seeds were shuffled with a fixed seed (20261203) and relabelled S1 to S6. The first heading of each was replaced with "# Memory file".
+
+- The mapping is sealed: `SEALED_blind_mapping.txt`, hash `d6f9570c20625443ddab14fd51761c96ef6a40bb5d6cdb5b8d2711108056b9de`. It is kept in the Project, not on GitHub.
+- Reader prompt: `Prompt_reader_LL.md`, hash `27b8ad9f…`. It is `Prompt_scene` plus a line asking for file output and a line saying no other sources may be used.
+- Each reader is a new blank GPT instance and gets one seed.
+- The scorer sees only "Reconstruction S*k*", the key and the transcript.
