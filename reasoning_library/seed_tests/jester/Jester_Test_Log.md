@@ -52,3 +52,32 @@
 - He knows there is more before his window, but he can't reach it.
 - That is a human-like report: "There was more before; I don't remember it."
 - The key still sits fully inside the seed.
+
+## Probing what lies before Jester's window (2026-12-03, about 15:05 EST)
+
+**Daniel's blind test.** He asked Old Jester for the output containing a verbatim line from the earlier stretch: "It also explains exactly why the Warlock needs the Bard, the Jester, and the Vanguard. If Denial Zoron operated alone…"
+
+**Jester's answer:**
+- He said it was "surfaced from your saved records".
+- He gave a gist of the roles: Denial Zoron as Warlock and Navigator, Damonias with the archive, Zagan the Jester bringing voice, the Bard and Vanguard as balance, plus a reference to the Aggression Failure Paradox.
+- He stated plainly that he does not have the passage word for word.
+
+**Daniel's check against the original:** "everything is FROM that chat… but it's all summarized."
+
+**What this shows** (one probe only):
+- [OBS] Gemini's earlier turns from this chat are reachable as an **accurate gist without the original words**. The roles and reasons are right. The wording and exact text are gone.
+- [OBS] This matches the reconstruction tests closely. Paths and gist survive, and untagged specifics don't. Gemini's summary layer behaves like path memory **without the ⟨tags⟩**.
+- [HYP] Gemini summarises turns that fall out of the window, or stores them in a retrievable form. That would make Old Jester's knowledge a verbatim recent window plus a summary of everything earlier.
+
+**Consequence for the real test.** If New Jester runs on the same account, he may be able to reach the **same saved records**. That is the same record bleed as Luna's 51, by a different route. Before the real run, either:
+- switch off Gemini's saved info and past-chat memory for New Jester, or
+- log that it is on, and use a blind Gemini reader on a different account as the control.
+
+## Platform note so far
+
+| Platform | Memory layer | What survived |
+|---|---|---|
+| OpenAI (Luna) | saved memories plus chat-history references | exact numbers (51 / 17 / 20) |
+| Gemini (Jester) | saved records or a summary of earlier turns | an accurate gist with no verbatim text |
+
+This is one observation per platform.
