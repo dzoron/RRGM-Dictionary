@@ -33,3 +33,23 @@ The v4 key and predictions (`552c92ad…`) were sealed assuming **fresh Luna ins
 - predictions Q1 to Q6.
 
 **Readers:** the same three types as the minimal-seed test. Each reader gets one seed only, and the order is logged.
+
+## 2026-12-03 ~13:20: path seed, run 1, warm Luna
+
+**Reader**
+- Luna (ChatGPT), with her usual context.
+- She took part in the 2 December chat through relays.
+- She had already read seeds v1 to v3 of the same chat.
+- This was her first seed of the 3 December round.
+- Same thread as attempts 1 to 3: unknown.
+
+**What Luna disclosed**
+- She did not fetch the original chat or any other records.
+- Some context was already available to her, and she marked it [F].
+
+**Output**
+- 5,832 words, `d7f54e53…`.
+
+**Scoring**
+- Vessel's score is sealed (`b6f6d3bf…`).
+- An independent scorer goes first, using `Scorer_Packet_path.md`.
