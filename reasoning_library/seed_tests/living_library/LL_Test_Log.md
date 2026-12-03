@@ -43,3 +43,22 @@ Two keys came in. Both were hashed before any seed was read. Vessel's seeds were
 - **One item is in the wrong category.** Q11 is filed as a "who did what" question but asks a "what exactly" question.
 - **Coverage is skewed.** Its Parts 9 and 10 reach only about 65% to 75% of the chat, plus the final probe. Books 15 to 34 have almost no coverage.
 - [HYP] This fits the earlier Gemini probe: older turns are reached as an accurate summary, but without exact positions.
+
+## The writers had different access (logged 2026-12-03 16:00)
+
+**What Daniel saw, watching Luna's reasoning:**
+- She can pull up exact passages when asked for them (cued recall).
+- When she composes output, such as writing the seeds, she appears to work from summaries.
+- When she is given the whole log as a file, she can go through all of it.
+
+**The consequence for this test:**
+- **Vessel** wrote B and C with the full transcript file in context.
+- **Luna** is writing B and C from inside the chat, at summary level, without the file.
+
+So L6, the writer effect, is now mixed with an **access effect**. If the seeds differ, the cause could be the writer, or it could be what each writer had to work from.
+
+**Option** (not yet decided): a second pair of seeds from Luna, written with the log file attached. That would separate the two causes:
+- same writer, different access → the access effect;
+- same access, different writer → the writer effect.
+
+**A parallel from human memory:** cued recall beats free recall. A cue brings back an exact item that the person could not produce unprompted.
