@@ -17,3 +17,19 @@ The v4 key and predictions (`552c92ad…`) were sealed assuming **fresh Luna ins
 | 1 | isolated 1 | v4 base | yes | | off | | |
 | 2 | isolated 2 | v4 + MI | yes | | off | | |
 | 3 | isolated 3 | v4 + MI | yes | | off | | |
+
+## 2026-12-03: path-memory test set up
+
+**Format** (Daniel's design):
+- A question, then reasoning paths with a tag for who used each one, with no answers, then a result.
+- Facts go in ⟨tags⟩ only where no path could rebuild them, on the step that produced them.
+
+**Seed:**
+- Built by Vessel from the record of this session.
+- 451 words, `fd6e7875…`.
+
+**Sealed before any run** (`0699263a…`):
+- the split between tagged and untagged facts (8 and 8);
+- predictions Q1 to Q6.
+
+**Readers:** the same three types as the minimal-seed test. Each reader gets one seed only, and the order is logged.

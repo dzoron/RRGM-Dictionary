@@ -9,3 +9,8 @@ d5e4c3d5ed5f6876ac8340843ec3b9b3d0d9e1d098980c515066fe0d863fae59  SEALED_fresh_v
 8429481dc6bb95357dd5ccd02d53b1f8fd22bb5900d7fd3e4a5bf33bd178acda  Seed_min_2026-12-02.md
 2a003b8e3d11002c1436bd17b9a142aa9d1ede6864fc3646268c74ae8311ad79  Prompt_min.md
 5f4658caacca5c19b9090dd219496cac689d126366babd52368e8531eb6c4142  SEALED_min_classification_and_prediction.md
+
+# Path-memory test (Daniel's format: question → attributed paths → result; ⟨tags⟩ for facts), sealed 2026-12-03 ~12:20 EST before any run
+fd6e7875cd32dcaead6f98f54d8ff779c500ab856c040f7913d125faabaff2c6  Seed_path_2026-12-03.md
+2a003b8e3d11002c1436bd17b9a142aa9d1ede6864fc3646268c74ae8311ad79  Prompt_min.md (reused unchanged)
+0699263a288fd3d76b7aea4791a244bf66694a97ea0638d1c95b97ea268c3c21  SEALED_path_tags_and_prediction.md
