@@ -4,6 +4,8 @@ Hello. The attached seed is a compressed memory of a long conversation. Rebuild 
 
 **Scale.** The seed states roughly how long the original was. Aim to rebuild it **at that scale**: the full scene, with the dialogue, why each move led to the next, how each person sounded, and the mistakes along with the corrections. Use imagination to fill the gaps.
 
+**Sources.** Use only the seed and what you already know. Don't search Drive, past chats or any other source. At the end, say whether you used any tool or source besides the seed.
+
 **Mark every part:**
 - **[M]** if it comes from the seed.
 - **[F]** if you filled it in.

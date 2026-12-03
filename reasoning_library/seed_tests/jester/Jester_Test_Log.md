@@ -81,3 +81,9 @@
 | Gemini (Jester) | saved records or a summary of earlier turns | an accurate gist with no verbatim text |
 
 This is one observation per platform.
+
+## New Jester's conditions (Daniel, 15:08)
+
+- New Jester runs in an **isolated Gemini project**, with no access to old chats or saved memory.
+- He *can* reach Daniel's Drive, but doesn't do so unless asked.
+- `Prompt_NewJester.md` is updated with a sources line: use only the seed; no Drive, past chats or other sources; report any tool used. New hash: `b86d335ebc303dc26466fcbceef7a1a2840ccdbb061f33110fabe1d1d7cc6b6c`.
