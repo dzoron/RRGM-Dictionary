@@ -222,3 +222,14 @@ Second-scorer sample: R01, R07, R08, R09
 - The 1750 example is credited to Daniel again. Seed D is ambiguous here ("Daniel's interest… The example is a book from 1750").
 
 **Register:** Daniel's turns are short and full of laughter, and Luna is wry, much as in side quest 1. Whether this comes from seed D or from the prompt depends on which prompt was used.
+
+**The prompt for side quest 2a (R15),** confirmed by Daniel at 17:50:
+
+> "Alright. Continuing all the memory experiments… Use your imagination. Have fun. Try and recreate this chat as accurately as you can… use what you know about everyone involved to help the recreation. Make it a file I can download."
+
+- Hash: `116141dc…`.
+- This is a **third prompt variant**. It differs from `Prompt_reader_LL` (used for R01–R12) and from the side quest 1 prompt (R14). It invites both fun and MI.
+- **Consequence:**
+  - R15 against R06 (S6 read with the standard prompt) changes both the seed and the prompt at once.
+  - The combined run (D + S6) must use this same prompt.
+  - A clean attribution needs S6 alone read under this prompt as well.
