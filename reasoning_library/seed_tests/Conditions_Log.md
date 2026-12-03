@@ -97,3 +97,19 @@ The v4 key and predictions (`552c92ad…`) were sealed assuming **fresh Luna ins
   - fresh GPT: 4,691 words;
   - cold Luna: 4,708 words.
 - Warm Luna produced a scene from `Prompt_min` alone (5,832 words). Her goal came from MI (goal bleed). The cold readers' goal came from the goal line.
+
+## 2026-12-03 14:08: Daniel's prediction
+
+Daniel's prediction: "Luna will score LOWER than an empty agent."
+- The file is `Daniel_Prediction_path.txt`, hash `1068cb16…`.
+
+**Timing.** The upload reached Vessel at 14:08. That was after Vessel had reported the scores from all three runs.
+- Vessel can't verify when the file was written. The timestamp shows only when it was uploaded.
+- Daniel says it was blind. Log it as **his statement, without a timestamp that can be checked.**
+
+**Result on the key items, as scored by the independent scorer:**
+- fresh reader: 15
+- warm Luna: 14
+- cold Luna: 13
+
+Both Lunas scored lower than the fresh reader, so the prediction holds on the key. On the tagged and untagged facts, all three readers tied.
