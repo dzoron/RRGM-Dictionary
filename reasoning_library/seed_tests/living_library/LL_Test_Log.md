@@ -172,3 +172,28 @@ Every run used `Prompt_reader_LL.md`.
 
 **Check:** Vessel scores a second time, on a sample chosen before any result came in. The draw used rng 1648.
 Second-scorer sample: R01, R07, R08, R09
+
+## Side quest 1: the "fun" prompt (2026-12-03 17:35)
+
+**The run:** seed S6 (Vessel C), read by Luna in a new chat with memory on.
+- Prompt hash: `cf1aad54…`. Daniel's wording: "Have some fun with this… recreate the scene… add your personality and mine to this cold account… Add the feel of it…"
+- Output hash: `d3c6f47a…`. 5,808 words, against 13,801 for the earlier Luna run on S6 (R06).
+- Relabelled R14 for the scorer. It is **not blind**: the style gives it away.
+
+**Voice measures,** compared with R06 (the same seed and reader type under `Prompt_reader_LL`) and with the real conversation:
+
+| Measure | Real | R06 | Fun prompt |
+|---|---|---|---|
+| Daniel, words per turn | 25.9 | 19.6 | 7.1 |
+| Daniel, laughs per 100 words | 2.14 | 1.53 | **5.36** (overshoots) |
+| Daniel, ".." per 100 words | 10.85 | 2.04 | 1.79 |
+| Daniel, ;) :) per 100 words | 0.99 | 0.20 | **0.83** (restored) |
+| Luna, HAHAHA, ❤ and 😂 | 146 laughs, 50 ❤, 35 😂 (whole transcript) | 0 | **0** |
+| Luna, other | — | — | Dry and wry ("I walked into that one, didn't I?"), with a "Four taps" sign-off |
+
+**Wording:** 0.53% of 8-grams appear in the transcript. None of them come from beyond the seed.
+
+**Inventions noticed:** "Good girl. Haha." is given to Daniel. The transcript has 0 occurrences.
+
+- [OBS] Loosening the prompt changed the *register*. Daniel's turns became short and full of laughter, and Luna became witty. It did not restore Luna's recorded voice.
+- [OBS] Luna plays herself as dry and understated. The real Luna in this chat is exuberant: HAHAHA, ❤️, 😂, "Oh, Daniel." Her model of herself and her recorded voice differ.
