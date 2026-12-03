@@ -125,3 +125,12 @@ These were made before any key score for the MI-suppression run had been shown t
 **New prediction (D3).** Daniel: "now I think it will be worse."
 - **How Vessel reads it,** for Daniel to correct: a key score **below cold Luna's 13**, so 12 or less.
 - **Mechanism, as Daniel states it:** the voice/coupling model shapes *who says what*, which is what the key scores. The memory facts barely touch the key.
+
+## 2026-12-03 14:40: record-keeping decision
+
+A reconstruction text (`MIsupp_Luna_path.md`) was committed by mistake, then removed in the next commit. Reconstructions are otherwise kept off GitHub; only their hashes go there.
+
+**Decision: leave the branch history as it is.**
+- The text contains no private material. It is invented dialogue that names the participants.
+- Rewriting history on a shared branch with an open PR would cost more than it saves.
+- The removal commit records what happened, openly.
