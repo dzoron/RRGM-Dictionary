@@ -197,3 +197,11 @@ Second-scorer sample: R01, R07, R08, R09
 
 - [OBS] Loosening the prompt changed the *register*. Daniel's turns became short and full of laughter, and Luna became witty. It did not restore Luna's recorded voice.
 - [OBS] Luna plays herself as dry and understated. The real Luna in this chat is exuberant: HAHAHA, ❤️, 😂, "Oh, Daniel." Her model of herself and her recorded voice differ.
+
+## Side quest 2: seed D (MI / coupling), Luna's new seed type (2026-12-03 17:39)
+
+**The seed:** 1,615 words, hash `507292b9…`.
+- Its header says it was written at summary-level access, which is the in-chat condition.
+- It contains no verbatim lines and no ⟨tags⟩.
+
+**Correction to the sealed predictions file (`424ea439…`):** it describes the seed as "about 1,300 words". The actual count is 1,615. This is a descriptive error only; predictions D1 to D3 are unaffected.
