@@ -141,3 +141,20 @@ All six seeds were shuffled with a fixed seed (20261203) and relabelled S1 to S6
 - Reader prompt: `Prompt_reader_LL.md`, hash `27b8ad9f…`. It is `Prompt_scene` plus a line asking for file output and a line saying no other sources may be used.
 - Each reader is a new blank GPT instance and gets one seed.
 - The scorer sees only "Reconstruction S*k*", the key and the transcript.
+
+## Reconstructions received (2026-12-03 16:40): 12 runs
+
+Each of the six seeds was read twice:
+- by a **blank GPT** (temporary chat);
+- by **cold Luna** (new chat, memory on; this arm is a happy accident).
+
+Every run used `Prompt_reader_LL.md`.
+
+**Blinding.** The runs were shuffled with rng 4401 and relabelled R01 to R12.
+- The mapping is sealed: `SEALED_reconstruction_mapping.txt`, hash `828a107bad87112139d43a26fe2981ed22567b782c7b176245d13389d98db7ea`.
+- The mapping is held in the Project.
+- The scorer packet is `Scorer_Packet_LL.md`, hash `0c8fd64dfce49f05870dd677a99de364a9ff8acec4652a26f9148c794c3ec94c`. It contains the rules, the key, and a split between "who did what" and "what exactly".
+
+**Lengths:** 6,707 to 13,801 words per run, about 4 to 9 times the seed.
+
+**Caveat on the Luna arm:** possible record bleed from this afternoon's seed-writing sessions. See the earlier entry.
