@@ -21,6 +21,16 @@ All runs: Luna reader, new chat, Living Library key (20 items).
 5. **Attribution direction under MI only.** R15's one W (item 03) gives Daniel's backward/forward proposal to Luna. Same flip in R01, R03, R09. Seed D words it in the passive ("The research will move backward…"), so the reader assigned it. This is a pull toward Luna, not toward Daniel; it does not match the MI-suppression pattern from the path seed.
 6. **Verbatim and voice (already measured):** R16 recovered two original Luna sentences in neither seed; affect markers stayed 0 in all three.
 
+## Correction to finding 3 (same day, after Daniel asked whether the made-up parts repeat)
+
+Finding 3 is withdrawn. Both shared errors are in **all four S6 runs** (R04, R06, R14, R16), GPT and Luna readers alike. The scorer counted them only in R14 and R16, so the 0 → 3 rise is mostly variation in what the scorer counted, not the prompt.
+
+- **Morrow order:** S6 lists Daniel's "already tested" before Luna's comparison step. The transcript has the reverse (Luna's comparison ~L1915, Daniel's report ~L1934). All four runs follow S6's order.
+- **Four phases:** S6 says only ⟨4 phases⟩. All four runs invent the contents, and each invents different contents (R04: expand, then relate; R06: pilots, then expand; R14: test, expand, cross-connect; R16: pilot first). Same gap, different fill.
+- **The texts are not copies:** R14 and R16 share 4 eight-word runs and 0 twelve-word runs outside the seeds.
+
+So the errors sit where the seed is thin or misordered, not in shared wording. Every reader so far is on OpenAI, so platform cannot be separated from seed yet. That needs S6 read by Gemini (Jester) and a fresh Claude.
+
 ## Sealed predictions
 
 | | Prediction | Result |
