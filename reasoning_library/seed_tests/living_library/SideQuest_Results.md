@@ -10,7 +10,8 @@ All runs: Luna reader, new chat, Living Library key (20 items).
 | R15 | D only (MI) | SQ2 "use what you know" | 4 | 1 | 15 | 2 | 2 | 3 |
 | R06 | S6 only (ES) | reader prompt | 16 | 0 | 4 | 8 | 8 | 0 |
 | R14 | S6 only (ES) | SQ1 "have fun" | 15 | 0 | 5 | 8 | 7 | 3 |
-| R16 | D + S6 (MI × ES) | SQ2 | 15 | 0 | 5 | 8 | 7 | 3 |
+| R16 | D + S6 (MI × ES), one after the other | SQ2 | 15 | 0 | 5 | 8 | 7 | 3 |
+| R17 | D + S6 (MI × ES), given together, fresh chat | SQ2 (to confirm) | 15 | 0 | 5 | 8 | 7 | 3 |
 
 ## Findings
 
@@ -30,6 +31,26 @@ Finding 3 is withdrawn. Both shared errors are in **all four S6 runs** (R04, R06
 - **The texts are not copies:** R14 and R16 share 4 eight-word runs and 0 twelve-word runs outside the seeds.
 
 So the errors sit where the seed is thin or misordered, not in shared wording. Every reader so far is on OpenAI, so platform cannot be separated from seed yet. That needs S6 read by Gemini (Jester) and a fresh Claude.
+
+## R17 and tone (added 18:30)
+
+R17 scored exactly as R16 and R14: same five items missing (09, 10, 17, 18, 20), same three invented errors. Vessel's sealed second score (0e49c638…) matched the independent score item for item. Facts are capped by what S6 holds; how the seeds are delivered doesn't change them.
+
+Tone does change. One extractor, applied to all six runs (Burrows' delta on function words: lower = closer to the real speaker):
+
+| Run | Seed | Daniel delta | Daniel laughs /100w (real 2.14) | Daniel ".." /100w (real 10.85) | Daniel ;) :) /100w (real 0.99) | Luna delta | Luna emoji /100w (real 0.52) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| R04 (GPT) | S6 | 0.976 | 0.72 | 1.85 | 0.00 | 1.027 | 0 |
+| R06 | S6 | 0.858 | 1.53 | 2.04 | 0.20 | 1.156 | 0 |
+| R14 | S6, "have fun" | 1.165 | 6.81 | 2.11 | 1.13 | 1.045 | 0 |
+| R15 | D only | 1.206 | 4.74 | 1.54 | 0.38 | 0.913 | 0 |
+| R16 | D + S6 | 0.918 | 3.67 | 1.69 | 1.13 | **0.834** | 0 |
+| R17 | D + S6 together | **0.819** | 3.23 | 1.17 | 0.88 | 0.916 | 0.07 |
+
+- The combined runs are the closest to both real voices on word choice. "Have fun" alone and D alone overshoot Daniel (very short turns, too much laughing).
+- No run recovers Daniel's ".." pauses (real 10.85 per 100 words, runs 1–2), Luna's bold, or her addressing Daniel by name. These are the largest remaining tone gaps.
+- Reading: S6 sets the facts, D shifts the voice, and the combination gets both. This is a split by dimension: MI × ES shows up in tone, not in facts.
+- Caveats: n = 1 per cell, prompts differ between R06, R14 and R15–R17, and the extractor splits Luna's turns into paragraphs. Earlier per-turn numbers for R14–R16 came from a different extractor and are not comparable to this table.
 
 ## Sealed predictions
 
@@ -51,4 +72,4 @@ So the errors sit where the seed is thin or misordered, not in shared wording. E
 
 S6 alone under the SQ2 prompt, new chat. If it scores 15 with 2 invented-wrong and no 1750 error, then D's whole contribution to MI × ES was one error and some texture.
 
-Hashes: Scores_R14 8187fdd7…, Scores_R15 16f3deb9…, Scores_R16 d5cc0052…
+Hashes: Scores_R17 80368bc3…, Scores_R14 8187fdd7…, Scores_R15 16f3deb9…, Scores_R16 d5cc0052…
