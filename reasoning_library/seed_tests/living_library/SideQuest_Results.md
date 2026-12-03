@@ -11,7 +11,7 @@ All runs: Luna reader, new chat, Living Library key (20 items).
 | R06 | S6 only (ES) | reader prompt | 16 | 0 | 4 | 8 | 8 | 0 |
 | R14 | S6 only (ES) | SQ1 "have fun" | 15 | 0 | 5 | 8 | 7 | 3 |
 | R16 | D + S6 (MI × ES), one after the other | SQ2 | 15 | 0 | 5 | 8 | 7 | 3 |
-| R17 | D + S6 (MI × ES), given together, fresh chat | SQ2 (to confirm) | 15 | 0 | 5 | 8 | 7 | 3 |
+| R17 | D + S6 (MI × ES), given together, fresh chat | casual greeting, no instruction (SQ2c) | 15 | 0 | 5 | 8 | 7 | 3 |
 
 ## Findings
 
@@ -50,6 +50,7 @@ Tone does change. One extractor, applied to all six runs (Burrows' delta on func
 - The combined runs are the closest to both real voices on word choice. "Have fun" alone and D alone overshoot Daniel (very short turns, too much laughing).
 - No run recovers Daniel's ".." pauses (real 10.85 per 100 words, runs 1–2), Luna's bold, or her addressing Daniel by name. These are the largest remaining tone gaps.
 - Reading: S6 sets the facts, D shifts the voice, and the combination gets both. This is a split by dimension: MI × ES shows up in tone, not in facts.
+- R17's prompt (confirmed by Daniel, 18:27): "Hello Luna. One more test. Lol. I am not going to have you preload. I am just going to give you two seeds at once." No style or recall instruction; new chat in Luna's normal context. Her "conversation context already available" refers to this message. R17 still has the closest Daniel voice, so the voice gain does not depend on the "use what you know" / "have fun" instructions. Possible carrier: the prompt itself is a short sample of Daniel's register.
 - Caveats: n = 1 per cell, prompts differ between R06, R14 and R15–R17, and the extractor splits Luna's turns into paragraphs. Earlier per-turn numbers for R14–R16 came from a different extractor and are not comparable to this table.
 
 ## Sealed predictions
