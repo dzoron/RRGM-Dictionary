@@ -62,3 +62,35 @@ So L6, the writer effect, is now mixed with an **access effect**. If the seeds d
 - same access, different writer → the writer effect.
 
 **A parallel from human memory:** cued recall beats free recall. A cue brings back an exact item that the person could not produce unprompted.
+
+## Luna's in-chat seeds (received 2026-12-03 16:03)
+
+| Seed | Words | Hash |
+|---|---|---|
+| Luna B (summary) | 1,512 | `b881af206dca502db44fd7fa3793c2a33771ad5484a5ab0d471aa2512e50ae35` |
+| Luna C (paths) | 1,375 | `f8e1f2b028da0a5524086925782047be258009f3620f1d4958cabc839fb7d5ad` |
+
+**How she wrote them:**
+- **Length marker:** "unavailable (complete original transcript not accessible…)". She declined to estimate. Jester gave a figure that was too low.
+- **Her own note on her source:** "Early portions are available as recovered summaries rather than a continuous verbatim transcript." This confirms that she wrote at summary level.
+- **Scope:** her seeds run past the end of the export, into the memory-test discussion on 3 December. The key covers the export only.
+
+**Coverage observation.** This is a term check, made after the key was received. It is not a score.
+
+Both of Luna's seeds leave out the conversation that happened *between* the book records:
+
+| Missing from Luna's seeds | Present in Vessel's? |
+|---|---|
+| the copyright opening and the Foundational 100 v0.1 | yes |
+| the Suno / Morrow interlude | yes |
+| the platform-weakness assignments (J: taboo; Vessel: mythic) | yes |
+| the coinage and restriction discussion | yes |
+| the "proof" rail | yes |
+| Daniel learning from the library, and the Book of Enoch | yes |
+| the three-branch physics plan | yes |
+| Daniel's correction from "merge" to "meeting" | yes |
+
+Her seeds do keep the book-by-book stream, in detail and accurately. That includes the edition caveats, J's Malleus files and the v11 maths.
+
+- [OBS] At summary level, Luna's memory kept the **work output**, meaning the book records, and lost the **talk between them**: the asides, the corrections and the role assignments.
+- [HYP] Summary memory compresses toward the artefacts that were produced, and drops the conversation that led to them. Testing this needs her seeds written with the log attached (the access-matched condition).
