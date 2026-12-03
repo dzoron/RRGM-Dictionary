@@ -34,3 +34,21 @@
 - A long theory chat, around 30,000 tokens.
 - A seed of at most 2,000 tokens.
 - A key written without the seed in view: by Daniel picking items by position, or by a separate instance given only the transcript.
+
+## Seed 2 and key 2 (2026-12-03, about 15:01 EST), after Daniel scrolled back in the chat
+
+| File | Words | Hash |
+|---|---|---|
+| `Jester_SEED_2.md` | 666 | `529c0d7b88ad5997b2d71533b57ca0a4cf5113b00d488fc5ffcb5e9428456c27` |
+| `Jester_KEY_2.md` | 677 | `9b5c52a3f4e720fe5b1ecb3f735040f9f5ce091eeb4fea89247c2dedb1b815f6` |
+
+**The sample did not grow.**
+- Seed 2 covers the same 20 turns, from the syntax error to "Ignore this .. LOL".
+- Seed 1's opening move (the install footprint, scorched-earth joke) has been dropped.
+- The key covers the same 10 parts and the same 20 items, with slightly fuller answers (items 2 and 6).
+- Scrolling in the interface did not change what the model can see. The context loaded for Gemini is set on the server side, not by how far the page is scrolled.
+
+**What changed is the length marker.** Jester now writes: "plus an earlier stretch of setup/debugging that is much longer overall" and "visible turns (part of a longer session)".
+- He knows there is more before his window, but he can't reach it.
+- That is a human-like report: "There was more before; I don't remember it."
+- The key still sits fully inside the seed.
