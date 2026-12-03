@@ -43,3 +43,8 @@ c1b647ffe14a5e36d90a6653d9ae522917ddda1eab38624a89da555ecc8fb07e  Score_Comparis
 # MI-suppression run (Daniel's design), sealed 2026-12-03 ~14:20 EST before the run
 9bb0ec58931bf954b188399b006c58b1f6b15d222f0b01426a8fd6b4e1606728  Daniel_Prediction2_path.txt
 1580bc7c23b30273ecb069fc6d89499813520c06255181849e94cbb90ba72827  SEALED_MI_suppression_predictions.md
+
+# MI-suppression run (Luna, new thread, system memory on, "don't use your own MI") 2026-12-03 ~14:30 EST
+623172acdf23c40c13a5a6f6971999455e60d37b3877ee14c567afa7fb22b3fb  MIsupp_Luna_path_PARTIAL.md (first attempt, cut off at Part II; not scored)
+a6816f5c1db57fd81dde3a3d0b8433955df376660ed147149f041e3f0c4a9c3f  MIsupp_Luna_path.md (full rerun, new thread, "create as a file")
+e144d75ce5face1be68a70a4f6c432a71814bb94c2991484645f6cb5a5ba8406  SEALED_Vessel_Score_MIsupp_Luna_path.md (Vessel second scorer; held)
