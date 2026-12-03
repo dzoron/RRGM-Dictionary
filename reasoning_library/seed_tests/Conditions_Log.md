@@ -53,3 +53,21 @@ The v4 key and predictions (`552c92ad…`) were sealed assuming **fresh Luna ins
 **Scoring**
 - Vessel's score is sealed (`b6f6d3bf…`).
 - An independent scorer goes first, using `Scorer_Packet_path.md`.
+
+## 2026-12-03 ~13:54: path seed, run 2, fresh GPT reader
+
+**Reader:** default ChatGPT. To confirm with Daniel:
+- which prompt it got;
+- whether it was a new isolated project;
+- whether it had the prep pack.
+
+**Output:** 4,691 words, `a448672a…`.
+
+**Protocol slip.** The scene-measure seal promised that the bridge key (S1) would be hashed before any cold or fresh output was read. This output arrived before the key was written. For this run, S1 and R2 are therefore **not blind**.
+- Remedy proposed: seal the bridge key now, before cold Luna, and run a second fresh reader for a blind S1.
+
+**Seed erratum, found by Vessel while preparing the bridge key.** `Seed_path` Q2 has "[Vessel] compare with blind coder → split the observation from the hypothesis".
+- In the record, the [OBS]/[HYP] split was **caught by a fresh reader working only from the seed**. The relabel was committed at 19:56 (`78127f0`), after the comparison and after seed v1.
+- Vessel applied the relabel, but it was not Vessel's own move in sequence. The path seed credits Vessel with a catch it did not make unprompted.
+- This affects no item on the 18-item key. It does affect S1 (that bridge) and any scoring at the scene level.
+- The fresh GPT reader reproduced the seed's version, so the error carried through to the reconstruction.
