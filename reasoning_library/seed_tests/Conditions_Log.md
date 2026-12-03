@@ -113,3 +113,15 @@ Daniel's prediction: "Luna will score LOWER than an empty agent."
 - cold Luna: 13
 
 Both Lunas scored lower than the fresh reader, so the prediction holds on the key. On the tagged and untagged facts, all three readers tied.
+
+## 2026-12-03 14:33: Daniel's ruling on the D2-gate, and a new prediction
+
+These were made before any key score for the MI-suppression run had been shown to Daniel. Vessel's score is sealed (`e144d75c…`) and the independent scorer has not yet filed.
+
+**Ruling.** Style familiarity *is* the pull. Daniel: "That's exactly what I said was throwing her off… she moved the parts that might help her and kept the parts that would make it worse."
+- **D2-gate: fails.** The memory facts were removed, but the coupling and style model stayed.
+- **D2-claim: not tested.**
+
+**New prediction (D3).** Daniel: "now I think it will be worse."
+- **How Vessel reads it,** for Daniel to correct: a key score **below cold Luna's 13**, so 12 or less.
+- **Mechanism, as Daniel states it:** the voice/coupling model shapes *who says what*, which is what the key scores. The memory facts barely touch the key.
