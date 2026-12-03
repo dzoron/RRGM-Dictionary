@@ -29,3 +29,9 @@ fe98be027c5792f0f91063a13371dd7c08cde51cd8aa527fb53f74c1407c7ede  SEALED_scene_m
 # Path seed, run 2: fresh GPT reader (2026-12-03 ~13:54 EST)
 a448672a74a73d2623898a2ee5128785508ab607e337dc5bd2afb0ff5e1cd4c8  FreshGPT_path_reconstruction.md
 4c9d4bddd3cf77cb6b3b2abd94399fa511bcbb07d04e714103f9ce2549c3cfbf  SEALED_Vessel_Score_FreshGPT_path.md (Vessel second scorer; held)
+
+# Path seed, run 3: cold Luna (Prompt_scene; no chat history; OpenAI system memory ON) 2026-12-03 ~13:58 EST
+7bb0f143462582df5dd6c90c84e2a373d99337d71b19d00fdb2648b42c2aaede  ColdLuna_path_reconstruction.md
+27d5fd273f603264363e6ca7aced09098b4da1a0d6266a89e68ec1747e1df933  SEALED_Vessel_Score_ColdLuna_path.md (Vessel second scorer; held)
+# Bridge key (S1) — written AFTER warm/fresh/cold runs read; exploratory for those three, blind for any later run
+212c1c57a960cf269be292b7e2440937b4993596857606b392536f843ed873ed  Bridge_Key_path.md

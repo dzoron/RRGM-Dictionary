@@ -71,3 +71,20 @@ The v4 key and predictions (`552c92ad…`) were sealed assuming **fresh Luna ins
 - Vessel applied the relabel, but it was not Vessel's own move in sequence. The path seed credits Vessel with a catch it did not make unprompted.
 - This affects no item on the 18-item key. It does affect S1 (that bridge) and any scoring at the scene level.
 - The fresh GPT reader reproduced the seed's version, so the error carried through to the reconstruction.
+
+## 2026-12-03 ~13:58: path seed, run 3, cold Luna
+
+**Reader:** Luna with no chat history, but with OpenAI system memory on. That system has two layers: saved memories, and compressed chat-history references, only part of which Daniel can see.
+
+**Prompt:** `Prompt_scene.md`.
+
+**Output:** 4,708 words, `7bb0f143…`.
+
+**Record bleed confirmed.** Cold Luna gave unseeded specifics: a Method Shelf of 51 paths, 17 new and 20 finer, with memory as the largest cluster. These match commit `41ffcd7` exactly. Warm Luna also gave 51.
+- So "cold" in this round means *no chat context*, not *no record*.
+- A truly cold Luna would need system memory switched off.
+
+**Second protocol slip.** The bridge key was meant to be sealed before cold Luna's run. It was written after.
+- S1 is exploratory for all three runs.
+- The key is now hashed (`212c1c57…`).
+- The bridge count is corrected from 19 to 18, because one arrow is in the legend.
