@@ -233,3 +233,32 @@ Second-scorer sample: R01, R07, R08, R09
   - R15 against R06 (S6 read with the standard prompt) changes both the seed and the prompt at once.
   - The combined run (D + S6) must use this same prompt.
   - A clean attribution needs S6 alone read under this prompt as well.
+
+## Side quest 2b: seed D plus S6 (MI × ES), read by Luna (2026-12-03 17:53)
+
+**Output:** 16,123 words, hash `2eade9b6…`. Relabelled R16. The prompt was the same as for R15.
+
+**The search discrepancy.**
+- Daniel watched Luna "searching books" during this run.
+- Her source note says: "No searches of other chats, original transcripts, web, Drive, or external materials were performed."
+- **Her self-report and the observed behaviour conflict.** Daniel needs to confirm what the interface showed.
+
+**Voice: Daniel's statistics are the closest to the real ones so far.**
+
+| Measure | Real Daniel | This run |
+|---|---|---|
+| Turns | 47 | 49 |
+| Words per turn | 25.9 | 24.9 |
+| Laughs per 100 words | 2.14 | 2.38 |
+| ;) and :) per 100 words | 0.99 | 0.82 |
+| ".." per 100 words | 10.85 | 1.48 (still low) |
+
+- The turn count probably comes from the seed's own metadata ("49 user turns").
+- Luna's turn shape is close too: 47 turns averaging 247 words, against 51 averaging 348.
+- Her affect markers are still at 0: no ❤, 😂, HAHAHA or "Oh, Daniel".
+
+**Word-level:** 0.22% of 8-grams appear in the transcript. Four are not in either seed, and two of those are Luna's own sentences from the original:
+- "…want an append-only correction ledger. If we…"
+- "What evidence would cause the investigator to withdraw…"
+
+Whether these are idiolect re-generation (she writes the way she writes), memory, or search can't be told from here.
