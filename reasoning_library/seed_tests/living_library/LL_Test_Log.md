@@ -23,3 +23,23 @@ The Luna chat "Greeting Luna Fourtaps", exported 2026-12-03 15:24.
 - Luna's B and C seeds.
 - Baseline A: Luna with no seed, isolated and with memory on.
 - The blank-reader runs.
+
+## Answer keys (2026-12-03, about 15:54 EST)
+
+Two keys came in. Both were hashed before any seed was read. Vessel's seeds were already sealed before either key existed.
+
+| Key | Hash | Verdict |
+|---|---|---|
+| Temporary ChatGPT (blank instance) | `030b8e8e…10a` | **Used.** |
+| Jester Sr (Gemini) | `37fc2460…6e6` | **Not used.** Kept as data. |
+
+**The Temporary ChatGPT key.**
+- It counted 100 messages and split them into ten groups of ten.
+- Every item comes with evidence and the line it came from. Vessel checked all 20 line citations against the source, and all 20 match.
+- The items run from 1% to 98% of the way through the chat.
+
+**The Jester Sr key.**
+- **It contradicts itself.** It says there are 54 messages, then cites messages 60, 74 and 94. Its Part 7 cites messages 42 and 44, which fall outside that part's stated range of 34 to 38.
+- **One item is in the wrong category.** Q11 is filed as a "who did what" question but asks a "what exactly" question.
+- **Coverage is skewed.** Its Parts 9 and 10 reach only about 65% to 75% of the chat, plus the final probe. Books 15 to 34 have almost no coverage.
+- [HYP] This fits the earlier Gemini probe: older turns are reached as an accurate summary, but without exact positions.
