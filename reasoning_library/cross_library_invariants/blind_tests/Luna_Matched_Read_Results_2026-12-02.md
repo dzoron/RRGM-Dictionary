@@ -35,7 +35,7 @@ The sealed files are now in this folder. All three match the hashes committed be
 
 **Superseded.** The blind third coder (section 5) overturns predictions 1 and 2 as scored here. The table is kept because the gap between the two codings is itself a finding.
 
-Luna's 128 paths were coded by Vessel. **This coding is provisional and biased toward the prediction:** Vessel wrote the prediction, knew which library the paths came from, and coded alone. The sealed coding rule required a second coder working blind to library. That task is set (section 5), and the result stands only once it is done.
+Luna's 128 paths were coded by Vessel. **This coding is provisional and exposed to the prediction:** Vessel wrote the prediction, knew which library the paths came from, and coded alone. The sealed coding rule required a second coder working blind to library. That task is set (section 5), and the result stands only once it is done.
 
 | Prediction | Result (Vessel's provisional coding) |
 |---|---|
@@ -84,11 +84,13 @@ Credited to Luna, from her shelf's "candidate distinctions":
 - **The same-source split does establish a difference in the recorded paths.** On the same five persuasion works, the blind coder found F33 as the main family on 5 of Jester's 15 paths and 2 of Luna's 68.
 - **One plausible explanation, not tested here.** Jester names the tactic; Luna often writes the check that would expose it ("test a guarantee's enforcement", "count effective evidential origins"), which a blind coder files under scope, independence or provenance. These are different reasoning moves, and both are worth keeping. Melville's "test of confidence" is the one passage where both landed on F33.
 - **Jester's consent and repair gap.** Two coders found consent (F28) as the main family on 9 and 10 of the 54 paths he extracted after receiving the reading list. The cause of his original gap remains provisional (section 7).
-- **Vessel's provisional coding was biased toward the prediction, and the bias sat exactly where the prediction was.**
+- **Disagreement between Vessel and the blind coder concentrated exactly where the prediction was.** *(Relabelled 2026-12-02, 20:00. A fresh seed-only reader separated the observation from its cause, and the claim originally stated here as fact is the cause.)*
+  - [OBS] The disagreement concentrated in the predicted families.
+  - [HYP] The leading explanation is prediction-linked bias in Vessel's coding. The alternative is that F33 and F39 are simply harder or more ambiguous to code. Against the alternative: Vessel's F33 calls on Jester's paths held up 5 times in 7. That doesn't settle it, because Jester's paths name tactics more directly. Telling the two apart needs a second blind coder scoring both sets.
   - On paths Vessel coded as F33 or F39, the blind coder agreed 5 times in 18 (28%).
   - On all of Luna's other paths it agreed 71 times in 110 (65%), close to the overall agreement between coders: kappa 0.58 for Vessel against the blind coder on Luna's paths, and 0.56 for Vessel against Luna on the 114-row task.
   - On Jester's paths, Vessel's original F33 calls held up 5 times in 7.
-  - This is the failure the coding rule was written to catch, and the sealed design caught it.
+  - Catching this disagreement is what the coding rule was written for, and the sealed design caught it.
 
 **Limits.**
 
