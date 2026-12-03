@@ -88,3 +88,12 @@ The v4 key and predictions (`552c92ad…`) were sealed assuming **fresh Luna ins
 - S1 is exploratory for all three runs.
 - The key is now hashed (`212c1c57…`).
 - The bridge count is corrected from 19 to 18, because one arrow is in the legend.
+
+## 2026-12-03 14:00: confirmations from Daniel
+
+- The fresh GPT reader (run 2) got `Prompt_scene.md`, not `Prompt_min`.
+- Cold Luna (run 3) also got `Prompt_scene.md`.
+- **R1 (S0, task interpretation): support.** With the goal line, both cold readers produced scenes, mainly dialogue and transitions:
+  - fresh GPT: 4,691 words;
+  - cold Luna: 4,708 words.
+- Warm Luna produced a scene from `Prompt_min` alone (5,832 words). Her goal came from MI (goal bleed). The cold readers' goal came from the goal line.
