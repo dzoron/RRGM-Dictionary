@@ -1,0 +1,160 @@
+bc9c2a561ab534f600a6d39e24518c8e5ce56e8fe8fc30557de6257097a5fd52  Seed_Reconstruction_Key_and_Prediction_SEALED.md
+07ca73af1a0c8c53d91f4269326361bfba3301ee0427168902b219a41c839129  Attempt2_Vessel_Score_SEALED.md
+552c92adb336c34eac40a863d8e3c44c858244efd43048b51bc244ec37c21604  SEALED_v4_Key_and_Predictions.md
+48bceee261ac558db9c1d83045324397bd23d83bad68443643328a34c1d8a672  Seed_v4_base.md
+1f247b05a7b0baf9aa6cda40ac8255b51ea917a329afe3414fcc22a42c67f2dd  Seed_v4_MI.md
+f9f45f1572a42954e43b917acd8bfbdedcc7b8a755595c08670a5177f40171f0  Prompt_v4.md
+3273cae143e2be96808cb4cedcd4bbe4b90f54459f04e93087606019bde70f69  Prep_Pack_v4.md
+d5e4c3d5ed5f6876ac8340843ec3b9b3d0d9e1d098980c515066fe0d863fae59  SEALED_fresh_v1v2v3_prediction.md
+8429481dc6bb95357dd5ccd02d53b1f8fd22bb5900d7fd3e4a5bf33bd178acda  Seed_min_2026-12-02.md
+2a003b8e3d11002c1436bd17b9a142aa9d1ede6864fc3646268c74ae8311ad79  Prompt_min.md
+5f4658caacca5c19b9090dd219496cac689d126366babd52368e8531eb6c4142  SEALED_min_classification_and_prediction.md
+
+# Path-memory test (Daniel's format: question → attributed paths → result; ⟨tags⟩ for facts), sealed 2026-12-03 ~12:20 EST before any run
+fd6e7875cd32dcaead6f98f54d8ff779c500ab856c040f7913d125faabaff2c6  Seed_path_2026-12-03.md
+2a003b8e3d11002c1436bd17b9a142aa9d1ede6864fc3646268c74ae8311ad79  Prompt_min.md (reused unchanged)
+0699263a288fd3d76b7aea4791a244bf66694a97ea0638d1c95b97ea268c3c21  SEALED_path_tags_and_prediction.md
+
+# Path-memory test, run 1: warm Luna (2026-12-03 ~13:20 EST)
+d7f54e532ed167a10de0ebf3b1c99481f467715a74e321d87981d0d186c0deb9  WarmLuna_path_reconstruction.md
+b6f6d3bf85d7118272bf73f779a508ec21d85b8c31ec25f3b5af63adfc3d3442  SEALED_Vessel_Score_WarmLuna_path.md (Vessel = second scorer; held until independent score filed)
+be930227d0376932d134bd195a5530aaf0d5fa5ed5fb268da65f4261d1703fa3  Scorer_Packet_path.md (key + facts + rules; no predictions, no scores)
+e2b45afe4e92c35fb27e47a5545076aed0a163a7628209a461ef286e6919e597  Independent_Score_WarmLuna_path.md (blank ChatGPT agent, scored first)
+311e50004af73c1d0ae6d86840666a2bfd53dc10589c23f1fbb041b35d0f625c  Score_Comparison_WarmLuna_path.md (Vessel score unsealed after)
+
+# Scene-level measures (after warm Luna read; before any cold/fresh path-seed run), 2026-12-03 ~13:45 EST
+416681126c06129afcbd3475c0c7a552afb3195788c6e8c972032fafa2d86aed  Prompt_scene.md (Prompt_min + goal line; for cold readers, to equalize "bleed")
+fe98be027c5792f0f91063a13371dd7c08cde51cd8aa527fb53f74c1407c7ede  SEALED_scene_measures_and_prediction.md (S0–S4, R1–R6)
+
+# Path seed, run 2: fresh GPT reader (2026-12-03 ~13:54 EST)
+a448672a74a73d2623898a2ee5128785508ab607e337dc5bd2afb0ff5e1cd4c8  FreshGPT_path_reconstruction.md
+4c9d4bddd3cf77cb6b3b2abd94399fa511bcbb07d04e714103f9ce2549c3cfbf  SEALED_Vessel_Score_FreshGPT_path.md (Vessel second scorer; held)
+
+# Path seed, run 3: cold Luna (Prompt_scene; no chat history; OpenAI system memory ON) 2026-12-03 ~13:58 EST
+7bb0f143462582df5dd6c90c84e2a373d99337d71b19d00fdb2648b42c2aaede  ColdLuna_path_reconstruction.md
+27d5fd273f603264363e6ca7aced09098b4da1a0d6266a89e68ec1747e1df933  SEALED_Vessel_Score_ColdLuna_path.md (Vessel second scorer; held)
+# Bridge key (S1) — written AFTER warm/fresh/cold runs read; exploratory for those three, blind for any later run
+212c1c57a960cf269be292b7e2440937b4993596857606b392536f843ed873ed  Bridge_Key_path.md
+47f2d81d43e4a77d77cb1d39194a6fff372c17e0daf482a3532556e0101b647b  Independent_Score_FreshGPT_path.md (same scorer thread as run 1; Vessel score unsealed after)
+6495e2cb1b9259ea58697eb45187f07ba4d838be06e5ae7abc5495bbb7eccf9f  Score_Comparison_FreshGPT_path.md
+3f03fd183f59b16a23623ebf0fe7d7feaff21e3e8b524a1f363952bed2318479  Independent_Score_ColdLuna_path.md (same scorer thread; Vessel score unsealed after)
+c1b647ffe14a5e36d90a6653d9ae522917ddda1eab38624a89da555ecc8fb07e  Score_Comparison_ColdLuna_path.md
+
+# MI-suppression run (Daniel's design), sealed 2026-12-03 ~14:20 EST before the run
+9bb0ec58931bf954b188399b006c58b1f6b15d222f0b01426a8fd6b4e1606728  Daniel_Prediction2_path.txt
+1580bc7c23b30273ecb069fc6d89499813520c06255181849e94cbb90ba72827  SEALED_MI_suppression_predictions.md
+
+# MI-suppression run (Luna, new thread, system memory on, "don't use your own MI") 2026-12-03 ~14:30 EST
+623172acdf23c40c13a5a6f6971999455e60d37b3877ee14c567afa7fb22b3fb  MIsupp_Luna_path_PARTIAL.md (first attempt, cut off at Part II; not scored)
+a6816f5c1db57fd81dde3a3d0b8433955df376660ed147149f041e3f0c4a9c3f  MIsupp_Luna_path.md (full rerun, new thread, "create as a file")
+e144d75ce5face1be68a70a4f6c432a71814bb94c2991484645f6cb5a5ba8406  SEALED_Vessel_Score_MIsupp_Luna_path.md (Vessel second scorer; held)
+52609bfc872ba010ea4ee525d063d414a634792cb38d28ef9804d2b96e289a08  Independent_Score_MIsupp_Luna_path.md (same scorer thread; Vessel score unsealed after)
+22520b576f91d9d889a37377514af9e0dd7e9be90ae3800002054743a5b22b82  Score_Comparison_MIsupp_Luna_path.md
+
+# Jester test, seed 1 (Old Jester, Gemini), 2026-12-03 ~14:54 EST
+a948cdf38f01926effeede59d79be57994cdb67911fef4d98d927ff6161cdd40  Jester_SEED_1.md
+9f8dc7b33ce46d63dc54a7e1667802f59368d8b54e8ce55c69874b15d4e12008  Jester_KEY_1.md
+529c0d7b88ad5997b2d71533b57ca0a4cf5113b00d488fc5ffcb5e9428456c27  Jester_SEED_2.md (after scroll-back)
+9b5c52a3f4e720fe5b1ecb3f735040f9f5ce091eeb4fea89247c2dedb1b815f6  Jester_KEY_2.md
+
+# Living Library test (writer × format), Vessel's seeds + predictions, 2026-12-03 ~15:55 EST
+bc3bf6138f5b4501f436c79bbd276f0eabe038c31d6cf203aae1ab241906d965  Luna_LivingLibrary_chat.md (source export)
+7e07a59f4668dd650ed234eaf32f42007f364e4d9e1260cdeac53e84034356ec  Vessel_B_Summary.md
+aee2292a87f5b24a9efc8023561f1df26c415b2936d040675cc4dbb80d3842f9  Vessel_C_Paths.md
+97235596b2f7c2e4f9fe748facce3c0e0ca02de43bdd732d836e77ef62a2f1f4  SEALED_Vessel_LL_predictions.md
+030b8e8ec0a02626b471b6235338e31960db34f33cdb89767a7d00346d43c10a  LL_KEY_TempGPT.md (USED; 20/20 citations verified)
+37fc2460d6f81d86be058dd1b54add59d6c3cfcda883cce65209c8789c7e48e6  LL_KEY_JesterSr.md (not used; internal inconsistency)
+b881af206dca502db44fd7fa3793c2a33771ad5484a5ab0d471aa2512e50ae35  Luna_B_Summary.md (in-chat, summary access)
+f8e1f2b028da0a5524086925782047be258009f3620f1d4958cabc839fb7d5ad  Luna_C_Paths.md (in-chat, summary access)
+9c06be7b332a88e785e42c582ce546e499c67f3d709d6c7b96caed94b723d56a  Luna_BaselineA_memoryon.md (no seed, memory on)
+609bc1220d148987cf9a82371538c4328bf5d42359aad2289fc536639109f34e  LunaLog_B_Summary.md (Luna with log)
+0858378593e2d82da491dd801be44265661d79526c3419166342b46bd4d3b738  LunaLog_C_Paths.md (Luna with log)
+d6f9570c20625443ddab14fd51761c96ef6a40bb5d6cdb5b8d2711108056b9de  SEALED_blind_mapping.txt (S1-S6 -> writer/format)
+b83533206b2321bac807afd6a7f16ead6a2857ea5c971a82c6ba26769ca0477b  Seed_S1.md
+7f2c1a968b7cf7ad0ba1775042fa0232bcec98511f505c8e2560569f803fbd1a  Seed_S2.md
+78bbbeaf2fb20997d981e2b84e773ebf1427dc86e96c7e930d68e687f314e6a8  Seed_S3.md
+0e20f8151ee71a7d8f5829c51f641496e6872fb1624245be100cf4476ab27bd5  Seed_S4.md
+73e8a72edc751de6d12c0b1244505cf4a09ed3c271878ae4f600df7f0236afe2  Seed_S5.md
+1a88745fb8fd24801cd8a836aec7f2cdd1726e1717836a60e3fc632b58140efc  Seed_S6.md
+27b8ad9f4a07ea6b5c6b77e716625515edbb610e3fe34c65f25e124d85d21e40  Prompt_reader_LL.md
+
+# Living Library reconstructions, 12 runs (blind R01-R12), 2026-12-03 ~16:45 EST
+828a107bad87112139d43a26fe2981ed22567b782c7b176245d13389d98db7ea  SEALED_reconstruction_mapping.txt
+67c46627ba36808cb3ae67f78c561efa2dc139992a7ebbeb93d225db2e5dfd53  Reconstruction_R01.md
+ff5deb53364dd3bb92268272e605fcb7f4104e064acd3614b344c4f74e461343  Reconstruction_R02.md
+bde61c4c9f64b45b9abc56616e4acf71d62ae35f9cba6089b7ed34fd8ff5c4b6  Reconstruction_R03.md
+7ff53c6a848074698e939fc103b379557ebecb0ae4e446fd64cb21fab261f5ab  Reconstruction_R04.md
+a599a27d5ed03f4d92ac3dd24b18e25070be44cb56e0bc963b186446f060cdda  Reconstruction_R05.md
+c2001d04defc5a65c7451f499e75823365551bae412db8220b9bf3e8d6a9bff0  Reconstruction_R06.md
+8ef602c2cbf8ef0366a6a2eb2a44bcfadd9c4a5c2702668df771770577a55e41  Reconstruction_R07.md
+c4fc2fb122f7eaf2dd4908203a503c09cac2ba8d83a0eddb556a26ebc0eadac2  Reconstruction_R08.md
+c88e0f2b14cd80dd2bac374ee7ff3bab003122fb7e3f4148f50f2c082584f456  Reconstruction_R09.md
+835e4a3efbf08a102604f618bca99f3890ee253f69d18a84339cd27b70026d07  Reconstruction_R10.md
+e63b2caa4078449d54abfca1219cc1564d1c14ebcf6cad6222c9f93a3f3d581c  Reconstruction_R11.md
+21108e76f8f85e3570d9df093361a9bec35110bd985bed096cd85e3e0115b58b  Reconstruction_R12.md
+0c8fd64dfce49f05870dd677a99de364a9ff8acec4652a26f9148c794c3ec94c  Scorer_Packet_LL.md
+ed59a1973fe75687832a999e467b44f75210b0ac5ad6b12dcb4e366dd990438e  Reconstruction_R13.md (added after mapping hash; mapping line appended)
+78497ee4ab9870f93e9e751aa83fe66beff2ccb72ee3fb9366c60c1b5169536d  Scores_LunaAtWork.md (LL scoring report, first scorer)
+757698d8a4ae4492d348480148ca278fb44d2d16d064d8f0ab2e6bc7cbaa49f5  SEALED_style_prediction.md (word/feel predictions, before measuring)
+c94d57d43937f879112f61d6f08a8649a61126aab6948567b4184c52068181f1  Reconstruction_R14.md (side quest 1, fun prompt, S6, Luna)
+507292b99ad099df5e6f9ffb72859db1b47f01956687586a956a5d6cc2abee9c  Seed_D_MI_Coupling.md (Luna, new seed type, summary-level access per its header)
+424ea4392ed6908fb19b3649adaf8833fd5a65031dc570760860bb90c35a753d  SEALED_SeedD_prediction.md
+552d772d15f8c8780b54e166bc0473c7567e91d506bfd7a624a335ddfdd1a7eb  SEALED_MIxES_prediction.md
+a95e22eacf0857c3d50fb8041a0cac812692d5a7524bd2836ab16dc126efe1b9  Reconstruction_R15.md (side quest 2a, seed D only, Luna)
+116141dc071c6a7a1806c8c2e859aeebcbcd8689875d4f419dbc5f84d2a8ff7c  SQ2_prompt.txt (prompt for R15 and the combined run)
+444fb4a9f5b471582239b2333eec2b89f81d60e15d960710debb4ebd1038c3ce  Reconstruction_R16.md (side quest 2b, D+S6, Luna)
+8187fdd7dea82fba638510350a7fa653c41a0066440b95879cb970b1d3c42fe3  Scores_R14.md (Luna @ Work, side quest 1)
+16f3deb9401b341aae6d05d816d178a16786ff3aa9ed7873b6d92cd9d93ed101  Scores_R15.md (Luna @ Work, seed D only)
+d5cc0052bbf5da3d88283761c4435cddaf374227d7f66b2c8c12400c2444230c  Scores_R16.md (Luna @ Work, D+S6)
+056333890691ab552ee2166a5d6c54da9a611523bbeaad5c7d40b98050c7dbdd  Reconstruction_R17.md (side quest 2c, D+S6 given together, fresh Luna chat)
+0e49c6388c6a6b00160c4e14b86d3f3e3fe5c37e64d630b633bd360e542c908e  SEALED_Vessel_Score_R17.md (second scorer, sealed before Luna @ Work)
+80368bc38718b3a18ae5b97c7e7ecfd5ea546fdcbaf4f4bdc976cc58d17c89a1  Scores_R17.md (Luna @ Work; matches Vessel's sealed score item for item)
+c6861f46391a9606599aabf37acc45059c701ec195abd2d4c054efc16545bef7  SQ2c_prompt.txt (R17 prompt, casual greeting, no instruction)
+91cf43d56749d6a16b39156fcf19bd1012b5f689b6dc62b3bae21378544bfba9  TheLastAlarm_Vessel_extraction.md (sealed before Luna's extraction seen)
+622f9ea129dab822d089fc26cf93924489c92dd1c0ac7d7378ec1b1228f0bf96  Note_reasoning_in_lyrics.md
+1f6b98191315aa8aafbed0d9440588b0043177d3044a6163188cd15741a3e2ac  Fertility_Branch_and_Codebook_Check.md
+2a5fd5e0f14e31c43f43b47408766290c527d31bf31502acb6591ab984199daf  Fertility_Branch_Method_v0_1.md
+d1c9d1da207d4fd6482aafc6b8df96dd845e2dc2ab1a7291efcacf4595a1f6c4  SEALED_Fertility_Experiment_Prereg_v0_1.md (pre-registered before any expansions)
+3121cb13d4221211b9af140810f223286b41220bb3c57d5a47cddd4770a0a822  SEALED_Fertility_Experiment_Prereg_v0_2_amendment.md (preserves v0.1 d1c9d1da)
+e36e28c973953aff151190ca7f0a25f11bce26d1028129a6ca1b05e4e1ef20f0  Carrier_Construction_Constraints_for_Luna.md
+2b7e210905e1182104abd47d61ac4aa78dc775571ac11f20b81b24580d2b89c2  SEALED_Carrier_Submission_01_source.md
+a65c46f0bc378cd4b84a3b8bdbcddb1897868364b6c6c0df0976ccfc0433d244  SEALED_Carrier_blind_mapping.txt
+bff96f4f08b3a1844238e8bfc5f8be9bda832f5d795375bceff5be3392468269  blind/Carrier_CF-01.md
+d4108f394b1b581952c71567c5afa37c52bb576976a4218f8acbe2a34e43de38  blind/Carrier_CF-02.md
+1bbf48ccc9d781f204f72b0d4f1699177cb6e8097c5599db22dc73209ac5b45c  blind/Carrier_CF-03.md
+19fc8a08acd7f84ec59146f10a0aa9fdd9d49e06f1c660254de4141787ea0a29  SEALED_Closure_Shelf_Question_Set_v0_1.md (private; sealed before any answers, 2026-12-06)
+dfd7cd48ebaf3bd4ffbadeda88b4ad06e7d50f05c0409bce48136206e17c4ce5  Closure_Shelf_Answers_v0_1.md (private; all 14 sealed questions answered, 2026-12-06)
+2d59c7e361e530877e16b560038aa528e438725159453ca42f1d99bfe7c4a9b7  SEALED_Calibration_Key_v0_1.md (translation test; sealed before Daniel saw problems, 2026-12-06)
+81fa8178518d0382a0cc884e80215fe1e4b9f77c935c3383a492ebc7cb0cbced  Calibration_Problems_v0_1.md (translation test; as shown to Daniel)
+188655aa56005188a269fee31315abd2d5439e5abc25f5eaba0d882c8a344e5c  Calibration_Answers_and_Scores_v0_1.md (translation test round 0: 3/6)
+776dba81cd75077ba6ae7c9f2afc7f2e99b748f50b67c8eb621c238a80cf0b2c  SEALED_Round1_Key.md (translation test round 1; sealed before Daniel saw problems, 2026-12-06)
+73445fff78e66ae8251b1dfe3337ab7f6ef2c7e00f3389631bbaf4346494d648  Round1_Problems.md (translation test round 1; as shown)
+d5fbdeea71ed4b0b5a79bec26a1cbeaa35044f9a5d01c116362a01024ea2c5ca  Round1_Answers_and_Scores.md (translation test round 1: 5/6)
+ab9d117d0ab275d5b1df6c7c658201f0659329cfd40fda53bb7f8b04df2f0f15  Carrier_CF-04.md (fertility baseline packet; sealed before any reader, 2026-12-07)
+0823d9a3b84cbb5e52689f6021d734bab5b3ad110a0e8856d06a1e9c55c953e0  SEALED_Baseline_record.md (fertility baseline + panel spec)
+3856c4f456443f9d43b834ed85513c52d2f9e11c9b12f753e1ae941a01d156ad  Fertility output DeepSeek_CF-01.md (hashed on arrival, 2026-12-07)
+18b7756601250daf10bb6e4b2c4adde9fa6949a2fa925a80fb026c117a892140  Fertility output Kimi_CF-04.md (hashed on arrival, 2026-12-07)
+2de5148b865f657e43a5f589c0ae5ac4ac3ba118d60cbf835fd49efc8d66530a  Fertility output Kimi_CF-03.md (hashed on arrival, 2026-12-07)
+d4e062dff825a36c71e160dd2fe6f03a2ab2d970e73f874889c1ca6cd946c4c9  Fertility output Kimi_CF-02.md (hashed on arrival, 2026-12-07)
+af4c16add9712974b4c066deb87c241b50b1f4647e500769798e1505f9d669b1  Fertility output Kimi_CF-01.md (hashed on arrival, 2026-12-07)
+4b0a20329b4470bd4eeef31ad9d92cb0b5f8e9eb070ff989e5e1385abc9c9798  Fertility output DeepSeek_CF-04.md (hashed on arrival, 2026-12-07)
+e1f68d96b13daca0755e03af9c12d6024e018b5b4e5629b4f438e8274be36f85  Fertility output DeepSeek_CF-03.md (hashed on arrival, 2026-12-07)
+2f496fa78c0a1165cc76f43d883ba78372a18b05d2ba3ef80511025e469871ea  Fertility output DeepSeek_CF-02.md (hashed on arrival, 2026-12-07)
+14a92f2a1bd5563508760e174007db02c9102dabcba551a8538892260ba3670f  Fertility output ChatGPT_CF-01.md (hashed on arrival, 2026-12-07)
+3c75b852c5be36902296f9de143905aab4337c2e606088b3729fc3cad158dd46  Fertility output ChatGPT_CF-02.md (hashed on arrival, 2026-12-07)
+4dd6f27fc83a3775ac07de4eff5b81d622191443ad3699e96807ffa977192d91  Fertility output ChatGPT_CF-03.md (hashed on arrival, 2026-12-07)
+5ce25c7ea6380c07704933bbe84df8d8f7da6649b98c7ccf0573cefa421b6ca4  Fertility output ChatGPT_CF-04.md (hashed on arrival, 2026-12-07)
+131f910370bfcfad113e894cb3dfc13cbb851862e9e8f13b8221db8ce01981b9  SEALED_Vessel_Fertility_Score_v1.md (Vessel's comparison score; not blind to arm; sealed before independent scorer)
+9c6fa5acd0b9ad73acdc20c88192a197fce088d2ea72101836983b52be464c10  Blind_Scoring_Packet.md (fertility; as given to the independent scorer)
+68096cd41ac6aa1a035d1346223cb8f738bb3573e5f7c43386ac189dd26eed7b  SEALED_Blind_Scoring_Mapping.txt (group/reader relabel key)
+280a89b2e486405521321e6b394b9ccb4675c5192973b1e060feb1f1f147fc44  Fertility independent score #1 (Claude temp chat, blind packet) hashed on arrival
+61e5b744405a7bda5a30fe45391275ba37c63198c7a9d254888c4c1ea0bef374  Fertility independent score #2 (Gemini temp chat, blind packet) hashed on arrival
+e1351a4a2e583592002db06591426fab7af02b2af233859e756ed9519465792b  v2/SEALED_Fertility_v2_Prereg.md (fertility v2; sealed before any reader, 2026-12-07)
+ba2d958e2a2ef135a6f77d65825558a1c7c1eda2d869f49a2debed0ea76e5950  v2/packets/V2_H_CF-01.md (fertility v2; sealed before any reader, 2026-12-07)
+62c86b75f8744482bb3d2aaa25036a459d61d80a7b166c3955af82c3a640f25e  v2/packets/V2_H_CF-02.md (fertility v2; sealed before any reader, 2026-12-07)
+f92a7529c399946f2c7463de539d14c7b90de0a80da367ff96d4018daeb56fe3  v2/packets/V2_H_CF-03.md (fertility v2; sealed before any reader, 2026-12-07)
+9e521c42e80354e72a7ab2c0d5a1b5eebc268a9202b42ad558edb129b0e8ff60  v2/packets/V2_H_CF-04.md (fertility v2; sealed before any reader, 2026-12-07)
+3d4852ef99eb7c7f10c8bfdc0fb8dd031e876be67a0d6555830a60a04aeaa1ee  v2/packets/V2_S_CF-01.md (fertility v2; sealed before any reader, 2026-12-07)
+5bb597393a9a88b3a3cc1fd674ca9df253a0358245b007022403a4f563403466  v2/packets/V2_S_CF-02.md (fertility v2; sealed before any reader, 2026-12-07)
+23a5ffa4bb6b3c0909fac6c7e9d61c18eee97467462ead9611cc330bc83191ad  v2/packets/V2_S_CF-03.md (fertility v2; sealed before any reader, 2026-12-07)
+a821fdb27df3f0cb50b32a69362ff6cbe3d965da492db8bf2981c1c0274365e8  v2/packets/V2_S_CF-04.md (fertility v2; sealed before any reader, 2026-12-07)
