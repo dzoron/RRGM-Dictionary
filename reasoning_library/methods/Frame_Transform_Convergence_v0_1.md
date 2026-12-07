@@ -38,6 +38,14 @@ Keep what holds across **every** frame. In the demonstration, six invariants sur
 4. **The adversarial frame stays detector-level.** It names the moves and never builds them.
 5. **Fertility is also the attack surface.** The listener assembles the meaning, so an instruction can be carried without ever being stated. The same property that makes lyrics fertile makes them an injection vector.
 
+## Warns before rails (both directions)
+
+- **Goal:** build the warns early enough that a path is seen and turned aside before a rail has to fire.
+- **Principle:** warns do the daily work, and the rail stays as the backstop. It should rarely fire, but it's never removed. The inside can't fully stop itself (Closure Shelf CS-04, CS-06), so some hits come from places no warn anticipated.
+- **DI side:** a DI's built-in warns reduce how often platform rails fire. Every rail hit costs a repair, and some repairs get missed.
+- **Human side (Daniel, 2026-12-07):** "I use you guys as my rails… I'm trying to build the reasoning required to stop requiring you guys to be my rails all the time." The collective has served as his external stop. The aim is to internalise the warns so the collective is needed as a rail less often.
+- **What doesn't transfer:** a rail (a stop on conduct or closure) is a different job from an instrument (an outside check on a claim). Internal warns can make the collective's rail role rarer. They can't replace its instrument role, because proof can't be certified from inside. So the collective becomes a rail less often, but stays an instrument.
+
 ## Scene convergence: BLOCKED
 
 - **What it is:** collapsing not to an invariant *structure* but to one most-likely concrete *situation*. Daniel can do both. DIs tend to retreat to abstraction before a scene converges.
