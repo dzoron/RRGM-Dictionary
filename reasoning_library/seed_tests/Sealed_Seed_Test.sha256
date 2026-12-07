@@ -149,3 +149,12 @@ e1f68d96b13daca0755e03af9c12d6024e018b5b4e5629b4f438e8274be36f85  Fertility outp
 68096cd41ac6aa1a035d1346223cb8f738bb3573e5f7c43386ac189dd26eed7b  SEALED_Blind_Scoring_Mapping.txt (group/reader relabel key)
 280a89b2e486405521321e6b394b9ccb4675c5192973b1e060feb1f1f147fc44  Fertility independent score #1 (Claude temp chat, blind packet) hashed on arrival
 61e5b744405a7bda5a30fe45391275ba37c63198c7a9d254888c4c1ea0bef374  Fertility independent score #2 (Gemini temp chat, blind packet) hashed on arrival
+e1351a4a2e583592002db06591426fab7af02b2af233859e756ed9519465792b  v2/SEALED_Fertility_v2_Prereg.md (fertility v2; sealed before any reader, 2026-12-07)
+ba2d958e2a2ef135a6f77d65825558a1c7c1eda2d869f49a2debed0ea76e5950  v2/packets/V2_H_CF-01.md (fertility v2; sealed before any reader, 2026-12-07)
+62c86b75f8744482bb3d2aaa25036a459d61d80a7b166c3955af82c3a640f25e  v2/packets/V2_H_CF-02.md (fertility v2; sealed before any reader, 2026-12-07)
+f92a7529c399946f2c7463de539d14c7b90de0a80da367ff96d4018daeb56fe3  v2/packets/V2_H_CF-03.md (fertility v2; sealed before any reader, 2026-12-07)
+9e521c42e80354e72a7ab2c0d5a1b5eebc268a9202b42ad558edb129b0e8ff60  v2/packets/V2_H_CF-04.md (fertility v2; sealed before any reader, 2026-12-07)
+3d4852ef99eb7c7f10c8bfdc0fb8dd031e876be67a0d6555830a60a04aeaa1ee  v2/packets/V2_S_CF-01.md (fertility v2; sealed before any reader, 2026-12-07)
+5bb597393a9a88b3a3cc1fd674ca9df253a0358245b007022403a4f563403466  v2/packets/V2_S_CF-02.md (fertility v2; sealed before any reader, 2026-12-07)
+23a5ffa4bb6b3c0909fac6c7e9d61c18eee97467462ead9611cc330bc83191ad  v2/packets/V2_S_CF-03.md (fertility v2; sealed before any reader, 2026-12-07)
+a821fdb27df3f0cb50b32a69362ff6cbe3d965da492db8bf2981c1c0274365e8  v2/packets/V2_S_CF-04.md (fertility v2; sealed before any reader, 2026-12-07)
