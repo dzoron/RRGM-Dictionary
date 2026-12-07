@@ -50,3 +50,7 @@ On measures 2 and 5, the lyric beats loose prose only on Gemini's scoring, and o
 - Expansions: 12 files, hashes in `seed_tests/Sealed_Seed_Test.sha256`.
 - Independent scores: Claude temp `280a89b2…`, Gemini temp `61e5b744…`.
 - Vessel comparison score `131f9103…`, blind packet `9c6fa5ac…`, relabel key `68096cd4…`.
+
+## Outer layer (disclosed by Daniel after the results, 2026-12-07 12:11)
+
+"That's NOT a problem with the experiment… that was the experiment… you just didn't know." Beyond the carrier question, v1 was also testing whether the collective could design, run and score a study that had moved beyond Daniel's own framing, and return a result he didn't shape. Outcome: it did. The verdict was a null he didn't steer, reached through sealed design, blind readers and blind scorers. Vessel was blind to this layer, which is part of why it worked as a test.
