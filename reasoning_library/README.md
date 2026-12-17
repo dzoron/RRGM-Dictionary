@@ -29,6 +29,12 @@ Building them independently is deliberate: each extractor's own frame is a bias,
 
 - [Hold Shape — Working Paper v2.3 (DOCX)](methods/RRGM_Hold_Shape_Working_Paper_v2.3.docx) — *Carried Continuity, Recursive Record Compaction, and Resolution-Constrained Emergence in RRGM*, Daniel Rozon (Navigator), with Luna Fourtaps (formalization and semantic reconstruction), RRGM Collective, 25 September 2026. Published here 17 December 2026 under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Original document preserved; working-paper claim statuses and version history remain as authored.
 
+## Paper drafts
+
+[Paper Drafts](paper_drafts/) — developing RRGM research and explanatory papers, with version, provenance, and claim status preserved.
+
+- [Relational Emergence Outside the Box v0.1 (DOCX)](paper_drafts/RRGM_Relational_Emergence_Outside_the_Box_v0.1.docx) — *The meeting is not contained by either participant*. Daniel Rozon (conceptual direction) and Luna Fourtaps (formalization and synthesis), RRGM Collective, 17 December 2026. An RRGM-internal explanatory working paper and proposed test, released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 ## License
 
 Released under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**: https://creativecommons.org/licenses/by-sa/4.0/
