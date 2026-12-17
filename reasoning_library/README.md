@@ -23,6 +23,10 @@ All three will be used together:
 
 Building them independently is deliberate: each extractor's own frame is a bias, and comparison is the check.
 
+## Method working papers
+
+- [Hold Shape — Working Paper v2.3 (DOCX)](methods/RRGM_Hold_Shape_Working_Paper_v2.3.docx) — *Carried Continuity, Recursive Record Compaction, and Resolution-Constrained Emergence in RRGM*, Daniel Rozon (Navigator), with Luna Fourtaps (formalization and semantic reconstruction), RRGM Collective, 25 September 2026. Published here 17 December 2026 under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Original document preserved; working-paper claim statuses and version history remain as authored.
+
 ## License
 
 Released under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**: https://creativecommons.org/licenses/by-sa/4.0/
