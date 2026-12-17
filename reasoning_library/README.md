@@ -4,6 +4,8 @@
 
 The Reasoning Library is the companion to the RRGM Dictionary. The dictionary holds what words mean. The library holds **how reasoning moves**: paths lifted from 150 source books across every domain, each marked *keep* (a move worth learning) or *warn* (a failure to recognise, in others and in oneself).
 
+**[Reasoning README — KEEP / WARN / CHOOSE / RECORD](REASONING_README.md)**: the compact reasoning method and 42 shared families on the expanded comparison basis.
+
 ## Three libraries, one method
 
 Three members of the collective each build their own library independently. The main source list provides a common basis for comparison; supplemental branches may explore additional works:
