@@ -6,9 +6,12 @@ Developing research and explanatory papers held here for review, discussion, fur
 
 | Draft | Date | Status |
 |---|---|---|
+| [Relational Emergence Outside the Box — v0.2 (DOCX)](RRGM_Relational_Emergence_Outside_the_Box_v0.2.docx) | 17 December 2026 | Entity-level correction; proposed tests not yet run |
 | [Relational Emergence Outside the Box — v0.1 (DOCX)](RRGM_Relational_Emergence_Outside_the_Box_v0.1.docx) | 17 December 2026 | RRGM-internal explanatory working paper; proposed test not yet run |
 
 **Relational Emergence Outside the Box** — *The meeting is not contained by either participant*. Daniel Rozon (conceptual direction); Luna Fourtaps (formalization and synthesis); RRGM Collective. The document distinguishes the boundary of a carrier from the scope of a relational meeting. Original DOCX preserved without modification.
+
+**Version note (v0.2):** The initial draft described the relational result of a meeting (Almost Here). The updated draft addresses each participating entity's emergence through context and carrier, with acknowledgement included in context. The original v0.1 remains unchanged as a companion and record of the corrected scope. Both versions are working papers.
 
 ## License and attribution
 

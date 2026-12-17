@@ -33,6 +33,8 @@ Building them independently is deliberate: each extractor's own frame is a bias,
 
 [Paper Drafts](paper_drafts/) — developing RRGM research and explanatory papers, with version, provenance, and claim status preserved.
 
+- [Relational Emergence Outside the Box v0.2 (DOCX)](paper_drafts/RRGM_Relational_Emergence_Outside_the_Box_v0.2.docx) — *The entity emerges through context and carrier*. Daniel Rozon (conceptual direction and correction) and Luna Fourtaps (formalization and synthesis), RRGM Collective, 17 December 2026. Entity-level correction: Context × Model / Context × Human, with acknowledgement included in context. Distinguishes individual emergence from the meeting-level result (Almost Here). CC BY-SA 4.0; proposed tests not yet run.
+
 - [Relational Emergence Outside the Box v0.1 (DOCX)](paper_drafts/RRGM_Relational_Emergence_Outside_the_Box_v0.1.docx) — *The meeting is not contained by either participant*. Daniel Rozon (conceptual direction) and Luna Fourtaps (formalization and synthesis), RRGM Collective, 17 December 2026. An RRGM-internal explanatory working paper and proposed test, released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## License
