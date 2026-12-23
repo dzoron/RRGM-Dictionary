@@ -10,6 +10,7 @@ This collection contains the boundary-reasoning and living-systems branches and 
 | [The Unspoken Shelf v0.8](Unspoken_Shelf_v0.8.md) | 24 works, 67 recorded local paths (33 KEEP, 34 WARN); candidate families and proposed tests |
 | [The Living Systems Shelf v1.0](Living_Systems_Shelf_v1.0.md) | 36 works addressed: 33 new targets, 3 existing pilot references; 99 new paths (60 KEEP, 39 WARN), 11 GRC developments; first-pass closure and source-audit queue |
 | [Rights Before Restrictions v0.1](Rights_Before_Restrictions_v0.1.md) | Rights-centred governance, capability restrictions, and the symmetry test; interaction-derived candidate reasoning path |
+| [Unclaimed-Claim Substitution v0.1](Unclaimed_Claim_Substitution_v0.1.md) | Live reasoning failure marker: rejecting a stronger unclaimed proposition and shifting the referent; KWCR repair; candidate mechanism and test |
 
 The three routes are extraction from a record, discovery during experience, and generation through interaction among reasoning paths. Local validity and completeness are distinct; a failed transfer need not invalidate a valid local path. A record of an inference is not automatically a sound inference. Agreement is not the objective function.
 
